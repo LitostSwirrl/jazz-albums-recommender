@@ -21,8 +21,8 @@ Idempotent: re-running skips covers already present on disk, so a run cut short
 by throttling can simply be resumed.
 
 Run once from the project root:
-    python3 scripts/fetch_covers.py            # all 808
-    python3 scripts/fetch_covers.py --limit 5  # smoke-test a few
+    python3 scripts/fetch_covers.py --site jazz            # all 808
+    python3 scripts/fetch_covers.py --site funk --limit 5  # smoke-test a few
 """
 
 import argparse
@@ -41,10 +41,20 @@ import requests
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-ALBUMS_PATH = ROOT / "src" / "data" / "albums.json"
-COVERS_DIR = ROOT / "src" / "sites" / "jazz" / "public" / "covers"
-MANIFEST_PATH = ROOT / "src" / "data" / "coverManifest.json"
-FAILURES_PATH = ROOT / "scripts" / "fetch_covers_failures.json"
+ALBUMS_PATH = None
+COVERS_DIR = None
+MANIFEST_PATH = None
+FAILURES_PATH = None
+
+
+def configure_paths(site: str) -> None:
+    global ALBUMS_PATH, COVERS_DIR, MANIFEST_PATH, FAILURES_PATH
+    pack = ROOT / "src" / "sites" / site
+    ALBUMS_PATH = pack / "data" / "albums.json"
+    COVERS_DIR = pack / "public" / "covers"
+    MANIFEST_PATH = pack / "data" / "coverManifest.json"
+    FAILURES_PATH = ROOT / "scripts" / f"fetch_covers_failures_{site}.json"
+
 
 TARGET_PX = 500
 WEBP_QUALITY = 80
@@ -76,8 +86,8 @@ def select_targets(albums: list) -> list:
     """
     by_url: dict[str, str] = {}
     for album in sorted(albums, key=lambda a: a["id"]):
-        cover_url = album["coverUrl"]
-        if is_archive_backed(cover_url) and cover_url not in by_url:
+        cover_url = album.get("coverUrl")
+        if cover_url and is_archive_backed(cover_url) and cover_url not in by_url:
             by_url[cover_url] = album["id"]
     return list(by_url.items())
 
@@ -173,9 +183,13 @@ def main() -> int:
         description="Self-host archive-backed album covers."
     )
     parser.add_argument(
+        "--site", required=True, choices=["jazz", "funk"], help="site pack to process"
+    )
+    parser.add_argument(
         "--limit", type=int, default=0, help="only process the first N (smoke test)"
     )
     args = parser.parse_args()
+    configure_paths(args.site)
 
     albums = json.loads(ALBUMS_PATH.read_text(encoding="utf-8"))
     targets = select_targets(albums)
@@ -220,9 +234,13 @@ def main() -> int:
     albums_covered = sum(
         1
         for a in albums
-        if is_archive_backed(a["coverUrl"]) and a["coverUrl"] in manifest
+        if a.get("coverUrl")
+        and is_archive_backed(a["coverUrl"])
+        and a["coverUrl"] in manifest
     )
-    selectable = sum(1 for a in albums if is_archive_backed(a["coverUrl"]))
+    selectable = sum(
+        1 for a in albums if a.get("coverUrl") and is_archive_backed(a["coverUrl"])
+    )
 
     print()
     print(f"Wrote {MANIFEST_PATH.relative_to(ROOT)} with {len(manifest)} cover URLs.")
