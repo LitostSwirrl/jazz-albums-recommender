@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sly-and-the-family-stone",
+    "name": "Sly and the Family Stone",
+    "type": "band",
+    "birthYear": 1966,
+    "deathYear": 1983,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone"],
+    "notes": "Wikipedia infobox gives years active 1966-1983; the original band effectively dissolved in 1975 and Sly Stone kept the name with rotating lineups until 1983. Surviving members reunited only once, for a 2006 Grammy tribute, so 1983 is treated as the end."
+  },
+  {
+    "id": "snarky-puppy",
+    "name": "Snarky Puppy",
+    "type": "band",
+    "birthYear": 2004,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Snarky_Puppy"],
+    "notes": ""
+  },
+  {
+    "id": "soulive",
+    "name": "Soulive",
+    "type": "band",
+    "birthYear": 1999,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Soulive"],
+    "notes": ""
+  },
+  {
+    "id": "stanley-turrentine",
+    "name": "Stanley Turrentine",
+    "type": "person",
+    "birthYear": 1934,
+    "deathYear": 2000,
+    "instruments": ["tenor saxophone"],
+    "sources": ["https://en.wikipedia.org/wiki/Stanley_Turrentine"],
+    "notes": ""
+  },
+  {
+    "id": "stevie-wonder",
+    "name": "Stevie Wonder",
+    "type": "person",
+    "birthYear": 1950,
+    "deathYear": null,
+    "instruments": ["vocals", "keyboards", "harmonica"],
+    "sources": ["https://en.wikipedia.org/wiki/Stevie_Wonder"],
+    "notes": ""
+  },
+  {
+    "id": "sugarman-3",
+    "name": "The Sugarman 3",
+    "type": "band",
+    "birthYear": 1996,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Sugarman_3", "https://daptonerecords.com/artists/the-sugarman-3/"],
+    "notes": "Name corrected to the form used by Wikipedia and Daptone; also appears as \"The Sugarman Three\" on some releases."
+  },
+  {
+    "id": "surprise-chef",
+    "name": "Surprise Chef",
+    "type": "band",
+    "birthYear": 2017,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://bigcrownrecords.com/artists/surprise-chef/"],
+    "notes": "No Wikipedia article for the Melbourne band (the Wikipedia title \"Surprise Chef\" is an unrelated Australian cooking show); formation year 2017 taken from their label Big Crown Records."
+  },
+  {
+    "id": "the-blackbyrds",
+    "name": "The Blackbyrds",
+    "type": "band",
+    "birthYear": 1973,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Blackbyrds"],
+    "notes": "Active 1973-1981, reformed by Keith Killgo in 2012 and ongoing, so no end year."
+  },
+  {
+    "id": "the-brand-new-heavies",
+    "name": "The Brand New Heavies",
+    "type": "band",
+    "birthYear": 1985,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Brand_New_Heavies"],
+    "notes": ""
+  },
+  {
+    "id": "the-budos-band",
+    "name": "The Budos Band",
+    "type": "band",
+    "birthYear": 2005,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Budos_Band"],
+    "notes": ""
+  },
+  {
+    "id": "the-crusaders",
+    "name": "The Crusaders",
+    "type": "band",
+    "birthYear": 1960,
+    "deathYear": 2010,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Crusaders_(jazz_fusion_group)"],
+    "notes": "Wikipedia infobox gives 1960-2010, dating from the Jazz Crusaders in Los Angeles; the same core players had played together in Houston as the Swingsters from 1954. Renamed the Crusaders in 1971."
+  },
+  {
+    "id": "the-gap-band",
+    "name": "The Gap Band",
+    "type": "band",
+    "birthYear": 1967,
+    "deathYear": 2010,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Gap_Band", "https://www.rollingstone.com/music/music-news/ronnie-wilson-the-gap-band-co-founder-dead-obit-1252516/"],
+    "notes": "Wikipedia infobox gives 1967-2010, counting the founding as the Greenwood, Archer and Pine Street Band; several sources instead date the group to 1974. The brothers dissolved the band after Robert Wilson's death in 2010."
+  },
+  {
+    "id": "the-greyboy-allstars",
+    "name": "The Greyboy Allstars",
+    "type": "band",
+    "birthYear": 1993,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Greyboy_Allstars"],
+    "notes": "Disbanded in late 1999 but reunited in 2007 and still active."
+  },
+  {
+    "id": "the-headhunters",
+    "name": "The Headhunters",
+    "type": "band",
+    "birthYear": 1973,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Headhunters"],
+    "notes": ""
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "amy-winehouse",
+    "name": "Amy Winehouse",
+    "type": "person",
+    "birthYear": 1983,
+    "deathYear": 2011,
+    "instruments": ["vocals", "guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Amy_Winehouse"],
+    "notes": ""
+  },
+  {
+    "id": "anderson-paak",
+    "name": "Anderson .Paak",
+    "type": "person",
+    "birthYear": 1986,
+    "deathYear": null,
+    "instruments": ["vocals", "drums"],
+    "sources": ["https://en.wikipedia.org/wiki/Anderson_.Paak"],
+    "notes": ""
+  },
+  {
+    "id": "antibalas",
+    "name": "Antibalas",
+    "type": "band",
+    "birthYear": 1998,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Antibalas"],
+    "notes": ""
+  },
+  {
+    "id": "average-white-band",
+    "name": "Average White Band",
+    "type": "band",
+    "birthYear": 1971,
+    "deathYear": 2024,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Average_White_Band"],
+    "notes": "Years active 1971-1983, 1989-2024; farewell tour announced 2023, final shows 2024, no reunion announced."
+  },
+  {
+    "id": "badbadnotgood",
+    "name": "BadBadNotGood",
+    "type": "band",
+    "birthYear": 2010,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/BadBadNotGood"],
+    "notes": ""
+  },
+  {
+    "id": "bar-kays",
+    "name": "Bar-Kays",
+    "type": "band",
+    "birthYear": 1964,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Bar-Kays"],
+    "notes": "Wikipedia titles the article \"The Bar-Kays\"; the group is credited both with and without \"The\" across Stax and Mercury releases, so the draft name is left unchanged. Years active 1964-1989, 1991-present."
+  },
+  {
+    "id": "bernard-purdie",
+    "name": "Bernard Purdie",
+    "type": "person",
+    "birthYear": 1939,
+    "deathYear": null,
+    "instruments": ["drums"],
+    "sources": ["https://en.wikipedia.org/wiki/Bernard_Purdie"],
+    "notes": ""
+  },
+  {
+    "id": "betty-davis",
+    "name": "Betty Davis",
+    "type": "person",
+    "birthYear": 1944,
+    "deathYear": 2022,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Betty_Davis"],
+    "notes": ""
+  },
+  {
+    "id": "bill-withers",
+    "name": "Bill Withers",
+    "type": "person",
+    "birthYear": 1938,
+    "deathYear": 2020,
+    "instruments": ["vocals", "guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Bill_Withers"],
+    "notes": ""
+  },
+  {
+    "id": "black-pumas",
+    "name": "Black Pumas",
+    "type": "band",
+    "birthYear": 2017,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Black_Pumas"],
+    "notes": "Infobox gives years active 2017-present; article prose says Quesada and Burton joined forces as Black Pumas in 2018. Infobox year used."
+  },
+  {
+    "id": "bob-james",
+    "name": "Bob James",
+    "type": "person",
+    "birthYear": 1939,
+    "deathYear": null,
+    "instruments": ["piano", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Bob_James_(musician)"],
+    "notes": ""
+  },
+  {
+    "id": "booker-t-and-the-mgs",
+    "name": "Booker T. & the M.G.'s",
+    "type": "band",
+    "birthYear": 1962,
+    "deathYear": 2012,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s"],
+    "notes": "Years active 1962-1971, 1973-1977, 1992-2012; final run ended after bassist Donald \"Duck\" Dunn died in 2012. Booker T. Jones continues solo, but no group revival is sourced."
+  },
+  {
+    "id": "bootsy-collins",
+    "name": "Bootsy Collins",
+    "type": "person",
+    "birthYear": 1951,
+    "deathYear": null,
+    "instruments": ["bass", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Bootsy_Collins"],
+    "notes": ""
+  },
+  {
+    "id": "brothers-johnson",
+    "name": "Brothers Johnson",
+    "type": "band",
+    "birthYear": 1975,
+    "deathYear": 2015,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Brothers_Johnson"],
+    "notes": "Years active 1975-1982, 1984-2015; ended with bassist Louis Johnson's death in May 2015. Wikipedia titles the article \"The Brothers Johnson\"; draft name left unchanged since both forms appear on releases."
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "the-jbs",
+    "name": "The J.B.'s",
+    "type": "band",
+    "birthYear": 1970,
+    "deathYear": 2006,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_J.B.%27s"],
+    "notes": ""
+  },
+  {
+    "id": "the-meters",
+    "name": "The Meters",
+    "type": "band",
+    "birthYear": 1965,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/The_Meters"],
+    "notes": "Multiple breaks (1965-1977, 1989-2018, 2020-present); active again, so no end year."
+  },
+  {
+    "id": "the-poets-of-rhythm",
+    "name": "The Poets of Rhythm",
+    "type": "band",
+    "birthYear": 1991,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Whitefield_Brothers",
+      "https://fleamarketfunk.com/2013/09/11/the-poets-of-rhythm-anthology-1992-2003/"
+    ],
+    "notes": "No dedicated Wikipedia article; formation year 1991 from the Whitefield Brothers article. Members drifted to other projects after 2003 with no formal breakup announcement, so deathYear left null."
+  },
+  {
+    "id": "thundercat",
+    "name": "Thundercat",
+    "type": "person",
+    "birthYear": 1984,
+    "deathYear": null,
+    "instruments": ["bass", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Thundercat_(musician)"],
+    "notes": ""
+  },
+  {
+    "id": "tower-of-power",
+    "name": "Tower of Power",
+    "type": "band",
+    "birthYear": 1968,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Tower_of_Power"],
+    "notes": ""
+  },
+  {
+    "id": "trouble-funk",
+    "name": "Trouble Funk",
+    "type": "band",
+    "birthYear": 1978,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Trouble_Funk"],
+    "notes": ""
+  },
+  {
+    "id": "tuxedo",
+    "name": "Tuxedo",
+    "type": "band",
+    "birthYear": 2013,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": [
+      "https://www.okayplayer.com/news/tuxedo-funk-mayer-hawthorne-jake-one-tuxedo-ep-mp3-download.html",
+      "https://tuxedofunk.com/about/"
+    ],
+    "notes": "No Wikipedia article. Duo of Mayer Hawthorne and Jake One; birthYear set to 2013, when the Tuxedo Funk EP first appeared under the Tuxedo name. The two had traded boogie-funk mixtapes since 2006, so an earlier date is defensible."
+  },
+  {
+    "id": "vulfpeck",
+    "name": "Vulfpeck",
+    "type": "band",
+    "birthYear": 2011,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Vulfpeck"],
+    "notes": ""
+  },
+  {
+    "id": "war",
+    "name": "War",
+    "type": "band",
+    "birthYear": 1969,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/War_(band)"],
+    "notes": ""
+  },
+  {
+    "id": "weather-report",
+    "name": "Weather Report",
+    "type": "band",
+    "birthYear": 1970,
+    "deathYear": 1986,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Weather_Report"],
+    "notes": ""
+  },
+  {
+    "id": "yussef-kamaal",
+    "name": "Yussef Kamaal",
+    "type": "band",
+    "birthYear": 2016,
+    "deathYear": 2017,
+    "instruments": ["band"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Focus",
+      "https://en.wikipedia.org/wiki/Kamaal_Williams"
+    ],
+    "notes": "No dedicated Wikipedia article (redirects to the Black Focus album page). Yussef Dayes and Kamaal Williams met around 2007; 2016 is when the duo debuted under the Yussef Kamaal name and released Black Focus. Split announced 4 May 2017; Williams teased a return in 2019 but no reunion happened."
+  },
+  {
+    "id": "zapp",
+    "name": "Zapp",
+    "type": "band",
+    "birthYear": 1977,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Zapp_(band)"],
+    "notes": "Disbanded 1999 after the deaths of Roger and Larry Troutman but revived in 2003 and still touring, so deathYear is null."
+  }
+]

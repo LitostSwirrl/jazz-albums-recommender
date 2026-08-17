@@ -1,0 +1,145 @@
+[
+  {
+    "id": "risque",
+    "title": "Risqué",
+    "artist": "Chic",
+    "artistId": "chic",
+    "year": 1979,
+    "label": "Atlantic",
+    "era": "pfunk-boogie",
+    "genres": [
+      "disco",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "off-the-wall",
+    "title": "Off the Wall",
+    "artist": "Michael Jackson",
+    "artistId": "michael-jackson",
+    "year": 1979,
+    "label": "Epic",
+    "era": "pfunk-boogie",
+    "genres": [
+      "disco",
+      "funk",
+      "pop"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "future-shock",
+    "title": "Future Shock",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1983,
+    "label": "Columbia",
+    "era": "pfunk-boogie",
+    "genres": [
+      "electro-funk",
+      "jazz-funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "why-cant-we-be-friends",
+    "title": "Why Can't We Be Friends?",
+    "artist": "War",
+    "artistId": "war",
+    "year": 1975,
+    "label": "United Artists",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "latin funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "look-out-for-1",
+    "title": "Look Out for #1",
+    "artist": "Brothers Johnson",
+    "artistId": "brothers-johnson",
+    "year": 1976,
+    "label": "A&M",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "r&b"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "fatback-xii",
+    "title": "XII",
+    "artist": "Fatback",
+    "artistId": "fatback",
+    "year": 1979,
+    "label": "Spring",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "disco",
+      "early rap"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "slave",
+    "title": "Slave",
+    "artist": "Slave",
+    "artistId": "slave",
+    "year": 1977,
+    "label": "Cotillion",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "r&b"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "winelight",
+    "title": "Winelight",
+    "artist": "Grover Washington Jr.",
+    "artistId": "grover-washington-jr",
+    "year": 1980,
+    "label": "Elektra",
+    "era": "pfunk-boogie",
+    "genres": [
+      "jazz-funk",
+      "smooth jazz"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "pressure-sensitive",
+    "title": "Pressure Sensitive",
+    "artist": "Ronnie Laws",
+    "artistId": "ronnie-laws",
+    "year": 1975,
+    "label": "Blue Note",
+    "era": "pfunk-boogie",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "straight-from-the-heart",
+    "title": "Straight from the Heart",
+    "artist": "Patrice Rushen",
+    "artistId": "patrice-rushen",
+    "year": 1982,
+    "label": "Elektra",
+    "era": "pfunk-boogie",
+    "genres": [
+      "boogie",
+      "r&b",
+      "funk"
+    ],
+    "inst": "vocal"
+  }
+]

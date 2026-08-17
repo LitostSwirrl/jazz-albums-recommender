@@ -1,0 +1,26 @@
+[
+  {
+    "id": "the-sermon",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "The Sermon! draws on two Rudy Van Gelder sessions, 25 August 1957 and 25 February 1958",
+    "problem": "Session dates are correct, but the phrasing implies Van Gelder Studio. Wikipedia gives the recording location for both sessions as the Manhattan Towers Hotel Ballroom in New York City, not Van Gelder's Hackensack/Englewood Cliffs studio. Van Gelder as engineer on these remote dates is not stated in the source I read.",
+    "evidence": "https://en.wikipedia.org/wiki/The_Sermon!"
+  },
+  {
+    "id": "here-tis",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "It was among the first Blue Note sessions to feature Green, who had joined the label weeks earlier.",
+    "problem": "Could not confirm the 'weeks earlier' timing. Wikipedia's Grant Green article dates his first (unreleased) Blue Note session to 1961 and his house-guitarist tenure to 1961-1965, giving no signing date; no source I read places his arrival at the label a few weeks before the 23 January 1961 Here 'Tis date.",
+    "evidence": "https://en.wikipedia.org/wiki/Grant_Green"
+  },
+  {
+    "id": "takin-off",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "with Freddie Hubbard on trumpet and flugelhorn",
+    "problem": "The flugelhorn credit is not supported. Wikipedia's Takin' Off personnel and the Watermelon Man article both list Hubbard on trumpet only for the 28 May 1962 session.",
+    "evidence": "https://en.wikipedia.org/wiki/Takin%27_Off"
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ohio-players",
+    "name": "Ohio Players",
+    "type": "band",
+    "birthYear": 1967,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ohio_Players",
+      "https://www.songkick.com/artists/372766-ohio-players"
+    ],
+    "notes": "Wikipedia infobox reads 1967-2022 (last surviving founder Greg Webster died Jan 2022), but surviving members still tour under the name, so deathYear left null per the revival rule. Roots go back to the Ohio Untouchables (1959)."
+  },
+  {
+    "id": "parliament",
+    "name": "Parliament",
+    "type": "band",
+    "birthYear": 1968,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Parliament_(band)"],
+    "notes": "Years active 1968-1970, 1974-1980, 2018; revived by George Clinton in 2018, so no end year."
+  },
+  {
+    "id": "patrice-rushen",
+    "name": "Patrice Rushen",
+    "type": "person",
+    "birthYear": 1954,
+    "deathYear": null,
+    "instruments": ["piano", "keyboards", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Patrice_Rushen"],
+    "notes": ""
+  },
+  {
+    "id": "prince",
+    "name": "Prince",
+    "type": "person",
+    "birthYear": 1958,
+    "deathYear": 2016,
+    "instruments": ["vocals", "guitar", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Prince_(musician)"],
+    "notes": ""
+  },
+  {
+    "id": "ramsey-lewis",
+    "name": "Ramsey Lewis",
+    "type": "person",
+    "birthYear": 1935,
+    "deathYear": 2022,
+    "instruments": ["piano"],
+    "sources": ["https://en.wikipedia.org/wiki/Ramsey_Lewis"],
+    "notes": ""
+  },
+  {
+    "id": "rick-james",
+    "name": "Rick James",
+    "type": "person",
+    "birthYear": 1948,
+    "deathYear": 2004,
+    "instruments": ["vocals", "bass", "guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Rick_James"],
+    "notes": ""
+  },
+  {
+    "id": "roger",
+    "name": "Roger",
+    "type": "person",
+    "birthYear": 1951,
+    "deathYear": 1999,
+    "instruments": ["vocals", "talk box", "guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Roger_Troutman"],
+    "notes": "Roger Troutman of Zapp; solo records credited simply to \"Roger\", so the draft name is kept."
+  },
+  {
+    "id": "ronnie-foster",
+    "name": "Ronnie Foster",
+    "type": "person",
+    "birthYear": 1950,
+    "deathYear": null,
+    "instruments": ["organ"],
+    "sources": ["https://en.wikipedia.org/wiki/Ronnie_Foster"],
+    "notes": ""
+  },
+  {
+    "id": "ronnie-laws",
+    "name": "Ronnie Laws",
+    "type": "person",
+    "birthYear": 1950,
+    "deathYear": null,
+    "instruments": ["saxophone", "flute"],
+    "sources": ["https://en.wikipedia.org/wiki/Ronnie_Laws"],
+    "notes": ""
+  },
+  {
+    "id": "roy-ayers",
+    "name": "Roy Ayers",
+    "type": "person",
+    "birthYear": 1940,
+    "deathYear": 2025,
+    "instruments": ["vibraphone", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Roy_Ayers"],
+    "notes": ""
+  },
+  {
+    "id": "sault",
+    "name": "Sault",
+    "type": "band",
+    "birthYear": 2019,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Sault_(band)"],
+    "notes": ""
+  },
+  {
+    "id": "sharon-jones",
+    "name": "Sharon Jones",
+    "type": "person",
+    "birthYear": 1956,
+    "deathYear": 2016,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Sharon_Jones"],
+    "notes": ""
+  },
+  {
+    "id": "silk-sonic",
+    "name": "Silk Sonic",
+    "type": "band",
+    "birthYear": 2021,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Silk_Sonic"],
+    "notes": "Years active 2021-present; Bruno Mars and Anderson .Paak duo, no disbandment."
+  },
+  {
+    "id": "slave",
+    "name": "Slave",
+    "type": "band",
+    "birthYear": 1975,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slave_(band)",
+      "https://soultracks.com/artist/slave/",
+      "https://levittdayton.org/event/slave/"
+    ],
+    "notes": "Wikipedia infobox reads 1975-1996, but founder Floyd Miller has continued performing as The Original Slave, so deathYear left null per the revival rule."
+  }
+]

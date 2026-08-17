@@ -1,108 +1,1953 @@
 [
   {
+    "id": "amy-winehouse",
+    "name": "Amy Winehouse",
+    "birthYear": 1983,
+    "deathYear": 2011,
+    "instruments": [
+      "vocals",
+      "guitar"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "back-to-black"
+    ]
+  },
+  {
+    "id": "anderson-paak",
+    "name": "Anderson .Paak",
+    "birthYear": 1986,
+    "instruments": [
+      "vocals",
+      "drums"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "malibu"
+    ]
+  },
+  {
+    "id": "antibalas",
+    "name": "Antibalas",
+    "birthYear": 1998,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "who-is-this-america"
+    ]
+  },
+  {
+    "id": "average-white-band",
+    "name": "Average White Band",
+    "birthYear": 1971,
+    "deathYear": 2024,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "awb"
+    ]
+  },
+  {
+    "id": "badbadnotgood",
+    "name": "BadBadNotGood",
+    "birthYear": 2010,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "bbng-iii",
+      "bbng-iv",
+      "talk-memory"
+    ]
+  },
+  {
+    "id": "bar-kays",
+    "name": "Bar-Kays",
+    "birthYear": 1964,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "soul-finger"
+    ]
+  },
+  {
+    "id": "bernard-purdie",
+    "name": "Bernard Purdie",
+    "birthYear": 1939,
+    "instruments": [
+      "drums"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "purdie-good"
+    ]
+  },
+  {
+    "id": "betty-davis",
+    "name": "Betty Davis",
+    "birthYear": 1944,
+    "deathYear": 2022,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "betty-davis"
+    ]
+  },
+  {
+    "id": "bill-withers",
+    "name": "Bill Withers",
+    "birthYear": 1938,
+    "deathYear": 2020,
+    "instruments": [
+      "vocals",
+      "guitar"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "still-bill"
+    ]
+  },
+  {
+    "id": "black-pumas",
+    "name": "Black Pumas",
+    "birthYear": 2017,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "black-pumas"
+    ]
+  },
+  {
+    "id": "bob-james",
+    "name": "Bob James",
+    "birthYear": 1939,
+    "instruments": [
+      "piano",
+      "keyboards"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "one"
+    ]
+  },
+  {
     "id": "booker-t-and-the-mgs",
     "name": "Booker T. & the M.G.'s",
     "birthYear": 1962,
     "deathYear": 2012,
-    "instruments": ["band"],
-    "eras": ["soul-jazz-roots"],
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["green-onions"]
+    "keyAlbums": [
+      "green-onions",
+      "soul-dressing",
+      "and-now",
+      "hip-hug-her",
+      "melting-pot"
+    ]
   },
   {
-    "id": "jimmy-smith",
-    "name": "Jimmy Smith",
+    "id": "bootsy-collins",
+    "name": "Bootsy Collins",
+    "birthYear": 1951,
+    "instruments": [
+      "bass",
+      "vocals"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "stretchin-out",
+      "ahh-the-name-is-bootsy"
+    ]
+  },
+  {
+    "id": "brothers-johnson",
+    "name": "Brothers Johnson",
+    "birthYear": 1975,
+    "deathYear": 2015,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "look-out-for-1"
+    ]
+  },
+  {
+    "id": "butcher-brown",
+    "name": "Butcher Brown",
+    "birthYear": 2009,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "king-butch"
+    ]
+  },
+  {
+    "id": "cannonball-adderley",
+    "name": "Cannonball Adderley",
     "birthYear": 1928,
-    "deathYear": 2005,
-    "instruments": ["organ"],
-    "eras": ["soul-jazz-roots"],
+    "deathYear": 1975,
+    "instruments": [
+      "alto saxophone"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["back-at-the-chicken-shack"]
+    "keyAlbums": [
+      "mercy-mercy-mercy"
+    ]
   },
   {
-    "id": "the-meters",
-    "name": "The Meters",
-    "birthYear": 1965,
-    "instruments": ["band"],
-    "eras": ["classic-funk"],
+    "id": "charles-bradley",
+    "name": "Charles Bradley",
+    "birthYear": 1948,
+    "deathYear": 2017,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["the-meters"]
+    "keyAlbums": [
+      "no-time-for-dreaming",
+      "victim-of-love"
+    ]
+  },
+  {
+    "id": "charles-earland",
+    "name": "Charles Earland",
+    "birthYear": 1941,
+    "deathYear": 1999,
+    "instruments": [
+      "organ",
+      "saxophone"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "black-talk"
+    ]
+  },
+  {
+    "id": "charles-wright",
+    "name": "Charles Wright",
+    "birthYear": 1940,
+    "instruments": [
+      "vocals",
+      "guitar",
+      "piano"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "express-yourself"
+    ]
+  },
+  {
+    "id": "chic",
+    "name": "Chic",
+    "birthYear": 1972,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "risque"
+    ]
+  },
+  {
+    "id": "commodores",
+    "name": "Commodores",
+    "birthYear": 1968,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "machine-gun"
+    ]
+  },
+  {
+    "id": "cory-henry",
+    "name": "Cory Henry",
+    "birthYear": 1987,
+    "instruments": [
+      "organ",
+      "keyboards",
+      "vocals"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-revival"
+    ]
+  },
+  {
+    "id": "cory-wong",
+    "name": "Cory Wong",
+    "birthYear": 1985,
+    "instruments": [
+      "guitar"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "motivational-music"
+    ]
+  },
+  {
+    "id": "curtis-mayfield",
+    "name": "Curtis Mayfield",
+    "birthYear": 1942,
+    "deathYear": 1999,
+    "instruments": [
+      "vocals",
+      "guitar"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "curtis",
+      "superfly"
+    ]
+  },
+  {
+    "id": "cymande",
+    "name": "Cymande",
+    "birthYear": 1971,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "cymande"
+    ]
+  },
+  {
+    "id": "dam-funk",
+    "name": "Dâm-Funk",
+    "birthYear": 1971,
+    "instruments": [
+      "keyboards",
+      "vocals"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "toeachizown"
+    ]
+  },
+  {
+    "id": "dangelo",
+    "name": "D'Angelo",
+    "birthYear": 1974,
+    "deathYear": 2025,
+    "instruments": [
+      "vocals",
+      "keyboards"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "brown-sugar",
+      "voodoo"
+    ]
+  },
+  {
+    "id": "delvon-lamarr-organ-trio",
+    "name": "Delvon Lamarr Organ Trio",
+    "birthYear": 2015,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "close-but-no-cigar",
+      "i-told-you-so"
+    ]
+  },
+  {
+    "id": "donald-byrd",
+    "name": "Donald Byrd",
+    "birthYear": 1932,
+    "deathYear": 2013,
+    "instruments": [
+      "trumpet",
+      "flugelhorn"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "a-new-perspective",
+      "black-byrd",
+      "places-and-spaces"
+    ]
+  },
+  {
+    "id": "dumpstaphunk",
+    "name": "Dumpstaphunk",
+    "birthYear": 2003,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "where-do-we-go-from-here"
+    ]
+  },
+  {
+    "id": "durand-jones-and-the-indications",
+    "name": "Durand Jones & The Indications",
+    "birthYear": 2012,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "durand-jones-and-the-indications"
+    ]
+  },
+  {
+    "id": "earth-wind-and-fire",
+    "name": "Earth, Wind & Fire",
+    "birthYear": 1969,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "gratitude",
+      "thats-the-way-of-the-world",
+      "all-n-all"
+    ]
+  },
+  {
+    "id": "el-michels-affair",
+    "name": "El Michels Affair",
+    "birthYear": 2002,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival",
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "sounding-out-the-city",
+      "enter-the-37th-chamber",
+      "adult-themes",
+      "yeti-season"
+    ]
+  },
+  {
+    "id": "ezra-collective",
+    "name": "Ezra Collective",
+    "birthYear": 2012,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "where-im-meant-to-be"
+    ]
+  },
+  {
+    "id": "fatback",
+    "name": "Fatback",
+    "birthYear": 1970,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "fatback-xii"
+    ]
+  },
+  {
+    "id": "fela-kuti",
+    "name": "Fela Kuti",
+    "birthYear": 1938,
+    "deathYear": 1997,
+    "instruments": [
+      "saxophone",
+      "keyboards",
+      "vocals"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "expensive-shit",
+      "zombie"
+    ]
+  },
+  {
+    "id": "funk-inc",
+    "name": "Funk, Inc.",
+    "birthYear": 1969,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "funk-inc"
+    ]
+  },
+  {
+    "id": "funkadelic",
+    "name": "Funkadelic",
+    "birthYear": 1968,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk",
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "funkadelic",
+      "maggot-brain",
+      "standing-on-the-verge",
+      "one-nation-under-a-groove"
+    ]
+  },
+  {
+    "id": "galactic",
+    "name": "Galactic",
+    "birthYear": 1994,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "coolin-off"
+    ]
+  },
+  {
+    "id": "george-clinton",
+    "name": "George Clinton",
+    "birthYear": 1941,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "computer-games"
+    ]
+  },
+  {
+    "id": "ghost-note",
+    "name": "Ghost-Note",
+    "birthYear": 2014,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "swagism"
+    ]
+  },
+  {
+    "id": "grant-green",
+    "name": "Grant Green",
+    "birthYear": 1935,
+    "deathYear": 1979,
+    "instruments": [
+      "guitar"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "grantstand",
+      "idle-moments",
+      "alive",
+      "green-is-beautiful"
+    ]
+  },
+  {
+    "id": "grover-washington-jr",
+    "name": "Grover Washington Jr.",
+    "birthYear": 1943,
+    "deathYear": 1999,
+    "instruments": [
+      "saxophone",
+      "flute"
+    ],
+    "eras": [
+      "jazz-funk",
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "mister-magic",
+      "winelight"
+    ]
+  },
+  {
+    "id": "herbie-hancock",
+    "name": "Herbie Hancock",
+    "birthYear": 1940,
+    "instruments": [
+      "piano",
+      "keyboards"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk",
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "takin-off",
+      "fat-albert-rotunda",
+      "head-hunters",
+      "thrust",
+      "man-child",
+      "future-shock"
+    ]
+  },
+  {
+    "id": "hiatus-kaiyote",
+    "name": "Hiatus Kaiyote",
+    "birthYear": 2011,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "choose-your-weapon"
+    ]
+  },
+  {
+    "id": "idris-muhammad",
+    "name": "Idris Muhammad",
+    "birthYear": 1939,
+    "deathYear": 2014,
+    "instruments": [
+      "drums"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "power-of-soul",
+      "turn-this-mutha-out"
+    ]
+  },
+  {
+    "id": "isaac-hayes",
+    "name": "Isaac Hayes",
+    "birthYear": 1942,
+    "deathYear": 2008,
+    "instruments": [
+      "vocals",
+      "keyboards"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "hot-buttered-soul",
+      "shaft"
+    ]
+  },
+  {
+    "id": "jack-mcduff",
+    "name": "Jack McDuff",
+    "birthYear": 1926,
+    "deathYear": 2001,
+    "instruments": [
+      "organ"
+    ],
+    "eras": [
+      "soul-jazz-roots"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-honeydripper",
+      "brother-jack-mcduff-live"
+    ]
   },
   {
     "id": "james-brown",
     "name": "James Brown",
     "birthYear": 1933,
     "deathYear": 2006,
-    "instruments": ["vocals", "organ", "piano"],
-    "eras": ["classic-funk"],
+    "instruments": [
+      "vocals",
+      "organ"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "classic-funk",
+      "rare-groove-revival"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["sex-machine"]
+    "keyAlbums": [
+      "live-at-the-apollo",
+      "cold-sweat",
+      "say-it-loud",
+      "sex-machine",
+      "the-payback",
+      "in-the-jungle-groove"
+    ]
+  },
+  {
+    "id": "jamiroquai",
+    "name": "Jamiroquai",
+    "birthYear": 1992,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "emergency-on-planet-earth"
+    ]
+  },
+  {
+    "id": "jimmy-mcgriff",
+    "name": "Jimmy McGriff",
+    "birthYear": 1936,
+    "deathYear": 2008,
+    "instruments": [
+      "organ"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "ive-got-a-woman",
+      "electric-funk"
+    ]
+  },
+  {
+    "id": "jimmy-smith",
+    "name": "Jimmy Smith",
+    "birthYear": 1928,
+    "deathYear": 2005,
+    "instruments": [
+      "organ"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-sermon",
+      "midnight-special",
+      "back-at-the-chicken-shack",
+      "prayer-meetin",
+      "the-cat",
+      "root-down"
+    ]
+  },
+  {
+    "id": "johnny-hammond",
+    "name": "Johnny Hammond",
+    "birthYear": 1933,
+    "deathYear": 1997,
+    "instruments": [
+      "organ",
+      "keyboards"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "gears"
+    ]
+  },
+  {
+    "id": "jungle",
+    "name": "Jungle",
+    "birthYear": 2013,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "jungle"
+    ]
+  },
+  {
+    "id": "karl-denson",
+    "name": "Karl Denson",
+    "birthYear": 1956,
+    "instruments": [
+      "saxophone",
+      "flute"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "dance-lesson-2"
+    ]
+  },
+  {
+    "id": "khruangbin",
+    "name": "Khruangbin",
+    "birthYear": 2010,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-universe-smiles-upon-you",
+      "con-todo-el-mundo",
+      "mordechai"
+    ]
+  },
+  {
+    "id": "kool-and-the-gang",
+    "name": "Kool & the Gang",
+    "birthYear": 1964,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "kool-and-the-gang",
+      "wild-and-peaceful",
+      "light-of-worlds"
+    ]
+  },
+  {
+    "id": "lee-fields",
+    "name": "Lee Fields",
+    "birthYear": 1950,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "lets-get-a-groove-on",
+      "my-world"
+    ]
+  },
+  {
+    "id": "lee-morgan",
+    "name": "Lee Morgan",
+    "birthYear": 1938,
+    "deathYear": 1972,
+    "instruments": [
+      "trumpet"
+    ],
+    "eras": [
+      "soul-jazz-roots"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-sidewinder"
+    ]
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "birthYear": 1992,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival",
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "outta-here",
+      "elevate"
+    ]
+  },
+  {
+    "id": "lonnie-liston-smith",
+    "name": "Lonnie Liston Smith",
+    "birthYear": 1940,
+    "instruments": [
+      "piano",
+      "keyboards"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "expansions"
+    ]
+  },
+  {
+    "id": "lonnie-smith",
+    "name": "Dr. Lonnie Smith",
+    "birthYear": 1942,
+    "deathYear": 2021,
+    "instruments": [
+      "organ"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "move-your-hand"
+    ]
+  },
+  {
+    "id": "lou-donaldson",
+    "name": "Lou Donaldson",
+    "birthYear": 1926,
+    "deathYear": 2024,
+    "instruments": [
+      "alto saxophone"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "classic-funk",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "here-tis",
+      "the-natural-soul",
+      "alligator-bogaloo",
+      "everything-i-play-is-funky"
+    ]
+  },
+  {
+    "id": "lyn-collins",
+    "name": "Lyn Collins",
+    "birthYear": 1948,
+    "deathYear": 2005,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "think-about-it"
+    ]
+  },
+  {
+    "id": "maceo-parker",
+    "name": "Maceo Parker",
+    "birthYear": 1943,
+    "instruments": [
+      "alto saxophone",
+      "vocals"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "roots-revisited",
+      "life-on-planet-groove",
+      "funk-overload"
+    ]
+  },
+  {
+    "id": "marvin-gaye",
+    "name": "Marvin Gaye",
+    "birthYear": 1939,
+    "deathYear": 1984,
+    "instruments": [
+      "vocals",
+      "keyboards"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "trouble-man"
+    ]
+  },
+  {
+    "id": "medeski-martin-and-wood",
+    "name": "Medeski Martin & Wood",
+    "birthYear": 1991,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "shack-man",
+      "combustication"
+    ]
+  },
+  {
+    "id": "menahan-street-band",
+    "name": "Menahan Street Band",
+    "birthYear": 2007,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "make-the-road-by-walking"
+    ]
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "birthYear": 1958,
+    "deathYear": 2009,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "off-the-wall"
+    ]
+  },
+  {
+    "id": "miles-davis",
+    "name": "Miles Davis",
+    "birthYear": 1926,
+    "deathYear": 1991,
+    "instruments": [
+      "trumpet"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "on-the-corner"
+    ]
+  },
+  {
+    "id": "ohio-players",
+    "name": "Ohio Players",
+    "birthYear": 1967,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk",
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "skin-tight",
+      "honey"
+    ]
+  },
+  {
+    "id": "parliament",
+    "name": "Parliament",
+    "birthYear": 1968,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "chocolate-city",
+      "mothership-connection",
+      "the-clones-of-dr-funkenstein",
+      "funkentelechy-vs-the-placebo-syndrome"
+    ]
+  },
+  {
+    "id": "patrice-rushen",
+    "name": "Patrice Rushen",
+    "birthYear": 1954,
+    "instruments": [
+      "piano",
+      "keyboards",
+      "vocals"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "straight-from-the-heart"
+    ]
+  },
+  {
+    "id": "prince",
+    "name": "Prince",
+    "birthYear": 1958,
+    "deathYear": 2016,
+    "instruments": [
+      "vocals",
+      "guitar",
+      "keyboards"
+    ],
+    "eras": [
+      "pfunk-boogie",
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "dirty-mind",
+      "1999",
+      "sign-o-the-times"
+    ]
+  },
+  {
+    "id": "ramsey-lewis",
+    "name": "Ramsey Lewis",
+    "birthYear": 1935,
+    "deathYear": 2022,
+    "instruments": [
+      "piano"
+    ],
+    "eras": [
+      "soul-jazz-roots"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-in-crowd",
+      "wade-in-the-water"
+    ]
+  },
+  {
+    "id": "rick-james",
+    "name": "Rick James",
+    "birthYear": 1948,
+    "deathYear": 2004,
+    "instruments": [
+      "vocals",
+      "bass",
+      "guitar"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "street-songs"
+    ]
+  },
+  {
+    "id": "roger",
+    "name": "Roger",
+    "birthYear": 1951,
+    "deathYear": 1999,
+    "instruments": [
+      "vocals",
+      "talk box",
+      "guitar"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-many-facets-of-roger"
+    ]
+  },
+  {
+    "id": "ronnie-foster",
+    "name": "Ronnie Foster",
+    "birthYear": 1950,
+    "instruments": [
+      "organ"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "two-headed-freap"
+    ]
+  },
+  {
+    "id": "ronnie-laws",
+    "name": "Ronnie Laws",
+    "birthYear": 1950,
+    "instruments": [
+      "saxophone",
+      "flute"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "pressure-sensitive"
+    ]
+  },
+  {
+    "id": "roy-ayers",
+    "name": "Roy Ayers",
+    "birthYear": 1940,
+    "deathYear": 2025,
+    "instruments": [
+      "vibraphone",
+      "vocals"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "mystic-voyage",
+      "everybody-loves-the-sunshine"
+    ]
+  },
+  {
+    "id": "sault",
+    "name": "Sault",
+    "birthYear": 2019,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "untitled-black-is"
+    ]
+  },
+  {
+    "id": "sharon-jones",
+    "name": "Sharon Jones",
+    "birthYear": 1956,
+    "deathYear": 2016,
+    "instruments": [
+      "vocals"
+    ],
+    "eras": [
+      "rare-groove-revival",
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "dap-dippin",
+      "naturally",
+      "100-days-100-nights",
+      "give-the-people-what-they-want"
+    ]
+  },
+  {
+    "id": "silk-sonic",
+    "name": "Silk Sonic",
+    "birthYear": 2021,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "an-evening-with-silk-sonic"
+    ]
+  },
+  {
+    "id": "slave",
+    "name": "Slave",
+    "birthYear": 1975,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "slave"
+    ]
   },
   {
     "id": "sly-and-the-family-stone",
     "name": "Sly and the Family Stone",
     "birthYear": 1966,
     "deathYear": 1983,
-    "instruments": ["band"],
-    "eras": ["classic-funk"],
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["theres-a-riot-goin-on"]
+    "keyAlbums": [
+      "dance-to-the-music",
+      "stand",
+      "theres-a-riot-goin-on",
+      "fresh"
+    ]
+  },
+  {
+    "id": "snarky-puppy",
+    "name": "Snarky Puppy",
+    "birthYear": 2004,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "we-like-it-here",
+      "culcha-vulcha"
+    ]
+  },
+  {
+    "id": "soulive",
+    "name": "Soulive",
+    "birthYear": 1999,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "turn-it-out",
+      "doin-something"
+    ]
+  },
+  {
+    "id": "stanley-turrentine",
+    "name": "Stanley Turrentine",
+    "birthYear": 1934,
+    "deathYear": 2000,
+    "instruments": [
+      "tenor saxophone"
+    ],
+    "eras": [
+      "soul-jazz-roots",
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "thats-where-its-at",
+      "sugar"
+    ]
+  },
+  {
+    "id": "stevie-wonder",
+    "name": "Stevie Wonder",
+    "birthYear": 1950,
+    "instruments": [
+      "vocals",
+      "keyboards",
+      "harmonica"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "talking-book",
+      "innervisions"
+    ]
+  },
+  {
+    "id": "sugarman-3",
+    "name": "The Sugarman 3",
+    "birthYear": 1996,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "sugars-boogaloo"
+    ]
+  },
+  {
+    "id": "surprise-chef",
+    "name": "Surprise Chef",
+    "birthYear": 2017,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "education-and-recreation"
+    ]
+  },
+  {
+    "id": "the-blackbyrds",
+    "name": "The Blackbyrds",
+    "birthYear": 1973,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "flying-start",
+      "city-life"
+    ]
+  },
+  {
+    "id": "the-brand-new-heavies",
+    "name": "The Brand New Heavies",
+    "birthYear": 1985,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "brand-new-heavies"
+    ]
+  },
+  {
+    "id": "the-budos-band",
+    "name": "The Budos Band",
+    "birthYear": 2005,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival",
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-budos-band",
+      "budos-band-ii",
+      "burnt-offering"
+    ]
+  },
+  {
+    "id": "the-crusaders",
+    "name": "The Crusaders",
+    "birthYear": 1960,
+    "deathYear": 2010,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "scratch",
+      "street-life"
+    ]
+  },
+  {
+    "id": "the-gap-band",
+    "name": "The Gap Band",
+    "birthYear": 1967,
+    "deathYear": 2010,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "gap-band-iv"
+    ]
+  },
+  {
+    "id": "the-greyboy-allstars",
+    "name": "The Greyboy Allstars",
+    "birthYear": 1993,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "west-coast-boogaloo"
+    ]
+  },
+  {
+    "id": "the-headhunters",
+    "name": "The Headhunters",
+    "birthYear": 1973,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "survival-of-the-fittest"
+    ]
   },
   {
     "id": "the-jbs",
     "name": "The J.B.'s",
     "birthYear": 1970,
     "deathYear": 2006,
-    "instruments": ["band"],
-    "eras": ["classic-funk"],
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["doing-it-to-death"]
+    "keyAlbums": [
+      "food-for-thought",
+      "doing-it-to-death",
+      "damn-right-i-am-somebody"
+    ]
   },
   {
-    "id": "herbie-hancock",
-    "name": "Herbie Hancock",
-    "birthYear": 1940,
-    "instruments": ["keyboards", "synthesizer"],
-    "eras": ["jazz-funk"],
+    "id": "the-meters",
+    "name": "The Meters",
+    "birthYear": 1965,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["head-hunters"]
+    "keyAlbums": [
+      "look-ka-py-py",
+      "the-meters",
+      "struttin",
+      "cabbage-alley",
+      "rejuvenation"
+    ]
   },
   {
-    "id": "parliament",
-    "name": "Parliament",
+    "id": "the-poets-of-rhythm",
+    "name": "The Poets of Rhythm",
+    "birthYear": 1991,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "rare-groove-revival"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "practice-what-you-preach"
+    ]
+  },
+  {
+    "id": "thundercat",
+    "name": "Thundercat",
+    "birthYear": 1984,
+    "instruments": [
+      "bass",
+      "vocals"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "drunk"
+    ]
+  },
+  {
+    "id": "tower-of-power",
+    "name": "Tower of Power",
     "birthYear": 1968,
-    "deathYear": 2018,
-    "instruments": ["band"],
-    "eras": ["pfunk-boogie"],
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["mothership-connection"]
+    "keyAlbums": [
+      "tower-of-power",
+      "back-to-oakland"
+    ]
   },
   {
-    "id": "el-michels-affair",
-    "name": "El Michels Affair",
-    "birthYear": 2000,
-    "instruments": ["band"],
-    "eras": ["rare-groove-revival"],
+    "id": "trouble-funk",
+    "name": "Trouble Funk",
+    "birthYear": 1978,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["sounding-out-the-city"]
+    "keyAlbums": [
+      "drop-the-bomb"
+    ]
+  },
+  {
+    "id": "tuxedo",
+    "name": "Tuxedo",
+    "birthYear": 2013,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "tuxedo"
+    ]
   },
   {
     "id": "vulfpeck",
     "name": "Vulfpeck",
     "birthYear": 2011,
-    "instruments": ["band"],
-    "eras": ["new-pocket"],
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
     "influences": [],
     "influencedBy": [],
-    "keyAlbums": ["thrill-of-the-arts"]
+    "keyAlbums": [
+      "thrill-of-the-arts",
+      "the-beautiful-game",
+      "hill-climber",
+      "live-at-madison-square-garden"
+    ]
+  },
+  {
+    "id": "war",
+    "name": "War",
+    "birthYear": 1969,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "classic-funk",
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "the-world-is-a-ghetto",
+      "why-cant-we-be-friends"
+    ]
+  },
+  {
+    "id": "weather-report",
+    "name": "Weather Report",
+    "birthYear": 1970,
+    "deathYear": 1986,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "jazz-funk"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "heavy-weather"
+    ]
+  },
+  {
+    "id": "yussef-kamaal",
+    "name": "Yussef Kamaal",
+    "birthYear": 2016,
+    "deathYear": 2017,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "new-pocket"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "black-focus"
+    ]
+  },
+  {
+    "id": "zapp",
+    "name": "Zapp",
+    "birthYear": 1977,
+    "instruments": [
+      "band"
+    ],
+    "eras": [
+      "pfunk-boogie"
+    ],
+    "influences": [],
+    "influencedBy": [],
+    "keyAlbums": [
+      "zapp"
+    ]
   }
 ]

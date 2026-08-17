@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kool-and-the-gang",
+    "name": "Kool & the Gang",
+    "type": "band",
+    "birthYear": 1964,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Kool_%26_the_Gang"],
+    "notes": ""
+  },
+  {
+    "id": "lee-fields",
+    "name": "Lee Fields",
+    "type": "person",
+    "birthYear": 1950,
+    "deathYear": null,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Lee_Fields"],
+    "notes": "Wikipedia gives 26 April 1950; some discographies list 1951."
+  },
+  {
+    "id": "lee-morgan",
+    "name": "Lee Morgan",
+    "type": "person",
+    "birthYear": 1938,
+    "deathYear": 1972,
+    "instruments": ["trumpet"],
+    "sources": ["https://en.wikipedia.org/wiki/Lee_Morgan"],
+    "notes": ""
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "type": "band",
+    "birthYear": 1992,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Lettuce_(band)"],
+    "notes": ""
+  },
+  {
+    "id": "lonnie-liston-smith",
+    "name": "Lonnie Liston Smith",
+    "type": "person",
+    "birthYear": 1940,
+    "deathYear": null,
+    "instruments": ["piano", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Lonnie_Liston_Smith"],
+    "notes": ""
+  },
+  {
+    "id": "lonnie-smith",
+    "name": "Dr. Lonnie Smith",
+    "type": "person",
+    "birthYear": 1942,
+    "deathYear": 2021,
+    "instruments": ["organ"],
+    "sources": ["https://en.wikipedia.org/wiki/Dr._Lonnie_Smith"],
+    "notes": "Name corrected to the form he recorded under; distinct from pianist Lonnie Liston Smith."
+  },
+  {
+    "id": "lou-donaldson",
+    "name": "Lou Donaldson",
+    "type": "person",
+    "birthYear": 1926,
+    "deathYear": 2024,
+    "instruments": ["alto saxophone"],
+    "sources": ["https://en.wikipedia.org/wiki/Lou_Donaldson"],
+    "notes": ""
+  },
+  {
+    "id": "lyn-collins",
+    "name": "Lyn Collins",
+    "type": "person",
+    "birthYear": 1948,
+    "deathYear": 2005,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Lyn_Collins"],
+    "notes": ""
+  },
+  {
+    "id": "maceo-parker",
+    "name": "Maceo Parker",
+    "type": "person",
+    "birthYear": 1943,
+    "deathYear": null,
+    "instruments": ["alto saxophone", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Maceo_Parker"],
+    "notes": ""
+  },
+  {
+    "id": "marvin-gaye",
+    "name": "Marvin Gaye",
+    "type": "person",
+    "birthYear": 1939,
+    "deathYear": 1984,
+    "instruments": ["vocals", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Marvin_Gaye"],
+    "notes": ""
+  },
+  {
+    "id": "medeski-martin-and-wood",
+    "name": "Medeski Martin & Wood",
+    "type": "band",
+    "birthYear": 1991,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Medeski_Martin_%26_Wood"],
+    "notes": ""
+  },
+  {
+    "id": "menahan-street-band",
+    "name": "Menahan Street Band",
+    "type": "band",
+    "birthYear": 2007,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Menahan_Street_Band"],
+    "notes": ""
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "type": "person",
+    "birthYear": 1958,
+    "deathYear": 2009,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Michael_Jackson"],
+    "notes": ""
+  },
+  {
+    "id": "miles-davis",
+    "name": "Miles Davis",
+    "type": "person",
+    "birthYear": 1926,
+    "deathYear": 1991,
+    "instruments": ["trumpet"],
+    "sources": ["https://en.wikipedia.org/wiki/Miles_Davis"],
+    "notes": ""
+  }
+]

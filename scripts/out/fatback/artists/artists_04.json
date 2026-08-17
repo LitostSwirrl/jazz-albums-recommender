@@ -1,0 +1,142 @@
+[
+  {
+    "id": "grover-washington-jr",
+    "name": "Grover Washington Jr.",
+    "type": "person",
+    "birthYear": 1943,
+    "deathYear": 1999,
+    "instruments": ["saxophone", "flute"],
+    "sources": ["https://en.wikipedia.org/wiki/Grover_Washington_Jr."],
+    "notes": ""
+  },
+  {
+    "id": "herbie-hancock",
+    "name": "Herbie Hancock",
+    "type": "person",
+    "birthYear": 1940,
+    "deathYear": null,
+    "instruments": ["piano", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Herbie_Hancock"],
+    "notes": ""
+  },
+  {
+    "id": "hiatus-kaiyote",
+    "name": "Hiatus Kaiyote",
+    "type": "band",
+    "birthYear": 2011,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Hiatus_Kaiyote"],
+    "notes": ""
+  },
+  {
+    "id": "idris-muhammad",
+    "name": "Idris Muhammad",
+    "type": "person",
+    "birthYear": 1939,
+    "deathYear": 2014,
+    "instruments": ["drums"],
+    "sources": ["https://en.wikipedia.org/wiki/Idris_Muhammad"],
+    "notes": ""
+  },
+  {
+    "id": "isaac-hayes",
+    "name": "Isaac Hayes",
+    "type": "person",
+    "birthYear": 1942,
+    "deathYear": 2008,
+    "instruments": ["vocals", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Isaac_Hayes"],
+    "notes": ""
+  },
+  {
+    "id": "jack-mcduff",
+    "name": "Jack McDuff",
+    "type": "person",
+    "birthYear": 1926,
+    "deathYear": 2001,
+    "instruments": ["organ"],
+    "sources": ["https://en.wikipedia.org/wiki/Jack_McDuff"],
+    "notes": "Frequently billed on record as \"Brother\" Jack McDuff; kept the Wikipedia canonical form."
+  },
+  {
+    "id": "james-brown",
+    "name": "James Brown",
+    "type": "person",
+    "birthYear": 1933,
+    "deathYear": 2006,
+    "instruments": ["vocals", "organ"],
+    "sources": ["https://en.wikipedia.org/wiki/James_Brown"],
+    "notes": ""
+  },
+  {
+    "id": "jamiroquai",
+    "name": "Jamiroquai",
+    "type": "band",
+    "birthYear": 1992,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Jamiroquai"],
+    "notes": ""
+  },
+  {
+    "id": "jimmy-mcgriff",
+    "name": "Jimmy McGriff",
+    "type": "person",
+    "birthYear": 1936,
+    "deathYear": 2008,
+    "instruments": ["organ"],
+    "sources": ["https://en.wikipedia.org/wiki/Jimmy_McGriff"],
+    "notes": ""
+  },
+  {
+    "id": "jimmy-smith",
+    "name": "Jimmy Smith",
+    "type": "person",
+    "birthYear": 1928,
+    "deathYear": 2005,
+    "instruments": ["organ"],
+    "sources": ["https://en.wikipedia.org/wiki/Jimmy_Smith_(musician)"],
+    "notes": ""
+  },
+  {
+    "id": "johnny-hammond",
+    "name": "Johnny Hammond",
+    "type": "person",
+    "birthYear": 1933,
+    "deathYear": 1997,
+    "instruments": ["organ", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/Johnny_Hammond_Smith"],
+    "notes": "Born John Robert Smith; recorded as Johnny \"Hammond\" Smith through the 1960s and as Johnny Hammond from the 1971 Kudu period onward, which is the funk-era billing kept here."
+  },
+  {
+    "id": "jungle",
+    "name": "Jungle",
+    "type": "band",
+    "birthYear": 2013,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Jungle_(band)"],
+    "notes": ""
+  },
+  {
+    "id": "karl-denson",
+    "name": "Karl Denson",
+    "type": "person",
+    "birthYear": 1956,
+    "deathYear": null,
+    "instruments": ["saxophone", "flute"],
+    "sources": ["https://en.wikipedia.org/wiki/Karl_Denson"],
+    "notes": ""
+  },
+  {
+    "id": "khruangbin",
+    "name": "Khruangbin",
+    "type": "band",
+    "birthYear": 2010,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Khruangbin"],
+    "notes": ""
+  }
+]

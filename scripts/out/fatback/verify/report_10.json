@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hill-climber",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "organist Larry Goldings",
+    "problem": "Goldings is credited on Hill Climber as piano, not organ. The album credits list \"Larry Goldings — composer, piano\"; no organ credit appears anywhere on the record.",
+    "evidence": "https://vulfpeck.bandcamp.com/album/hill-climber"
+  },
+  {
+    "id": "black-pumas",
+    "field": "artistYears",
+    "severity": "warn",
+    "claim": "Black Pumas formation year 2017",
+    "problem": "Source conflict inside the same source: the Wikipedia infobox gives years active as 2017-present, but the article body says \"the two joined forces in 2018 as Black Pumas\". The first single (\"Black Moon Rising\") did not appear until August 2018.",
+    "evidence": "https://en.wikipedia.org/wiki/Black_Pumas"
+  },
+  {
+    "id": "yeti-season",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "Vocalist Piya Malik sings on several tracks including \"Ala Vida\", \"Zaharila\", \"Murkit Gem\" and \"Dhuaan\"",
+    "problem": "Could not confirm Piya Malik on \"Ala Vida\". The official track listing credits her on four tracks -- \"Unathi\", \"Murkit Gem\", \"Dhuaan\" and \"Zaharila\" -- while \"Ala Vida\" carries no featured-vocal credit. The entry also omits \"Unathi\", the track she actually leads.",
+    "evidence": "https://elmichelsaffair.bandcamp.com/album/yeti-season"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "expansions",
+    "field": "albumDNA",
+    "severity": "error",
+    "claim": "The seven-track set is mostly Smith originals and closes out with a reading of Horace Silver's \"Peace\".",
+    "problem": "\"Peace\" is track 5 of 7, not the closing track. The Wikipedia track listing runs 1. Expansions, 2. Desert Nights, 3. Summer Days, 4. Voodoo Woman, 5. Peace, 6. Shadows, 7. My Love, so the album closes with \"My Love\". The seven-track count and the Horace Silver attribution are correct.",
+    "evidence": "https://en.wikipedia.org/wiki/Expansions_(Lonnie_Liston_Smith_album)"
+  },
+  {
+    "id": "everybody-loves-the-sunshine",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "The title track has been sampled by hundreds of later records",
+    "problem": "Source conflict on magnitude: Wikipedia states the song \"has been sampled nearly 200 times\", which does not support \"hundreds\". No source read gives a figure in the hundreds. The named covers (D'Angelo, Robert Glasper, Seu Jorge) are confirmed.",
+    "evidence": "https://en.wikipedia.org/wiki/Everybody_Loves_the_Sunshine"
+  }
+]

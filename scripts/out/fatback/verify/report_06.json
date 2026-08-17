@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pressure-sensitive",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "Wilton Felder on electric bass",
+    "problem": "Felder is listed inside a run of players that reads as the album's core band, but per the credits he plays electric bass on one track only. The album's principal bassist, Clint Mosley, is not mentioned. The same overstatement applies to \"Steve Guttierez on drums\" (Guttierez covers all but one track, with Michael Willars on the remaining one). Not contradicted, but the personnel line misstates who the band was.",
+    "evidence": "https://en.wikipedia.org/wiki/Pressure_Sensitive"
+  },
+  {
+    "id": "ahh-the-name-is-bootsy",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "was certified gold",
+    "problem": "Could not confirm. The album's Wikipedia article gives release date, label, studios, producers, both chart peaks, the \"first P-Funk release to top the R&B chart\" claim and both single peaks, but carries no certification data; the Bootsy Collins article lists the album in the discography with no certification either. Every other claim in this entry checked out.",
+    "evidence": "https://en.wikipedia.org/wiki/Ahh..._The_Name_Is_Bootsy,_Baby!"
+  },
+  {
+    "id": "parliament",
+    "field": "artistYears",
+    "severity": "warn",
+    "claim": "Parliament: formation 1968, end null (still active)",
+    "problem": "Formation year 1968 is confirmed, but the null end year is contradicted. Wikipedia's infobox gives years active as discrete closed spans, 1968-1970, 1974-1980, 2018, and the lead is past tense (\"Parliament was an American funk band\"). Affects the chocolate-city, mothership-connection, the-clones-of-dr-funkenstein and funkentelechy-vs-the-placebo-syndrome rows.",
+    "evidence": "https://en.wikipedia.org/wiki/Parliament_(band)"
+  },
+  {
+    "id": "ohio-players",
+    "field": "artistYears",
+    "severity": "warn",
+    "claim": "Ohio Players: formation 1967, end null (still active)",
+    "problem": "Formation year 1967 matches the infobox, but the null end year is contradicted: the infobox gives years active as 1967-2022 and the lead is past tense (\"Ohio Players were an American funk band\").",
+    "evidence": "https://en.wikipedia.org/wiki/Ohio_Players"
+  },
+  {
+    "id": "funkadelic",
+    "field": "artistYears",
+    "severity": "warn",
+    "claim": "Funkadelic: formation 1968, end null (still active)",
+    "problem": "Formation year 1968 is confirmed, but the null end year is contradicted: Wikipedia gives years active as 1968-1982 and 2014, both closed spans.",
+    "evidence": "https://en.wikipedia.org/wiki/Funkadelic"
+  },
+  {
+    "id": "slave",
+    "field": "artistYears",
+    "severity": "warn",
+    "claim": "Slave: formation 1975, end null (still active)",
+    "problem": "Formation year 1975 is confirmed, but the null end year is contradicted: Wikipedia's infobox gives years active as 1975-1996, a closed range.",
+    "evidence": "https://en.wikipedia.org/wiki/Slave_(band)"
+  }
+]

@@ -1,0 +1,804 @@
+{
+  "albums": 200,
+  "artists": 110,
+  "instMix": {
+    "instrumental": 85,
+    "existing": 10,
+    "vocal": 80,
+    "instrumental-led": 25
+  },
+  "sources": {
+    "the-sermon": [
+      "https://en.wikipedia.org/wiki/The_Sermon!",
+      "https://www.jazzdisco.org/jimmy-smith/discography/"
+    ],
+    "here-tis": [
+      "https://en.wikipedia.org/wiki/Here_%27Tis",
+      "https://www.discogs.com/master/171450-Lou-Donaldson-Here-Tis"
+    ],
+    "midnight-special": [
+      "https://en.wikipedia.org/wiki/Midnight_Special_(Jimmy_Smith_album)",
+      "https://www.jazzdisco.org/jimmy-smith/discography/"
+    ],
+    "the-honeydripper": [
+      "https://en.wikipedia.org/wiki/The_Honeydripper_(Jack_McDuff_album)",
+      "https://www.jazzdisco.org/brother-jack-mcduff/discography/"
+    ],
+    "grantstand": [
+      "https://en.wikipedia.org/wiki/Grantstand",
+      "https://www.discogs.com/master/171296-Grant-Green-Grantstand"
+    ],
+    "ive-got-a-woman": [
+      "https://en.wikipedia.org/wiki/I%27ve_Got_a_Woman_(album)",
+      "https://en.wikipedia.org/wiki/Jimmy_McGriff"
+    ],
+    "takin-off": [
+      "https://en.wikipedia.org/wiki/Takin%27_Off",
+      "https://www.discogs.com/master/49586-Herbie-Hancock-Takin-Off"
+    ],
+    "thats-where-its-at": [
+      "https://en.wikipedia.org/wiki/That%27s_Where_It%27s_At",
+      "https://www.discogs.com/release/3997093-Stanley-Turrentine-Thats-Where-Its-At"
+    ],
+    "brother-jack-mcduff-live": [
+      "https://en.wikipedia.org/wiki/Brother_Jack_McDuff_Live!",
+      "https://www.jazzdisco.org/brother-jack-mcduff/discography/"
+    ],
+    "live-at-the-apollo": [
+      "https://en.wikipedia.org/wiki/Live_at_the_Apollo_(1963_album)",
+      "https://en.wikipedia.org/wiki/James_Brown_discography"
+    ],
+    "the-natural-soul": [
+      "https://en.wikipedia.org/wiki/The_Natural_Soul",
+      "https://www.discogs.com/master/171456-Lou-Donaldson-The-Natural-Soul"
+    ],
+    "a-new-perspective": [
+      "https://en.wikipedia.org/wiki/A_New_Perspective",
+      "https://www.discogs.com/master/165573-Donald-Byrd-A-New-Perspective"
+    ],
+    "prayer-meetin": [
+      "https://en.wikipedia.org/wiki/Prayer_Meetin%27",
+      "https://www.jazzdisco.org/jimmy-smith/discography/"
+    ],
+    "the-cat": [
+      "https://en.wikipedia.org/wiki/The_Cat_(album)",
+      "https://www.jazzdisco.org/jimmy-smith/discography/"
+    ],
+    "the-sidewinder": [
+      "https://en.wikipedia.org/wiki/The_Sidewinder",
+      "https://www.discogs.com/master/50296-Lee-Morgan-The-Sidewinder"
+    ],
+    "idle-moments": [
+      "https://en.wikipedia.org/wiki/Idle_Moments",
+      "https://www.discogs.com/master/171292-Grant-Green-Idle-Moments"
+    ],
+    "soul-dressing": [
+      "https://en.wikipedia.org/wiki/Soul_Dressing",
+      "https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s"
+    ],
+    "the-in-crowd": [
+      "https://en.wikipedia.org/wiki/The_In_Crowd_(Ramsey_Lewis_album)",
+      "https://www.udiscovermusic.com/stories/the-ramsey-lewis-trio-the-in-crowd-feature/"
+    ],
+    "and-now": [
+      "https://en.wikipedia.org/wiki/And_Now!",
+      "https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s"
+    ],
+    "wade-in-the-water": [
+      "https://en.wikipedia.org/wiki/Wade_in_the_Water_(album)",
+      "https://www.discogs.com/master/56322-Ramsey-Lewis-Wade-In-The-Water"
+    ],
+    "alligator-bogaloo": [
+      "https://en.wikipedia.org/wiki/Alligator_Bogaloo",
+      "https://www.allmusic.com/album/alligator-bogaloo-mw0000188878"
+    ],
+    "cold-sweat": [
+      "https://en.wikipedia.org/wiki/Cold_Sweat_(album)",
+      "https://en.wikipedia.org/wiki/Cold_Sweat",
+      "https://en.wikipedia.org/wiki/James_Brown_discography"
+    ],
+    "hip-hug-her": [
+      "https://en.wikipedia.org/wiki/Hip_Hug-Her",
+      "https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s"
+    ],
+    "mercy-mercy-mercy": [
+      "https://en.wikipedia.org/wiki/Mercy,_Mercy,_Mercy!_Live_at_%22The_Club%22",
+      "https://www.discogs.com/master/153886"
+    ],
+    "soul-finger": [
+      "https://en.wikipedia.org/wiki/Soul_Finger_(Bar-Kays_album)",
+      "https://en.wikipedia.org/wiki/The_Bar-Kays",
+      "https://www.allmusic.com/album/soul-finger-mw0000074647"
+    ],
+    "dance-to-the-music": [
+      "https://en.wikipedia.org/wiki/Dance_to_the_Music_(Sly_and_the_Family_Stone_album)",
+      "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone_discography"
+    ],
+    "hot-buttered-soul": [
+      "https://en.wikipedia.org/wiki/Hot_Buttered_Soul",
+      "https://www.allmusic.com/album/hot-buttered-soul-mw0000191593"
+    ],
+    "kool-and-the-gang": [
+      "https://en.wikipedia.org/wiki/Kool_and_the_Gang_(album)",
+      "https://www.allmusic.com/album/kool-and-the-gang-mw0000203195"
+    ],
+    "look-ka-py-py": [
+      "https://en.wikipedia.org/wiki/Look-Ka_Py_Py",
+      "https://en.wikipedia.org/wiki/The_Meters"
+    ],
+    "say-it-loud": [
+      "https://en.wikipedia.org/wiki/Say_It_Loud_%E2%80%93_I%27m_Black_and_I%27m_Proud_(album)",
+      "https://en.wikipedia.org/wiki/Say_It_Loud_%E2%80%93_I%27m_Black_and_I%27m_Proud",
+      "https://en.wikipedia.org/wiki/James_Brown_discography"
+    ],
+    "stand": [
+      "https://en.wikipedia.org/wiki/Stand!",
+      "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone_discography"
+    ],
+    "curtis": [
+      "https://en.wikipedia.org/wiki/Curtis_(Curtis_Mayfield_album)",
+      "https://en.wikipedia.org/wiki/Curtis_Mayfield_discography"
+    ],
+    "express-yourself": [
+      "https://en.wikipedia.org/wiki/Express_Yourself_(Charles_Wright_%26_the_Watts_103rd_Street_Rhythm_Band_song)",
+      "https://www.discogs.com/release/881904-Charles-Wright-The-Watts-103rd-Street-Rhythm-Band-Express-Yourself",
+      "https://www.allmusic.com/album/express-yourself-mw0000707996"
+    ],
+    "funkadelic": [
+      "https://en.wikipedia.org/wiki/Funkadelic_(album)",
+      "https://en.wikipedia.org/wiki/Funkadelic_discography"
+    ],
+    "struttin": [
+      "https://en.wikipedia.org/wiki/Struttin%27_(album)",
+      "https://en.wikipedia.org/wiki/The_Meters"
+    ],
+    "maggot-brain": [
+      "https://en.wikipedia.org/wiki/Maggot_Brain",
+      "https://en.wikipedia.org/wiki/Funkadelic_discography"
+    ],
+    "melting-pot": [
+      "https://en.wikipedia.org/wiki/Melting_Pot_(Booker_T_album)",
+      "https://en.wikipedia.org/wiki/Booker_T._%26_the_M.G.%27s"
+    ],
+    "shaft": [
+      "https://en.wikipedia.org/wiki/Shaft_(soundtrack)",
+      "https://en.wikipedia.org/wiki/Theme_from_Shaft"
+    ],
+    "cabbage-alley": [
+      "https://en.wikipedia.org/wiki/Cabbage_Alley",
+      "https://en.wikipedia.org/wiki/The_Meters"
+    ],
+    "cymande": [
+      "https://en.wikipedia.org/wiki/Cymande_(album)",
+      "https://www.allmusic.com/album/cymande-mw0000202823"
+    ],
+    "food-for-thought": [
+      "https://en.wikipedia.org/wiki/Food_for_Thought_(The_J.B.%27s_album)",
+      "https://en.wikipedia.org/wiki/Pass_the_Peas"
+    ],
+    "still-bill": [
+      "https://en.wikipedia.org/wiki/Still_Bill",
+      "https://www.discogs.com/master/50823-Bill-Withers-Still-Bill"
+    ],
+    "superfly": [
+      "https://en.wikipedia.org/wiki/Super_Fly_(soundtrack)",
+      "https://en.wikipedia.org/wiki/Curtis_Mayfield_discography"
+    ],
+    "talking-book": [
+      "https://en.wikipedia.org/wiki/Talking_Book",
+      "https://en.wikipedia.org/wiki/Superstition_(song)"
+    ],
+    "the-world-is-a-ghetto": [
+      "https://en.wikipedia.org/wiki/The_World_Is_a_Ghetto",
+      "https://en.wikipedia.org/wiki/The_Cisco_Kid_(song)"
+    ],
+    "think-about-it": [
+      "https://en.wikipedia.org/wiki/Think_(About_It)_(album)",
+      "https://en.wikipedia.org/wiki/Think_(About_It)",
+      "https://www.discogs.com/master/52645-Lyn-Collins-Think-About-It"
+    ],
+    "trouble-man": [
+      "https://en.wikipedia.org/wiki/Trouble_Man_(album)",
+      "https://en.wikipedia.org/wiki/Trouble_Man_(song)"
+    ],
+    "betty-davis": [
+      "https://en.wikipedia.org/wiki/Betty_Davis_(album)",
+      "https://www.allmusic.com/album/betty-davis-mw0000191297"
+    ],
+    "fresh": [
+      "https://en.wikipedia.org/wiki/Fresh_(Sly_and_the_Family_Stone_album)",
+      "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone_discography"
+    ],
+    "innervisions": [
+      "https://en.wikipedia.org/wiki/Innervisions",
+      "https://en.wikipedia.org/wiki/Higher_Ground_(Stevie_Wonder_song)"
+    ],
+    "the-payback": [
+      "https://en.wikipedia.org/wiki/The_Payback_(album)",
+      "https://en.wikipedia.org/wiki/The_Payback_(song)"
+    ],
+    "tower-of-power": [
+      "https://en.wikipedia.org/wiki/Tower_of_Power_(album)",
+      "https://en.wikipedia.org/wiki/So_Very_Hard_to_Go"
+    ],
+    "wild-and-peaceful": [
+      "https://en.wikipedia.org/wiki/Wild_and_Peaceful_(Kool_%26_the_Gang_album)",
+      "https://en.wikipedia.org/wiki/Jungle_Boogie"
+    ],
+    "awb": [
+      "https://en.wikipedia.org/wiki/AWB_(album)",
+      "https://www.discogs.com/master/47096-Average-White-Band-AWB"
+    ],
+    "back-to-oakland": [
+      "https://en.wikipedia.org/wiki/Back_to_Oakland",
+      "https://www.allmusic.com/album/back-to-oakland-mw0000202296"
+    ],
+    "damn-right-i-am-somebody": [
+      "https://en.wikipedia.org/wiki/The_J.B.%27s",
+      "https://music.apple.com/us/album/damn-right-i-am-somebody/1443878719"
+    ],
+    "light-of-worlds": [
+      "https://en.wikipedia.org/wiki/Light_of_Worlds",
+      "https://www.discogs.com/master/103568-Kool-The-Gang-Light-Of-Worlds"
+    ],
+    "machine-gun": [
+      "https://en.wikipedia.org/wiki/Machine_Gun_(Commodores_album)",
+      "https://www.discogs.com/master/74266-Commodores-Machine-Gun"
+    ],
+    "rejuvenation": [
+      "https://en.wikipedia.org/wiki/Rejuvenation_(The_Meters_album)",
+      "https://en.wikipedia.org/wiki/The_Meters"
+    ],
+    "skin-tight": [
+      "https://en.wikipedia.org/wiki/Skin_Tight_(album)",
+      "https://www.discogs.com/release/598929-Ohio-Players-Skin-Tight"
+    ],
+    "standing-on-the-verge": [
+      "https://en.wikipedia.org/wiki/Standing_on_the_Verge_of_Getting_It_On",
+      "https://en.wikipedia.org/wiki/Funkadelic_discography"
+    ],
+    "fat-albert-rotunda": [
+      "https://en.wikipedia.org/wiki/Fat_Albert_Rotunda",
+      "https://www.discogs.com/master/47798-Herbie-Hancock-Fat-Albert-Rotunda"
+    ],
+    "move-your-hand": [
+      "https://en.wikipedia.org/wiki/Move_Your_Hand",
+      "https://en.wikipedia.org/wiki/Lonnie_Smith_(musician)"
+    ],
+    "alive": [
+      "https://en.wikipedia.org/wiki/Alive!_(Grant_Green_album)",
+      "https://www.allmusic.com/album/alive%21-mw0000199884"
+    ],
+    "black-talk": [
+      "https://en.wikipedia.org/wiki/Black_Talk!",
+      "https://en.wikipedia.org/wiki/Charles_Earland"
+    ],
+    "electric-funk": [
+      "https://en.wikipedia.org/wiki/Electric_Funk",
+      "https://en.wikipedia.org/wiki/Jimmy_McGriff"
+    ],
+    "everything-i-play-is-funky": [
+      "https://en.wikipedia.org/wiki/Everything_I_Play_Is_Funky",
+      "https://www.allmusic.com/album/everything-i-play-is-funky-mw0000201373"
+    ],
+    "green-is-beautiful": [
+      "https://en.wikipedia.org/wiki/Green_Is_Beautiful",
+      "https://www.allmusic.com/album/green-is-beautiful-mw0000652222"
+    ],
+    "funk-inc": [
+      "https://en.wikipedia.org/wiki/Funk,_Inc._(album)",
+      "https://en.wikipedia.org/wiki/Funk,_Inc."
+    ],
+    "purdie-good": [
+      "https://en.wikipedia.org/wiki/Purdie_Good!",
+      "https://en.wikipedia.org/wiki/Bernard_Purdie"
+    ],
+    "sugar": [
+      "https://en.wikipedia.org/wiki/Sugar_(Stanley_Turrentine_album)",
+      "https://www.discogs.com/master/155626-Stanley-Turrentine-Sugar"
+    ],
+    "on-the-corner": [
+      "https://en.wikipedia.org/wiki/On_the_Corner",
+      "https://www.allmusic.com/album/on-the-corner-mw0000191655"
+    ],
+    "root-down": [
+      "https://en.wikipedia.org/wiki/Root_Down_(Jimmy_Smith_album)",
+      "https://www.allmusic.com/album/root-down-mw0000652199"
+    ],
+    "two-headed-freap": [
+      "https://en.wikipedia.org/wiki/Two_Headed_Freap",
+      "https://en.wikipedia.org/wiki/Ronnie_Foster"
+    ],
+    "black-byrd": [
+      "https://en.wikipedia.org/wiki/Black_Byrd",
+      "https://www.allmusic.com/album/black-byrd-mw0000082900"
+    ],
+    "flying-start": [
+      "https://en.wikipedia.org/wiki/Flying_Start_(album)",
+      "https://en.wikipedia.org/wiki/Walking_in_Rhythm"
+    ],
+    "one": [
+      "https://en.wikipedia.org/wiki/One_(Bob_James_album)",
+      "https://www.discogs.com/master/59962-Bob-James-One"
+    ],
+    "power-of-soul": [
+      "https://en.wikipedia.org/wiki/Power_of_Soul_(album)",
+      "https://www.allmusic.com/album/power-of-soul-mw0000213654"
+    ],
+    "scratch": [
+      "https://en.wikipedia.org/wiki/The_Crusaders_discography",
+      "https://www.discogs.com/release/1925546-The-Crusaders-Scratch"
+    ],
+    "thrust": [
+      "https://en.wikipedia.org/wiki/Thrust_(album)",
+      "https://www.allmusic.com/album/thrust-mw0000191667"
+    ],
+    "city-life": [
+      "https://en.wikipedia.org/wiki/City_Life_(The_Blackbyrds_album)",
+      "https://www.allmusic.com/album/city-life-mw0000196568"
+    ],
+    "expansions": [
+      "https://en.wikipedia.org/wiki/Expansions_(Lonnie_Liston_Smith_album)",
+      "https://en.wikipedia.org/wiki/Lonnie_Liston_Smith"
+    ],
+    "expensive-shit": [
+      "https://en.wikipedia.org/wiki/Expensive_Shit",
+      "https://en.wikipedia.org/wiki/Fela_Kuti_discography"
+    ],
+    "gears": [
+      "https://en.wikipedia.org/wiki/Gears_(album)",
+      "https://en.wikipedia.org/wiki/Johnny_Hammond_Smith"
+    ],
+    "man-child": [
+      "https://en.wikipedia.org/wiki/Man-Child_(album)",
+      "https://www.allmusic.com/album/man-child-mw0000650216"
+    ],
+    "mister-magic": [
+      "https://en.wikipedia.org/wiki/Mister_Magic",
+      "https://www.discogs.com/release/1152188-Grover-Washington-Jr-Mister-Magic"
+    ],
+    "mystic-voyage": [
+      "https://en.wikipedia.org/wiki/Mystic_Voyage",
+      "https://www.allmusic.com/album/mystic-voyage-mw0000652104"
+    ],
+    "places-and-spaces": [
+      "https://en.wikipedia.org/wiki/Places_and_Spaces",
+      "https://www.allmusic.com/album/places-and-spaces-mw0000191163"
+    ],
+    "survival-of-the-fittest": [
+      "https://en.wikipedia.org/wiki/Survival_of_the_Fittest_(The_Headhunters_album)",
+      "https://en.wikipedia.org/wiki/The_Headhunters"
+    ],
+    "everybody-loves-the-sunshine": [
+      "https://en.wikipedia.org/wiki/Everybody_Loves_the_Sunshine",
+      "https://www.discogs.com/master/71186-Roy-Ayers-Ubiquity-Everybody-Loves-The-Sunshine"
+    ],
+    "zombie": [
+      "https://en.wikipedia.org/wiki/Zombie_(album)",
+      "https://en.wikipedia.org/wiki/Fela_Kuti_discography"
+    ],
+    "heavy-weather": [
+      "https://en.wikipedia.org/wiki/Heavy_Weather_(album)",
+      "https://en.wikipedia.org/wiki/Weather_Report"
+    ],
+    "turn-this-mutha-out": [
+      "https://en.wikipedia.org/wiki/Turn_This_Mutha_Out",
+      "https://www.officialcharts.com/artist/16460/idris-muhammad/"
+    ],
+    "street-life": [
+      "https://en.wikipedia.org/wiki/Street_Life_(The_Crusaders_album)",
+      "https://en.wikipedia.org/wiki/The_Crusaders"
+    ],
+    "chocolate-city": [
+      "https://en.wikipedia.org/wiki/Chocolate_City_(album)",
+      "https://en.wikipedia.org/wiki/Parliament_discography"
+    ],
+    "gratitude": [
+      "https://en.wikipedia.org/wiki/Gratitude_(Earth,_Wind_%26_Fire_album)",
+      "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire_discography"
+    ],
+    "honey": [
+      "https://en.wikipedia.org/wiki/Honey_(Ohio_Players_album)",
+      "https://en.wikipedia.org/wiki/Love_Rollercoaster"
+    ],
+    "pressure-sensitive": [
+      "https://en.wikipedia.org/wiki/Pressure_Sensitive",
+      "https://www.allmusic.com/album/pressure-sensitive-mw0000196295"
+    ],
+    "thats-the-way-of-the-world": [
+      "https://en.wikipedia.org/wiki/That%27s_the_Way_of_the_World",
+      "https://en.wikipedia.org/wiki/Shining_Star_(Earth,_Wind_%26_Fire_song)",
+      "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire_discography"
+    ],
+    "why-cant-we-be-friends": [
+      "https://en.wikipedia.org/wiki/Why_Can%27t_We_Be_Friends%3F",
+      "https://en.wikipedia.org/wiki/Why_Can%27t_We_Be_Friends%3F_(song)"
+    ],
+    "look-out-for-1": [
+      "https://en.wikipedia.org/wiki/Look_Out_for_%231",
+      "https://www.allmusic.com/album/look-out-for-no-1-mw0000191945"
+    ],
+    "stretchin-out": [
+      "https://en.wikipedia.org/wiki/Stretchin%27_Out_in_Bootsy%27s_Rubber_Band",
+      "https://en.wikipedia.org/wiki/Bootsy_Collins_discography"
+    ],
+    "the-clones-of-dr-funkenstein": [
+      "https://en.wikipedia.org/wiki/The_Clones_of_Dr._Funkenstein",
+      "https://en.wikipedia.org/wiki/Parliament_discography"
+    ],
+    "ahh-the-name-is-bootsy": [
+      "https://en.wikipedia.org/wiki/Ahh..._The_Name_Is_Bootsy,_Baby!",
+      "https://en.wikipedia.org/wiki/Bootsy_Collins_discography"
+    ],
+    "all-n-all": [
+      "https://en.wikipedia.org/wiki/All_%27n_All",
+      "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire_discography"
+    ],
+    "funkentelechy-vs-the-placebo-syndrome": [
+      "https://en.wikipedia.org/wiki/Funkentelechy_vs._the_Placebo_Syndrome",
+      "https://en.wikipedia.org/wiki/Parliament_discography"
+    ],
+    "slave": [
+      "https://en.wikipedia.org/wiki/Slave_(Slave_album)",
+      "https://en.wikipedia.org/wiki/Slide_(Slave_song)"
+    ],
+    "one-nation-under-a-groove": [
+      "https://en.wikipedia.org/wiki/One_Nation_Under_a_Groove",
+      "https://en.wikipedia.org/wiki/Funkadelic_discography"
+    ],
+    "fatback-xii": [
+      "https://en.wikipedia.org/wiki/King_Tim_III_(Personality_Jock)",
+      "https://en.wikipedia.org/wiki/Fatback_Band",
+      "https://www.discogs.com/release/1337998-Fatback-Fatback-XII"
+    ],
+    "off-the-wall": [
+      "https://en.wikipedia.org/wiki/Off_the_Wall",
+      "https://en.wikipedia.org/wiki/Don%27t_Stop_%27Til_You_Get_Enough"
+    ],
+    "risque": [
+      "https://en.wikipedia.org/wiki/Risqu%C3%A9_(album)",
+      "https://en.wikipedia.org/wiki/Good_Times_(Chic_song)"
+    ],
+    "dirty-mind": [
+      "https://en.wikipedia.org/wiki/Dirty_Mind",
+      "https://en.wikipedia.org/wiki/Prince_albums_discography"
+    ],
+    "winelight": [
+      "https://en.wikipedia.org/wiki/Winelight",
+      "https://en.wikipedia.org/wiki/Just_the_Two_of_Us_(Bill_Withers_song)"
+    ],
+    "zapp": [
+      "https://en.wikipedia.org/wiki/Zapp_(album)",
+      "https://en.wikipedia.org/wiki/Zapp_(band)"
+    ],
+    "street-songs": [
+      "https://en.wikipedia.org/wiki/Street_Songs",
+      "https://en.wikipedia.org/wiki/Rick_James_discography"
+    ],
+    "the-many-facets-of-roger": [
+      "https://en.wikipedia.org/wiki/The_Many_Facets_of_Roger",
+      "https://en.wikipedia.org/wiki/Roger_Troutman",
+      "https://en.wikipedia.org/wiki/I_Heard_It_Through_the_Grapevine"
+    ],
+    "1999": [
+      "https://en.wikipedia.org/wiki/1999_(Prince_album)",
+      "https://en.wikipedia.org/wiki/Prince_albums_discography",
+      "https://www.discogs.com/release/929129-Prince-1999"
+    ],
+    "computer-games": [
+      "https://en.wikipedia.org/wiki/Computer_Games_(album)",
+      "https://en.wikipedia.org/wiki/Atomic_Dog"
+    ],
+    "drop-the-bomb": [
+      "https://en.wikipedia.org/wiki/Drop_the_Bomb",
+      "https://en.wikipedia.org/wiki/Trouble_Funk"
+    ],
+    "gap-band-iv": [
+      "https://en.wikipedia.org/wiki/Gap_Band_IV",
+      "https://en.wikipedia.org/wiki/The_Gap_Band"
+    ],
+    "straight-from-the-heart": [
+      "https://en.wikipedia.org/wiki/Straight_from_the_Heart_(Patrice_Rushen_album)",
+      "https://en.wikipedia.org/wiki/Forget_Me_Nots"
+    ],
+    "future-shock": [
+      "https://en.wikipedia.org/wiki/Future_Shock_(Herbie_Hancock_album)",
+      "https://en.wikipedia.org/wiki/Rockit_(song)"
+    ],
+    "in-the-jungle-groove": [
+      "https://en.wikipedia.org/wiki/In_the_Jungle_Groove",
+      "https://en.wikipedia.org/wiki/Funky_Drummer"
+    ],
+    "sign-o-the-times": [
+      "https://en.wikipedia.org/wiki/Sign_o%27_the_Times_(album)",
+      "https://en.wikipedia.org/wiki/Prince_albums_discography"
+    ],
+    "brand-new-heavies": [
+      "https://en.wikipedia.org/wiki/The_Brand_New_Heavies_(album)",
+      "https://en.wikipedia.org/wiki/The_Brand_New_Heavies"
+    ],
+    "roots-revisited": [
+      "https://en.wikipedia.org/wiki/Roots_Revisited",
+      "https://en.wikipedia.org/wiki/Maceo_Parker"
+    ],
+    "life-on-planet-groove": [
+      "https://en.wikipedia.org/wiki/Life_on_Planet_Groove",
+      "https://en.wikipedia.org/wiki/Maceo_Parker"
+    ],
+    "emergency-on-planet-earth": [
+      "https://en.wikipedia.org/wiki/Emergency_on_Planet_Earth",
+      "https://en.wikipedia.org/wiki/Jamiroquai"
+    ],
+    "practice-what-you-preach": [
+      "https://www.discogs.com/release/554883-The-Poets-Of-Rhythm-Practice-What-You-Preach",
+      "https://www.discogs.com/master/55482-The-Poets-Of-Rhythm-Practice-What-You-Preach",
+      "https://shopdaptonerecords.com/products/practice-what-you-preach"
+    ],
+    "west-coast-boogaloo": [
+      "https://en.wikipedia.org/wiki/The_Greyboy_Allstars",
+      "https://www.discogs.com/release/893160-The-Greyboy-Allstars-With-Fred-Wesley-West-Coast-Boogaloo",
+      "https://www.allmusic.com/album/west-coast-boogaloo-mw0000047137"
+    ],
+    "brown-sugar": [
+      "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_album)",
+      "https://en.wikipedia.org/wiki/D%27Angelo"
+    ],
+    "coolin-off": [
+      "https://en.wikipedia.org/wiki/Coolin%27_Off",
+      "https://en.wikipedia.org/wiki/Galactic"
+    ],
+    "shack-man": [
+      "https://en.wikipedia.org/wiki/Shack-man",
+      "https://en.wikipedia.org/wiki/Medeski_Martin_%26_Wood"
+    ],
+    "combustication": [
+      "https://en.wikipedia.org/wiki/Combustication",
+      "https://en.wikipedia.org/wiki/Medeski_Martin_%26_Wood"
+    ],
+    "funk-overload": [
+      "https://en.wikipedia.org/wiki/Funk_Overload",
+      "https://en.wikipedia.org/wiki/Maceo_Parker_discography"
+    ],
+    "lets-get-a-groove-on": [
+      "https://shopdaptonerecords.com/products/lets-get-a-groove-on",
+      "https://leefields.bandcamp.com/album/lets-get-a-groove-on",
+      "https://en.wikipedia.org/wiki/Lee_Fields",
+      "https://rateyourmusic.com/release/album/lee-fields/lets-get-a-groove-on.p/"
+    ],
+    "sugars-boogaloo": [
+      "https://en.wikipedia.org/wiki/Sugar%27s_Boogaloo",
+      "https://en.wikipedia.org/wiki/The_Sugarman_3",
+      "https://www.discogs.com/release/1042990-Sugarman-Three-Sugars-Boogaloo",
+      "https://shopdaptonerecords.com/products/sugars-boogaloo"
+    ],
+    "turn-it-out": [
+      "https://en.wikipedia.org/wiki/Soulive",
+      "https://www.allmusic.com/album/turn-it-out-mw0000620402"
+    ],
+    "voodoo": [
+      "https://en.wikipedia.org/wiki/Voodoo_(D%27Angelo_album)",
+      "https://en.wikipedia.org/wiki/D%27Angelo"
+    ],
+    "dance-lesson-2": [
+      "https://en.wikipedia.org/wiki/Karl_Denson",
+      "https://www.discogs.com/release/399065-Karl-Denson-Dance-Lesson-2",
+      "https://www.allmusic.com/album/dance-lesson-2-mw0000002787"
+    ],
+    "doin-something": [
+      "https://en.wikipedia.org/wiki/Doin%27_Something",
+      "https://en.wikipedia.org/wiki/Soulive"
+    ],
+    "dap-dippin": [
+      "https://en.wikipedia.org/wiki/Dap_Dippin%27_with_Sharon_Jones_and_the_Dap-Kings",
+      "https://en.wikipedia.org/wiki/Daptone"
+    ],
+    "outta-here": [
+      "https://en.wikipedia.org/wiki/Lettuce_(band)",
+      "https://www.discogs.com/release/5430978-Lettuce-Outta-Here",
+      "https://www.allmusic.com/album/outta-here-mw0000221734"
+    ],
+    "who-is-this-america": [
+      "https://en.wikipedia.org/wiki/Antibalas",
+      "https://www.discogs.com/release/313964-Antibalas-Who-Is-This-America",
+      "https://www.discogs.com/master/34609-Antibalas-Who-Is-This-America"
+    ],
+    "naturally": [
+      "https://en.wikipedia.org/wiki/Naturally_(Sharon_Jones_%26_the_Dap-Kings_album)",
+      "https://en.wikipedia.org/wiki/Sharon_Jones_%26_the_Dap-Kings_discography"
+    ],
+    "the-budos-band": [
+      "https://en.wikipedia.org/wiki/The_Budos_Band",
+      "https://thebudosband.bandcamp.com/album/the-budos-band",
+      "https://www.discogs.com/release/7237160-The-Budos-Band-The-Budos-Band"
+    ],
+    "back-to-black": [
+      "https://en.wikipedia.org/wiki/Back_to_Black",
+      "https://en.wikipedia.org/wiki/Amy_Winehouse"
+    ],
+    "100-days-100-nights": [
+      "https://en.wikipedia.org/wiki/100_Days,_100_Nights",
+      "https://en.wikipedia.org/wiki/Sharon_Jones_%26_the_Dap-Kings"
+    ],
+    "budos-band-ii": [
+      "https://en.wikipedia.org/wiki/The_Budos_Band",
+      "https://www.discogs.com/release/1089729-The-Budos-Band-The-Budos-Band-II"
+    ],
+    "make-the-road-by-walking": [
+      "https://en.wikipedia.org/wiki/Make_the_Road_by_Walking",
+      "https://en.wikipedia.org/wiki/Menahan_Street_Band"
+    ],
+    "enter-the-37th-chamber": [
+      "https://fatbeatsrecords.bandcamp.com/album/enter-the-37th-chamber",
+      "https://www.fatbeats.com/products/enter-the-37th-chamber-cd"
+    ],
+    "my-world": [
+      "https://en.wikipedia.org/wiki/Lee_Fields",
+      "https://www.coleminerecords.com/products/lee-fields-my-world",
+      "https://rateyourmusic.com/release/album/lee-fields-the-expressions/my-world/"
+    ],
+    "toeachizown": [
+      "https://en.wikipedia.org/wiki/Toeachizown",
+      "https://www.stonesthrow.com/store/dam-funk-toeachizown/"
+    ],
+    "no-time-for-dreaming": [
+      "https://en.wikipedia.org/wiki/No_Time_for_Dreaming",
+      "https://en.wikipedia.org/wiki/Charles_Bradley_(singer)"
+    ],
+    "victim-of-love": [
+      "https://en.wikipedia.org/wiki/Victim_of_Love_(Charles_Bradley_album)",
+      "https://en.wikipedia.org/wiki/Charles_Bradley_(singer)"
+    ],
+    "bbng-iii": [
+      "https://en.wikipedia.org/wiki/III_(BadBadNotGood_album)",
+      "https://en.wikipedia.org/wiki/BadBadNotGood"
+    ],
+    "burnt-offering": [
+      "https://en.wikipedia.org/wiki/The_Budos_Band",
+      "https://thebudosband.bandcamp.com/album/burnt-offering",
+      "https://shopdaptonerecords.com/products/burnt-offering"
+    ],
+    "give-the-people-what-they-want": [
+      "https://en.wikipedia.org/wiki/Give_the_People_What_They_Want_(Sharon_Jones_%26_the_Dap-Kings_album)",
+      "https://www.billboard.com/music/music-news/sharon-jones-has-bile-duct-cancer-dap-kings-delay-album-1565616/",
+      "https://www.discogs.com/release/7798628-Sharon-Jones-The-Dap-Kings-Give-The-People-What-They-Want"
+    ],
+    "jungle": [
+      "https://en.wikipedia.org/wiki/Jungle_(Jungle_album)",
+      "https://www.discogs.com/master/697826"
+    ],
+    "we-like-it-here": [
+      "https://en.wikipedia.org/wiki/We_Like_It_Here",
+      "https://en.wikipedia.org/wiki/Snarky_Puppy"
+    ],
+    "choose-your-weapon": [
+      "https://en.wikipedia.org/wiki/Choose_Your_Weapon"
+    ],
+    "the-universe-smiles-upon-you": [
+      "https://en.wikipedia.org/wiki/The_Universe_Smiles_Upon_You",
+      "https://en.wikipedia.org/wiki/Khruangbin"
+    ],
+    "tuxedo": [
+      "https://en.wikipedia.org/wiki/Mayer_Hawthorne_discography",
+      "https://www.stonesthrow.com/store/tuxedo-album/",
+      "https://www.discogs.com/release/6713952-Tuxedo-Tuxedo"
+    ],
+    "bbng-iv": [
+      "https://en.wikipedia.org/wiki/IV_(BadBadNotGood_album)",
+      "https://en.wikipedia.org/wiki/BadBadNotGood"
+    ],
+    "black-focus": [
+      "https://en.wikipedia.org/wiki/Black_Focus",
+      "https://www.discogs.com/master/1094404"
+    ],
+    "close-but-no-cigar": [
+      "https://en.wikipedia.org/wiki/Delvon_Lamarr_Organ_Trio",
+      "https://www.coleminerecords.com/products/b-delvon-lamarr-organ-trio-b-br-i-close-but-no-cigar-i-br-lp-cd-cs-mp3",
+      "https://delvonlamarrorgantrio.bandcamp.com/album/close-but-no-cigar"
+    ],
+    "culcha-vulcha": [
+      "https://en.wikipedia.org/wiki/Culcha_Vulcha",
+      "http://www.snarkypuppymusic.com/blog/2017/2/12/winner-59th-grammy-awards-best-contemporary-instrumental-album-snarky-puppy-for-culcha-vulcha"
+    ],
+    "durand-jones-and-the-indications": [
+      "https://www.coleminerecords.com/products/12013",
+      "https://www.allmusic.com/artist/durand-jones-the-indications-mn0003515392",
+      "https://deadoceans.com/news/durand-jones-the-indications-deluxe-self-titled-debut-out-march-16th-watch-the-new-video-for-smile/"
+    ],
+    "malibu": [
+      "https://en.wikipedia.org/wiki/Malibu_(Anderson_.Paak_album)"
+    ],
+    "the-beautiful-game": [
+      "https://vulfpeck.bandcamp.com/album/the-beautiful-game",
+      "https://en.wikipedia.org/wiki/Vulfpeck"
+    ],
+    "the-revival": [
+      "https://store.groundupmusic.net/products/the-revival",
+      "https://en.wikipedia.org/wiki/Cory_Henry"
+    ],
+    "drunk": [
+      "https://en.wikipedia.org/wiki/Drunk_(Thundercat_album)",
+      "https://www.discogs.com/master/1174534"
+    ],
+    "con-todo-el-mundo": [
+      "https://en.wikipedia.org/wiki/Con_Todo_El_Mundo",
+      "https://en.wikipedia.org/wiki/Khruangbin"
+    ],
+    "hill-climber": [
+      "https://vulfpeck.bandcamp.com/album/hill-climber",
+      "https://en.wikipedia.org/wiki/Vulfpeck"
+    ],
+    "swagism": [
+      "https://en.wikipedia.org/wiki/Ghost-Note_(band)",
+      "https://ghost-note.bandcamp.com/album/swagism",
+      "https://ropeadope.com/store/ghostnote-swagism-vinyl"
+    ],
+    "black-pumas": [
+      "https://en.wikipedia.org/wiki/Black_Pumas_(album)",
+      "https://www.discogs.com/master/1584464"
+    ],
+    "elevate": [
+      "https://en.wikipedia.org/wiki/Lettuce_(band)",
+      "https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Contemporary_Instrumental_Album",
+      "https://lettuce.bandcamp.com/album/elevate"
+    ],
+    "live-at-madison-square-garden": [
+      "https://vulfpeck.bandcamp.com/album/live-at-madison-square-garden",
+      "https://www.msg.com/calendar/madison-square-garden-september-2019-vulfpeck-with-fearless-flyers",
+      "https://en.wikipedia.org/wiki/Vulfpeck"
+    ],
+    "motivational-music": [
+      "https://corywong.bandcamp.com/album/motivational-music-for-the-syncopated-soul",
+      "https://en.wikipedia.org/wiki/Cory_Wong_discography"
+    ],
+    "adult-themes": [
+      "https://en.wikipedia.org/wiki/El_Michels_Affair",
+      "https://elmichelsaffair.bandcamp.com/album/adult-themes",
+      "https://bigcrownrecords.com/products/el-michels-affair-adult-themes"
+    ],
+    "king-butch": [
+      "https://en.wikipedia.org/wiki/Butcher_Brown",
+      "https://concordjazz.com/products/kingbutch-cd",
+      "https://butcherbrownmusic.bandcamp.com/album/kingbutch"
+    ],
+    "mordechai": [
+      "https://en.wikipedia.org/wiki/Mordechai_(album)",
+      "https://en.wikipedia.org/wiki/Khruangbin"
+    ],
+    "untitled-black-is": [
+      "https://en.wikipedia.org/wiki/Untitled_(Black_Is)",
+      "https://www.discogs.com/master/1852271"
+    ],
+    "an-evening-with-silk-sonic": [
+      "https://en.wikipedia.org/wiki/An_Evening_with_Silk_Sonic",
+      "https://www.discogs.com/master/2413021"
+    ],
+    "i-told-you-so": [
+      "https://en.wikipedia.org/wiki/Delvon_Lamarr_Organ_Trio",
+      "https://www.coleminerecords.com/products/clmn12028",
+      "https://www.allmusic.com/album/i-told-you-so-mw0003441835"
+    ],
+    "talk-memory": [
+      "https://en.wikipedia.org/wiki/Talk_Memory",
+      "https://en.wikipedia.org/wiki/BadBadNotGood"
+    ],
+    "where-do-we-go-from-here": [
+      "https://en.wikipedia.org/wiki/Dumpstaphunk",
+      "https://www.mascotlabelgroup.com/products/dumpstaphunk-where-do-we-go-from-here-cd",
+      "https://www.discogs.com/release/18381586-Dumpstaphunk-Where-Do-We-Go-From-Here"
+    ],
+    "yeti-season": [
+      "https://en.wikipedia.org/wiki/El_Michels_Affair",
+      "https://elmichelsaffair.bandcamp.com/album/yeti-season",
+      "https://www.discogs.com/release/17975506-El-Michels-Affair-Yeti-Season"
+    ],
+    "education-and-recreation": [
+      "https://bigcrownrecords.com/store/surprise-chef-education-recreation/",
+      "https://surprisechef.bandcamp.com/album/education-recreation",
+      "https://www.discogs.com/master/2813711-Surprise-Chef-Education-Recreation"
+    ],
+    "where-im-meant-to-be": [
+      "https://en.wikipedia.org/wiki/Where_I%27m_Meant_to_Be",
+      "https://www.discogs.com/master/2681845"
+    ]
+  }
+}

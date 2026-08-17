@@ -1,0 +1,148 @@
+[
+  {
+    "id": "drop-the-bomb",
+    "title": "Drop the Bomb",
+    "artist": "Trouble Funk",
+    "artistId": "trouble-funk",
+    "year": 1982,
+    "label": "Sugar Hill",
+    "era": "pfunk-boogie",
+    "genres": [
+      "go-go",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "the-many-facets-of-roger",
+    "title": "The Many Facets of Roger",
+    "artist": "Roger",
+    "artistId": "roger",
+    "year": 1981,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "electro-funk",
+      "talk box"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "in-the-jungle-groove",
+    "title": "In the Jungle Groove",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1986,
+    "label": "Polydor",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "compilation",
+      "breakbeat"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "roots-revisited",
+    "title": "Roots Revisited",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1990,
+    "label": "Minor Music",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "life-on-planet-groove",
+    "title": "Life on Planet Groove",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1992,
+    "label": "Minor Music",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz",
+      "live"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "funk-overload",
+    "title": "Funk Overload",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1998,
+    "label": "What Are Records?",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "shack-man",
+    "title": "Shack-man",
+    "artist": "Medeski Martin & Wood",
+    "artistId": "medeski-martin-and-wood",
+    "year": 1996,
+    "label": "Gramavision",
+    "era": "rare-groove-revival",
+    "genres": [
+      "jazz-funk",
+      "organ",
+      "jam"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "combustication",
+    "title": "Combustication",
+    "artist": "Medeski Martin & Wood",
+    "artistId": "medeski-martin-and-wood",
+    "year": 1998,
+    "label": "Blue Note",
+    "era": "rare-groove-revival",
+    "genres": [
+      "jazz-funk",
+      "organ",
+      "groove"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "coolin-off",
+    "title": "Coolin' Off",
+    "artist": "Galactic",
+    "artistId": "galactic",
+    "year": 1996,
+    "label": "Fog City",
+    "era": "rare-groove-revival",
+    "genres": [
+      "new orleans funk",
+      "jam"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "turn-it-out",
+    "title": "Turn It Out",
+    "artist": "Soulive",
+    "artistId": "soulive",
+    "year": 2000,
+    "label": "Velour",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "funk"
+    ],
+    "inst": "instrumental"
+  }
+]

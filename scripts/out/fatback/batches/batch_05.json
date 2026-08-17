@@ -1,0 +1,148 @@
+[
+  {
+    "id": "talking-book",
+    "title": "Talking Book",
+    "artist": "Stevie Wonder",
+    "artistId": "stevie-wonder",
+    "year": 1972,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "innervisions",
+    "title": "Innervisions",
+    "artist": "Stevie Wonder",
+    "artistId": "stevie-wonder",
+    "year": 1973,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "trouble-man",
+    "title": "Trouble Man",
+    "artist": "Marvin Gaye",
+    "artistId": "marvin-gaye",
+    "year": 1972,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "soundtrack",
+      "instrumental"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "hot-buttered-soul",
+    "title": "Hot Buttered Soul",
+    "artist": "Isaac Hayes",
+    "artistId": "isaac-hayes",
+    "year": 1969,
+    "label": "Enterprise",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "orchestral soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "shaft",
+    "title": "Shaft",
+    "artist": "Isaac Hayes",
+    "artistId": "isaac-hayes",
+    "year": 1971,
+    "label": "Enterprise",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk",
+      "soundtrack"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "the-world-is-a-ghetto",
+    "title": "The World Is a Ghetto",
+    "artist": "War",
+    "artistId": "war",
+    "year": 1972,
+    "label": "United Artists",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "latin funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "tower-of-power",
+    "title": "Tower of Power",
+    "artist": "Tower of Power",
+    "artistId": "tower-of-power",
+    "year": 1973,
+    "label": "Warner Bros.",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "horn funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "back-to-oakland",
+    "title": "Back to Oakland",
+    "artist": "Tower of Power",
+    "artistId": "tower-of-power",
+    "year": 1974,
+    "label": "Warner Bros.",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "horn funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "kool-and-the-gang",
+    "title": "Kool and the Gang",
+    "artist": "Kool & the Gang",
+    "artistId": "kool-and-the-gang",
+    "year": 1969,
+    "label": "De-Lite",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk",
+      "jazz-funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "wild-and-peaceful",
+    "title": "Wild and Peaceful",
+    "artist": "Kool & the Gang",
+    "artistId": "kool-and-the-gang",
+    "year": 1973,
+    "label": "De-Lite",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "party funk"
+    ],
+    "inst": "vocal"
+  }
+]

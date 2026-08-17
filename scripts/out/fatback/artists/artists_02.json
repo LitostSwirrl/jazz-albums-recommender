@@ -1,0 +1,145 @@
+[
+  {
+    "id": "butcher-brown",
+    "name": "Butcher Brown",
+    "type": "band",
+    "birthYear": 2009,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Butcher_Brown"],
+    "notes": ""
+  },
+  {
+    "id": "cannonball-adderley",
+    "name": "Cannonball Adderley",
+    "type": "person",
+    "birthYear": 1928,
+    "deathYear": 1975,
+    "instruments": ["alto saxophone"],
+    "sources": ["https://en.wikipedia.org/wiki/Cannonball_Adderley"],
+    "notes": ""
+  },
+  {
+    "id": "charles-bradley",
+    "name": "Charles Bradley",
+    "type": "person",
+    "birthYear": 1948,
+    "deathYear": 2017,
+    "instruments": ["vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Charles_Bradley_(singer)"],
+    "notes": ""
+  },
+  {
+    "id": "charles-earland",
+    "name": "Charles Earland",
+    "type": "person",
+    "birthYear": 1941,
+    "deathYear": 1999,
+    "instruments": ["organ", "saxophone"],
+    "sources": ["https://en.wikipedia.org/wiki/Charles_Earland"],
+    "notes": ""
+  },
+  {
+    "id": "charles-wright",
+    "name": "Charles Wright",
+    "type": "person",
+    "birthYear": 1940,
+    "deathYear": null,
+    "instruments": ["vocals", "guitar", "piano"],
+    "sources": ["https://en.wikipedia.org/wiki/Charles_Wright_(musician)"],
+    "notes": ""
+  },
+  {
+    "id": "chic",
+    "name": "Chic",
+    "type": "band",
+    "birthYear": 1972,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Chic_(band)"],
+    "notes": "Wikipedia dates the founding to 1972 (as the Boys, then the Big Apple Band); the Chic name was adopted around 1976-77. Still touring as Nile Rodgers & Chic."
+  },
+  {
+    "id": "commodores",
+    "name": "Commodores",
+    "type": "band",
+    "birthYear": 1968,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Commodores"],
+    "notes": ""
+  },
+  {
+    "id": "cory-henry",
+    "name": "Cory Henry",
+    "type": "person",
+    "birthYear": 1987,
+    "deathYear": null,
+    "instruments": ["organ", "keyboards", "vocals"],
+    "sources": ["https://en.wikipedia.org/wiki/Cory_Henry"],
+    "notes": ""
+  },
+  {
+    "id": "cory-wong",
+    "name": "Cory Wong",
+    "type": "person",
+    "birthYear": 1985,
+    "deathYear": null,
+    "instruments": ["guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Cory_Wong"],
+    "notes": "Wikipedia gives the birth year as approximate (\"born c. 1985\"); no authoritative source confirms an exact date."
+  },
+  {
+    "id": "curtis-mayfield",
+    "name": "Curtis Mayfield",
+    "type": "person",
+    "birthYear": 1942,
+    "deathYear": 1999,
+    "instruments": ["vocals", "guitar"],
+    "sources": ["https://en.wikipedia.org/wiki/Curtis_Mayfield"],
+    "notes": ""
+  },
+  {
+    "id": "cymande",
+    "name": "Cymande",
+    "type": "band",
+    "birthYear": 1971,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Cymande"],
+    "notes": "Original run ended 1974, but the group reunited in 2006 and has been active again since 2012, so no end year."
+  },
+  {
+    "id": "dam-funk",
+    "name": "Dâm-Funk",
+    "type": "person",
+    "birthYear": 1971,
+    "deathYear": null,
+    "instruments": ["keyboards", "vocals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dam-Funk",
+      "https://www.laweekly.com/music/dm-funk-keytar-hero-2163381"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dangelo",
+    "name": "D'Angelo",
+    "type": "person",
+    "birthYear": 1974,
+    "deathYear": 2025,
+    "instruments": ["vocals", "keyboards"],
+    "sources": ["https://en.wikipedia.org/wiki/D%27Angelo"],
+    "notes": ""
+  },
+  {
+    "id": "delvon-lamarr-organ-trio",
+    "name": "Delvon Lamarr Organ Trio",
+    "type": "band",
+    "birthYear": 2015,
+    "deathYear": null,
+    "instruments": ["band"],
+    "sources": ["https://en.wikipedia.org/wiki/Delvon_Lamarr_Organ_Trio"],
+    "notes": ""
+  }
+]

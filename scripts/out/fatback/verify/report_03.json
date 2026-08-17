@@ -1,0 +1,18 @@
+[
+  {
+    "id": "melting-pot",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "the title track became a New York block-party staple",
+    "problem": "Not stated in the Wikipedia article on the album, nor in the uDiscover feature on it (which covers the track's afterlife only via cover versions by Boris Gardiner and Underground Vegetables). Web search surfaces only low-quality secondary pages tying the track to DJ Kool Herc's 1973 Sedgwick Avenue party; no reliable source read confirms it. The adjacent Big Daddy Kane sampling claim is on Wikipedia but carries a [citation needed] tag there.",
+    "evidence": "https://en.wikipedia.org/wiki/Melting_Pot_(Booker_T_album) ; https://www.udiscovermusic.com/stories/booker-t-mgs-melting-pot/"
+  },
+  {
+    "id": "think-about-it",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "The title single ... entered the soul chart in July",
+    "problem": "Chart entry month not confirmed. The Wikipedia article on the single gives the June 1972 release, the No. 9 Best Selling Soul Singles peak and the No. 66 Hot 100 peak, but no chart debut date; the album article carries no chart data at all. Everything else in the sentence (June 1972 issue, Jabo Starks on drums, No. 9 soul) checks out.",
+    "evidence": "https://en.wikipedia.org/wiki/Think_(About_It) ; https://en.wikipedia.org/wiki/Think_(About_It)_(album)"
+  }
+]

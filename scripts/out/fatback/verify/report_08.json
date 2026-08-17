@@ -1,0 +1,34 @@
+[
+  {
+    "id": "turn-it-out",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "Turn It Out was \"recorded during the trio's first summer together\"",
+    "problem": "Source conflict. Soulive formed in March 1999 (Wikipedia, Soulive), so \"first summer together\" means summer 1999, but the Wikipedia article on Turn It Out states the album was originally recorded in 2000. Discogs credits for the original Velour release give recording venues (Velour Studios, Baby Jupiter, The Haunt, Applehead Studios) but no dates, so the summer claim could not be confirmed anywhere.",
+    "evidence": "https://en.wikipedia.org/wiki/Turn_It_Out"
+  },
+  {
+    "id": "dance-lesson-2",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "the album was \"cut while he was also leading the Greyboy Allstars and Karl Denson's Tiny Universe\"",
+    "problem": "Contradicted. Wikipedia states the Greyboy Allstars \"parted ways in late 1999\" and did not reconvene in the studio until 2007, so the band was on hiatus when Dance Lesson #2 was recorded and released (2001). Wikipedia also describes Denson as saxophonist and co-founder, not leader, of that band. (The Tiny Universe half of the claim is fine.)",
+    "evidence": "https://en.wikipedia.org/wiki/The_Greyboy_Allstars"
+  },
+  {
+    "id": "dap-dippin",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "\"A 2014 remastered edition added 'Will You Be True' to the original twelve-track sequence.\"",
+    "problem": "Understates the source. Wikipedia says the 2014 remastered edition added two tracks, \"Cut That Line\" and \"Will You Be True\", not one.",
+    "evidence": "https://en.wikipedia.org/wiki/Dap_Dippin%27_with_Sharon_Jones_and_the_Dap-Kings"
+  },
+  {
+    "id": "doin-something",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "\"The horn arrangements were written by Fred Wesley\"",
+    "problem": "Sole credit not supported. The Discogs credits for the original Blue Note release list horn arrangements by Fred Wesley and Jacques Schwarz-Bart jointly; Wikipedia only says the brass section was led by Wesley.",
+    "evidence": "https://api.discogs.com/releases/881600"
+  }
+]

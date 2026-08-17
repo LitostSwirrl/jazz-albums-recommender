@@ -1,0 +1,143 @@
+[
+  {
+    "id": "dance-to-the-music",
+    "title": "Dance to the Music",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1968,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic soul",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "stand",
+    "title": "Stand!",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1969,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "psychedelic soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "fresh",
+    "title": "Fresh",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1973,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "food-for-thought",
+    "title": "Food for Thought",
+    "artist": "The J.B.'s",
+    "artistId": "the-jbs",
+    "year": 1972,
+    "label": "People",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "damn-right-i-am-somebody",
+    "title": "Damn Right I Am Somebody",
+    "artist": "Fred Wesley & The J.B.'s",
+    "artistId": "the-jbs",
+    "year": 1974,
+    "label": "People",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "funkadelic",
+    "title": "Funkadelic",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1970,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic funk",
+      "funk rock"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "maggot-brain",
+    "title": "Maggot Brain",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1971,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic funk",
+      "funk rock"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "standing-on-the-verge",
+    "title": "Standing on the Verge of Getting It On",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1974,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic funk",
+      "funk rock"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "curtis",
+    "title": "Curtis",
+    "artist": "Curtis Mayfield",
+    "artistId": "curtis-mayfield",
+    "year": 1970,
+    "label": "Curtom",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "superfly",
+    "title": "Super Fly",
+    "artist": "Curtis Mayfield",
+    "artistId": "curtis-mayfield",
+    "year": 1972,
+    "label": "Curtom",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk",
+      "soundtrack"
+    ],
+    "inst": "vocal"
+  }
+]

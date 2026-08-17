@@ -1,0 +1,148 @@
+[
+  {
+    "id": "heavy-weather",
+    "title": "Heavy Weather",
+    "artist": "Weather Report",
+    "artistId": "weather-report",
+    "year": 1977,
+    "label": "Columbia",
+    "era": "jazz-funk",
+    "genres": [
+      "fusion",
+      "jazz-funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "survival-of-the-fittest",
+    "title": "Survival of the Fittest",
+    "artist": "The Headhunters",
+    "artistId": "the-headhunters",
+    "year": 1975,
+    "label": "Arista",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "funk"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "scratch",
+    "title": "Scratch",
+    "artist": "The Crusaders",
+    "artistId": "the-crusaders",
+    "year": 1974,
+    "label": "Blue Thumb",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz",
+      "live"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "street-life",
+    "title": "Street Life",
+    "artist": "The Crusaders",
+    "artistId": "the-crusaders",
+    "year": 1979,
+    "label": "MCA",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "funk-inc",
+    "title": "Funk, Inc.",
+    "artist": "Funk, Inc.",
+    "artistId": "funk-inc",
+    "year": 1971,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk",
+      "organ"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "black-talk",
+    "title": "Black Talk!",
+    "artist": "Charles Earland",
+    "artistId": "charles-earland",
+    "year": 1969,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "organ",
+      "jazz-funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "purdie-good",
+    "title": "Purdie Good!",
+    "artist": "Bernard Purdie",
+    "artistId": "bernard-purdie",
+    "year": 1971,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "funk",
+      "soul jazz",
+      "drums"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "gears",
+    "title": "Gears",
+    "artist": "Johnny Hammond",
+    "artistId": "johnny-hammond",
+    "year": 1975,
+    "label": "Milestone",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "two-headed-freap",
+    "title": "Two Headed Freap",
+    "artist": "Ronnie Foster",
+    "artistId": "ronnie-foster",
+    "year": 1972,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk",
+      "organ"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "move-your-hand",
+    "title": "Move Your Hand",
+    "artist": "Lonnie Smith",
+    "artistId": "lonnie-smith",
+    "year": 1969,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "organ",
+      "live"
+    ],
+    "inst": "instrumental"
+  }
+]

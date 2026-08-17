@@ -1,0 +1,203 @@
+[
+  {
+    "id": "donald-byrd",
+    "name": "Donald Byrd",
+    "type": "person",
+    "birthYear": 1932,
+    "deathYear": 2013,
+    "instruments": [
+      "trumpet",
+      "flugelhorn"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Byrd"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dumpstaphunk",
+    "name": "Dumpstaphunk",
+    "type": "band",
+    "birthYear": 2003,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumpstaphunk"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "durand-jones-and-the-indications",
+    "name": "Durand Jones & The Indications",
+    "type": "band",
+    "birthYear": 2012,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Jones_%26_The_Indications"
+    ],
+    "notes": "Name capitalization corrected to \"The\" per Wikipedia canonical form."
+  },
+  {
+    "id": "earth-wind-and-fire",
+    "name": "Earth, Wind & Fire",
+    "type": "band",
+    "birthYear": 1969,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire"
+    ],
+    "notes": "Hiatus 1984-1987, active since."
+  },
+  {
+    "id": "el-michels-affair",
+    "name": "El Michels Affair",
+    "type": "band",
+    "birthYear": 2002,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Michels_Affair"
+    ],
+    "notes": "Wikipedia infobox says years active 2000-present but the History section and first single date both point to 2002; used 2002."
+  },
+  {
+    "id": "ezra-collective",
+    "name": "Ezra Collective",
+    "type": "band",
+    "birthYear": 2012,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ezra_Collective",
+      "https://partisanrecords.com/artists/ezra-collective",
+      "https://shorefire.com/roster/ezra-collective/bio"
+    ],
+    "notes": "Wikipedia infobox lists 2016 (first EP year); label bio and article text give 2012 formation at Tomorrow's Warriors. Used 2012."
+  },
+  {
+    "id": "fatback",
+    "name": "Fatback",
+    "type": "band",
+    "birthYear": 1970,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fatback_Band"
+    ],
+    "notes": "Recorded as The Fatback Band until a late-1977 name change to Fatback; kept the shorter form. Still performing."
+  },
+  {
+    "id": "fela-kuti",
+    "name": "Fela Kuti",
+    "type": "person",
+    "birthYear": 1938,
+    "deathYear": 1997,
+    "instruments": [
+      "saxophone",
+      "keyboards",
+      "vocals"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fela_Kuti"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "funk-inc",
+    "name": "Funk, Inc.",
+    "type": "band",
+    "birthYear": 1969,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Funk,_Inc."
+    ],
+    "notes": "Disbanded 1976 but reunited in 1995 for Urban Renewal, so deathYear is null per the reunion rule."
+  },
+  {
+    "id": "funkadelic",
+    "name": "Funkadelic",
+    "type": "band",
+    "birthYear": 1968,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Funkadelic"
+    ],
+    "notes": "Dissolved by George Clinton in 1982 but revived by him in 2014 (First Ya Gotta Shake the Gate), so deathYear is null per the revival rule."
+  },
+  {
+    "id": "galactic",
+    "name": "Galactic",
+    "type": "band",
+    "birthYear": 1994,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galactic"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "george-clinton",
+    "name": "George Clinton",
+    "type": "person",
+    "birthYear": 1941,
+    "deathYear": null,
+    "instruments": [
+      "vocals"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Clinton_(funk_musician)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ghost-note",
+    "name": "Ghost-Note",
+    "type": "band",
+    "birthYear": 2014,
+    "deathYear": null,
+    "instruments": [
+      "band"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghost-Note"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "grant-green",
+    "name": "Grant Green",
+    "type": "person",
+    "birthYear": 1935,
+    "deathYear": 1979,
+    "instruments": [
+      "guitar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grant_Green"
+    ],
+    "notes": ""
+  }
+]

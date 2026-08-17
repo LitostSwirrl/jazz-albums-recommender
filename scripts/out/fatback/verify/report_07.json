@@ -1,0 +1,26 @@
+[
+  {
+    "id": "drop-the-bomb",
+    "field": "albumDNA",
+    "severity": "error",
+    "claim": "Drop the Bomb came out in 1982 on Sugar Hill Records, the New York rap label",
+    "problem": "Sugar Hill Records (the hip hop label) was based in Englewood, New Jersey, not New York. The label and year are correct; the geographic description is wrong.",
+    "evidence": "https://en.wikipedia.org/wiki/Sugar_Hill_Records_(hip_hop_label)"
+  },
+  {
+    "id": "drop-the-bomb",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "carried the Washington, D.C. go-go band's ten-piece lineup: Tony Fisher ... James Avery and Robert Reed on keyboards, and a four-man horn and percussion section",
+    "problem": "The album personnel list has five players beyond the five named (Mack Carey percussion/congas, Timothy David percussion/vocals, David Rudd saxophone, Gerald Reed trombone, Taylor Reed trombone/trumpet), so the horn-and-percussion section is five-man, not four. The entry's own 'ten-piece' figure only adds up with five.",
+    "evidence": "https://en.wikipedia.org/wiki/Drop_the_Bomb"
+  },
+  {
+    "id": "street-songs",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "Teena Marie sings lead with James on \"Fire and Desire,\" Stevie Wonder plays the harmonica solo and The Temptations sing background",
+    "problem": "Stevie Wonder's harmonica solo is on \"Mr. Policeman\", not \"Fire and Desire\". The sentence structure attaches all three guest credits to \"Fire and Desire\" and reads as a misattribution.",
+    "evidence": "https://en.wikipedia.org/wiki/Street_Songs"
+  }
+]

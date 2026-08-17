@@ -1,5 +1,79 @@
 [
   {
+    "id": "the-sermon",
+    "title": "The Sermon!",
+    "artist": "Jimmy Smith",
+    "artistId": "jimmy-smith",
+    "year": 1959,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "hard bop"
+    ],
+    "albumDNA": "Released by Blue Note in December 1959 as BLP 4011, The Sermon! draws on two sessions taped 25 August 1957 and 25 February 1958, produced by Alfred Lion. The twenty-minute title blues comes from the February 1958 date, with Jimmy Smith on organ alongside Lee Morgan on trumpet, Lou Donaldson on alto saxophone, Tina Brooks on tenor saxophone, Kenny Burrell on guitar and Art Blakey on drums. The remaining tracks are \"J.O.S.\" and \"Flamingo\"."
+  },
+  {
+    "id": "here-tis",
+    "title": "Here 'Tis",
+    "artist": "Lou Donaldson",
+    "artistId": "lou-donaldson",
+    "year": 1961,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ jazz"
+    ],
+    "albumDNA": "Recorded on 23 January 1961 at Van Gelder Studio in Englewood Cliffs and released by Blue Note as BST 84066, Here 'Tis is an organ-quartet date with Lou Donaldson on alto saxophone, Baby Face Willette on organ, Grant Green on guitar and Dave Bailey on drums. It was among the first Blue Note sessions to feature Green."
+  },
+  {
+    "id": "midnight-special",
+    "title": "Midnight Special",
+    "artist": "Jimmy Smith",
+    "artistId": "jimmy-smith",
+    "year": 1961,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "blues"
+    ],
+    "albumDNA": "Recorded at Van Gelder Studio in Englewood Cliffs on 25 April 1960 and issued by Blue Note in November 1961 as BST 84078, Midnight Special pairs Jimmy Smith's organ with Stanley Turrentine on tenor saxophone, Kenny Burrell on guitar and Donald Bailey on drums. Alfred Lion produced. The near ten-minute title track opens the record, which closes with Count Basie's \"One O'Clock Jump\"."
+  },
+  {
+    "id": "the-honeydripper",
+    "title": "The Honeydripper",
+    "artist": "Jack McDuff",
+    "artistId": "jack-mcduff",
+    "year": 1961,
+    "label": "Prestige",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ combo",
+      "blues"
+    ],
+    "albumDNA": "McDuff's third album was recorded on 3 February 1961 at Van Gelder Studio in Englewood Cliffs and issued by Prestige as PRLP 7199, produced by Esmond Edwards. Jack McDuff plays Hammond organ with Jimmy Forrest on tenor saxophone, Grant Green on guitar and Ben Dixon on drums. The title piece is Joe Liggins' 1945 jump-blues hit, and the set also takes in Henry Mancini's \"Mr. Lucky\"."
+  },
+  {
+    "id": "grantstand",
+    "title": "Grantstand",
+    "artist": "Grant Green",
+    "artistId": "grant-green",
+    "year": 1962,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ jazz",
+      "guitar"
+    ],
+    "albumDNA": "Recorded on 1 August 1961 at Van Gelder Studio and issued by Blue Note in April 1962 as BST 84086, Grantstand puts Grant Green's guitar with Brother Jack McDuff on organ, Yusef Lateef on tenor saxophone and flute, and Al Harewood on drums. The four-track set runs long, with Green's own \"Blues in Maude's Flat\" stretching to fifteen minutes and a nine-minute reading of \"My Funny Valentine\"."
+  },
+  {
     "id": "green-onions",
     "title": "Green Onions",
     "artist": "Booker T. & the M.G.'s",
@@ -7,8 +81,55 @@
     "year": 1962,
     "label": "Stax",
     "era": "soul-jazz-roots",
-    "genres": ["instrumental soul", "memphis soul", "r&b"],
+    "genres": [
+      "instrumental soul",
+      "memphis soul",
+      "r&b"
+    ],
     "albumDNA": "Green Onions (October 1962) was Booker T. & the M.G.'s debut and the first album Stax ever released, played by Booker T. Jones on Hammond M3 organ, Steve Cropper on guitar, Lewie Steinberg on bass and Al Jackson Jr. on drums. The all-instrumental set became Stax's first charting album at number 33 on the Billboard 200, and the title track, a twelve-bar blues Jones wrote at 17, reached number 3 pop and number 1 R&B. The Library of Congress added the album to the National Recording Registry in 2012."
+  },
+  {
+    "id": "ive-got-a-woman",
+    "title": "I've Got a Woman",
+    "artist": "Jimmy McGriff",
+    "artistId": "jimmy-mcgriff",
+    "year": 1962,
+    "label": "Sue",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "r&b"
+    ],
+    "albumDNA": "Jimmy McGriff's debut album was recorded in New York in 1962 and released by Sue Records as LP/STLP 1012, produced by Juggy Murray, with McGriff on organ, Morris Dow on guitar and Jackie Mills on drums. The instrumental treatment of Ray Charles' \"I've Got a Woman\" reached number 20 on the Billboard Hot 100 and number 5 on the R&B chart in 1962. The rest of the programme mixes McGriff originals such as \"M.G. Blues\" and \"All About My Girl\" with \"Satin Doll\", \"'Round Midnight\" and \"Flying Home\"."
+  },
+  {
+    "id": "takin-off",
+    "title": "Takin' Off",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1962,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "hard bop",
+      "soul jazz"
+    ],
+    "albumDNA": "Herbie Hancock's debut as a leader was recorded on 28 May 1962 at Van Gelder Studio and released by Blue Note in October 1962, with Freddie Hubbard on trumpet, Dexter Gordon on tenor saxophone, Butch Warren on bass and Billy Higgins on drums. It opens with \"Watermelon Man\", which came close to the singles Top 100 and went on to become a jazz standard; Hancock recut it as funk for Head Hunters in 1973. Rudy Van Gelder remastered the album in 2007."
+  },
+  {
+    "id": "thats-where-its-at",
+    "title": "That's Where It's At",
+    "artist": "Stanley Turrentine",
+    "artistId": "stanley-turrentine",
+    "year": 1962,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "hard bop"
+    ],
+    "albumDNA": "Recorded by Rudy Van Gelder on 2 January 1962 at his Englewood Cliffs studio and released by Blue Note in September 1962, That's Where It's At puts Stanley Turrentine's tenor saxophone with Les McCann on piano, Herbie Lewis on bass and Otis \"Candy\" Finch on drums. Turrentine had recorded a week earlier with McCann's own group for the live album Les McCann Ltd. in New York. The set includes \"Smile, Stacey\", \"Soft Pedal Blues\" and \"Pia\"."
   },
   {
     "id": "back-at-the-chicken-shack",
@@ -18,8 +139,348 @@
     "year": 1963,
     "label": "Blue Note",
     "era": "soul-jazz-roots",
-    "genres": ["soul jazz", "organ trio", "hard bop"],
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "hard bop"
+    ],
     "albumDNA": "Recorded on 25 April 1960 and held back until 1963, Back at the Chicken Shack sets Jimmy Smith's Hammond organ against Stanley Turrentine's tenor saxophone, with Kenny Burrell on guitar and Donald Bailey on drums. It came out of the same session as Midnight Special, and the eight-minute title blues opens the record."
+  },
+  {
+    "id": "brother-jack-mcduff-live",
+    "title": "Brother Jack McDuff Live!",
+    "artist": "Jack McDuff",
+    "artistId": "jack-mcduff",
+    "year": 1963,
+    "label": "Prestige",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ combo",
+      "live"
+    ],
+    "albumDNA": "Recorded on 5 June 1963 at the Front Room in Newark, New Jersey and released by Prestige as PR 7274, this set captures Jack McDuff on organ with Red Holloway on tenor saxophone, George Benson on guitar and Joe Dukes on drums. It is one of the earliest albums to feature Benson, who had joined McDuff's band that year. The six tracks open with \"Rock Candy\" and include \"Whistle While You Work\"."
+  },
+  {
+    "id": "live-at-the-apollo",
+    "title": "Live at the Apollo",
+    "artist": "James Brown and the Famous Flames",
+    "artistId": "james-brown",
+    "year": 1963,
+    "label": "King",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul",
+      "r&b",
+      "live"
+    ],
+    "albumDNA": "Recorded on 24 October 1962 at the Apollo Theater in Harlem and released by King in May 1963, Live at the Apollo was paid for by James Brown himself after King owner Syd Nathan refused to fund it. The band was directed by trumpeter Lewis Hamlin, with Clayton Fillyau on drums, Les Buie on guitar and Lucas \"Fats\" Gonder on organ and MC duties, and the Famous Flames vocal group of Bobby Byrd, Bobby Bennett and Lloyd Stallworth behind Brown. The album spent 66 weeks on Billboard's Top Pop Albums chart, peaking at number 2, and was inducted into the Grammy Hall of Fame in 1998."
+  },
+  {
+    "id": "the-natural-soul",
+    "title": "The Natural Soul",
+    "artist": "Lou Donaldson",
+    "artistId": "lou-donaldson",
+    "year": 1963,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ jazz"
+    ],
+    "albumDNA": "Recorded on 9 May 1962 at Van Gelder Studio and released by Blue Note in March 1963 as BST 84108, The Natural Soul has Lou Donaldson on alto saxophone with Tommy Turrentine on trumpet, Grant Green on guitar, Big John Patton on organ and Ben Dixon on drums. The session was Patton's recording debut and produced \"Funky Mama\", a nine-minute Patton original that became the album's best-known track."
+  },
+  {
+    "id": "a-new-perspective",
+    "title": "A New Perspective",
+    "artist": "Donald Byrd",
+    "artistId": "donald-byrd",
+    "year": 1964,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "gospel jazz",
+      "hard bop"
+    ],
+    "albumDNA": "Recorded on 12 January 1963 at Van Gelder Studio and released by Blue Note in early February 1964 as BLP 4124, A New Perspective sets Donald Byrd's trumpet against an eight-voice wordless choir directed by Coleridge-Taylor Perkinson, with Duke Pearson arranging. The band includes Hank Mobley on tenor saxophone, Herbie Hancock on piano, Kenny Burrell on guitar, Butch Warren on bass and Lex Humphries on drums. Byrd described the project as a modern hymnal; it opens with \"Elijah\" and contains \"Cristo Redentor\"."
+  },
+  {
+    "id": "prayer-meetin",
+    "title": "Prayer Meetin'",
+    "artist": "Jimmy Smith",
+    "artistId": "jimmy-smith",
+    "year": 1964,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "gospel"
+    ],
+    "albumDNA": "Cut on 8 February 1963 and held back until 1964, Prayer Meetin' was Blue Note BST 84164 and credits Jimmy Smith with Stanley Turrentine on tenor saxophone, Quentin Warren on guitar and Donald Bailey on drums. It reached number 86 on the Billboard 200 and spent twenty weeks on the chart. The programme runs from the title tune through \"When the Saints Go Marching In\" and Gene Ammons' \"Red Top\"."
+  },
+  {
+    "id": "the-cat",
+    "title": "The Cat",
+    "artist": "Jimmy Smith",
+    "artistId": "jimmy-smith",
+    "year": 1964,
+    "label": "Verve",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "big band",
+      "organ"
+    ],
+    "albumDNA": "Recorded 27-29 April 1964 and released by Verve that September as V/V6-8587, The Cat sets Jimmy Smith's Hammond B-3 against a big band arranged and conducted by Lalo Schifrin, with Creed Taylor producing. The horn sections include Thad Jones, Ernie Royal, Snooky Young, Jimmy Cleveland and Urbie Green, plus Kenny Burrell on guitar, George Duvivier on bass and Grady Tate on drums. The album reached number 12 on the Billboard 200 and the title single, taken from Schifrin's score for the film Joy House, peaked at number 67 on the Hot 100."
+  },
+  {
+    "id": "the-sidewinder",
+    "title": "The Sidewinder",
+    "artist": "Lee Morgan",
+    "artistId": "lee-morgan",
+    "year": 1964,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "hard bop",
+      "soul jazz",
+      "boogaloo"
+    ],
+    "albumDNA": "Recorded on 21 December 1963 at Van Gelder Studio in Englewood Cliffs and released by Blue Note in July 1964 as BLP 4157, The Sidewinder has Lee Morgan on trumpet with Joe Henderson on tenor saxophone, Barry Harris on piano, Bob Cranshaw on bass and Billy Higgins on drums. The album reached number 25 on the Billboard chart in January 1965 and the title track climbed to number 81 on the Hot 100, making it Blue Note's best-selling record to that point. The Library of Congress added it to the National Recording Registry in 2024."
+  },
+  {
+    "id": "idle-moments",
+    "title": "Idle Moments",
+    "artist": "Grant Green",
+    "artistId": "grant-green",
+    "year": 1965,
+    "label": "Blue Note",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "hard bop",
+      "guitar"
+    ],
+    "albumDNA": "Cut at Van Gelder Studio on 4 and 15 November 1963 and released by Blue Note in February 1965 as BST 84154, Idle Moments teams Grant Green with Joe Henderson on tenor saxophone, Duke Pearson on piano, Bobby Hutcherson on vibraphone, Bob Cranshaw on bass and Al Harewood on drums. Pearson's title piece was meant to be short, but the players doubled the melody statement and the take ran to 14:56; producer Alfred Lion asked for a retake under seven minutes and the group kept the first version instead."
+  },
+  {
+    "id": "soul-dressing",
+    "title": "Soul Dressing",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1965,
+    "label": "Stax",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "instrumental soul",
+      "memphis soul"
+    ],
+    "albumDNA": "Stax released Soul Dressing in March 1965, drawing on sessions cut between 1963 and 1964 by Booker T. Jones on organ and piano, Steve Cropper on guitar, Lewie Steinberg on bass and Al Jackson Jr. on drums, with Wayne Jackson, Floyd Newman and Packy Axton adding horns. All but one of the twelve tracks are group originals, a change from the covers-heavy debut. The title track reached number 95 on the Billboard Hot 100, and this was the last M.G.'s album with Steinberg, who was replaced by Donald \"Duck\" Dunn."
+  },
+  {
+    "id": "the-in-crowd",
+    "title": "The In Crowd",
+    "artist": "Ramsey Lewis Trio",
+    "artistId": "ramsey-lewis",
+    "year": 1965,
+    "label": "Argo",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "piano trio",
+      "live"
+    ],
+    "albumDNA": "Argo recorded the Ramsey Lewis Trio live at the Bohemian Caverns in Washington, D.C. on 13-15 May 1965 and released the album as LP 757 that July, with Ramsey Lewis on piano, Eldee Young on bass and cello and Redd Holt on drums. The trio's arrangement of Dobie Gray's \"The 'In' Crowd\" was a late addition to the set; the single reached number 5 on the Hot 100 and the album topped the Billboard R&B chart while reaching number 2 on the Billboard 200. It won the 1966 Grammy for Best Instrumental Jazz Performance by an Individual or Group, and the single entered the Grammy Hall of Fame in 2009."
+  },
+  {
+    "id": "and-now",
+    "title": "And Now!",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1966,
+    "label": "Stax",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "instrumental soul",
+      "memphis soul"
+    ],
+    "albumDNA": "And Now! came out on Stax in November 1966, produced by Jim Stewart at the label's Memphis studio, and was the first Booker T. & the M.G.'s album with Donald \"Duck\" Dunn on bass throughout, beside Booker T. Jones, Steve Cropper and Al Jackson Jr. It reached number 18 on the US R&B albums chart. The twelve tracks mix originals such as \"My Sweet Potato\" and \"Soul Jam\" with readings of \"In the Midnight Hour\", \"Summertime\" and \"Working in the Coal Mine\"."
+  },
+  {
+    "id": "wade-in-the-water",
+    "title": "Wade in the Water",
+    "artist": "Ramsey Lewis",
+    "artistId": "ramsey-lewis",
+    "year": 1966,
+    "label": "Cadet",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Recorded between 26 May and 29 June 1966 at Universal Recording Studio in Chicago and produced by Esmond Edwards, Wade in the Water paired Ramsey Lewis on keyboards with bassist Cleveland Eaton and drummer Maurice White, with Richard Evans arranging and conducting. The album reached number 2 on the Billboard R&B LPs chart and number 10 on the Billboard 200, and the title track went to number 3 on the Top Soul Singles chart and number 19 on the Hot 100. The track \"Hold It Right There\" won the Grammy Award for Best Rhythm & Blues Group Performance."
+  },
+  {
+    "id": "alligator-bogaloo",
+    "title": "Alligator Bogaloo",
+    "artist": "Lou Donaldson",
+    "artistId": "lou-donaldson",
+    "year": 1967,
+    "label": "Blue Note",
+    "era": "classic-funk",
+    "genres": [
+      "soul jazz",
+      "boogaloo",
+      "hard bop"
+    ],
+    "albumDNA": "Recorded on 7 April 1967 and issued by Blue Note that August, Alligator Bogaloo pairs Lou Donaldson's alto saxophone with Lonnie Smith on organ, George Benson on guitar, Melvin Lastie on cornet and Leo Morris on drums. Donaldson said the title track was a riff he made up on the spot because the session was three minutes short of an album. It entered the Billboard Top LPs chart in October 1967 and peaked at number 141 over an eleven-week run, his first charting album in four years."
+  },
+  {
+    "id": "cold-sweat",
+    "title": "Cold Sweat",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1967,
+    "label": "King",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul",
+      "r&b"
+    ],
+    "albumDNA": "King released Cold Sweat in August 1967; it reached number 35 on the US albums chart and number 5 R&B. The title track was cut in May 1967 at King Studios in Cincinnati, live in one take with no overdubs, and stays on essentially one chord apart from the bridge, with Maceo Parker on tenor saxophone, Jimmy Nolen on guitar and Clyde Stubblefield on drums; the single went to number 1 R&B and number 7 on the Hot 100. Six of the album's twelve tracks came from earlier 1964 sessions previously issued on Out of Sight."
+  },
+  {
+    "id": "hip-hug-her",
+    "title": "Hip Hug-Her",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1967,
+    "label": "Stax",
+    "era": "classic-funk",
+    "genres": [
+      "instrumental soul",
+      "memphis soul",
+      "funk"
+    ],
+    "albumDNA": "Hip Hug-Her was cut at the Stax studio in Memphis on 9 February and 26 April 1967 and released that June, the last Booker T. & the M.G.'s album produced by Stax co-founder Jim Stewart before the group began producing itself. The title cut was the first single on which Booker T. Jones played a Hammond B-3, with Steve Cropper on guitar, Donald \"Duck\" Dunn on bass and Al Jackson Jr. on drums, and it reached number 37 on the Hot 100. The album went to number 35 on the pop albums chart and number 4 R&B, and its cover of the Rascals' \"Groovin'\" reached number 21 pop and number 10 R&B."
+  },
+  {
+    "id": "mercy-mercy-mercy",
+    "title": "Mercy, Mercy, Mercy! Live at \"The Club\"",
+    "artist": "Cannonball Adderley Quintet",
+    "artistId": "cannonball-adderley",
+    "year": 1967,
+    "label": "Capitol",
+    "era": "classic-funk",
+    "genres": [
+      "soul jazz",
+      "live"
+    ],
+    "albumDNA": "Issued by Capitol in February 1967, the album was taped on 20 October 1966 at Capitol's Hollywood studio in front of an invited audience with an open bar, despite liner notes placing it at a Chicago club. Cannonball Adderley plays alto saxophone alongside Nat Adderley on cornet, Joe Zawinul on piano and Wurlitzer electric piano, Victor Gaskin on bass and Roy McCurdy on drums. Zawinul's title tune reached number 11 on the Billboard Hot 100 and the album number 13 on the Top LPs chart; the record won the 1967 Grammy for Best Instrumental Jazz Performance and entered the Grammy Hall of Fame in 2021."
+  },
+  {
+    "id": "soul-finger",
+    "title": "Soul Finger",
+    "artist": "The Bar-Kays",
+    "artistId": "bar-kays",
+    "year": 1967,
+    "label": "Volt",
+    "era": "classic-funk",
+    "genres": [
+      "memphis soul",
+      "instrumental soul",
+      "funk"
+    ],
+    "albumDNA": "Soul Finger (10 July 1967, Volt) was the Bar-Kays' debut, recorded on 23 June 1967 at the Stax studio in Memphis, produced by Jim Stewart and engineered by Tom Dowd and Chris Huston. The teenage line-up was James Alexander on bass, Jimmy King on guitar, Ronnie Caldwell on organ, Carl Cunningham on drums, Phalon Jones on saxophone, Ben Cauley on trumpet and Carl Sims on vocals, coached by Al Jackson Jr. and the rest of Booker T. & the M.G.'s. The title single reached number 3 on the Billboard R&B chart and number 17 on the Hot 100; on 10 December 1967 King, Caldwell, Jones and Cunningham died with Otis Redding when their plane crashed into Lake Monona near Madison, Wisconsin, and Cauley was the only person aboard to survive."
+  },
+  {
+    "id": "dance-to-the-music",
+    "title": "Dance to the Music",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1968,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic soul",
+      "funk"
+    ],
+    "albumDNA": "Dance to the Music, released on Epic in April 1968, was the second album by Sly and the Family Stone, with Sly Stone on vocals, organ and guitar, Freddie Stone on guitar, Larry Graham on bass, Rose Stone on keyboards, Cynthia Robinson on trumpet, Jerry Martini on saxophone and Greg Errico on drums. The album reached number 142 on the US pop chart and number 11 on the R&B chart, and the title track was a top ten pop single. It also contains \"Higher\", which the band later reworked as \"I Want to Take You Higher\"."
+  },
+  {
+    "id": "hot-buttered-soul",
+    "title": "Hot Buttered Soul",
+    "artist": "Isaac Hayes",
+    "artistId": "isaac-hayes",
+    "year": 1969,
+    "label": "Enterprise",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "orchestral soul",
+      "funk"
+    ],
+    "albumDNA": "Hot Buttered Soul appeared on Stax subsidiary Enterprise in June 1969 and holds only four tracks in 45 minutes, ending with an 18-minute reading of \"By the Time I Get to Phoenix\" and opening with a 12-minute \"Walk On By\". Isaac Hayes sings and plays keyboards backed by the Bar-Kays, with Willie Hall on drums, James Alexander on bass and Michael Toles on guitar, and Johnny Allen arranging strings and horns. The album went to number 8 on the Billboard 200 and number 1 on the R&B chart, and was certified gold by the RIAA."
+  },
+  {
+    "id": "kool-and-the-gang",
+    "title": "Kool and the Gang",
+    "artist": "Kool & the Gang",
+    "artistId": "kool-and-the-gang",
+    "year": 1969,
+    "label": "De-Lite",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "jazz-funk",
+      "r&b"
+    ],
+    "albumDNA": "The group's debut arrived on De-Lite in December 1969, produced by Gene Redd, with Robert \"Kool\" Bell on bass, Ronald Bell on saxophones and flute, Claydes Smith on guitar, Dennis Thomas on alto saxophone and George Brown on drums. It reached number 43 on the Billboard R&B albums chart. Two of its singles, \"Kool & the Gang\" and \"Let the Music Take Your Mind\", each peaked at number 19 on the Best-Selling Soul Singles chart, the latter backed with \"Chocolate Buttermilk\"."
+  },
+  {
+    "id": "look-ka-py-py",
+    "title": "Look-Ka Py Py",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1969,
+    "label": "Josie",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "instrumental funk"
+    ],
+    "albumDNA": "Look-Ka Py Py, the Meters' second album, was released on Josie in December 1969 and recorded at LeFevre Sound Studios in Atlanta with Allen Toussaint and Marshall Sehorn producing. The all-instrumental set is played by Art Neville on organ, Leo Nocentelli on electric guitar, George Porter Jr. on bass and Ziggy Modeliste on drums. It reached number 23 on the US R&B albums chart and the title track number 11 on the R&B singles chart."
+  },
+  {
+    "id": "say-it-loud",
+    "title": "Say It Loud – I'm Black and I'm Proud",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1969,
+    "label": "King",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "King issued Say It Loud – I'm Black and I'm Proud in March 1969, drawn from sessions running between August 1967 and October 1968 at studios in Cincinnati, Atlanta, New York and Los Angeles, with Maceo Parker on tenor saxophone, Fred Wesley on trombone, Jimmy Nolen on guitar and Clyde Stubblefield on drums. The title track, written by Brown with Alfred \"Pee Wee\" Ellis, was recorded on 7 August 1968 at Vox Studios in Los Angeles with the call-and-response chorus sung by a group of around thirty children from the Watts and Compton neighborhoods; it held number 1 on the R&B singles chart for six weeks and reached number 10 on the Hot 100. The album peaked at number 53 on Billboard's Top LPs chart across a twenty-two-week run."
+  },
+  {
+    "id": "stand",
+    "title": "Stand!",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1969,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "psychedelic soul"
+    ],
+    "albumDNA": "Stand! came out on Epic on 3 May 1969 and reached number 13 on the Billboard 200 and number 3 on the R&B albums chart, with \"Everyday People\" going to number 1 on the pop singles chart. The set also holds \"Sing a Simple Song\", \"I Want to Take You Higher\" and the fourteen-minute \"Sex Machine\", played by Sly Stone, Freddie Stone, Rose Stone, Larry Graham on bass, Greg Errico on drums, Cynthia Robinson on trumpet and Jerry Martini on saxophone. It was certified gold in December 1969 and platinum in 1986, and the Library of Congress added it to the National Recording Registry in 2015."
   },
   {
     "id": "the-meters",
@@ -29,8 +490,54 @@
     "year": 1969,
     "label": "Josie",
     "era": "classic-funk",
-    "genres": ["new orleans funk", "instrumental funk", "r&b"],
+    "genres": [
+      "new orleans funk",
+      "instrumental funk",
+      "r&b"
+    ],
     "albumDNA": "The Meters (May 1969, Josie) is the New Orleans quartet's instrumental debut: Art Neville on organ, Leo Nocentelli on guitar, George Porter Jr. on bass and Ziggy Modeliste on drums. \"Cissy Strut\" reached number 23 on the Hot 100 and number 4 R&B, with \"Sophisticated Cissy\" and \"Ease Back\" charting behind it. The album itself peaked at number 108 on the Billboard 200."
+  },
+  {
+    "id": "curtis",
+    "title": "Curtis",
+    "artist": "Curtis Mayfield",
+    "artistId": "curtis-mayfield",
+    "year": 1970,
+    "label": "Curtom",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Curtis, released on Curtom Records in September 1970, was Curtis Mayfield's first solo album after leaving the Impressions, self-produced and arranged with a full session orchestra of strings and horns. It reached number 19 on the Billboard 200, number 1 on the Top Soul LPs chart for five nonconsecutive weeks and number 30 in the UK, and was certified gold. The lead single \"(Don't Worry) If There's a Hell Below, We're All Going to Go\" reached number 29 pop and number 3 R&B, while \"Move On Up\" went to number 12 in Britain."
+  },
+  {
+    "id": "express-yourself",
+    "title": "Express Yourself",
+    "artist": "Charles Wright & the Watts 103rd Street Rhythm Band",
+    "artistId": "charles-wright",
+    "year": 1970,
+    "label": "Warner Bros.",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Express Yourself came out on Warner Bros. in 1970 (catalogue WS 1864). Charles Wright wrote and produced the title track, which reached number 12 on the Billboard Hot 100 and number 3 on the US R&B chart, the group's biggest R&B hit, and finished at number 57 on Billboard's 1970 year-end Hot 100. The song was nominated for the 1971 Grammy for Best R&B Performance by a Duo or Group with Vocals and was rebuilt by N.W.A as their own \"Express Yourself\" on Straight Outta Compton in 1989."
+  },
+  {
+    "id": "funkadelic",
+    "title": "Funkadelic",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1970,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic funk",
+      "funk rock"
+    ],
+    "albumDNA": "Funkadelic, the band's debut, was released by Westbound Records on 24 February 1970 and recorded at Tera Shirma Sound in Detroit under George Clinton's production. The instrumental core was Eddie Hazel on lead guitar, Tawl Ross on rhythm guitar, Billy \"Bass\" Nelson on bass, Mickey Atkins on Hammond organ and Tiki Fulwood on drums, with the Parliaments singing. It reached number 126 on the Billboard 200 and number 8 on the soul albums chart; \"I'll Bet You\" and \"I Got a Thing, You Got a Thing, Everybody's Got a Thing\" both charted R&B."
   },
   {
     "id": "sex-machine",
@@ -40,8 +547,69 @@
     "year": 1970,
     "label": "King",
     "era": "classic-funk",
-    "genres": ["funk", "soul", "live"],
-    "albumDNA": "Sex Machine (1970, King) is a double album that puts studio tracks, dressed with added reverberation and overdubbed applause, next to material recorded live in Brown's hometown of Augusta, Georgia. The band is the young J.B.'s: Bootsy Collins on bass, Catfish Collins on guitar, Bobby Byrd on organ and vocals, Clyde Stubblefield and Jabo Starks on drums, Maceo Parker and Fred Wesley in the horns. The eleven-minute title track differs from the two-part single version."
+    "genres": [
+      "funk",
+      "soul",
+      "live"
+    ],
+    "albumDNA": "Sex Machine (1970, King) is a double album that puts studio tracks, dressed with added reverberation and overdubbed applause, next to material recorded live in Brown's hometown of Augusta, Georgia. The studio sides are played by the new J.B.'s, with Bootsy Collins on bass, Catfish Collins on guitar, Bobby Byrd on organ and vocals, and Clyde Stubblefield and Jabo Starks on drums, while the Augusta material comes from an October 1969 concert with Maceo Parker and Fred Wesley in the horns. The eleven-minute title track differs from the two-part single version."
+  },
+  {
+    "id": "struttin",
+    "title": "Struttin'",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1970,
+    "label": "Josie",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "instrumental funk"
+    ],
+    "albumDNA": "Struttin', the Meters' third album, came out on Josie in June 1970, recorded at Cosimo Matassa's studio in New Orleans and produced by Allen Toussaint and Marshall Sehorn. It was the first Meters album with full vocal performances, Art Neville singing on \"Wichita Lineman\", \"Darling, Darling, Darling\" and \"Ride Your Pony\" alongside the instrumental tracks played with Leo Nocentelli, George Porter Jr. and Ziggy Modeliste. Lead single \"Chicken Strut\" reached number 11 on the US R&B singles chart and the album number 32 on the R&B albums chart."
+  },
+  {
+    "id": "maggot-brain",
+    "title": "Maggot Brain",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1971,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "psychedelic funk",
+      "funk rock"
+    ],
+    "albumDNA": "Maggot Brain was released by Westbound Records on 12 July 1971 and was the last album made by the original Funkadelic lineup, produced by George Clinton with Eddie Hazel on guitar, Bernie Worrell on keyboards, Billy Nelson on bass, Tawl Ross on guitar and Tiki Fulwood on drums. It peaked at number 108 on the Billboard 200 and number 14 on the R&B albums chart. The ten-minute title track is an improvised Hazel solo using fuzz and wah, which Clinton treated with delay during the mix."
+  },
+  {
+    "id": "melting-pot",
+    "title": "Melting Pot",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1971,
+    "label": "Stax",
+    "era": "classic-funk",
+    "genres": [
+      "instrumental soul",
+      "funk"
+    ],
+    "albumDNA": "Melting Pot was released on Stax in January 1971, recorded in 1970 at Stax in Memphis and the Record Plant in New York after Booker T. Jones refused to keep working in Memphis and wanted a different sound. It was the last album by the classic lineup of Jones on keyboards, Steve Cropper on guitar, Donald \"Duck\" Dunn on bass and Al Jackson Jr. on drums, and the first built around longer jam-oriented pieces. The album reached number 43 on the Billboard 200, number 2 R&B and number 5 on the jazz albums chart."
+  },
+  {
+    "id": "shaft",
+    "title": "Shaft",
+    "artist": "Isaac Hayes",
+    "artistId": "isaac-hayes",
+    "year": 1971,
+    "label": "Enterprise",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul",
+      "soundtrack"
+    ],
+    "albumDNA": "Isaac Hayes's double-album score for Gordon Parks's film Shaft was released on Enterprise on 23 July 1971 and reached number 1 on both the Billboard 200 and the R&B albums chart, where it stayed on top for 14 weeks. Charles \"Skip\" Pitts and Michael Toles play guitar with the Bar-Kays behind Hayes, and Johnny Allen arranged. \"Theme from Shaft\" topped the Hot 100 and won the Academy Award for Best Original Song, making Hayes the first Black composer to win an Oscar in a non-acting category; the album was added to the National Recording Registry in 2014."
   },
   {
     "id": "theres-a-riot-goin-on",
@@ -51,8 +619,155 @@
     "year": 1971,
     "label": "Epic",
     "era": "classic-funk",
-    "genres": ["funk", "psychedelic soul", "r&b"],
+    "genres": [
+      "funk",
+      "psychedelic soul",
+      "r&b"
+    ],
     "albumDNA": "Released on 1 November 1971, There's a Riot Goin' On topped both the Billboard pop and soul album charts and carried \"Family Affair\" to number 1 on the pop singles chart. Sly Stone recorded most of it alone, layering overdubs over a Maestro Rhythm King drum machine, which is where the album's murky, dense sound comes from. It marked a turn away from the band's earlier optimism, and the RIAA certified it platinum in 2001."
+  },
+  {
+    "id": "cabbage-alley",
+    "title": "Cabbage Alley",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1972,
+    "label": "Reprise",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "funk"
+    ],
+    "albumDNA": "Released on 11 May 1972, Cabbage Alley was the Meters' fourth album and their first for Reprise, produced by Allen Toussaint and Marshall Sehorn. Cyril Neville plays congas beside the core lineup of Art Neville on organ, Leo Nocentelli on guitar, George Porter Jr. on bass and Ziggy Modeliste on drums. The album reached number 48 on Billboard's Top Soul LPs chart and missed the main albums chart; the title refers to a New Orleans back street demolished to make way for a football stadium, and the sleeve is based on René Magritte's 1952 painting The Listening Room."
+  },
+  {
+    "id": "cymande",
+    "title": "Cymande",
+    "artist": "Cymande",
+    "artistId": "cymande",
+    "year": 1972,
+    "label": "Janus",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "jazz fusion"
+    ],
+    "albumDNA": "Cymande (1972, Janus) was the debut by the London band of the same name, produced by John Schroeder at De Lane Lea Studios and played by a nine-piece line-up including Steve Scipio on bass, Patrick Patterson on guitar, Sam Kelly on drums, Pablo Gonsales on congas, Michael \"Bami\" Rose on alto saxophone and flute, and Ray King and Joey Dee on vocals. It reached number 85 on the Billboard 200 and number 24 on the Top R&B Albums chart. The single \"The Message\" went to number 48 on the Hot 100 and number 22 on the soul singles chart; \"Bra\" and the ten-minute \"Dove\" also come from this record."
+  },
+  {
+    "id": "food-for-thought",
+    "title": "Food for Thought",
+    "artist": "The J.B.'s",
+    "artistId": "the-jbs",
+    "year": 1972,
+    "label": "People",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk"
+    ],
+    "albumDNA": "Food for Thought, issued on James Brown's People Records in June 1972 as catalog number 5601, was the first album by the J.B.'s and was produced by Brown himself. It gathers material cut between May 1970 and February 1972 at studios including King in Cincinnati and A&R in New York, with players across those sessions including Bootsy Collins on bass, Catfish Collins on guitar, Fred Wesley on trombone, Clyde Stubblefield on drums and Bobby Byrd on keyboards. The instrumental \"Pass the Peas\", recorded in Macon, Georgia in June 1971 and released as a single in April 1972, reached number 29 R&B and number 95 pop."
+  },
+  {
+    "id": "still-bill",
+    "title": "Still Bill",
+    "artist": "Bill Withers",
+    "artistId": "bill-withers",
+    "year": 1972,
+    "label": "Sussex",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Still Bill (1 May 1972, Sussex) was Bill Withers' second album, cut with James Gadson on drums, Melvin Dunlap on bass, Benorce Blackmon on guitar and Ray Jackson on keyboards and horn and string arrangements. It reached number 4 on the Billboard pop albums chart and number 1 on the soul albums chart, and the RIAA certified it gold on 7 September 1972. \"Lean on Me\" topped both the Hot 100 and the Hot R&B/Hip-Hop Songs chart, and \"Use Me\" reached number 2 on both."
+  },
+  {
+    "id": "superfly",
+    "title": "Super Fly",
+    "artist": "Curtis Mayfield",
+    "artistId": "curtis-mayfield",
+    "year": 1972,
+    "label": "Curtom",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk",
+      "soundtrack"
+    ],
+    "albumDNA": "Super Fly, Curtis Mayfield's soundtrack to the Gordon Parks Jr. film, was released on Curtom Records on 11 July 1972 and topped both the Billboard albums chart and the Top Soul Albums chart, selling over 500,000 copies within three months. Mayfield produced and sang it, playing guitar alongside Phil Upchurch and Craig McMullen, with Joseph \"Lucky\" Scott on bass and Johnny Pate arranging. \"Freddie's Dead\" reached number 4 on the Hot 100 and the title track number 8, and the Library of Congress added the album to the National Recording Registry in 2019."
+  },
+  {
+    "id": "talking-book",
+    "title": "Talking Book",
+    "artist": "Stevie Wonder",
+    "artistId": "stevie-wonder",
+    "year": 1972,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Talking Book came out on Tamla on 27 October 1972, produced by Stevie Wonder with Robert Margouleff and Malcolm Cecil as associate producers and synthesizer programmers. It reached number 3 on the Billboard 200 and number 1 on the R&B albums chart, and both of its singles, \"Superstition\" and \"You Are the Sunshine of My Life\", topped the Hot 100. Jeff Beck, Ray Parker Jr., Buzz Feiten and David Sanborn appear as guests, and the record took three Grammys in 1974, including Best R&B Song for \"Superstition\"."
+  },
+  {
+    "id": "the-world-is-a-ghetto",
+    "title": "The World Is a Ghetto",
+    "artist": "War",
+    "artistId": "war",
+    "year": 1972,
+    "label": "United Artists",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "latin funk",
+      "soul"
+    ],
+    "albumDNA": "The World Is a Ghetto came out on United Artists in November 1972, produced by Jerry Goldstein with Lonnie Jordan and Howard E. Scott. It reached number 1 on the Billboard 200 and finished as Billboard's best-selling album of 1973, earning an RIAA gold certification. The opening track \"The Cisco Kid\" went to number 2 on the Hot 100, and the ten-minute title track features Lee Oskar's harmonica and Charles Miller's saxophone over the group's percussion-heavy rhythm section."
+  },
+  {
+    "id": "think-about-it",
+    "title": "Think (About It)",
+    "artist": "Lyn Collins",
+    "artistId": "lyn-collins",
+    "year": 1972,
+    "label": "People",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Think (About It) was released on 27 September 1972 on James Brown's People Records and was Lyn Collins' first studio album, produced by Brown and assembled from sessions recorded between 1968 and 1972 at studios including King in Cincinnati, A&R in New York and Rodel in Washington, D.C. Backing came from Brown's bands, with Fred Wesley, Maceo Parker, Bootsy Collins and Clyde Stubblefield appearing across the sessions, and two tracks are 1968 Marva Whitney recordings with Collins' vocal overdubbed. The title single, issued in June 1972 with Jabo Starks on drums, reached number 9 on the soul chart, and its drum break and \"Woo! Yeah!\" vocal passage became among the most sampled fragments in hip-hop."
+  },
+  {
+    "id": "trouble-man",
+    "title": "Trouble Man",
+    "artist": "Marvin Gaye",
+    "artistId": "marvin-gaye",
+    "year": 1972,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "soundtrack",
+      "instrumental funk"
+    ],
+    "albumDNA": "Marvin Gaye wrote, produced and largely performed the score for the film Trouble Man, issued on Tamla on 8 December 1972. Most of the album is instrumental, with Gaye on keyboards, synthesizers and drums alongside James Jamerson on bass, Ray Parker Jr. and David T. Walker on guitar and Trevor Lawrence and Eli Fountain on saxophones. It reached number 12 on the Billboard 200, and the title track hit number 7 pop and number 4 R&B."
+  },
+  {
+    "id": "betty-davis",
+    "title": "Betty Davis",
+    "artist": "Betty Davis",
+    "artistId": "betty-davis",
+    "year": 1973,
+    "label": "Just Sunshine",
+    "era": "classic-funk",
+    "genres": [
+      "funk rock",
+      "funk"
+    ],
+    "albumDNA": "Betty Davis (1973, Just Sunshine) was her debut album, produced by Sly and the Family Stone drummer Greg Errico and recorded at Wally Heider Studios in San Francisco across 1972-1973. The session band included Larry Graham and Doug Rauch on bass, Neal Schon and Doug Rodrigues on guitar, Merl Saunders on electric piano and clavinet, Victor Pantoja on congas and a horn section with Greg Adams and Mic Gillette, while the Pointer Sisters and Sylvester sang backing vocals. \"If I'm in Luck I Might Get Picked Up\" and \"Anti Love Song\" are on the record."
   },
   {
     "id": "doing-it-to-death",
@@ -62,8 +777,397 @@
     "year": 1973,
     "label": "People",
     "era": "classic-funk",
-    "genres": ["funk", "instrumental funk", "horn funk"],
+    "genres": [
+      "funk",
+      "instrumental funk",
+      "horn funk"
+    ],
     "albumDNA": "Doing It to Death (1973, People) is credited to the J.B.'s and produced by James Brown, who also sings and plays organ on it. The centre of the record is the ten-minute \"Doing It to Death Parts 1 & 2\", a number 1 R&B hit as a single, played by Fred Wesley on trombone, Maceo Parker on alto saxophone and flute, Jimmy Nolen on guitar, Fred Thomas on bass and John \"Jabo\" Starks on drums. It was the first J.B.'s recording to feature Parker after his return to Brown's organization."
+  },
+  {
+    "id": "fresh",
+    "title": "Fresh",
+    "artist": "Sly and the Family Stone",
+    "artistId": "sly-and-the-family-stone",
+    "year": 1973,
+    "label": "Epic",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Fresh was released on Epic in June 1973 and reached number 7 on the Billboard pop albums chart and number 1 on the Top Soul Albums chart, earning an RIAA gold certification. Sly Stone produced it and played vocals, organ, guitar, bass, piano and harmonica, with Andy Newmark taking over on drums from Greg Errico, Rustee Allen on bass, Pat Rizzo and Jerry Martini on saxophones and Cynthia Robinson on trumpet. It opens with \"In Time\" and includes the single \"If You Want Me to Stay\" and a slowed reading of \"Qué Será, Será (Whatever Will Be, Will Be)\"."
+  },
+  {
+    "id": "innervisions",
+    "title": "Innervisions",
+    "artist": "Stevie Wonder",
+    "artistId": "stevie-wonder",
+    "year": 1973,
+    "label": "Tamla",
+    "era": "classic-funk",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Released on Tamla on 3 August 1973, Innervisions has Stevie Wonder singing and playing keyboards, synthesizers, drums and harmonica across most of the record, with Willie Weeks on electric bass and Dean Parks and David T. Walker on guitar. It reached number 4 on the Billboard album chart and number 1 on the soul chart, and produced \"Higher Ground\" (number 4 pop, number 1 soul) and \"Living for the City\" (number 8 pop, number 1 soul). The album won the Grammy for Album of the Year at the 16th Annual Grammy Awards, where \"Living for the City\" took Best R&B Song."
+  },
+  {
+    "id": "the-payback",
+    "title": "The Payback",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1973,
+    "label": "Polydor",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Recorded between early February and 2 October 1973 across studios in Washington, Los Angeles, Augusta and New York, The Payback was originally slated as the soundtrack to the 1973 film Hell Up in Harlem and came out separately on Polydor in December 1973. The lineup included Maceo Parker on saxophone and flute, Fred Wesley on trombone, Jimmy Nolen on guitar, Fred Thomas on bass and John \"Jabo\" Starks on drums, with Martha High on the title track. It reached number 34 on the Billboard 200, topped the Soul Albums chart for two weeks in 1974, and is Brown's only studio album certified gold by the RIAA; the title track was a number 1 R&B single."
+  },
+  {
+    "id": "tower-of-power",
+    "title": "Tower of Power",
+    "artist": "Tower of Power",
+    "artistId": "tower-of-power",
+    "year": 1973,
+    "label": "Warner Bros.",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "horn funk",
+      "soul"
+    ],
+    "albumDNA": "The band's self-titled third album was released by Warner Bros. in May 1973 and self-produced. Lenny Williams sings lead over the horn section of Emilio Castillo, Stephen \"Doc\" Kupka, Lenny Pickett, Greg Adams and Mic Gillette, with Francis Rocco Prestia on bass, David Garibaldi on drums, Chester Thompson on organ and Bruce Conte on guitar. It peaked at number 15 on the Billboard 200 and was certified gold; the ballad \"So Very Hard to Go\" reached number 17 on the Hot 100, and \"What Is Hip?\" also charted."
+  },
+  {
+    "id": "wild-and-peaceful",
+    "title": "Wild and Peaceful",
+    "artist": "Kool & the Gang",
+    "artistId": "kool-and-the-gang",
+    "year": 1973,
+    "label": "De-Lite",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "party funk",
+      "soul"
+    ],
+    "albumDNA": "Recorded at Mediasound Studios in New York in April and May 1973 and released on De-Lite that September, Wild and Peaceful was the band's first self-produced album and its first Top 40 pop entry, reaching number 33 on the Billboard pop chart and number 6 on the R&B chart. It went gold, as did the singles \"Jungle Boogie\" (number 4 Hot 100, number 2 R&B) and \"Hollywood Swinging\" (number 6 pop, number 1 soul). \"Funky Stuff\" reached number 29 pop, with Robert Mickens on trumpet and Ronald Bell on saxophones."
+  },
+  {
+    "id": "awb",
+    "title": "AWB",
+    "artist": "Average White Band",
+    "artistId": "average-white-band",
+    "year": 1974,
+    "label": "Atlantic",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "AWB, also known as The White Album, came out on 23 August 1974 and was the second studio album by the Scottish band Average White Band. Arif Mardin produced it at Atlantic Recording Studios in New York and Criteria Studios in Miami, with Randy and Michael Brecker on horns and Ralph MacDonald on congas alongside Alan Gorrie, Hamish Stuart, Roger Ball, Molly Duncan, Onnie McIntyre and Robbie McIntosh. The album reached number 1 on the Billboard 200 and number 6 in the UK, and the instrumental \"Pick Up the Pieces\" topped the Hot 100 in 1975. It was the last record McIntosh made before his death in late September 1974."
+  },
+  {
+    "id": "back-to-oakland",
+    "title": "Back to Oakland",
+    "artist": "Tower of Power",
+    "artistId": "tower-of-power",
+    "year": 1974,
+    "label": "Warner Bros.",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "horn funk",
+      "soul"
+    ],
+    "albumDNA": "Back to Oakland was self-produced and released by Warner Bros. in February 1974, recorded at the Record Plant in Sausalito and Kaye/Smith in Seattle. Lenny Williams sings lead, with Francis Rocco Prestia on bass and David Garibaldi on drums under the five-piece horn section of Castillo, Kupka, Pickett, Gillette and Adams. The album reached number 26 on the Billboard 200 and number 13 on the Top Soul LPs chart, and \"Don't Change Horses (In the Middle of a Stream)\" made number 26 pop and number 22 R&B."
+  },
+  {
+    "id": "damn-right-i-am-somebody",
+    "title": "Damn Right I Am Somebody",
+    "artist": "Fred Wesley & The J.B.'s",
+    "artistId": "the-jbs",
+    "year": 1974,
+    "label": "People",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk"
+    ],
+    "albumDNA": "Damn Right I Am Somebody was released in 1974 on People Records, credited to Fred Wesley & the J.B.'s and produced by James Brown, who produced nearly all of the group's records for his own label. Wesley's spoken reminiscences were spliced onto the beginnings of most of the songs, a different approach from the live-in-the-studio feel of the preceding Doing It to Death. The album runs about 43 minutes across eight tracks, among them \"Blow Your Head\" and \"Same Beat\"."
+  },
+  {
+    "id": "light-of-worlds",
+    "title": "Light of Worlds",
+    "artist": "Kool & the Gang",
+    "artistId": "kool-and-the-gang",
+    "year": 1974,
+    "label": "De-Lite",
+    "era": "classic-funk",
+    "genres": [
+      "jazz-funk",
+      "funk"
+    ],
+    "albumDNA": "Light of Worlds (September 1974, De-Lite DEP-2014) was self-produced by Kool & the Gang and recorded at Mediasound in New York during 1973-1974, with Ronald Bell on saxophones, piano, synthesizers and arrangements, Robert \"Kool\" Bell on bass, Claydes Charles Smith on guitar, Dennis Thomas on saxophones and George Brown on drums. The band chose nine songs to stand for the nine planets then recognized in the Solar System. The album reached number 63 on the Billboard 200 and number 16 on the R&B albums chart and was certified gold by the RIAA; the instrumental \"Summer Madness\" was later sampled by DJ Jazzy Jeff & the Fresh Prince for \"Summertime\"."
+  },
+  {
+    "id": "machine-gun",
+    "title": "Machine Gun",
+    "artist": "Commodores",
+    "artistId": "commodores",
+    "year": 1974,
+    "label": "Motown",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "instrumental funk"
+    ],
+    "albumDNA": "Machine Gun, released on 22 July 1974, was the Commodores' debut studio album for Motown, with Lionel Richie on saxophones, keyboards and vocals, Milan Williams on keyboards, Thomas McClary on guitar, Ronald LaPread on bass, William King on trumpet and Walter Orange on drums and vocals. The instrumental title track, written by Williams, reached number 22 on the Hot 100, number 7 on the R&B chart and number 20 in the UK, while \"I Feel Sanctified\" went to number 12 R&B. The album peaked at number 138 on the Billboard 200 and number 22 on the R&B albums chart, and the drum break from \"The Assembly Line\" was later widely sampled."
+  },
+  {
+    "id": "rejuvenation",
+    "title": "Rejuvenation",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1974,
+    "label": "Reprise",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "funk"
+    ],
+    "albumDNA": "Rejuvenation, the Meters' fifth album, was released on Reprise in July 1974 and recorded at Allen Toussaint's newly opened Sea-Saint Studios in New Orleans, produced by Toussaint with the band. It holds \"Hey Pocky A-Way\", \"Africa\", \"It Ain't No Use\" and \"Just Kissed My Baby\", the last with Lowell George guesting on slide guitar. Rolling Stone placed the album at number 138 on its 2003 list of the 500 greatest albums of all time."
+  },
+  {
+    "id": "skin-tight",
+    "title": "Skin Tight",
+    "artist": "Ohio Players",
+    "artistId": "ohio-players",
+    "year": 1974,
+    "label": "Mercury",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Skin Tight (April 1974) was the Ohio Players' fifth studio album and their first for Mercury, self-produced and recorded at Paragon Studios in Chicago. The line-up was Leroy \"Sugarfoot\" Bonner on guitar and vocals, Marshall \"Rock\" Jones on bass, James \"Diamond\" Williams on drums, Billy Beck on keyboards, Clarence \"Satch\" Satchell on saxophones and flute, and Marvin Pierce and Ralph Middlebrooks on brass. It reached number 11 on the Billboard 200 and number 1 on the Top Soul Albums chart, with the title track peaking at number 13 on the Hot 100 and number 2 R&B, and \"Jive Turkey (Part 1)\" at number 47 pop and number 6 R&B."
+  },
+  {
+    "id": "standing-on-the-verge",
+    "title": "Standing on the Verge of Getting It On",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1974,
+    "label": "Westbound",
+    "era": "classic-funk",
+    "genres": [
+      "funk rock",
+      "psychedelic funk"
+    ],
+    "albumDNA": "Funkadelic's sixth album came out on Westbound Records on 10 July 1974 and marked Eddie Hazel's return to the band, with Bernie Worrell on keyboards, Boogie Mosson on bass, Tiki Fulwood on drums and George Clinton producing. Hazel co-wrote every song, but the credits mostly name his mother Grace Cook because of publishing contract problems. The album reached number 163 on the pop albums chart and number 13 on the R&B chart, and includes \"Red Hot Momma\", a remake of a Parliament track, and the twelve-minute \"Good Thoughts, Bad Thoughts\"."
+  },
+  {
+    "id": "fat-albert-rotunda",
+    "title": "Fat Albert Rotunda",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1969,
+    "label": "Warner Bros.-Seven Arts",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Fat Albert Rotunda came out of music Herbie Hancock wrote for the Bill Cosby television special Hey, Hey, Hey, It's Fat Albert, and was his first album for Warner Bros. after leaving Blue Note. It was cut across four dates in October, November and December 1969 and released that December as WS 1834. Two different bands play on it: a small group with Joe Henderson on tenor saxophone and flutes, Johnny Coles on trumpet, Garnett Brown on trombone, Buster Williams on bass and Albert \"Tootie\" Heath on drums, and a larger session with Eric Gale and Billy Butler on guitars, Jerry Jemmott on bass and Bernard Purdie on drums."
+  },
+  {
+    "id": "move-your-hand",
+    "title": "Move Your Hand",
+    "artist": "Lonnie Smith",
+    "artistId": "lonnie-smith",
+    "year": 1969,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "live"
+    ],
+    "albumDNA": "Move Your Hand was recorded live at Club Harlem in Atlantic City on 9 August 1969 and released by Blue Note, produced by Francis Wolff. Lonnie Smith plays organ and sings, backed by Rudy Jones on tenor saxophone, Ronnie Cuber on baritone saxophone, Larry McGee on guitar and Sylvester Goshay on drums. The five-track set pairs Smith originals including the title track and \"Layin' in the Cut\" with versions of the Coasters' \"Charlie Brown\" and Donovan's \"Sunshine Superman.\""
+  },
+  {
+    "id": "alive",
+    "title": "Alive!",
+    "artist": "Grant Green",
+    "artistId": "grant-green",
+    "year": 1970,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz",
+      "live"
+    ],
+    "albumDNA": "Alive! was recorded at the Cliché Lounge in Newark, New Jersey on 15 August 1970 and was Grant Green's first official live album, produced by Francis Wolff for Blue Note. The band is Claude Bartee on tenor saxophone, Willie Bivens on vibraphone, Ronnie Foster and Neal Creque splitting the organ, Idris Muhammad on drums and Joseph Armstrong on congas, with Buddy Green announcing the group on the record. The set covers Don Covay and Steve Cropper's \"Sookie, Sookie\" and Kool & the Gang's \"Let the Music Take Your Mind\"; later CD reissues add three more tracks including \"Maiden Voyage\"."
+  },
+  {
+    "id": "black-talk",
+    "title": "Black Talk!",
+    "artist": "Charles Earland",
+    "artistId": "charles-earland",
+    "year": 1970,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Black Talk! was recorded on 15 December 1969 and issued by Prestige in 1970 as PR 7758, produced by Bob Porter. Charles Earland plays organ with Virgil Jones on trumpet, Houston Person on tenor saxophone, Melvin Sparks on guitar, Idris Muhammad on drums and Buddy Caldwell on congas. It reached number 108 on the Billboard Top LPs chart over a nineteen-week run, the title track appeared in the 1972 film Fritz the Cat, and the group's version of \"Aquarius\" was later sampled by Nujabes."
+  },
+  {
+    "id": "electric-funk",
+    "title": "Electric Funk",
+    "artist": "Jimmy McGriff",
+    "artistId": "jimmy-mcgriff",
+    "year": 1970,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk",
+      "organ"
+    ],
+    "albumDNA": "Recorded in New York City in September 1969 and released by Blue Note in August 1970 as BST-84350, Electric Funk sets Jimmy McGriff's organ against a horn-and-rhythm band assembled by producer Sonny Lester. Blue Mitchell plays trumpet and Stanley Turrentine tenor saxophone, with Horace Ott on electric piano doubling as arranger, Chuck Rainey on electric bass and Bernard Purdie on drums. The nine-track, 32-minute program mixes McGriff and Ott originals with a version of David Clayton-Thomas's \"Spinning Wheel\"."
+  },
+  {
+    "id": "everything-i-play-is-funky",
+    "title": "Everything I Play Is Funky",
+    "artist": "Lou Donaldson",
+    "artistId": "lou-donaldson",
+    "year": 1970,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Everything I Play Is Funky draws on two Van Gelder Studio sessions, 22 August 1969 and 9 January 1970, and was released by Blue Note in June 1970 as BST 84337 with Francis Wolff producing. Lou Donaldson plays alto saxophone through a Varitone unit alongside Melvin Sparks on guitar, Idris Muhammad on drums, and two different organists, Lonnie Smith and Charles Earland, on separate dates. It reached number 190 on Billboard's Top LPs chart and opens with a version of Lee Dorsey's \"Everything I Do Gonh Be Funky (From Now On)\"."
+  },
+  {
+    "id": "green-is-beautiful",
+    "title": "Green Is Beautiful",
+    "artist": "Grant Green",
+    "artistId": "grant-green",
+    "year": 1970,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Green Is Beautiful was recorded at Van Gelder Studio in Englewood Cliffs on 30 January 1970 under producer Francis Wolff and released by Blue Note that July. Grant Green is joined by Blue Mitchell on trumpet, Claude Bartee on tenor saxophone, Emmanuel Riggins and Neal Creque on organ, Jimmy Lewis on electric bass, Idris Muhammad on drums, Candido Camero on conga and Richie \"Pablo\" Landrum on bongos. The album opens with a ten-minute version of James Brown's \"Ain't It Funky Now\" and also takes on the Beatles' \"A Day in the Life\"."
+  },
+  {
+    "id": "funk-inc",
+    "title": "Funk, Inc.",
+    "artist": "Funk, Inc.",
+    "artistId": "funk-inc",
+    "year": 1971,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Funk, Inc. was the Indianapolis group's self-titled debut, recorded and released on Prestige in 1971 with Bob Porter producing. The band was Bobby Watley on organ, Steve Weakley on guitar, Gene Barr on tenor saxophone, Jimmy Munford on drums and Cecil Hunt on congas. The opening track \"Kool Is Back\" has been sampled hundreds of times, including on Yes's \"Owner of a Lonely Heart,\" and the record also includes a reading of \"The Thrill Is Gone.\""
+  },
+  {
+    "id": "purdie-good",
+    "title": "Purdie Good!",
+    "artist": "Bernard Purdie",
+    "artistId": "bernard-purdie",
+    "year": 1971,
+    "label": "Prestige",
+    "era": "jazz-funk",
+    "genres": [
+      "funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Purdie Good! was recorded on 11 January 1971 at Rudy Van Gelder's studio in Englewood Cliffs, New Jersey, and released by Prestige as PR 10013 with Bob Porter producing. Drummer Bernard Purdie leads a band including Harold Wheeler on electric piano, Gordon Edwards on electric bass, Ted Dunbar and Billy Nichols on guitar, Tippy Larkin on trumpet, Charlie Brown and Warren Daniels on tenor saxophone and Norman Pride on congas. Alongside the title original, the set covers James Brown's \"Cold Sweat\" and Fred Neil's \"Everybody's Talkin'.\""
+  },
+  {
+    "id": "sugar",
+    "title": "Sugar",
+    "artist": "Stanley Turrentine",
+    "artistId": "stanley-turrentine",
+    "year": 1971,
+    "label": "CTI",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Sugar was Stanley Turrentine's first album for CTI after his long run on Blue Note, produced by Creed Taylor and recorded in November 1970 at Van Gelder Studio in Englewood Cliffs. Turrentine's tenor saxophone is joined by Freddie Hubbard on trumpet, George Benson on guitar, Ron Carter on bass, Billy Kaye on drums, Lonnie Liston Smith on electric piano and Butch Cornell on organ. The title track, a slow modal blues, opens the record; later CD editions add a live version recorded in July 1971."
+  },
+  {
+    "id": "on-the-corner",
+    "title": "On the Corner",
+    "artist": "Miles Davis",
+    "artistId": "miles-davis",
+    "year": 1972,
+    "label": "Columbia",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "fusion",
+      "avant-funk"
+    ],
+    "albumDNA": "Recorded on 1 and 6 June and 7 July 1972 at Columbia's 52nd Street studio and released on 11 October, On the Corner was produced by Teo Macero and made with a rotating cast that included Michael Henderson on bass guitar, John McLaughlin on guitar, Herbie Hancock and Chick Corea on electric keyboards, Bennie Maupin on bass clarinet, Badal Roy on tabla, Paul Buckmaster on electric cello and Jack DeJohnette, Billy Hart and Al Foster on drums. Davis played trumpet through a wah-wah pedal and left the musicians uncredited on the original sleeve. The album reached number 156 on the Billboard 200 and number 1 on the jazz chart."
+  },
+  {
+    "id": "root-down",
+    "title": "Root Down",
+    "artist": "Jimmy Smith",
+    "artistId": "jimmy-smith",
+    "year": 1972,
+    "label": "Verve",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "organ",
+      "live"
+    ],
+    "albumDNA": "Root Down was taped live at the Bombay Bicycle Club in Los Angeles on 8 February 1972 and released by Verve the same year as V-8806. Jimmy Smith leads a band of Arthur Adams on guitar, Wilton Felder on bass guitar, Paul Humphrey on drums, Buck Clarke on congas and Steve Williams on harmonica, and the set includes a reading of Al Green's \"Let's Stay Together\". The album reached number 24 on Billboard's Top Jazz Albums chart, and the Beastie Boys later sampled \"Root Down (And Get It)\" for their track \"Root Down\"."
+  },
+  {
+    "id": "two-headed-freap",
+    "title": "Two Headed Freap",
+    "artist": "Ronnie Foster",
+    "artistId": "ronnie-foster",
+    "year": 1972,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "soul jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Two Headed Freap was organist Ronnie Foster's debut, recorded on 20 and 21 January 1972 and released by Blue Note with George Butler producing and Wade Marcus arranging. The session brought in Gene Bertoncini on guitar, George Duvivier on double bass, Gordon Edwards on bass guitar, Jimmy Johnson on drums, Arthur Jenkins on congas, George Devens on vibes and percussion and Eugene Bianco on harp. Its track \"Mystic Brew\" was sampled by A Tribe Called Quest for \"Electric Relaxation\" and has since been covered by BadBadNotGood and the Vijay Iyer Trio."
+  },
+  {
+    "id": "black-byrd",
+    "title": "Black Byrd",
+    "artist": "Donald Byrd",
+    "artistId": "donald-byrd",
+    "year": 1973,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "albumDNA": "Black Byrd was cut at The Sound Factory in Hollywood on 3-4 April and 24 November 1972 and issued by Blue Note in 1973 as the first Donald Byrd album produced by Larry Mizell, assisted by his brother Fonce. The band includes Joe Sample on keyboards, David T. Walker and Dean Parks on guitar, Chuck Rainey and Wilton Felder on bass and Harvey Mason on drums, with Byrd on trumpet and flugelhorn. It became one of Blue Note's best-selling releases, and its title gave Byrd's student group the Blackbyrds their name."
   },
   {
     "id": "head-hunters",
@@ -73,8 +1177,324 @@
     "year": 1973,
     "label": "Columbia",
     "era": "jazz-funk",
-    "genres": ["jazz-funk", "fusion", "instrumental funk"],
+    "genres": [
+      "jazz-funk",
+      "fusion",
+      "instrumental funk"
+    ],
     "albumDNA": "Head Hunters (26 October 1973, Columbia) cut Herbie Hancock's group to four players around him: Bennie Maupin on woodwinds, Paul Jackson on bass, Harvey Mason on drums and Bill Summers on percussion. Hancock worked across Fender Rhodes, clavinet and ARP synthesizers on \"Chameleon\", a rebuilt \"Watermelon Man\", \"Sly\" and \"Vein Melter\". The album reached number 13 on the Billboard 200 and number 2 on the R&B chart, and entered the National Recording Registry in 2008."
+  },
+  {
+    "id": "flying-start",
+    "title": "Flying Start",
+    "artist": "The Blackbyrds",
+    "artistId": "the-blackbyrds",
+    "year": 1974,
+    "label": "Fantasy",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "albumDNA": "The Blackbyrds' second album was recorded between August and October 1974 at the Sound Factory in Hollywood, produced by their Howard University teacher Donald Byrd, and released by Fantasy in November 1974. The group was Allan Barnes on flute and saxophones, Kevin Toney on keyboards, Barney Perry on guitar, Joe Hall on bass, Keith Killgo on drums and lead vocals and Perk Jacobs on percussion. It carried \"Walking in Rhythm\", written by Perry, which reached number 6 on the Billboard Hot 100 and number 4 on Hot Soul Singles; the album peaked at number 30 on the Billboard 200 and number 5 on the R&B albums chart."
+  },
+  {
+    "id": "one",
+    "title": "One",
+    "artist": "Bob James",
+    "artistId": "bob-james",
+    "year": 1974,
+    "label": "CTI",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "smooth jazz"
+    ],
+    "albumDNA": "One was released on 4 June 1974, recorded between February and April 1974 at Van Gelder Studio in Englewood Cliffs, produced by Creed Taylor and engineered by Rudy Van Gelder. Bob James handles keyboards and arrangements alongside Gary King on bass, Steve Gadd and Idris Muhammad on drums, Ralph MacDonald on percussion and Grover Washington Jr. on soprano saxophone, with a large brass and string section. Its closing track \"Nautilus\" became one of the most sampled recordings in American music, used from 1988 onward by Run-D.M.C., Ultramagnetic MCs and many later rap producers."
+  },
+  {
+    "id": "power-of-soul",
+    "title": "Power of Soul",
+    "artist": "Idris Muhammad",
+    "artistId": "idris-muhammad",
+    "year": 1974,
+    "label": "Kudu",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Power of Soul was recorded at Van Gelder Studio in Englewood Cliffs in March 1974 and released on Creed Taylor's Kudu label that year, with Bob James arranging and conducting all four tracks. Idris Muhammad drums behind Grover Washington Jr. on tenor and soprano saxophone, Randy Brecker on trumpet and flugelhorn, Joe Beck on guitar, Gary King on bass and Ralph MacDonald on percussion. The title track is a Jimi Hendrix composition, and the closing \"Loran's Dance\" is a Washington piece that runs over ten minutes."
+  },
+  {
+    "id": "scratch",
+    "title": "Scratch",
+    "artist": "The Crusaders",
+    "artistId": "the-crusaders",
+    "year": 1974,
+    "label": "Blue Thumb",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz",
+      "live"
+    ],
+    "albumDNA": "Scratch is a live album recorded at the Roxy Theatre in Los Angeles and released on Blue Thumb in 1974, produced by Stewart Levine and engineered by Rik Pekkonen. Joe Sample on keyboards, Wilton Felder on tenor saxophone, Wayne Henderson on trombone and Stix Hooper on drums are joined by Larry Carlton on guitar and Max Bennett on bass. It reached number 73 on the Billboard pop albums chart, number 16 R&B and number 4 on the jazz chart, and the single pairing \"Scratch\" with \"Way Back Home\" also charted."
+  },
+  {
+    "id": "thrust",
+    "title": "Thrust",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1974,
+    "label": "Columbia",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "fusion"
+    ],
+    "albumDNA": "Recorded in August 1974 and released by Columbia on 6 September, Thrust was the second album by Herbie Hancock's Headhunters band, with Bennie Maupin on reeds, Paul Jackson on electric bass, Bill Summers on percussion and Mike Clark replacing Harvey Mason on drums. Hancock plays Fender Rhodes, Hohner D6 clavinet and a bank of ARP synthesizers across four long tracks, among them \"Actual Proof\" and \"Butterfly\". The album reached number 13 on the Billboard 200 and number 2 on the Top Soul Albums chart."
+  },
+  {
+    "id": "city-life",
+    "title": "City Life",
+    "artist": "The Blackbyrds",
+    "artistId": "the-blackbyrds",
+    "year": 1975,
+    "label": "Fantasy",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "albumDNA": "City Life came out on Fantasy in November 1975, recorded that year at the Sound Factory in Hollywood under Donald Byrd's production, with Kevin Toney on keyboards, Stephen Johnson on saxophone, Orville Saunders on guitar, Joe Hall on bass and Keith Killgo on drums, plus guests including Patrice Rushen, Gary Bartz and Merry Clayton. It reached number 16 on the Billboard 200, number 3 on the R&B albums chart and number 1 on the jazz albums chart, and was certified gold by the RIAA. The single \"Happy Music\" went to number 19 on the Hot 100 and the album also holds \"Rock Creek Park\"."
+  },
+  {
+    "id": "expansions",
+    "title": "Expansions",
+    "artist": "Lonnie Liston Smith & The Cosmic Echoes",
+    "artistId": "lonnie-liston-smith",
+    "year": 1975,
+    "label": "Flying Dutchman",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Expansions was recorded in New York City on November 25 and 26, 1974 and released by Flying Dutchman the following year, produced by Bob Thiele with Lonnie Liston Smith. Smith plays piano and electric keyboards alongside his brother Donald Smith on flute and vocals, Dave Hubbard on soprano and tenor saxophone and alto flute, Cecil McBee on bass, Art Gore on drums, and Michael Carvin, Leopoldo Fleming and Lawrence Killian on percussion. The seven-track set is mostly Smith originals and includes a reading of Horace Silver's \"Peace\"."
+  },
+  {
+    "id": "expensive-shit",
+    "title": "Expensive Shit",
+    "artist": "Fela Ransome Kuti & Africa 70",
+    "artistId": "fela-kuti",
+    "year": 1975,
+    "label": "Sounds Workshop",
+    "era": "jazz-funk",
+    "genres": [
+      "afrobeat",
+      "funk"
+    ],
+    "albumDNA": "Expensive Shit was recorded in 1975 at Arc Studio and produced by Fela Kuti, issued on Sounds Workshop in Nigeria and on Editions Makossa in the United States. Its two tracks are the 13-minute title piece and \"Water No Get Enemy\", with Tony Allen on drums and Tunde Williams on trumpet in the Africa 70 band. The title refers to a 1974 incident in which Nigerian police planted cannabis on Kuti; MCA reissued the record in 2000 paired with He Miss Road on one CD."
+  },
+  {
+    "id": "gears",
+    "title": "Gears",
+    "artist": "Johnny Hammond",
+    "artistId": "johnny-hammond",
+    "year": 1975,
+    "label": "Milestone",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Gears was recorded in July 1975 at Fantasy Studios in Berkeley and released on Milestone, produced and arranged by Larry and Fonce Mizell. Johnny Hammond plays organ, electric piano and synthesizer with Harvey Mason on drums, Chuck Rainey on electric bass, Craig McMullen and John Rowin on guitar, Roger Glenn on flute and vibraphone, Hadley Caliman on tenor saxophone, Julian Priester on trombone and Michael White on violin. It peaked at number 31 on the Billboard jazz albums chart, and Jamiroquai drew on the chord progression of \"Los Conquistadores Chocolates\" for \"When You Gonna Learn.\""
+  },
+  {
+    "id": "man-child",
+    "title": "Man-Child",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1975,
+    "label": "Columbia",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "fusion"
+    ],
+    "albumDNA": "Man-Child was recorded in 1974 and 1975 and released by Columbia on 22 August 1975, the last studio album to feature the Headhunters. Hancock built it around a wider cast than his previous records, with Wayne Shorter on soprano saxophone, Bennie Maupin on reeds, Wah Wah Watson, David T. Walker and DeWayne McKnight on guitars, Paul Jackson and Louis Johnson on bass, Mike Clark, Harvey Mason and James Gadson splitting the drums, Bill Summers on percussion and Stevie Wonder on harmonica. It opens with \"Hang Up Your Hang Ups\" and adds a brass section of trumpets, trombones and tuba."
+  },
+  {
+    "id": "mister-magic",
+    "title": "Mister Magic",
+    "artist": "Grover Washington Jr.",
+    "artistId": "grover-washington-jr",
+    "year": 1975,
+    "label": "Kudu",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Released on 7 February 1975, Mister Magic was recorded in November 1974 at Van Gelder Studio in Englewood Cliffs and produced by Creed Taylor for Kudu. Grover Washington Jr. plays soprano, alto and tenor saxophone over arrangements by Bob James, with Eric Gale on guitar, Harvey Mason on drums and Ralph MacDonald on percussion; MacDonald wrote the title track. The four-track album reached number 10 on the Billboard pop albums chart and number 1 on both the soul and jazz albums charts."
+  },
+  {
+    "id": "mystic-voyage",
+    "title": "Mystic Voyage",
+    "artist": "Roy Ayers Ubiquity",
+    "artistId": "roy-ayers",
+    "year": 1975,
+    "label": "Polydor",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "albumDNA": "Mystic Voyage was produced by Roy Ayers and recorded at Kaye-Smith Studios in Seattle and Electric Lady Studios in New York, appearing on Polydor in 1975. Ayers plays vibraphone, electric piano, clavinet and ARP synthesizer and sings lead, with Byron Miller on bass, Richard David Lawson on drums, Joe Brazil on soprano saxophone and Edwin Birdsong on vocals; the record is dedicated to the memory of Julian \"Cannonball\" Adderley. It reached number 90 on the Billboard 200 and number 13 on the Top R&B/Hip-Hop Albums chart, and the title single reached number 70 on the R&B singles chart."
+  },
+  {
+    "id": "places-and-spaces",
+    "title": "Places and Spaces",
+    "artist": "Donald Byrd",
+    "artistId": "donald-byrd",
+    "year": 1975,
+    "label": "Blue Note",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul",
+      "disco"
+    ],
+    "albumDNA": "Recorded on 18, 20 and 25 August 1975 at The Sound Factory in Los Angeles and produced by Larry Mizell, Places and Spaces pairs Donald Byrd's trumpet and flugelhorn with Chuck Rainey on bass, Harvey Mason on drums, Larry Dunn on synthesizer, Fonce Mizell on trumpet and clavinet and George Bohanon on trombone. The album reached number 49 on the Billboard 200 and number 6 on the Top R&B/Hip-Hop Albums chart, led by \"Change (Makes You Want to Hustle)\"."
+  },
+  {
+    "id": "survival-of-the-fittest",
+    "title": "Survival of the Fittest",
+    "artist": "The Headhunters",
+    "artistId": "the-headhunters",
+    "year": 1975,
+    "label": "Arista",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "funk"
+    ],
+    "albumDNA": "Survival of the Fittest was the debut album by the Headhunters, the band that had backed Herbie Hancock, recorded in 1975 at Wally Heider Studios in San Francisco and released on Arista. Hancock co-produced with David Rubinson; the lineup was Bennie Maupin on saxophones, saxello, clarinets, flutes and lyricon, Blackbyrd McKnight on electric guitar, Paul Jackson on bass, Mike Clark on drums and Bill Summers on percussion, with the Pointer Sisters and Harvey Mason among the guests. The drum break from \"God Make Me Funky\" has been sampled repeatedly by hip-hop producers."
+  },
+  {
+    "id": "everybody-loves-the-sunshine",
+    "title": "Everybody Loves the Sunshine",
+    "artist": "Roy Ayers Ubiquity",
+    "artistId": "roy-ayers",
+    "year": 1976,
+    "label": "Polydor",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul",
+      "r&b"
+    ],
+    "albumDNA": "Released by Polydor on 12 May 1976 and recorded at Electric Lady Studios in New York and Larrabee Sound in West Hollywood, Everybody Loves the Sunshine has Roy Ayers on vibraphone, lead vocals, electric piano and synthesizer, with Philip Woo on keyboards, Ronald Drayton on guitar and Chano O'Ferral on congas. It reached number 51 on the Billboard 200 and number 10 on the Top R&B/Hip-Hop Albums chart. The title track has been sampled nearly 200 times and covered by D'Angelo, Robert Glasper and Seu Jorge."
+  },
+  {
+    "id": "zombie",
+    "title": "Zombie",
+    "artist": "Fela Anikulapo Kuti",
+    "artistId": "fela-kuti",
+    "year": 1976,
+    "label": "Coconut",
+    "era": "jazz-funk",
+    "genres": [
+      "afrobeat",
+      "funk"
+    ],
+    "albumDNA": "Zombie was released in Nigeria by Coconut Records in 1976 and in the United Kingdom by Creole Records in 1977, produced by Fela Kuti. The original LP runs 25 minutes and holds two tracks, \"Zombie\" and \"Mister Follow Follow\", the title piece using the zombie as a figure for the Nigerian military. Soldiers attacked Kuti's Kalakuta Republic compound after its release, destroying the buildings, instruments and master tapes; his mother Funmilayo Ransome-Kuti was thrown from a window and fatally injured, and Kuti delivered her coffin to the main army barracks in Lagos."
+  },
+  {
+    "id": "heavy-weather",
+    "title": "Heavy Weather",
+    "artist": "Weather Report",
+    "artistId": "weather-report",
+    "year": 1977,
+    "label": "Columbia",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz fusion",
+      "jazz-funk"
+    ],
+    "albumDNA": "Heavy Weather came out on Columbia in March 1977, produced by Joe Zawinul, who played ARP 2600, Oberheim synthesizer, Rhodes and grand piano alongside Wayne Shorter on soprano and tenor saxophone, Jaco Pastorius on fretless bass, Alex Acuna on drums and Manolo Badrena on percussion. It reached number 30 on the Billboard 200 and number 1 on the Top Jazz Albums chart, and had sold a million copies in the United States by 1991. The opening track, Zawinul's \"Birdland,\" became a jazz standard, and the album was inducted into the Grammy Hall of Fame in 2011."
+  },
+  {
+    "id": "turn-this-mutha-out",
+    "title": "Turn This Mutha Out",
+    "artist": "Idris Muhammad",
+    "artistId": "idris-muhammad",
+    "year": 1977,
+    "label": "Kudu",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "disco"
+    ],
+    "albumDNA": "Recorded between December 1976 and February 1977 for Kudu, Turn This Mutha Out was one of the few albums on the label not produced by its owner Creed Taylor; keyboardist David Matthews produced it and aimed the record at the R&B and disco market. Drummer Idris Muhammad works with a New York session cast that includes Michael Brecker on tenor saxophone, Randy Brecker on trumpet, Hiram Bullock on guitar and Wilbur Bascomb on bass. The single \"Could Heaven Ever Be Like This\" reached number 42 on the UK Singles Chart in September 1977."
+  },
+  {
+    "id": "street-life",
+    "title": "Street Life",
+    "artist": "The Crusaders",
+    "artistId": "the-crusaders",
+    "year": 1979,
+    "label": "MCA",
+    "era": "jazz-funk",
+    "genres": [
+      "jazz-funk",
+      "soul"
+    ],
+    "albumDNA": "Street Life was released on MCA in May 1979 by the trio of Joe Sample on keyboards and arrangements, Wilton Felder on tenor and alto saxophone and electric bass, and Stix Hooper on drums and percussion. Randy Crawford sang lead on the title track, which reached number 36 on the Billboard pop singles chart, number 17 on the soul chart and number 5 in the UK. The album went to number 18 on the pop albums chart, number 3 on the black albums chart and number 1 on the jazz albums chart."
+  },
+  {
+    "id": "chocolate-city",
+    "title": "Chocolate City",
+    "artist": "Parliament",
+    "artistId": "parliament",
+    "year": 1975,
+    "label": "Casablanca",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk"
+    ],
+    "albumDNA": "Chocolate City came out on Casablanca in 1975, produced by George Clinton and built around Washington, D.C., where the band had a large following; the sleeve renders the Capitol, the Washington Monument and the Lincoln Memorial in chocolate. It reached number 91 on the Billboard 200 and number 18 on the soul albums chart, with the title track peaking at number 24 R&B and number 94 pop. The record marks the start of the Clinton, Bootsy Collins and Bernie Worrell writing partnership and the first Parliament appearance by vocalist Glenn Goins."
+  },
+  {
+    "id": "gratitude",
+    "title": "Gratitude",
+    "artist": "Earth, Wind & Fire",
+    "artistId": "earth-wind-and-fire",
+    "year": 1975,
+    "label": "Columbia",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "soul",
+      "live"
+    ],
+    "albumDNA": "Gratitude is a double album issued by Columbia Records on 11 November 1975, three sides drawn from live performances and one side of new studio recordings, produced by Maurice White with Charles Stepney and Joe Wissert. It spent three weeks at number 1 on the Billboard 200 and six weeks at number 1 on the Top R&B/Hip-Hop Albums chart, and is certified triple platinum by the RIAA. The studio-side single \"Sing a Song\" reached number 5 on the Hot 100 and number 1 on Hot Soul Songs."
+  },
+  {
+    "id": "honey",
+    "title": "Honey",
+    "artist": "Ohio Players",
+    "artistId": "ohio-players",
+    "year": 1975,
+    "label": "Mercury",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "r&b"
+    ],
+    "albumDNA": "Honey was recorded between February and June 1975 at Paragon Studios in Chicago and released by Mercury Records on 16 August 1975. It peaked at number 2 on the Billboard 200 and spent three weeks at number 1 on the Top R&B/Hip-Hop Albums chart. \"Love Rollercoaster,\" issued as a single on 9 November 1975, topped both the Hot 100 and the Hot Soul Singles chart; the scream heard in it, long attached to an urban legend about the album's cover model, was identified by band member Jimmy \"Diamond\" Williams as a screech made by pianist Billy Beck."
   },
   {
     "id": "mothership-connection",
@@ -84,8 +1504,723 @@
     "year": 1975,
     "label": "Casablanca",
     "era": "pfunk-boogie",
-    "genres": ["p-funk", "funk", "psychedelic funk"],
+    "genres": [
+      "p-funk",
+      "funk",
+      "psychedelic funk"
+    ],
     "albumDNA": "Mothership Connection (15 December 1975, Casablanca) was Parliament's first album with the former James Brown horn players Maceo Parker and Fred Wesley, alongside Bootsy Collins on bass and Bernie Worrell on keyboards. Three singles came off it in 1976, among them \"Tear the Roof Off the Sucker (Give Up the Funk)\". It was Parliament's first record certified gold, later went platinum, peaked at number 13 on the Billboard 200, and was added to the National Recording Registry in 2011."
+  },
+  {
+    "id": "pressure-sensitive",
+    "title": "Pressure Sensitive",
+    "artist": "Ronnie Laws",
+    "artistId": "ronnie-laws",
+    "year": 1975,
+    "label": "Blue Note",
+    "era": "pfunk-boogie",
+    "genres": [
+      "jazz-funk",
+      "jazz fusion"
+    ],
+    "albumDNA": "Pressure Sensitive (1975) was saxophonist Ronnie Laws's debut album, released on Blue Note and produced by George Butler with Wayne Henderson of the Crusaders. Laws plays tenor and soprano saxophone and flute alongside Joe Sample on clavinet and electric piano, Roland Bautista on guitar and Jerry Peters on keyboards, with Wilton Felder playing electric bass on one track. The album reached number 25 on the Billboard Top Soul Albums chart and includes \"Always There\", which Laws co-wrote with William Jeffrey, and a version of Stevie Wonder's \"Tell Me Something Good\"."
+  },
+  {
+    "id": "thats-the-way-of-the-world",
+    "title": "That's the Way of the World",
+    "artist": "Earth, Wind & Fire",
+    "artistId": "earth-wind-and-fire",
+    "year": 1975,
+    "label": "Columbia",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "soul",
+      "r&b"
+    ],
+    "albumDNA": "Released by Columbia Records on 3 March 1975 as the soundtrack to the film of the same name, That's the Way of the World was produced by Maurice White and Charles Stepney and spent three weeks at number 1 on the Billboard 200 and five weeks atop the Top Soul Albums chart. It is certified triple platinum by the RIAA. The opening single \"Shining Star\" topped both the Hot 100 and Hot Soul Songs and won the Grammy for Best R&B Performance by a Duo or Group with Vocals; the album entered the Grammy Hall of Fame in 2004."
+  },
+  {
+    "id": "why-cant-we-be-friends",
+    "title": "Why Can't We Be Friends?",
+    "artist": "War",
+    "artistId": "war",
+    "year": 1975,
+    "label": "United Artists",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "rock"
+    ],
+    "albumDNA": "Why Can't We Be Friends? (16 June 1975) was War's seventh studio album, recorded in 1974 at Sound City in Van Nuys, California and produced by Jerry Goldstein with Lonnie Jordan and Howard Scott as associate producers. The seven-piece lineup had Lee Oskar on harmonica, Charles Miller on saxophones and clarinet, B.B. Dickerson on bass, Harold Brown on drums and Papa Dee Allen on congas and bongos. It reached number 8 on the Billboard 200 and number 1 on the US R&B albums chart, and both of its singles, the title track and \"Low Rider\", were nominated at the 1976 Grammy Awards."
+  },
+  {
+    "id": "look-out-for-1",
+    "title": "Look Out for #1",
+    "artist": "The Brothers Johnson",
+    "artistId": "brothers-johnson",
+    "year": 1976,
+    "label": "A&M",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "soul",
+      "disco"
+    ],
+    "albumDNA": "Look Out for #1 (1976) was the Brothers Johnson's debut album, produced by Quincy Jones, with George Johnson on lead guitar and vocals and Louis Johnson on bass, supported by Harvey Mason on drums, Dave Grusin on keyboards, Ralph MacDonald on percussion and Toots Thielemans on harmonica. It reached number 9 on the Billboard 200, number 1 on the Top Soul Albums chart and number 3 on the jazz albums chart, and was certified platinum by the RIAA. \"I'll Be Good to You\" went to number 1 R&B and number 3 pop, and \"Get the Funk Out Ma Face\" reached number 4 R&B."
+  },
+  {
+    "id": "stretchin-out",
+    "title": "Stretchin' Out in Bootsy's Rubber Band",
+    "artist": "Bootsy's Rubber Band",
+    "artistId": "bootsy-collins",
+    "year": 1976,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "The first album by Bootsy's Rubber Band, a Parliament-Funkadelic offshoot led by bassist William \"Bootsy\" Collins, came out on Warner Bros. on 30 January 1976 after sessions at United Sound Systems in Detroit. Collins and George Clinton produced, with Bernie Worrell on keyboards, Phelps Collins and Garry Shider on guitars, Maceo Parker on saxophone and Fred Wesley on trombone. It reached number 59 on the Billboard 200 and number 10 on the R&B albums chart, and \"Stretchin' Out (In a Rubber Band)\" and \"I'd Rather Be with You\" reached numbers 18 and 25 R&B."
+  },
+  {
+    "id": "the-clones-of-dr-funkenstein",
+    "title": "The Clones of Dr. Funkenstein",
+    "artist": "Parliament",
+    "artistId": "parliament",
+    "year": 1976,
+    "label": "Casablanca",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk"
+    ],
+    "albumDNA": "Parliament's fifth album was recorded in 1976 at United Sound in Detroit and Hollywood Sound in Hollywood, produced by George Clinton and released on Casablanca. Horn arrangements come from former James Brown bandleader Fred Wesley, with Maceo Parker and the Brecker brothers in the section, Bernie Worrell on keyboards and synthesizers and Jerome Brailey and Bootsy Collins on drums. It reached number 20 on the Billboard 200 and number 3 R&B and was certified gold; the singles \"Do That Stuff\" and \"Dr. Funkenstein\" peaked at 22 and 43."
+  },
+  {
+    "id": "ahh-the-name-is-bootsy",
+    "title": "Ahh... The Name Is Bootsy, Baby!",
+    "artist": "Bootsy's Rubber Band",
+    "artistId": "bootsy-collins",
+    "year": 1977,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk",
+      "psychedelic soul"
+    ],
+    "albumDNA": "Released on Warner Bros. on 15 January 1977, the second Bootsy's Rubber Band album was recorded in 1976 at United Sound Systems in Detroit and Hollywood Sound Recorders, produced by Bootsy Collins and George Clinton. It reached number 1 on Billboard's Top R&B/Soul albums chart, the first P-Funk release to do so and went to number 16 on the Billboard 200. Bernie Worrell plays keyboards and Maceo Parker and the Brecker brothers handle horns; the single \"The Pinocchio Theory\" peaked at number 6 R&B and \"Can't Stay Away\" at number 19."
+  },
+  {
+    "id": "all-n-all",
+    "title": "All 'n All",
+    "artist": "Earth, Wind & Fire",
+    "artistId": "earth-wind-and-fire",
+    "year": 1977,
+    "label": "Columbia",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "soul",
+      "r&b"
+    ],
+    "albumDNA": "All 'n All came out on Columbia Records on 21 November 1977, recorded that August at Hollywood Sound Recorders, The Burbank Studios and Sunset Sound in Los Angeles, with Maurice White producing after a month-long trip to Argentina and Brazil that shaped its Latin percussion. It reached number 3 on the Billboard 200 and number 1 on the Top R&B/Hip-Hop Albums chart, and is certified triple platinum by the RIAA. \"Serpentine Fire\" went to number 1 R&B, and the instrumental \"Runnin'\" won the Grammy for Best R&B Instrumental Performance."
+  },
+  {
+    "id": "funkentelechy-vs-the-placebo-syndrome",
+    "title": "Funkentelechy vs. the Placebo Syndrome",
+    "artist": "Parliament",
+    "artistId": "parliament",
+    "year": 1977,
+    "label": "Casablanca",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk"
+    ],
+    "albumDNA": "Released on Casablanca on 28 November 1977, Parliament's sixth studio album was cut in 1976 and 1977 at United Sound Systems in Detroit and Hollywood Sound, produced by George Clinton, and framed as a loose concept record within the P-Funk mythology. It reached number 13 on the Billboard 200 and number 2 on the R&B albums chart and was certified platinum. \"Flash Light\", issued as a single on 28 January 1978, went to number 1 R&B and runs on a Minimoog bass line played by Bernie Worrell."
+  },
+  {
+    "id": "slave",
+    "title": "Slave",
+    "artist": "Slave",
+    "artistId": "slave",
+    "year": 1977,
+    "label": "Cotillion",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "soul",
+      "disco"
+    ],
+    "albumDNA": "Slave (April 1977) was the band's debut album, recorded at Century Sound in Sayreville, New Jersey and produced by Jeff Dixon, with Mark \"Mr. Mark\" Adams on bass, Mark Hicks and Danny Webster on guitars, Steve Washington and Floyd Miller on trumpet and vocals and Tom Dozier on drums. It reached number 22 on the Billboard 200 and number 6 on the Top R&B/Hip-Hop Albums chart, and was certified gold by the RIAA on 14 June 1977. The single \"Slide\" topped the Hot R&B/Hip-Hop Songs chart and reached number 32 on the Hot 100."
+  },
+  {
+    "id": "one-nation-under-a-groove",
+    "title": "One Nation Under a Groove",
+    "artist": "Funkadelic",
+    "artistId": "funkadelic",
+    "year": 1978,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "p-funk",
+      "funk",
+      "funk rock"
+    ],
+    "albumDNA": "Funkadelic's tenth studio album was released on Warner Bros. on 22 September 1978, recorded in 1977 and 1978 at United Sound Studio in Detroit with one track cut live on 15 April 1978 at the Monroe Civic Center in Monroe, Louisiana. George Clinton produced, and the band included Walter \"Junie\" Morrison on keyboards in his first appearance with the group, Bernie Worrell on keyboards, Michael Hampton and Garry Shider on guitars, Bootsy Collins on bass and Jerome Brailey on drums. It topped the Billboard R&B albums chart, reached number 16 on the Billboard 200, and was certified platinum."
+  },
+  {
+    "id": "fatback-xii",
+    "title": "Fatback XII",
+    "artist": "Fatback",
+    "artistId": "fatback",
+    "year": 1979,
+    "label": "Spring",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "disco",
+      "old-school hip hop"
+    ],
+    "albumDNA": "Fatback XII (1979) came out on Spring Records from the New York band led by drummer and founder Bill \"Fatback\" Curtis, and reached number 16 on the US R&B albums chart. It carries \"King Tim III (Personality Jock)\", rapped by Timothy Washington and engineered by Delano \"Rock\" McLaurin, which is generally considered the first commercially released hip hop single and shipped shortly before the Sugarhill Gang's \"Rapper's Delight\". Issued as the B-side of \"You're My Candy Sweet\", it outperformed the A-side, peaking at number 26 on the Billboard R&B chart against the A-side's number 67."
+  },
+  {
+    "id": "off-the-wall",
+    "title": "Off the Wall",
+    "artist": "Michael Jackson",
+    "artistId": "michael-jackson",
+    "year": 1979,
+    "label": "Epic",
+    "era": "pfunk-boogie",
+    "genres": [
+      "disco",
+      "funk",
+      "pop"
+    ],
+    "albumDNA": "Off the Wall (10 August 1979) was Michael Jackson's fifth solo album and the first he made with producer Quincy Jones, cut with Louis Johnson on bass, John Robinson on drums, Greg Phillinganes and George Duke on keyboards, horn arrangements by Jerry Hey and engineering by Bruce Swedien. It peaked at number 3 on the Billboard 200, topped the Top Black Albums chart, and has been certified diamond by the RIAA for 10 million US copies. \"Don't Stop 'Til You Get Enough\" and \"Rock with You\" both reached number 1 on the Hot 100, and the former won the 1980 Grammy for Best Male R&B Vocal Performance."
+  },
+  {
+    "id": "risque",
+    "title": "Risqué",
+    "artist": "Chic",
+    "artistId": "chic",
+    "year": 1979,
+    "label": "Atlantic",
+    "era": "pfunk-boogie",
+    "genres": [
+      "disco",
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Risqué (30 July 1979) was Chic's third studio album, produced by Nile Rodgers and Bernard Edwards and recorded at the Power Station in New York, with Rodgers on guitar, Edwards on bass, Tony Thompson on drums and Alfa Anderson and Luci Martin on lead vocals. It reached number 5 on the Billboard 200 and number 2 on the US R&B albums chart, and was certified platinum by the RIAA. The single \"Good Times\" went to number 1 on both the US pop and R&B charts and number 5 in the UK."
+  },
+  {
+    "id": "dirty-mind",
+    "title": "Dirty Mind",
+    "artist": "Prince",
+    "artistId": "prince",
+    "year": 1980,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "new wave",
+      "r&b"
+    ],
+    "albumDNA": "Dirty Mind, Prince's third album, came out on Warner Bros. Records on 8 October 1980, built from home-studio recordings made at his house near Lake Minnetonka, Minnesota, with Prince producing and playing vocals, guitar, bass, drums and keyboards. Doctor Fink adds keyboards and Lisa Coleman spoken vocals. It reached number 45 on the Billboard 200 and number 7 on the Top R&B/Hip-Hop Albums chart, was certified gold by the RIAA on 6 June 1984, and produced the singles \"Uptown\" and \"When You Were Mine.\""
+  },
+  {
+    "id": "winelight",
+    "title": "Winelight",
+    "artist": "Grover Washington Jr.",
+    "artistId": "grover-washington-jr",
+    "year": 1980,
+    "label": "Elektra",
+    "era": "pfunk-boogie",
+    "genres": [
+      "smooth jazz",
+      "jazz-funk"
+    ],
+    "albumDNA": "Winelight (24 October 1980) was produced by Grover Washington Jr. with Ralph MacDonald and recorded with Marcus Miller on bass, Steve Gadd on drums, Richard Tee on Fender Rhodes and Eric Gale on guitars, Washington playing alto, soprano and tenor saxophone. It reached number 5 on the Billboard 200 and number 1 on the Top Jazz Albums chart, and was certified double platinum by the RIAA. The album won the Grammy Award for Best Jazz Fusion Performance, and \"Just the Two of Us\", sung by Bill Withers, reached number 2 on the US pop chart."
+  },
+  {
+    "id": "zapp",
+    "title": "Zapp",
+    "artist": "Zapp",
+    "artistId": "zapp",
+    "year": 1980,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "electro-funk",
+      "boogie"
+    ],
+    "albumDNA": "Zapp's self-titled debut appeared on Warner Bros. Records in July 1980, recorded at United Sound Studios in Detroit with Bootsy Collins and Roger Troutman producing. The band was built around the Troutman brothers, Roger on vocals, keyboards, guitar and talk box, Terry on bass, Lester on drums and Larry on percussion. It went to number 1 on the Billboard Top R&B/Hip-Hop Albums chart for two weeks and was certified gold by the RIAA in November 1980; the talk-box single \"More Bounce to the Ounce\" spent two weeks at number 2 on the R&B chart."
+  },
+  {
+    "id": "street-songs",
+    "title": "Street Songs",
+    "artist": "Rick James",
+    "artistId": "rick-james",
+    "year": 1981,
+    "label": "Gordy",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "punk-funk",
+      "r&b"
+    ],
+    "albumDNA": "Street Songs was released by Gordy Records on 7 April 1981 and self-produced by Rick James. It reached number 3 on the Billboard 200 and held number 1 on the Top R&B/Hip-Hop Albums chart for 20 weeks, earning RIAA platinum certification. Teena Marie sings lead with James on \"Fire and Desire\", Stevie Wonder plays harmonica on \"Mr. Policeman\" and The Temptations sing background; \"Super Freak\" reached number 16 on the Hot 100 and \"Give It to Me Baby\" number 1 R&B."
+  },
+  {
+    "id": "the-many-facets-of-roger",
+    "title": "The Many Facets of Roger",
+    "artist": "Roger",
+    "artistId": "roger",
+    "year": 1981,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "electro-funk",
+      "blues"
+    ],
+    "albumDNA": "Roger Troutman's first solo album, credited simply to Roger, was recorded in Detroit and released by Warner Bros. in 1981, with Troutman handling vocals, guitars, keyboards and synthesizers, his brother Larry on congas and percussion, and Zapp Troutman on bass. It reached number 26 on the Billboard 200 and number 1 on the Top R&B/Hip-Hop Albums chart, and sold over a million copies on the strength of \"So Ruff, So Tuff\" and a cover of Marvin Gaye's \"I Heard It Through the Grapevine\" that returned the song to number 1 on the R&B singles chart and reached number 79 pop. Troutman's vocal sound came from a talk box, a custom Electro-Harmonix Golden Throat run through a Moog synthesizer."
+  },
+  {
+    "id": "1999",
+    "title": "1999",
+    "artist": "Prince",
+    "artistId": "prince",
+    "year": 1982,
+    "label": "Warner Bros.",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "synth-funk",
+      "pop"
+    ],
+    "albumDNA": "1999 is Prince's fifth album, a double LP released by Warner Bros. Records on 27 October 1982 and produced entirely by Prince, with arrangements leaning heavily on synthesizers and the Linn LM-1 drum machine. It peaked at number 9 on the Billboard 200 and number 4 on the Top R&B/Hip-Hop Albums chart and is certified 4x platinum by the RIAA. \"Little Red Corvette\" reached number 6 on the Hot 100, and its video along with that for the title track went into heavy MTV rotation; the album was inducted into the Grammy Hall of Fame in 2008."
+  },
+  {
+    "id": "computer-games",
+    "title": "Computer Games",
+    "artist": "George Clinton",
+    "artistId": "george-clinton",
+    "year": 1982,
+    "label": "Capitol",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "electro-funk"
+    ],
+    "albumDNA": "Computer Games, released by Capitol Records on 5 November 1982, was George Clinton's debut solo album, made with musicians from the disbanded Parliament-Funkadelic collective including Bootsy Collins, Bernie Worrell, Eddie Hazel, Garry Shider and Junie Morrison. It reached number 40 on the Billboard 200 and number 3 on the Top R&B/Hip-Hop Albums chart. The second single, \"Atomic Dog,\" produced by Clinton with Ted Currier and issued in December 1982, went to number 1 on the US R&B chart while failing to enter the Hot 100."
+  },
+  {
+    "id": "drop-the-bomb",
+    "title": "Drop the Bomb",
+    "artist": "Trouble Funk",
+    "artistId": "trouble-funk",
+    "year": 1982,
+    "label": "Sugar Hill",
+    "era": "pfunk-boogie",
+    "genres": [
+      "go-go",
+      "funk",
+      "old-school hip hop"
+    ],
+    "albumDNA": "Drop the Bomb came out in 1982 on Sugar Hill Records, the New Jersey rap label, and carried the Washington, D.C. go-go band's ten-piece lineup: Tony Fisher on lead vocals and bass, Emmett Nixon on drums, Chester \"T-Bone\" Davis on guitar, James Avery and Robert Reed on keyboards, and a five-man horn and percussion section. The title track and \"Pump Me Up\" have been sampled repeatedly in hip hop, \"Pump Me Up\" turning up in Public Enemy's \"Fight the Power\" and MARRS's \"Pump Up the Volume.\" Robert Christgau graded the record A-minus."
+  },
+  {
+    "id": "gap-band-iv",
+    "title": "Gap Band IV",
+    "artist": "The Gap Band",
+    "artistId": "the-gap-band",
+    "year": 1982,
+    "label": "Total Experience",
+    "era": "pfunk-boogie",
+    "genres": [
+      "funk",
+      "boogie",
+      "r&b"
+    ],
+    "albumDNA": "Gap Band IV was released on 17 May 1982 by Total Experience Records, the label started by the group's producer Lonnie Simmons, and made by the three Wilson brothers, Charlie on keyboards and vocals, Ronnie on trumpet and keyboards, and Robert on bass and guitar. It reached number 1 on the Billboard Top Soul Albums chart and number 14 on the pop albums chart, and is certified platinum. \"Early in the Morning\" and \"Outstanding\" both went to number 1 R&B, and \"You Dropped a Bomb on Me\" reached number 2 R&B and number 31 on the Hot 100."
+  },
+  {
+    "id": "straight-from-the-heart",
+    "title": "Straight from the Heart",
+    "artist": "Patrice Rushen",
+    "artistId": "patrice-rushen",
+    "year": 1982,
+    "label": "Elektra",
+    "era": "pfunk-boogie",
+    "genres": [
+      "post-disco",
+      "r&b",
+      "jazz-pop"
+    ],
+    "albumDNA": "Straight from the Heart (14 April 1982) was produced by Patrice Rushen with Charles Mims Jr., recorded with Freddie Washington on bass, Paul Jackson Jr. on guitar, Gerald Albright on saxophone and Melvin Webb on drums. It reached number 14 on the Billboard 200, number 4 on the Top R&B Albums chart and number 24 in the UK. Lead single \"Forget Me Nots\", co-written by Rushen, Washington and Terri McFaddin, went to number 23 on the Hot 100, number 4 R&B and number 8 in the UK, and brought Rushen two 1983 Grammy nominations, for Best Female R&B Vocal Performance and, for \"Number One\", Best R&B Instrumental Performance."
+  },
+  {
+    "id": "future-shock",
+    "title": "Future Shock",
+    "artist": "Herbie Hancock",
+    "artistId": "herbie-hancock",
+    "year": 1983,
+    "label": "Columbia",
+    "era": "pfunk-boogie",
+    "genres": [
+      "electro-funk",
+      "instrumental hip hop",
+      "jazz-funk"
+    ],
+    "albumDNA": "Future Shock (15 August 1983) was co-produced by Herbie Hancock and the band Material, with Bill Laswell on electric bass, Grand Mixer D.ST on turntables, Sly Dunbar on drums, Pete Cosey on guitar and Hancock on synthesizers and Fairlight CMI. The album was certified platinum by the RIAA and reached number 27 in the UK. Its single \"Rockit\" topped the US dance chart, reached number 6 R&B and number 8 in the UK, won the Grammy Award for Best R&B Instrumental Performance, and took five prizes at the 1984 MTV Video Music Awards."
+  },
+  {
+    "id": "in-the-jungle-groove",
+    "title": "In the Jungle Groove",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1986,
+    "label": "Polydor",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "compilation",
+      "breakbeat"
+    ],
+    "albumDNA": "Polydor issued this compilation in August 1986, drawing on James Brown recordings made between September 1969 and July 1971 and mixing previously unreleased tracks, alternate takes and remixes; Cliff White and Tim Rogers assembled it. It carried the first album release of \"Funky Drummer,\" cut on 20 November 1969 in Cincinnati, whose drum break Clyde Stubblefield improvised. Rolling Stone placed the album at number 330 on its 2003 list of the 500 greatest albums."
+  },
+  {
+    "id": "sign-o-the-times",
+    "title": "Sign o' the Times",
+    "artist": "Prince",
+    "artistId": "prince",
+    "year": 1987,
+    "label": "Paisley Park / Warner Bros.",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "r&b",
+      "pop"
+    ],
+    "albumDNA": "Sign o' the Times was released on 31 March 1987 as a double album on Paisley Park and Warner Bros., assembled from three abandoned projects — Dream Factory, Camille and the triple-album Crystal Ball. Prince plays most of the record himself, covering vocals, guitars, bass, piano, synthesizers, Fairlight CMI, Hammond organ and Linn drum machines, with Wendy Melvoin, Lisa Coleman, Sheila E. and saxophonist Eric Leeds appearing on parts of it; four tracks use the pitch-shifted \"Camille\" vocal. It reached number 6 on the Billboard 200, was certified platinum by the RIAA, and produced three US top-10 singles in the title track (number 3), \"U Got the Look\" (number 2) and \"I Could Never Take the Place of Your Man\" (number 10)."
+  },
+  {
+    "id": "brand-new-heavies",
+    "title": "The Brand New Heavies",
+    "artist": "The Brand New Heavies",
+    "artistId": "the-brand-new-heavies",
+    "year": 1990,
+    "label": "Acid Jazz",
+    "era": "rare-groove-revival",
+    "genres": [
+      "acid jazz",
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "The Brand New Heavies released their self-titled debut on Acid Jazz Records in the UK on 16 April 1990, with Simon Bartholomew on guitar, Andrew Levy on bass and keyboards and Jan Kincaid on drums and keyboards, and Jaye Ella Ruth singing lead. Delicious Vinyl issued a reworked North American version in March 1991 with N'Dea Davenport on vocals, and the record reached number 17 on the US Top R&B/Hip-Hop Albums chart. A 1992 international reissue on FFRR took it to number 25 on the UK Albums Chart, and the BPI certified it silver on 1 January 1993."
+  },
+  {
+    "id": "roots-revisited",
+    "title": "Roots Revisited",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1990,
+    "label": "Minor Music",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Recorded in 1990 at A&R Recording in New York and Ligosa Sound Studios in Cincinnati and released on Minor Music, Roots Revisited puts Maceo Parker's alto saxophone alongside two other James Brown alumni, trombonist Fred Wesley and tenor saxophonist Pee Wee Ellis, with Don Pullen on organ, Rodney Jones on guitar, Bill Stewart on drums and Bootsy Collins on bass. The program runs from Ray Charles's \"Them That Got\" and Charles Mingus's \"Better Get Hit In Yo' Soul\" to Curtis Mayfield's \"People Get Ready.\" The album spent ten weeks at the top of the Billboard Contemporary Jazz chart."
+  },
+  {
+    "id": "life-on-planet-groove",
+    "title": "Life on Planet Groove",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1992,
+    "label": "Minor Music",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz",
+      "live"
+    ],
+    "albumDNA": "Maceo Parker's band was taped over three nights, 5 to 7 March 1992, at the Stadtgarten in Cologne, with Fred Wesley on trombone, Pee Wee Ellis on tenor saxophone and flute, Larry Goldings on Hammond organ, Rodney Jones on guitar, Vincent Henry on bass and Kenwood Dennard on drums; the record marked Parker's first collaboration with Dutch alto saxophonist Candy Dulfer. The set stretches out on James Brown material, opening with a sixteen-minute \"Shake Everything You've Got\" and closing on \"Soul Power 92,\" and reached number 3 on the Billboard Jazz Albums chart."
+  },
+  {
+    "id": "emergency-on-planet-earth",
+    "title": "Emergency on Planet Earth",
+    "artist": "Jamiroquai",
+    "artistId": "jamiroquai",
+    "year": 1993,
+    "label": "Sony Soho Square",
+    "era": "rare-groove-revival",
+    "genres": [
+      "acid jazz",
+      "funk",
+      "jazz-funk"
+    ],
+    "albumDNA": "Jamiroquai's debut album came out on 14 June 1993 on Sony Soho Square and entered the UK Albums Chart at number one. The band on it was Jay Kay on vocals, Toby Smith on keyboards, Stuart Zender on bass, Nick Van Gelder on drums and Wallis Buchanan on didgeridoo. Four singles were drawn from the project, including \"Too Young to Die\" at number 10 and \"Blow Your Mind\" at number 12 in the UK, and the album was certified platinum in the UK, France and Japan."
+  },
+  {
+    "id": "practice-what-you-preach",
+    "title": "Practice What You Preach",
+    "artist": "The Poets of Rhythm",
+    "artistId": "the-poets-of-rhythm",
+    "year": 1993,
+    "label": "Soulciety",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "deep funk",
+      "retro-soul"
+    ],
+    "albumDNA": "Practice What You Preach was the debut album by the Munich band The Poets of Rhythm, released on Soulciety in 1993 with catalogue number ME 016/93. The group was led by brothers Jan and Max Weissenfeldt with Boris Geiger, and produced and arranged the record under the alias the Soul-Saints, one of several pseudonyms they used. Bobby Byrd wrote the liner notes, and Daptone Records later reissued the album."
+  },
+  {
+    "id": "west-coast-boogaloo",
+    "title": "West Coast Boogaloo",
+    "artist": "The Greyboy Allstars",
+    "artistId": "the-greyboy-allstars",
+    "year": 1994,
+    "label": "Greyboy",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul jazz",
+      "boogaloo",
+      "acid jazz"
+    ],
+    "albumDNA": "West Coast Boogaloo was the debut album by the Greyboy Allstars, self-released in 1994 on Greyboy Records, the imprint of San Diego DJ and producer Greyboy. The band was Karl Denson on saxophone, Robert Walter on keyboards, Mike Andrews (Elgin Park) on guitar, Chris Stillwell on bass and Zak Najor on drums, with Fred Wesley, trombonist with James Brown and leader of the J.B.'s, guesting on the record. Some pressings credit it to The Greyboy Allstars with Fred Wesley; Light in the Attic reissued the album on vinyl in 2020."
+  },
+  {
+    "id": "brown-sugar",
+    "title": "Brown Sugar",
+    "artist": "D'Angelo",
+    "artistId": "dangelo",
+    "year": 1995,
+    "label": "EMI",
+    "era": "rare-groove-revival",
+    "genres": [
+      "neo-soul",
+      "r&b",
+      "funk"
+    ],
+    "albumDNA": "D'Angelo's debut album was released by EMI on 3 July 1995, recorded across 1994 and 1995 with D'Angelo producing most of it himself alongside Bob Power, Ali Shaheed Muhammad and Raphael Saadiq. It peaked at number 22 on the Billboard 200 and number 4 on the Top R&B/Hip-Hop Albums chart, staying 65 weeks on the former, and the RIAA certified it platinum. \"Lady\" was the biggest of its four singles at number 2 R&B and number 10 pop, and earned a 1997 Grammy nomination for Best Male R&B Vocal Performance."
+  },
+  {
+    "id": "coolin-off",
+    "title": "Coolin' Off",
+    "artist": "Galactic",
+    "artistId": "galactic",
+    "year": 1996,
+    "label": "Fog City",
+    "era": "rare-groove-revival",
+    "genres": [
+      "new orleans funk",
+      "jazz-funk",
+      "acid jazz"
+    ],
+    "albumDNA": "Coolin' Off appeared on 30 July 1996 on Fog City Records and is the earliest album in Galactic's discography, produced, engineered and mixed by Dan Prothero. The New Orleans band plays as Stanton Moore on drums, Robert Mercurio on bass, Jeff Raines on guitar and Rich Vogel on keyboards, with Theryl DeClouet singing and a horn section of Erik Jekabson, Mark Mullins and Eric Traub. Its fourteen tracks run 54 minutes, from the fourteen-second \"Welcome to New Orleans\" to the three-part \"Everybody Wants Some\"; Capricorn reissued the record in 1998."
+  },
+  {
+    "id": "shack-man",
+    "title": "Shack-man",
+    "artist": "Medeski Martin & Wood",
+    "artistId": "medeski-martin-and-wood",
+    "year": 1996,
+    "label": "Gramavision",
+    "era": "rare-groove-revival",
+    "genres": [
+      "jazz-funk",
+      "organ",
+      "jam"
+    ],
+    "albumDNA": "Released 15 October 1996 on Gramavision and Rykodisc, Shack-man was recorded in June 1996 partly at The Shack in Hawaii, a building running on solar power and generators, and partly at IIwII in Weehawken, New Jersey. John Medeski plays Hammond B3, clavinet, Wurlitzer, Pianet and toy piano, Chris Wood acoustic and electric basses and guitars, Billy Martin drums and percussion; the trio co-produced with David Baker. \"Bubblehouse\" and \"Strance of the Spirit Red Gator\" come from these sessions."
+  },
+  {
+    "id": "combustication",
+    "title": "Combustication",
+    "artist": "Medeski Martin & Wood",
+    "artistId": "medeski-martin-and-wood",
+    "year": 1998,
+    "label": "Blue Note",
+    "era": "rare-groove-revival",
+    "genres": [
+      "jazz-funk",
+      "organ",
+      "acid jazz"
+    ],
+    "albumDNA": "Recorded at the Magic Shop in New York and released on 11 August 1998, Combustication was Medeski Martin & Wood's first record for Blue Note and their first with a turntablist: DJ Logic scratches on three of the twelve tracks and poet Steve Cannon delivers spoken word on another. John Medeski plays keyboards, Chris Wood basses and bass drum, Billy Martin drums and percussion. The set includes an instrumental reading of Sly and the Family Stone's \"Everyday People\" and the traditional Hawaiian \"No Ke Ano Ahiahi.\""
+  },
+  {
+    "id": "funk-overload",
+    "title": "Funk Overload",
+    "artist": "Maceo Parker",
+    "artistId": "maceo-parker",
+    "year": 1998,
+    "label": "What Are Records?",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Cut in February 1998 at Dan's House of Love in New York and released that August by What Are Records?, Funk Overload was produced by Daniel Wise with Maceo Parker, who plays alto saxophone and sings alongside Fred Wesley on trombone, Ron Tooley on trumpet, Vincent Henry on tenor saxophone, Will Boulware on Hammond B3 and Jamal Thomas on drums. Parker's son Corey raps on three tracks, and the eleven-song program includes covers of Marvin Gaye's \"Let's Get It On\" and \"Inner City Blues.\" It peaked at number 43 on the Billboard Jazz Albums chart."
+  },
+  {
+    "id": "lets-get-a-groove-on",
+    "title": "Let's Get a Groove On",
+    "artist": "Lee Fields",
+    "artistId": "lee-fields",
+    "year": 1998,
+    "label": "Desco",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "deep funk",
+      "soul"
+    ],
+    "albumDNA": "Let's Get a Groove On was released on Desco Records in 1998, some three decades after Lee Fields cut his first single \"Bewildered\" for Bedford Records in 1969. Sharon Jones, then still early in her own recording career, sings background vocals on the album, which Gabriel Roth worked on for the label. Daptone Records remastered and reissued it in 2020, the first time the tapes had been reworked since the original release."
+  },
+  {
+    "id": "sugars-boogaloo",
+    "title": "Sugar's Boogaloo",
+    "artist": "Sugarman Three",
+    "artistId": "sugarman-3",
+    "year": 1998,
+    "label": "Desco",
+    "era": "rare-groove-revival",
+    "genres": [
+      "boogaloo",
+      "funk",
+      "soul jazz"
+    ],
+    "albumDNA": "Sugar's Boogaloo was the debut album by the Sugarman Three, released on Desco Records in 1998 and credited on the original vinyl and CD to \"Sugarman Three\". The group had formed in New York City in 1996 around Neal Sugarman on tenor saxophone, Adam Scone on Hammond organ and Rudy Albin on drums, and the ten-track set mixes originals with covers of \"Papa's Got a Brand New Bag\", \"Sunshine Superman\" and \"Susie Q\". Daptone Records re-released it in 2006."
+  },
+  {
+    "id": "turn-it-out",
+    "title": "Turn It Out",
+    "artist": "Soulive",
+    "artistId": "soulive",
+    "year": 2000,
+    "label": "Velour Recordings",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "funk"
+    ],
+    "albumDNA": "Turn It Out was Soulive's first full-length album, released by Velour Recordings in 2000, with a re-release following in 2002. The group is an organ trio: Neal Evans on Hammond B-3, his brother Alan Evans on drums and Eric Krasno on guitar. Guest musicians on the record include guitarist John Scofield, bassist Oteil Burbridge and saxophonist Sam Kininger."
+  },
+  {
+    "id": "voodoo",
+    "title": "Voodoo",
+    "artist": "D'Angelo",
+    "artistId": "dangelo",
+    "year": 2000,
+    "label": "Virgin",
+    "era": "rare-groove-revival",
+    "genres": [
+      "neo-soul",
+      "funk",
+      "r&b"
+    ],
+    "albumDNA": "Voodoo came out on 25 January 2000 on Virgin, through D'Angelo's Cheeba Sound imprint in the US, and was recorded at Electric Lady Studios in New York between 1998 and 1999 with Russell Elevado engineering. The core players were Questlove on drums, who co-wrote four songs, Pino Palladino on bass, Roy Hargrove on trumpet and flugelhorn and Charlie Hunter on eight-string guitar, with additional production from DJ Premier and Raphael Saadiq. It entered the Billboard 200 at number one on 320,000 copies, was certified platinum on 1 March 2000, and won the 2001 Grammy for Best R&B Album, while \"Untitled (How Does It Feel)\" took Best Male R&B Vocal Performance."
+  },
+  {
+    "id": "dance-lesson-2",
+    "title": "Dance Lesson #2",
+    "artist": "Karl Denson",
+    "artistId": "karl-denson",
+    "year": 2001,
+    "label": "Blue Note",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul jazz",
+      "funk",
+      "acid jazz"
+    ],
+    "albumDNA": "Dance Lesson #2 was released in 2001 as saxophonist and flautist Karl Denson's first album for Blue Note, cut while he was also leading Karl Denson's Tiny Universe. The session cast draws on both jazz and groove circles: Chris Wood of Medeski, Martin & Wood on bass, guitarists Melvin Sparks and Charlie Hunter, organists Leon Spencer Jr. and Ron Levy, former Greyboy Allstars drummer Zak Najor, percussionist E.J. Rodriguez and turntablist DJ Logic."
+  },
+  {
+    "id": "doin-something",
+    "title": "Doin' Something",
+    "artist": "Soulive",
+    "artistId": "soulive",
+    "year": 2001,
+    "label": "Blue Note",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "funk"
+    ],
+    "albumDNA": "Doin' Something was released on 13 March 2001 and was Soulive's first album for Blue Note Records, recorded in New York City with Eric Krasno on guitar, Neal Evans on Hammond B3 organ, Wurlitzer and piano, and Alan Evans on drums. The horn arrangements were written by Fred Wesley, the trombonist from James Brown's band, together with Jacques Schwarz-Bart. Production was handled by Jeff Krasno, Bob Brockmann and Yaron Fuchs."
+  },
+  {
+    "id": "dap-dippin",
+    "title": "Dap Dippin' with Sharon Jones and the Dap-Kings",
+    "artist": "Sharon Jones & the Dap-Kings",
+    "artistId": "sharon-jones",
+    "year": 2002,
+    "label": "Daptone",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "soul",
+      "retro-soul"
+    ],
+    "albumDNA": "Released on 14 May 2002 as catalogue number DAP-001, this was the debut album by Sharon Jones & the Dap-Kings and the first full-length record Daptone Records ever issued. It was produced by Gabriel Roth under his Bosco Mann name, with Roth on bass, Leon Michels on tenor saxophone, Homer Steinweiss on drums and Victor Axelrod on organ behind Jones. A 2014 remastered edition added \"Will You Be True\" and \"Cut That Line\" to the original twelve-track sequence."
+  },
+  {
+    "id": "outta-here",
+    "title": "Outta Here",
+    "artist": "Lettuce",
+    "artistId": "lettuce",
+    "year": 2002,
+    "label": "Velour",
+    "era": "rare-groove-revival",
+    "genres": [
+      "funk",
+      "jazz-funk",
+      "deep funk"
+    ],
+    "albumDNA": "Outta Here was Lettuce's debut studio album, released on Velour Recordings on 16 July 2002, roughly a decade after the members first met at a Berklee College of Music summer program in 1992. The band on the record was Eric Krasno and Adam Smirnoff on guitars, Jeff Bhasker on keyboards, Erick Coomes on bass, Adam Deitch on drums, Sam Kininger on alto saxophone and Ryan Zoidis on tenor. Guests include Fred Wesley on trombone, John Scofield on guitar and Soulive's Neal Evans on Hammond B-3."
+  },
+  {
+    "id": "who-is-this-america",
+    "title": "Who Is This America?",
+    "artist": "Antibalas",
+    "artistId": "antibalas",
+    "year": 2004,
+    "label": "Ropeadope",
+    "era": "rare-groove-revival",
+    "genres": [
+      "afrobeat",
+      "funk"
+    ],
+    "albumDNA": "Who Is This America? was the third album by the Brooklyn afrobeat band Antibalas, released in 2004 on Ropeadope Records and recorded and mixed at Daptone's studio in Brooklyn. Antibalas was founded in 1998 by Martín Perna and settled into a core of eleven members in its first year, taking its cue from Fela Kuti's Africa 70 and Eddie Palmieri's Harlem River Drive Orchestra. The CD edition was manufactured and marketed by Rykodisc under licence from Artemis Records."
+  },
+  {
+    "id": "naturally",
+    "title": "Naturally",
+    "artist": "Sharon Jones & the Dap-Kings",
+    "artistId": "sharon-jones",
+    "year": 2005,
+    "label": "Daptone",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul",
+      "funk",
+      "retro-soul"
+    ],
+    "albumDNA": "Naturally, the second Sharon Jones & the Dap-Kings album, came out on 25 January 2005 on Daptone Records as DAP-004, produced by Gabriel Roth under the name Bosco Mann. Roth wrote most of the ten tracks; the exception is a cover of Woody Guthrie's \"This Land Is Your Land\", and Lee Fields guests on \"Stranded in Your Love\". The record also carries \"How Long Do I Have to Wait for You?\""
   },
   {
     "id": "sounding-out-the-city",
@@ -95,8 +2230,261 @@
     "year": 2005,
     "label": "Truth & Soul",
     "era": "rare-groove-revival",
-    "genres": ["instrumental soul", "cinematic soul", "funk"],
+    "genres": [
+      "instrumental soul",
+      "cinematic soul",
+      "funk"
+    ],
     "albumDNA": "Sounding Out the City, released on 23 August 2005, was El Michels Affair's first full-length, issued by Truth & Soul, the Brooklyn label the group's bandleader Leon Michels co-founded the year before. The instrumental soul on it draws on library music and afrobeat."
+  },
+  {
+    "id": "the-budos-band",
+    "title": "The Budos Band",
+    "artist": "The Budos Band",
+    "artistId": "the-budos-band",
+    "year": 2005,
+    "label": "Daptone",
+    "era": "rare-groove-revival",
+    "genres": [
+      "afro-soul",
+      "instrumental funk",
+      "afrobeat"
+    ],
+    "albumDNA": "The self-titled debut by the Staten Island instrumental group came out on 29 November 2005 on Daptone Records. The eleven tracks include \"Up from the South\", \"Budos Theme\" and a reading of \"Sing a Simple Song\". AllMusic describes the band as a \"doom rock Afro-soul big band with a '70s touch\", drawing on psychedelia, Afro-funk, hard rock and late-1960s soul."
+  },
+  {
+    "id": "back-to-black",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "artistId": "amy-winehouse",
+    "year": 2006,
+    "label": "Island",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul",
+      "r&b",
+      "retro-soul"
+    ],
+    "albumDNA": "Back to Black was released on 27 October 2006 on Island Records, produced by Mark Ronson and Salaam Remi with the Dap-Kings as backing band. It entered the UK Albums Chart at number three and reached number one in January 2007, peaked at number two on the Billboard 200, and had sold about 20 million copies worldwide as of July 2015. At the 2008 Grammy Awards it won Best Pop Vocal Album, while \"Rehab\" took Record of the Year and Song of the Year."
+  },
+  {
+    "id": "100-days-100-nights",
+    "title": "100 Days, 100 Nights",
+    "artist": "Sharon Jones & the Dap-Kings",
+    "artistId": "sharon-jones",
+    "year": 2007,
+    "label": "Daptone",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul",
+      "funk",
+      "retro-soul"
+    ],
+    "albumDNA": "Recorded in 2006 at Daptone's House of Soul studio in New York City and released on 2 October 2007 as DAP-012, 100 Days, 100 Nights was produced by Gabriel Roth under his Bosco Mann name and runs 33:48. It reached number 194 on the Billboard 200, number 97 on the Top R&B/Hip-Hop Albums chart and number 3 on Top Heatseekers. Rhapsody later placed it ninth on its albums-of-the-decade list."
+  },
+  {
+    "id": "budos-band-ii",
+    "title": "The Budos Band II",
+    "artist": "The Budos Band",
+    "artistId": "the-budos-band",
+    "year": 2007,
+    "label": "Daptone",
+    "era": "rare-groove-revival",
+    "genres": [
+      "afro-soul",
+      "instrumental funk",
+      "afrobeat"
+    ],
+    "albumDNA": "The Budos Band II was released on 7 August 2007 on Daptone Records as DAP-011, recorded and mixed at Daptone's House of Soul studio in Bushwick, Brooklyn. The ten instrumentals include \"Chicago Falcon\", \"Budos Rising\", \"King Cobra\" and \"Origin of Man\". The band's core at the time included Jared Tankel on baritone saxophone, Thomas Brenneck on guitar, Mike Deller on organ, Daniel Foder on bass and Andrew Greene on trumpet."
+  },
+  {
+    "id": "make-the-road-by-walking",
+    "title": "Make the Road by Walking",
+    "artist": "Menahan Street Band",
+    "artistId": "menahan-street-band",
+    "year": 2008,
+    "label": "Dunham",
+    "era": "rare-groove-revival",
+    "genres": [
+      "instrumental soul",
+      "funk",
+      "afrobeat"
+    ],
+    "albumDNA": "The debut album by the Menahan Street Band was released on 14 October 2008 on Dunham Records, a Daptone subsidiary. Thomas Brenneck founded the group in 2007 while living on Menahan Street in Bushwick, Brooklyn, and plays guitar, bass, drums, piano, organ and vibraphone here alongside Leon Michels on tenor saxophone and flute, Dave Guy on trumpet, Nick Movshon on bass and Homer Steinweiss on drums. The title track was sampled by Jay-Z on \"Roc Boys (And the Winner Is)...\" from American Gangster, and other cuts have been sampled by Kid Cudi, 50 Cent, Kendrick Lamar and Ludacris."
+  },
+  {
+    "id": "enter-the-37th-chamber",
+    "title": "Enter the 37th Chamber",
+    "artist": "El Michels Affair",
+    "artistId": "el-michels-affair",
+    "year": 2009,
+    "label": "Fat Beats",
+    "era": "rare-groove-revival",
+    "genres": [
+      "instrumental soul",
+      "cinematic soul",
+      "funk"
+    ],
+    "albumDNA": "Released by Fat Beats on 21 April 2009, Enter the 37th Chamber is a fifteen-track set of live-band instrumental interpretations of Wu-Tang Clan material, including \"C.R.E.A.M.\", \"Bring Da Ruckus\", \"Protect Ya Neck\" and \"Shimmy Shimmy Ya\". El Michels Affair is led by saxophonist and organist Leon Michels with producer-engineer Jeff Silverman, drawing on session players from Sharon Jones & the Dap-Kings, the Budos Band and Antibalas. The project grew out of the band's earlier work backing Raekwon on stage."
+  },
+  {
+    "id": "my-world",
+    "title": "My World",
+    "artist": "Lee Fields & The Expressions",
+    "artistId": "lee-fields",
+    "year": 2009,
+    "label": "Truth & Soul",
+    "era": "rare-groove-revival",
+    "genres": [
+      "soul",
+      "funk",
+      "deep soul"
+    ],
+    "albumDNA": "My World was released in 2009 on Truth & Soul Records as catalogue number TSLP-007, and was the first album Lee Fields made with the Expressions, the label's house band assembled by multi-instrumentalist and producer Leon Michels. The eleven-track set includes \"Honey Dove\", \"Ladies\" and \"Do You Love Me (Like You Say You Do)\". It began a run of albums with the same band that continued through Faithful Man in 2012, Emma Jean in 2014 and Special Night in 2016."
+  },
+  {
+    "id": "toeachizown",
+    "title": "Toeachizown",
+    "artist": "Dâm-Funk",
+    "artistId": "dam-funk",
+    "year": 2009,
+    "label": "Stones Throw",
+    "era": "rare-groove-revival",
+    "genres": [
+      "modern funk",
+      "boogie",
+      "electro"
+    ],
+    "albumDNA": "Toeachizown is Damon Riddick's debut album as Dâm-Funk, recorded at his Funkmosphere Lab in Leimert Park, Los Angeles and issued by Stones Throw as a two-CD set on 20 October 2009, with Peanut Butter Wolf as executive producer. The material is arranged into five themed parts — LAtrik, Fly, Life, Hood and Sky — which were released digitally in advance and then collected as a five-LP box set in January 2010. The roughly two-hour set draws on 1980s post-disco, boogie and electro; Pitchfork rated it 8.2 and AllMusic four stars."
+  },
+  {
+    "id": "no-time-for-dreaming",
+    "title": "No Time for Dreaming",
+    "artist": "Charles Bradley",
+    "artistId": "charles-bradley",
+    "year": 2011,
+    "label": "Dunham / Daptone",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Charles Bradley's debut was released on 25 January 2011 on Dunham Records, a Daptone imprint, produced by Thomas Brenneck with the Menahan Street Band backing. Bradley was 62; he had spent years working Brooklyn clubs as a James Brown tribute act billed as Black Velvet before Daptone co-founder Gabriel Roth put him together with Brenneck. Singles were \"The World (Is Going Up in Flames)\" and a cover of Neil Young's \"Heart of Gold\", and the album reached number 37 on Billboard's Heatseekers Albums chart."
+  },
+  {
+    "id": "victim-of-love",
+    "title": "Victim of Love",
+    "artist": "Charles Bradley",
+    "artistId": "charles-bradley",
+    "year": 2013,
+    "label": "Dunham / Daptone",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "Bradley's second album came out on 2 April 2013 on Dunham/Daptone, again produced by Thomas Brenneck with the Menahan Street Band, running eleven tracks. Lead single \"Strictly Reserved for You\" was issued on 29 January 2013. The album reached number 130 on the Billboard 200 and number 17 on Top R&B/Hip-Hop Albums, and charted higher in Europe, hitting number 6 in Flanders and number 9 in the Netherlands."
+  },
+  {
+    "id": "bbng-iii",
+    "title": "III",
+    "artist": "BadBadNotGood",
+    "artistId": "badbadnotgood",
+    "year": 2014,
+    "label": "Innovative Leisure",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "instrumental hip-hop"
+    ],
+    "albumDNA": "III arrived on 6 May 2014 through Innovative Leisure and Pirates Blend and was the Toronto group's first album made entirely of original material rather than covers. Matthew Tavares played piano and keyboards, Chester Hansen bass, Alexander Sowinski drums and Leland Whitty saxophone, bass clarinet and strings, with the band co-producing alongside Frank Dukes. It topped the US Top Contemporary Jazz Albums chart, reached number 2 on Top Jazz Albums, and was longlisted for the 2014 Polaris Music Prize."
+  },
+  {
+    "id": "burnt-offering",
+    "title": "Burnt Offering",
+    "artist": "The Budos Band",
+    "artistId": "the-budos-band",
+    "year": 2014,
+    "label": "Daptone",
+    "era": "new-pocket",
+    "genres": [
+      "afro-soul",
+      "instrumental funk",
+      "psychedelic rock"
+    ],
+    "albumDNA": "Burnt Offering, released 27 October 2014 on Daptone Records, is the fourth studio album by the New York instrumental group The Budos Band, recorded live in the studio and produced and engineered by the band's guitarist Tom Brenneck. Reviewers noted the record's turn toward hard rock and heavy metal, with down-tuned guitar set against the group's afro-soul horn writing. The ten tracks include \"Into the Fog\", \"Magus Mountain\" and \"Trail of Tears\"."
+  },
+  {
+    "id": "give-the-people-what-they-want",
+    "title": "Give the People What They Want",
+    "artist": "Sharon Jones & the Dap-Kings",
+    "artistId": "sharon-jones",
+    "year": 2014,
+    "label": "Daptone",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "The fifth Sharon Jones & the Dap-Kings album was finished for an August 2013 release but held back roughly six months after Jones was diagnosed with bile-duct cancer and cancelled the band's summer touring. Daptone Records put it out on 14 January 2014, and it reached number 22 on the Billboard 200, number 1 on Independent Albums and number 6 on Top R&B/Hip-Hop Albums. It was nominated for Best R&B Album at the 57th Annual Grammy Awards."
+  },
+  {
+    "id": "jungle",
+    "title": "Jungle",
+    "artist": "Jungle",
+    "artistId": "jungle",
+    "year": 2014,
+    "label": "XL Recordings",
+    "era": "new-pocket",
+    "genres": [
+      "nu-disco",
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Jungle, released 14 July 2014 on XL Recordings, is the debut album by the London duo of Josh Lloyd-Watson and Tom McFarland, who worked under the initials \"J\" and \"T\" before revealing their identities. It reached number 7 on the UK Albums Chart and number 1 on the UK Independent Albums Chart, and was shortlisted for the 2014 Mercury Prize. Singles included \"Busy Earnin'\", \"Platoon\", \"The Heat\" and \"Time\"."
+  },
+  {
+    "id": "we-like-it-here",
+    "title": "We Like It Here",
+    "artist": "Snarky Puppy",
+    "artistId": "snarky-puppy",
+    "year": 2014,
+    "label": "Ropeadope",
+    "era": "new-pocket",
+    "genres": [
+      "jazz fusion",
+      "jazz-funk"
+    ],
+    "albumDNA": "We Like It Here was recorded and filmed over four nights in October 2013 at Kytopia in Utrecht, Netherlands, in front of a seated studio audience, and released by Ropeadope on 25 February 2014. The eight tracks run 54 minutes and feature bandleader Michael League on bass, Bill Laurance and Cory Henry on keyboards, Mark Lettieri on guitar and Larnell Lewis on drums, plus horn and string sections. Henry's synthesizer solo on \"Lingus\" is the album's most-cited passage."
+  },
+  {
+    "id": "choose-your-weapon",
+    "title": "Choose Your Weapon",
+    "artist": "Hiatus Kaiyote",
+    "artistId": "hiatus-kaiyote",
+    "year": 2015,
+    "label": "Flying Buddha / Sony Masterworks",
+    "era": "new-pocket",
+    "genres": [
+      "neo-soul",
+      "alternative r&b"
+    ],
+    "albumDNA": "The Melbourne quartet's second album was released on 1 May 2015 through Flying Buddha and Sony Masterworks, recorded in Australia and the United States between 2013 and 2015. Nai Palm sings and plays guitar and keyboards, with Paul Bender on bass, Simon Mavin on keyboards and Perrin Moss on drums and percussion; Nai Palm wrote all the lyrics and the four members composed the music together. It reached number 127 on the Billboard 200 and number 22 on the ARIA chart, and \"Breathing Underwater\" was nominated for Best R&B Performance at the 58th Grammy Awards."
+  },
+  {
+    "id": "the-universe-smiles-upon-you",
+    "title": "The Universe Smiles upon You",
+    "artist": "Khruangbin",
+    "artistId": "khruangbin",
+    "year": 2015,
+    "label": "Night Time Stories",
+    "era": "new-pocket",
+    "genres": [
+      "psychedelic funk",
+      "instrumental",
+      "surf soul"
+    ],
+    "albumDNA": "Khruangbin's debut album, released 6 November 2015 on Night Time Stories, was played by Mark Speer on guitar, Laura Lee on bass and Donald \"DJ\" Johnson on drums, with Wilhelm Van Horn adding pedal steel guitar. Speer and Steve Christensen produced the ten-track, 39-minute set, whose sound draws on 1960s and 1970s Thai funk records. \"White Gloves\" was issued as a single on 4 September 2015, and the album charted at number 83 in Switzerland and number 120 on the Belgian Flanders chart."
   },
   {
     "id": "thrill-of-the-arts",
@@ -106,7 +2494,420 @@
     "year": 2015,
     "label": "Vulf Records",
     "era": "new-pocket",
-    "genres": ["funk", "funk-soul", "instrumental funk"],
+    "genres": [
+      "funk",
+      "funk-soul",
+      "instrumental funk"
+    ],
     "albumDNA": "Thrill of the Arts, released on 9 October 2015, is Vulfpeck's debut studio album, self-issued on the band's own Vulf Records after four EPs. The Ann Arbor group is Jack Stratton, Theo Katzman, Woody Goss and Joe Dart."
+  },
+  {
+    "id": "tuxedo",
+    "title": "Tuxedo",
+    "artist": "Tuxedo",
+    "artistId": "tuxedo",
+    "year": 2015,
+    "label": "Stones Throw",
+    "era": "new-pocket",
+    "genres": [
+      "boogie",
+      "disco-funk",
+      "modern funk"
+    ],
+    "albumDNA": "Tuxedo, released 3 March 2015 on Stones Throw Records, is the debut album by Tuxedo, the pairing of singer Mayer Hawthorne and hip-hop producer Jake One. The record works in the string-led boogie and disco-funk idiom of the late 1970s and early 1980s. It reached number 16 on the US R&B albums chart and also charted in the Netherlands and in Belgium."
+  },
+  {
+    "id": "bbng-iv",
+    "title": "IV",
+    "artist": "BadBadNotGood",
+    "artistId": "badbadnotgood",
+    "year": 2016,
+    "label": "Innovative Leisure",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "instrumental hip-hop"
+    ],
+    "albumDNA": "IV was released on 8 July 2016 by Innovative Leisure and runs 50 minutes and 33 seconds. It was the first BadBadNotGood album on which Leland Whitty appeared as a full member alongside Matthew Tavares, Chester Hansen and Alexander Sowinski, and it brought in guests including Sam Herring of Future Islands on \"Time Moves Slow\", Kaytranada on \"Lavender\", Colin Stetson on \"Confessions Pt II\", Mick Jenkins on \"Hyssop of Love\" and Charlotte Day Wilson on \"In Your Eyes\". The album topped both the US Top Jazz Albums and Top Contemporary Jazz Albums charts and reached number 178 on the Billboard 200."
+  },
+  {
+    "id": "black-focus",
+    "title": "Black Focus",
+    "artist": "Yussef Kamaal",
+    "artistId": "yussef-kamaal",
+    "year": 2016,
+    "label": "Brownswood Recordings",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "broken beat",
+      "uk jazz"
+    ],
+    "albumDNA": "Black Focus, released 4 November 2016 on Brownswood Recordings and recorded at Quartermass Studios, is the sole album by Yussef Kamaal, the duo of drummer Yussef Dayes and Kamaal Williams on Rhodes piano and synthesizer. It peaked at number 13 on the UK Jazz & Blues Albums Chart. The pair split in 2017 after Dayes's US visa was revoked ahead of a planned SXSW appearance, having won that year's Jazz FM Breakthrough Award."
+  },
+  {
+    "id": "close-but-no-cigar",
+    "title": "Close But No Cigar",
+    "artist": "Delvon Lamarr Organ Trio",
+    "artistId": "delvon-lamarr-organ-trio",
+    "year": 2016,
+    "label": "Novo Productions",
+    "era": "new-pocket",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "instrumental funk"
+    ],
+    "albumDNA": "The Seattle trio's debut first came out on Novo Productions in 2016 and was reissued by Colemine Records on 2 March 2018, which is the pressing most listeners know. Delvon Lamarr plays Hammond B-3 organ alongside Jimmy James on guitar and David McGraw on drums, across ten instrumentals including \"Concussion\", \"Little Booker T\" and \"Al Greenery\". The album reached number 1 on Billboard's Contemporary Jazz Albums chart and number 3 on Jazz Albums."
+  },
+  {
+    "id": "culcha-vulcha",
+    "title": "Culcha Vulcha",
+    "artist": "Snarky Puppy",
+    "artistId": "snarky-puppy",
+    "year": 2016,
+    "label": "GroundUP",
+    "era": "new-pocket",
+    "genres": [
+      "jazz fusion",
+      "jazz-funk"
+    ],
+    "albumDNA": "Culcha Vulcha came out on GroundUP on 29 April 2016 and was cut in the studio without a live audience, at Sonic Ranch in Tornillo, Texas and Atlantic Sound Studios in Brooklyn. The band appears without guest vocalists: Michael League on bass, keyboards and guitars, Cory Henry, Bill Laurance and Justin Stanton on keyboards, Mark Lettieri, Bob Lanzetti and Chris McQueen on guitars, Chris Bullock and Bob Reynolds on saxophones, Larnell Lewis and Robert \"Sput\" Searight on drums. It reached number 159 on the Billboard 200 and won Best Contemporary Instrumental Album at the 59th Grammy Awards on 12 February 2017."
+  },
+  {
+    "id": "durand-jones-and-the-indications",
+    "title": "Durand Jones & the Indications",
+    "artist": "Durand Jones & the Indications",
+    "artistId": "durand-jones-and-the-indications",
+    "year": 2016,
+    "label": "Colemine",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk"
+    ],
+    "albumDNA": "The self-titled debut appeared on Colemine Records in July 2016, recorded straight to tape in basements in Bloomington, Indiana. Durand Jones, a Louisiana singer who came to Indiana University and joined its Soul Revue, made the record with writer-producers Aaron Frazer and Blake Rhein, and Colemine issued \"Smile\" backed with \"Tuck 'n' Roll\" as the band's debut 45. Dead Oceans licensed the album from Colemine and issued an expanded edition with live tracks on 16 March 2018."
+  },
+  {
+    "id": "malibu",
+    "title": "Malibu",
+    "artist": "Anderson .Paak",
+    "artistId": "anderson-paak",
+    "year": 2016,
+    "label": "Steel Wool / OBE / Art Club / Empire",
+    "era": "new-pocket",
+    "genres": [
+      "r&b",
+      "neo-soul",
+      "hip hop"
+    ],
+    "albumDNA": "Malibu was released on 15 January 2016 through Steel Wool, OBE, Art Club International and Empire Distribution, Anderson .Paak's second studio album. Production came from Madlib, 9th Wonder, DJ Khalil, Kaytranada, Hi-Tek and Dem Jointz, with guest appearances by Schoolboy Q, BJ the Chicago Kid, Rapsody, The Game and Talib Kweli. It reached number 79 on the Billboard 200 and number 9 on Top R&B/Hip-Hop Albums, was certified gold by the RIAA, and was nominated for Best Urban Contemporary Album at the 59th Annual Grammy Awards."
+  },
+  {
+    "id": "the-beautiful-game",
+    "title": "The Beautiful Game",
+    "artist": "Vulfpeck",
+    "artistId": "vulfpeck",
+    "year": 2016,
+    "label": "Vulf Records",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "soul",
+      "jazz-funk"
+    ],
+    "albumDNA": "Vulfpeck's second studio album came out on 17 October 2016 on the band's own Vulf Records, mixed and produced by Jack Stratton and mastered by Devin Kerr. The core quartet is Stratton on drums, guitar and keyboards, Theo Katzman on drums, guitar and vocals, Woody Goss on keyboards and Joe Dart on Fender bass, with Cory Wong on guitar across much of the record and Adam Levy also guesting. It peaked at number 10 on the Top R&B/Hip-Hop Albums chart and contains \"Dean Town\", a Dart bass showcase modelled on Weather Report's 1977 \"Teen Town\"."
+  },
+  {
+    "id": "the-revival",
+    "title": "The Revival",
+    "artist": "Cory Henry",
+    "artistId": "cory-henry",
+    "year": 2016,
+    "label": "GroundUP Music",
+    "era": "new-pocket",
+    "genres": [
+      "organ",
+      "gospel",
+      "soul jazz"
+    ],
+    "albumDNA": "The Revival, released by GroundUP Music on 18 March 2016, was recorded live with an audience at the Greater Temple of Praise in Brooklyn and issued as a CD/DVD set. Cory Henry, then a keyboardist with Snarky Puppy, plays Hammond B-3 organ throughout, working through gospel hymns and Stevie Wonder material, with drummer James Williams and vocals from Bishop Jeffrey White. It peaked at number 5 on the Top Gospel Albums chart and number 2 on the Top Jazz Albums chart."
+  },
+  {
+    "id": "drunk",
+    "title": "Drunk",
+    "artist": "Thundercat",
+    "artistId": "thundercat",
+    "year": 2017,
+    "label": "Brainfeeder",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "jazz",
+      "r&b"
+    ],
+    "albumDNA": "Drunk was released on 24 February 2017 by Brainfeeder, with Stephen Bruner on bass and vocals and production by Flying Lotus, Sounwave and Bruner himself. Guests include Kenny Loggins and Michael McDonald on \"Show You the Way\", Kendrick Lamar on \"Walk on By\", Pharrell Williams on \"The Turn Down\" and Wiz Khalifa on \"Drink Dat\", with Kamasi Washington on saxophone and Louis Cole on drums and keyboards. It reached number 50 on the Billboard 200 and number 37 on the UK Albums Chart."
+  },
+  {
+    "id": "con-todo-el-mundo",
+    "title": "Con Todo el Mundo",
+    "artist": "Khruangbin",
+    "artistId": "khruangbin",
+    "year": 2018,
+    "label": "Dead Oceans",
+    "era": "new-pocket",
+    "genres": [
+      "psychedelic funk",
+      "instrumental",
+      "global groove"
+    ],
+    "albumDNA": "Khruangbin's second album came out on 26 January 2018 through Dead Oceans and Night Time Stories, running 41 minutes and 56 seconds. The trio of Mark Speer (guitar), Laura Lee (bass) and Donald \"DJ\" Johnson (drums) produced it with Steve Christensen, taking cues from Iranian and Middle Eastern pop of the 1960s and 1970s. \"Maria Tambien\" preceded the album as a single on 2 November 2017 and \"Friday Morning\" followed on 12 January 2018; the record was later certified silver in the United Kingdom."
+  },
+  {
+    "id": "hill-climber",
+    "title": "Hill Climber",
+    "artist": "Vulfpeck",
+    "artistId": "vulfpeck",
+    "year": 2018,
+    "label": "Vulf Records",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Hill Climber was released on 7 December 2018 on Vulf Records, mixed and produced by Jack Stratton and mastered by Devin Kerr. The ten tracks bring in Cory Wong, Joey Dosik, Antwaun Stanley, Ryan Lerman, pianist Larry Goldings, Mike Viola, Monica Martin and Louis Cole alongside the core band of Stratton, Theo Katzman, Woody Goss and Joe Dart. It closes with \"It Gets Funkier IV\", featuring Cole on drums."
+  },
+  {
+    "id": "swagism",
+    "title": "Swagism",
+    "artist": "Ghost-Note",
+    "artistId": "ghost-note",
+    "year": 2018,
+    "label": "Ropeadope",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "jazz fusion",
+      "percussion"
+    ],
+    "albumDNA": "Swagism, a two-disc set issued on Ropeadope on 20 April 2018, is the second album by Ghost-Note, the Dallas percussion-led group built around Snarky Puppy alumni Robert \"Sput\" Searight on drums and keyboards and Nate Werth on percussion. The lineup includes Dywane \"MonoNeon\" Thomas Jr. and Anthony \"AJ\" Brown on bass, Sylvester Onyejiaka and Jonathan Mones on saxophones and flutes, and Xavier Taplin on keys, with guest turns from Kamasi Washington on tenor saxophone, Karl Denson on flute, Nigel Hall on keyboards and guitarists Raja Kassis and Brandon \"Taz\" Neiderauer. Like the group's debut Fortified, it reached number 1 on the iTunes jazz chart."
+  },
+  {
+    "id": "black-pumas",
+    "title": "Black Pumas",
+    "artist": "Black Pumas",
+    "artistId": "black-pumas",
+    "year": 2019,
+    "label": "ATO",
+    "era": "new-pocket",
+    "genres": [
+      "psychedelic soul",
+      "soul"
+    ],
+    "albumDNA": "Black Pumas, released 21 June 2019 on ATO Records, is the debut album by the duo of singer Eric Burton and guitarist Adrian Quesada, produced by Quesada with Jon Kaplan. It reached number 86 on the Billboard 200 and number 11 on the Independent Albums chart, with \"Colors\", \"Fire\" and \"Black Moon Rising\" as singles. The deluxe edition was nominated for Album of the Year at the 63rd Grammy Awards, and \"Colors\" drew nominations for Record of the Year and Best American Roots Performance."
+  },
+  {
+    "id": "elevate",
+    "title": "Elevate",
+    "artist": "Lettuce",
+    "artistId": "lettuce",
+    "year": 2019,
+    "label": "Lettuce Records",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "jazz-funk"
+    ],
+    "albumDNA": "Elevate was released on 14 June 2019 and was Lettuce's sixth studio album, made by the sextet of Adam Deitch on drums, Erick \"Jesus\" Coomes on bass, Adam \"Shmeeans\" Smirnoff on guitar, Ryan Zoidis on saxophones, Eric \"Benny\" Bloom on trumpet and Nigel Hall on vocals and Hammond B-3 organ. It brought the band its first Grammy nomination, for Best Contemporary Instrumental Album at the 62nd Grammy Awards, where Rodrigo y Gabriela's Mettavolution won. The record includes a cover of Tears for Fears' \"Everybody Wants to Rule the World\"."
+  },
+  {
+    "id": "live-at-madison-square-garden",
+    "title": "Live at Madison Square Garden",
+    "artist": "Vulfpeck",
+    "artistId": "vulfpeck",
+    "year": 2019,
+    "label": "Vulf Records",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "live"
+    ],
+    "albumDNA": "This nineteen-track live album documents Vulfpeck's Madison Square Garden concert of 28 September 2019 and was released on Vulf Records on 9 December 2019, produced by Jack Stratton with mixing and mastering by Caleb Parker. The band reached the venue without a manager or record label. Guests on the night included Cory Wong, Joey Dosik, Antwaun Stanley, Charles Jones, mandolinist Chris Thile, saxophonist Dave Koz, drummer Nate Smith and clarinetist Michael Winograd; the set includes \"Dean Town\", \"The Sweet Science\" and \"Beastly\"."
+  },
+  {
+    "id": "motivational-music",
+    "title": "Motivational Music for the Syncopated Soul",
+    "artist": "Cory Wong",
+    "artistId": "cory-wong",
+    "year": 2019,
+    "label": "Self-released",
+    "era": "new-pocket",
+    "genres": [
+      "funk",
+      "instrumental soul"
+    ],
+    "albumDNA": "Cory Wong self-released Motivational Music for the Syncopated Soul on 2 August 2019, producing it himself and mixing it with John Fields, with mastering by Joe LaPorta. The guitarist's rhythm playing carries a ten-track programme built around guests: Tom Misch on \"Cosmic Sans\", Jon Batiste on \"Home\", Charlie Hunter on \"Gumshü\", plus Caleb Hawley and Emily C. Browning on vocals. Horn arrangements are by Michael Nelson, with Nate Smith on drums."
+  },
+  {
+    "id": "adult-themes",
+    "title": "Adult Themes",
+    "artist": "El Michels Affair",
+    "artistId": "el-michels-affair",
+    "year": 2020,
+    "label": "Big Crown",
+    "era": "new-pocket",
+    "genres": [
+      "instrumental soul",
+      "cinematic soul"
+    ],
+    "albumDNA": "Adult Themes came out on Big Crown Records on 8 May 2020, an all-instrumental record built by Leon Michels as the soundtrack to an imaginary film of the same name, with David Axelrod and Francois de Roubaix cited as reference points. Michels leads El Michels Affair as multi-instrumentalist, arranger and producer, moving between densely orchestrated tracks with heavy drums and sparse melodic mood pieces. The Shacks appear on \"Enfant\"."
+  },
+  {
+    "id": "king-butch",
+    "title": "#KingButch",
+    "artist": "Butcher Brown",
+    "artistId": "butcher-brown",
+    "year": 2020,
+    "label": "Concord Jazz",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "hip-hop"
+    ],
+    "albumDNA": "#KingButch was released on 18 September 2020 and was the first Butcher Brown album for Concord Jazz, running 13 tracks and about 41 minutes. The Richmond, Virginia quintet is DJ Harrison on keyboards and production, Corey Fonville on drums, Andrew Randazzo on bass, Marcus \"Tennishu\" Tenney on trumpet, saxophone and vocals, and Morgan Burrs on guitar. It was their first full-length studio record since The Camden Session in 2018, and the same year the band's version of a Little Richard song was used as the Monday Night Football theme."
+  },
+  {
+    "id": "mordechai",
+    "title": "Mordechai",
+    "artist": "Khruangbin",
+    "artistId": "khruangbin",
+    "year": 2020,
+    "label": "Dead Oceans",
+    "era": "new-pocket",
+    "genres": [
+      "psychedelic funk",
+      "global groove"
+    ],
+    "albumDNA": "Released 26 June 2020 on Dead Oceans and Night Time Stories, Mordechai is Khruangbin's third album, produced by the band with Steve Christensen. It reached number 31 on the Billboard 200, number 7 in the United Kingdom and number 4 in Australia and Belgian Flanders, the group's highest placements to that point. \"Time (You and I)\" was the lead single, with \"Pelota\" and \"So We Won't Forget\" also issued from the record."
+  },
+  {
+    "id": "untitled-black-is",
+    "title": "Untitled (Black Is)",
+    "artist": "Sault",
+    "artistId": "sault",
+    "year": 2020,
+    "label": "Forever Living Originals",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk",
+      "r&b"
+    ],
+    "albumDNA": "Untitled (Black Is) appeared on 19 June 2020 on Forever Living Originals, the third album by the British collective Sault, produced by Dean Josiah Cover, who records as Inflo. Credited contributors include Cleo Sol, Melisa \"Kid Sister\" Young and Michael Kiwanuka on vocals. It was given away digitally at first, with later proceeds directed to charity, and reached number 13 on the UK Album Downloads Chart; a companion record, Untitled (Rise), followed thirteen weeks later."
+  },
+  {
+    "id": "an-evening-with-silk-sonic",
+    "title": "An Evening with Silk Sonic",
+    "artist": "Silk Sonic",
+    "artistId": "silk-sonic",
+    "year": 2021,
+    "label": "Aftermath / Atlantic",
+    "era": "new-pocket",
+    "genres": [
+      "soul",
+      "funk",
+      "r&b"
+    ],
+    "albumDNA": "An Evening with Silk Sonic came out on 12 November 2021 through Aftermath Entertainment and Atlantic Records, the debut album by Silk Sonic, the duo of Bruno Mars and Anderson .Paak, produced by Mars with D'Mile and The Stereotypes. Bootsy Collins, who suggested the group's name, appears throughout as host. It entered the Billboard 200 at number 2 with 104,000 equivalent album units and topped the Top R&B/Hip-Hop Albums chart; lead single \"Leave the Door Open\" reached number 1 on the Hot 100 and won four awards at the 2022 Grammy Awards, including Record of the Year and Song of the Year."
+  },
+  {
+    "id": "i-told-you-so",
+    "title": "I Told You So",
+    "artist": "Delvon Lamarr Organ Trio",
+    "artistId": "delvon-lamarr-organ-trio",
+    "year": 2021,
+    "label": "Colemine",
+    "era": "new-pocket",
+    "genres": [
+      "soul jazz",
+      "organ trio",
+      "instrumental funk"
+    ],
+    "albumDNA": "I Told You So, the trio's second studio album, was released by Colemine Records on 29 January 2021, with Delvon Lamarr on Hammond B-3 organ and Jimmy James on guitar. Its nine tracks include \"Hole In One\", \"Call Your Mom\" and an instrumental reading of George Michael's \"Careless Whisper\". The record entered Billboard's Contemporary Jazz Albums chart at number 1 and the Jazz Albums chart at number 3."
+  },
+  {
+    "id": "talk-memory",
+    "title": "Talk Memory",
+    "artist": "BadBadNotGood",
+    "artistId": "badbadnotgood",
+    "year": 2021,
+    "label": "XL Recordings",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "fusion",
+      "instrumental"
+    ],
+    "albumDNA": "Talk Memory came out on 8 October 2021 through XL Recordings and Innovative Leisure, the band's fifth studio album and its first since keyboardist Matthew Tavares left in 2019. Leland Whitty (saxophones, flute, guitar), Chester Hansen (bass, keyboards) and Alexander Sowinski (drums) recorded it with Brazilian arranger Arthur Verocai writing string charts and guest turns from harpist Brandee Younger, Laraaji on electric zither, Terrace Martin on alto saxophone and Karriem Riggins on percussion. It reached number 1 on the US Top Contemporary Jazz Albums chart and was longlisted for the 2022 Polaris Music Prize."
+  },
+  {
+    "id": "where-do-we-go-from-here",
+    "title": "Where Do We Go From Here",
+    "artist": "Dumpstaphunk",
+    "artistId": "dumpstaphunk",
+    "year": 2021,
+    "label": "The Funk Garage / Mascot Label Group",
+    "era": "new-pocket",
+    "genres": [
+      "new orleans funk",
+      "funk",
+      "soul"
+    ],
+    "albumDNA": "Dumpstaphunk released Where Do We Go From Here on 23 April 2021 through The Funk Garage, an imprint of Mascot Label Group, their first full-length album in seven years and an 11-track set. The New Orleans band is led by keyboardist and singer Ivan Neville with Ian Neville on guitar and Tony Hall and Nick Daniels III on bass. Guests on the record include Trombone Shorty, Marcus King and Chali 2na of Jurassic 5."
+  },
+  {
+    "id": "yeti-season",
+    "title": "Yeti Season",
+    "artist": "El Michels Affair",
+    "artistId": "el-michels-affair",
+    "year": 2021,
+    "label": "Big Crown",
+    "era": "new-pocket",
+    "genres": [
+      "instrumental soul",
+      "cinematic soul",
+      "psychedelic soul"
+    ],
+    "albumDNA": "Yeti Season was released by Big Crown Records on 26 March 2021, with Leon Michels drawing on Turkish pop and progressive rock alongside the group's cinematic soul instrumentals. Vocalist Piya Malik sings on several tracks including \"Zaharila\", \"Murkit Gem\" and \"Dhuaan\", and The Shacks also appear. A limited deluxe edition packaged the record with a 50-page children's book."
+  },
+  {
+    "id": "education-and-recreation",
+    "title": "Education & Recreation",
+    "artist": "Surprise Chef",
+    "artistId": "surprise-chef",
+    "year": 2022,
+    "label": "Big Crown",
+    "era": "new-pocket",
+    "genres": [
+      "instrumental soul",
+      "jazz-funk",
+      "cinematic soul"
+    ],
+    "albumDNA": "Education & Recreation was released on 14 October 2022 by Big Crown Records. The Melbourne quintet is Lachlan Stuckey on guitar, Jethro Curtin on keys, Carl Lindeberg on bass, Andrew Congues on drums and Hudson Whitlock on percussion, who also composes and produces. The instrumental set draws on 1970s film scores and the source material of hip-hop sampling, across twelve tracks including \"Velodrome\", \"Iconoclasts\" and \"Suburban Breeze\"."
+  },
+  {
+    "id": "where-im-meant-to-be",
+    "title": "Where I'm Meant to Be",
+    "artist": "Ezra Collective",
+    "artistId": "ezra-collective",
+    "year": 2022,
+    "label": "Partisan",
+    "era": "new-pocket",
+    "genres": [
+      "jazz-funk",
+      "afrobeat",
+      "uk jazz"
+    ],
+    "albumDNA": "Where I'm Meant to Be, released 4 November 2022 on Partisan Records, is the second studio album by the London quintet Ezra Collective: Femi Koleoso on drums, TJ Koleoso on bass, Ife Ogunjobi on trumpet, James Mollison on saxophone and Joe Armon-Jones on keyboards. Guest vocalists include Sampa the Great, Kojey Radical, Emeli Sande, Nao and the filmmaker Steve McQueen. It peaked at number 24 on the UK Albums Chart, spent six non-consecutive weeks at number 1 on the UK Jazz & Blues chart, and won the 2023 Mercury Prize."
   }
 ]

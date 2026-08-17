@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alive",
+    "field": "albumDNA",
+    "severity": "error",
+    "claim": "The set covers ... the Impressions' \"Let the Music Take Your Mind\"",
+    "problem": "Wrong artist attribution. \"Let the Music Take Your Mind\" is a Kool & the Gang song (written by Gene Redd with Kool & the Gang, released on De-Lite), not an Impressions song. Wikipedia's Alive! track listing credits it to \"Kool & the Gang, Gene Redd\".",
+    "evidence": "https://en.wikipedia.org/wiki/Let_the_Music_Take_Your_Mind"
+  },
+  {
+    "id": "alive",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "The set covers Steppenwolf's \"Sookie, Sookie\"",
+    "problem": "Misattributed original. \"Sookie Sookie\" was written by Don Covay and Steve Cropper and first recorded by Don Covay & the Goodtimers in 1966; Steppenwolf's 1968 version is itself a cover. Wikipedia's Alive! track listing credits the song to \"Don Covay, Steve Cropper\" with no Steppenwolf mention.",
+    "evidence": "https://en.wikipedia.org/wiki/Alive!_(Grant_Green_album)"
+  },
+  {
+    "id": "sugar",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "later CD editions add a live version cut at the Hollywood Palladium on 18 July 1971",
+    "problem": "Sources conflict on the bonus track's date and venue. The Wikipedia article's recording section gives July 18, 1971 at the Hollywood Palladium, while its own track-listing note gives July 19, 1971 at the Southgate Palace. The entry states one side of that conflict as settled fact.",
+    "evidence": "https://en.wikipedia.org/wiki/Sugar_(Stanley_Turrentine_album)"
+  }
+]

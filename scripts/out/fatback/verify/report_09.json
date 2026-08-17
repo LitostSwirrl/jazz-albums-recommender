@@ -1,0 +1,26 @@
+[
+  {
+    "id": "my-world",
+    "field": "albumDNA",
+    "severity": "error",
+    "claim": "The thirteen-track set includes \"Honey Dove\", \"Ladies\" and \"Do You Love Me (Like You Say You Do)\".",
+    "problem": "My World has 11 tracks, not 13. The original Truth & Soul CD (TSCD-007) and LP both list 11: Do You Love Me (Like You Say You Do) / Love Comes And Goes / Honey Dove / Money I$ King / My World Is Empty / Expressions Theme / My World / Ladies / These Moments / The Only One Loving You / Last Ride. The three named tracks are correct; only the count is wrong.",
+    "evidence": "https://www.discogs.com/release/1821792-Lee-Fields-My-World"
+  },
+  {
+    "id": "my-world",
+    "field": "albumDNA",
+    "severity": "error",
+    "claim": "It began a run of albums with the same band that continued through Faithful Man in 2012, Emma Jean in 2014 and Special Night in 2017.",
+    "problem": "Special Night was released 4 November 2016 on Big Crown Records, not 2017. Faithful Man (2012) and Emma Jean (2014) are correct.",
+    "evidence": "https://bigcrownrecords.com/store/lee-fields-the-expressions-special-night/"
+  },
+  {
+    "id": "durand-jones-and-the-indications",
+    "field": "albumDNA",
+    "severity": "warn",
+    "claim": "the single \"Smile\" is what first drew Colemine's Terry Cole to the band",
+    "problem": "Could not confirm, and the sequence appears reversed. Wikipedia states Colemine approached the band in 2015 about releasing music from their earlier sessions and then issued \"Smile\" b/w \"Tuck 'n' Roll\" as their debut 45; AllMusic likewise has Cole issuing \"Smile\" in 2015 after the self-recorded material reached him, without naming that song as the thing that drew him. No source read attributes his interest specifically to \"Smile\".",
+    "evidence": "https://en.wikipedia.org/wiki/Durand_Jones_%26_The_Indications"
+  }
+]

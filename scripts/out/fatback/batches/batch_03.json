@@ -1,0 +1,143 @@
+[
+  {
+    "id": "live-at-the-apollo",
+    "title": "Live at the Apollo",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1963,
+    "label": "King",
+    "era": "soul-jazz-roots",
+    "genres": [
+      "soul",
+      "r&b",
+      "live"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "cold-sweat",
+    "title": "Cold Sweat",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1967,
+    "label": "King",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "say-it-loud",
+    "title": "Say It Loud – I'm Black and I'm Proud",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1969,
+    "label": "King",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "the-payback",
+    "title": "The Payback",
+    "artist": "James Brown",
+    "artistId": "james-brown",
+    "year": 1973,
+    "label": "Polydor",
+    "era": "classic-funk",
+    "genres": [
+      "funk",
+      "soul"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "look-ka-py-py",
+    "title": "Look-Ka Py Py",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1969,
+    "label": "Josie",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "instrumental funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "struttin",
+    "title": "Struttin'",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1970,
+    "label": "Josie",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "instrumental funk"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "cabbage-alley",
+    "title": "Cabbage Alley",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1972,
+    "label": "Reprise",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "funk"
+    ],
+    "inst": "instrumental-led"
+  },
+  {
+    "id": "rejuvenation",
+    "title": "Rejuvenation",
+    "artist": "The Meters",
+    "artistId": "the-meters",
+    "year": 1974,
+    "label": "Reprise",
+    "era": "classic-funk",
+    "genres": [
+      "new orleans funk",
+      "funk"
+    ],
+    "inst": "vocal"
+  },
+  {
+    "id": "hip-hug-her",
+    "title": "Hip Hug-Her",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1967,
+    "label": "Stax",
+    "era": "classic-funk",
+    "genres": [
+      "instrumental soul",
+      "memphis soul"
+    ],
+    "inst": "instrumental"
+  },
+  {
+    "id": "melting-pot",
+    "title": "Melting Pot",
+    "artist": "Booker T. & the M.G.'s",
+    "artistId": "booker-t-and-the-mgs",
+    "year": 1971,
+    "label": "Stax",
+    "era": "classic-funk",
+    "genres": [
+      "instrumental soul",
+      "funk"
+    ],
+    "inst": "instrumental"
+  }
+]
