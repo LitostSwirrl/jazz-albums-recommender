@@ -23,12 +23,27 @@ One codebase serving per-site packs; Fatback (instrumental-leaning funk/soul, ~2
 - [ ] Implementation plan (writing-plans)
 - [x] Phase 1: template extraction — DONE + deployed live (2026-08-17, commits 7770dff..5e2d25f on feat/template-split-fatback). Firebase note: ck991004@gmail.com added as project Owner (was GCAA-account only); org-parent check pending (user follow-up).
 - [x] Phase 2: Fatback scaffold — DONE + live at https://fatback-funk.web.app (2026-08-17; slug `fatback` was reserved, fallback per spec). 10 verified placeholder albums, 6 eras, PWA assets, flags off, no analytics. Awaiting final whole-branch review + merge.
-- [ ] Phase 3: content production (gate: validation + entity checks pass)
+- [x] Phase 3: content production — DONE except final deploy (2026-08-18, commits ba8bb3e, 8fe095b, 89f6693). Gate: validator exit 0, typecheck + build:funk green, two-pass entity verification clean, covers 198/200. Deploy blocked on expired Firebase credentials (needs `firebase login --reauth`).
 - [ ] Phase 4: paths + launch polish
 
 ## Open blockers
 
-None. Open items tracked in spec §Open items (Umami id, typography pass, slug availability).
+- `npm run deploy:funk` fails on expired Firebase credentials — user must run `firebase login --reauth`, then deploy + live-verify (last Phase 3 step).
+- Other open items tracked in spec §Open items (Umami id, typography pass, slug availability).
+
+## Phase 3 execution log (2026-08-18)
+
+**What.** Fixed `fetch_covers.py` (required `--site` argument, per-site paths, missing-coverUrl guard; `--limit` runs truncate the manifest — restore from git after smoke tests). Catalog drafted in the main loop (200 albums across the 6 ratified eras, year always inside the era's range), then 19 parallel Opus workers verified every album against Wikipedia/Discogs/AllMusic and wrote albumDNA; 8 more workers verified all 110 artists (lifespans, formation years, canonical names). After merge, a second, independent 10-worker adversarial pass re-checked every entry: 5 errors and ~20 unsupported claims found, all fixed in albums.json (per-album source URLs kept in `scripts/out/fatback/merge_report.json`). Covers: new `scripts/resolve_cover_urls.py` maps artist+title to a MusicBrainz release-group (`primarytype:album` — a type audit caught 19 single-sleeve matches, all re-resolved) and stores the Cover Art Archive front-500 URL; `fetch_covers.py --site funk` self-hosted 198/200 as WebP. `dance-lesson-2` and `funk-overload` have no cover art anywhere in CAA and ship without one. Era keyArtists rebuilt; new-pocket description rewritten to scope claims to named bands (Vulfpeck self-release + 2019 MSG, Khruangbin/BBNG/Colemine/Big Crown on independents).
+
+**Why (deviations and rulings).**
+- Artist count is 110, above the spec's 60-80 estimate. A 200-album catalog with era coverage lands there naturally; trimming to 80 would cut the boogie/disco wing (Chic, Michael Jackson, Zapp, Gap Band) or force repetitive multi-album depth. Flag for user review; trimming is a delete-only operation if wanted.
+- Instrumental mix (worker-verified tags): 85 instrumental + 25 instrumental-led + 80 vocal among the 190 new albums, i.e. ~58% strict-instrumental, ~64% counting instrumental-led. Below the 70/30 stance; P-Funk/boogie and the vocal canon pull it down. Reported as-is rather than distorting the canon.
+- Band years encoding ruled: birthYear = formation; deathYear only when a group definitively ended with no revival (so Parliament, Funkadelic, Ohio Players, Slave render as active — the verify pass flagged these against Wikipedia infobox spans; kept by policy). Persons = lifespan. Scaffold's Parliament 1968-2018 corrected to 1968-.
+- Mercy, Mercy, Mercy! corrected to 1967 by the workers → moved to classic-funk to respect the ratified era ranges (soul-jazz-roots caps at 1966).
+- `sex-machine` (Phase 2 scaffold DNA) conflated the 1970 studio J.B.'s with the 1969 Augusta live horns — rewritten.
+- Albums keep no `spotifyUrl` (jazz-only field); artistsDetail/albumsDetail stay empty (bios are not in Phase 3 scope).
+
+**Next (Phase 4).** Deploy + live-verify first (blocked on reauth). Then: 3-4 paths, real funk sitemap routes, empty-state fixes in shared code (/paths empty grid, empty Biography heading), design pass (theme-color + loading colors still jazz's #1a1917/#9a9590, typography), per-site outDir consideration, final click-through of both sites. Template-quality debt unchanged (EraId union jazz-typed; validator is the funk gate).
 
 ## Phase 3 preconditions and carry-notes (from execution ledger, 2026-08-17)
 

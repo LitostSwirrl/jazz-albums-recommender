@@ -11,8 +11,8 @@
 - **Implementation plan (writing-plans)**: done (2026-08-17), commit cb80bd7
 - **Phase 1 -- Template extraction**: done (2026-08-17), commits 7770dff..5e2d25f, jazz live-verified on template architecture
 - **Phase 2 -- Fatback scaffold**: done (2026-08-17), commits a300365..caae22a, live at https://fatback-funk.web.app (slug `fatback` reserved → fallback). Final whole-branch review clean; merged to main at f0a53c0, branch deleted
-- **Phase 3 -- Content production**: pending (multi-session; ~200 albums, 60-80 artists, covers, verification)
-- **Phase 4 -- Paths + launch polish**: pending (incl. deferred empty-state fixes in shared code)
+- **Phase 3 -- Content production**: done except deploy (2026-08-18), commits ba8bb3e + 8fe095b + 89f6693. 200 albums / 110 artists, two-pass verification clean, covers 198/200 self-hosted. Deploy blocked on `firebase login --reauth`; live verification pending
+- **Phase 4 -- Paths + launch polish**: pending (下方 prompt; starts by finishing the Phase 3 deploy if still undone)
 
 ## Cross-cutting contracts (shared by every session)
 
@@ -55,4 +55,33 @@ Working directory: /Users/jinsoon/Work/Projects/personal/jazz_albums_recommends 
 慣例: zero-hallucination absolute (no invented tracks/labels/years; report gaps honestly); copy contract — albumsDescriptionSuffix/artistsDescriptionSuffix follow an interpolated "{count} " prefix, eraTransitions stays exactly 4 entries; no code comments; surgical diffs; jazz site untouched; Conventional Commits; parallel agents = Opus 5 workers, judgment in main loop; keep a progress log; strict gate before Phase 4 (paths + empty-state fixes + design pass are Phase 4, not this phase).
 
 完成後必做: update progress.md (What/Why/Next + status checkboxes) and the checkpoints 狀態; commit docs; generate the Phase 4 resume prompt per the checkpointing skill (pbcopy + append to docs/superpowers/specs/2026-08-17-template-split-fatback-pilot-checkpoints.md) when the window is worth shedding or the session ends.
+```
+
+## Phase 4 Resume Prompt
+
+(2026-08-18 generated, after Phase 3 content complete; deploy pending reauth)
+
+```
+繼續 Phase 4: Fatback paths + launch polish — the pilot's final phase.
+
+Working directory: /Users/jinsoon/Work/Projects/personal/jazz_albums_recommends (main branch; Phase 3 landed at commits ba8bb3e / 8fe095b / 89f6693)
+
+狀態:
+- Phase 3 DONE except deploy: funk pack has 200 verified albums (albumDNA, zero-hallucination two-pass), 110 artists, 198/200 self-hosted covers (dance-lesson-2 and funk-overload have no cover art anywhere in Cover Art Archive), rebuilt era keyArtists, tightened new-pocket description. Validator + typecheck + build:funk all green.
+- Deploy was blocked on expired Firebase credentials. FIRST STEP: check https://fatback-funk.web.app — if it still serves the 10-album scaffold, have the user run `! firebase login --reauth`, then `npm run deploy:funk`, and live-verify (home shows covers, /albums lists 200, an album page renders DNA, /paths and flagged-off routes behave).
+- Flags for user review (decide, then apply or leave): artist count 110 vs spec's 60-80 estimate; instrumental mix ~58% strict / ~64% incl. instrumental-led vs the 70/30 stance. Reasoning in progress.md §Phase 3 execution log.
+
+開始前 (read order): CLAUDE.md → spec §4 (paths list) + §6 Phase 4 → progress.md §Phase 3 execution log + carry-notes → this checkpoints file 狀態.
+
+目標:
+1. Paths: 3-4 curated listening routes in src/sites/funk/data/paths.json per spec §4 (James Brown rhythm-section tree; organ grease Jimmy Smith → Booker T → Medeski → Cory Henry; the sampled shelf; party-starter set). Same shape as jazz paths.json. Album ids must exist in the funk catalog; verify every claim in path copy against the already-verified albumDNA facts — no new unverified claims.
+2. Empty-state fixes in shared code (jazz-frozen: jazz behavior must not change): /paths empty grid, empty Biography heading on Artist pages (funk artistsDetail.json is empty).
+3. Real funk sitemap routes in src/sites/funk/public/sitemap.xml (host fatback-funk.web.app was already fixed; routes still scaffold).
+4. Fatback design pass with frontend-design skill: theme-color + index.html loading colors still jazz's (#1a1917/#9a9590), typography decision (currently Space Grotesk + Inter), warm 70s palette already in config/eras.
+5. Consider per-site outDir (both builds write dist/ — bare `firebase deploy` would ship one dist to both targets); fix or document.
+6. Gate: validator both sites, typecheck, build:jazz + build:funk green, full click-through of BOTH sites (jazz regression-frozen), deploy both if shared code changed (deploy:jazz + deploy:funk), live verification of both URLs.
+
+慣例: cross-cutting contracts in the checkpoints file apply (zero-hallucination, no code comments, surgical diffs, interface over type, jazz frozen). Era year ranges are RATIFIED — do not re-derive. Copy contract: albumsDescriptionSuffix/artistsDescriptionSuffix follow an interpolated "{count} " prefix; eraTransitions exactly 4 entries. Parallel agents = Opus 5 workers, judgment in main loop.
+
+完成後必做: update progress.md (What/Why/Next + status) and checkpoints 狀態; commit docs; this is the last planned phase — if follow-up work emerges, scope it with the user before writing any new resume prompt. Checkpoint at the gate regardless; generate a resume prompt + pbcopy + recommend /clear only if the window is worth shedding (~30%+) or the session is ending.
 ```
