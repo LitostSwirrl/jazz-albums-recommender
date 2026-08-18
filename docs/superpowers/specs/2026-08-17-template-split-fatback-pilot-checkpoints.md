@@ -11,8 +11,8 @@
 - **Implementation plan (writing-plans)**: done (2026-08-17), commit cb80bd7
 - **Phase 1 -- Template extraction**: done (2026-08-17), commits 7770dff..5e2d25f, jazz live-verified on template architecture
 - **Phase 2 -- Fatback scaffold**: done (2026-08-17), commits a300365..caae22a, live at https://fatback-funk.web.app (slug `fatback` reserved → fallback). Final whole-branch review clean; merged to main at f0a53c0, branch deleted
-- **Phase 3 -- Content production**: done except deploy (2026-08-18), commits ba8bb3e + 8fe095b + 89f6693. 200 albums / 110 artists, two-pass verification clean, covers 198/200 self-hosted. Deploy blocked on `firebase login --reauth`; live verification pending
-- **Phase 4 -- Paths + launch polish**: pending (下方 prompt; starts by finishing the Phase 3 deploy if still undone)
+- **Phase 3 -- Content production**: done (2026-08-18), commits ba8bb3e + 8fe095b + 89f6693. 200 albums / 110 artists, two-pass verification clean, covers 198/200 self-hosted, deployed + live-verified at https://fatback-funk.web.app
+- **Phase 4 -- Paths + launch polish**: pending (下方 prompt; its "check if deploy still pending" first step is now a no-op — the deploy landed 2026-08-18)
 
 ## Cross-cutting contracts (shared by every session)
 
