@@ -25,10 +25,23 @@ One codebase serving per-site packs; Fatback (instrumental-leaning funk/soul, ~2
 - [x] Phase 2: Fatback scaffold — DONE + live at https://fatback-funk.web.app (2026-08-17; slug `fatback` was reserved, fallback per spec). 10 verified placeholder albums, 6 eras, PWA assets, flags off, no analytics. Awaiting final whole-branch review + merge.
 - [x] Phase 3: content production — DONE (2026-08-18, commits ba8bb3e, 8fe095b, 89f6693). Gate: validator exit 0, typecheck + build:funk green, two-pass entity verification clean, covers 198/200, deployed + live-verified (200 albumDNA entries and webp covers confirmed in the served bundle).
 - [x] Phase 4: paths + launch polish — DONE + both sites deployed and live-verified (2026-08-18). Pilot complete.
+- [x] Phase 5 (post-pilot, user-scoped): home shelves, nav restructure, tracklists + streaming links — DONE + both sites deployed and live-verified (2026-08-18).
 
 ## Open blockers
 
 None. Open items tracked in spec §Open items (Umami id, typography pass, slug availability).
+
+## Phase 5 execution log (2026-08-18, post-pilot user request)
+
+**What.** User asked for: home collection carousels after "Discover Something New", Artists/Albums moved next to Home in the nav, Timeline out of the Explore dropdown, and every album carrying a track listing plus a mandatory Spotify link (YouTube nice-to-have). Up-front rulings: nav changes apply to both sites with Timeline top-level everywhere; full tracklists (not curated key tracks); YouTube as deterministic search links; shelves only (no "Tonight" grid). Delivered: (1) Nav — order Home/Artists/Albums/Paths/Eras/Timeline, Explore holds only flag-gated items and disappears when none are enabled (so Fatback has no dropdown). (2) Fatback home shelves — `discover` flag on with a shelves-only recommendations.json: six collections (Slow Burn, Caught Live, The Brooklyn Tape Machines, Machine Funk, Brass First, New Pocket Openers), 61 unique albums; live membership DNA-verified, label membership checked against the label field. (3) Tracklists — `scripts/fetch_funk_tracklists.py` pulls each album's MusicBrainz release-group (from the coverUrl mapping) and takes the tracklist of the release nearest the original year; all 200 albums now have keyTracks in albumsDetail.json; the Album page heading is site copy (`keyTracksHeading`: funk "Tracks", jazz "Key Tracks"). (4) Spotify — `scripts/fetch_funk_spotify.py` resolved links with a match audit (roman-numeral/number token equality, remix/live/deluxe suffix checks, year sanity): 197/200 direct album links, 3 as Spotify search links because the albums are genuinely absent from Spotify US (Brother Jack McDuff Live!, Funkadelic's One Nation Under a Groove, Soulive's Turn It Out). All 200 got youtubeUrl search links. (5) Cover fixes found by the rg-title audit: live-at-the-apollo (was Volume II art), the-in-crowd (was a greatest-hits comp), sign-o-the-times (was the Live! album), superfly (was a 1999 "and more" reissue rg) — all four re-pointed to canonical release-groups with refetched art; funk-overload turned out to HAVE Cover Art Archive art under its correct rg (Phase 3 had missed it), so covers are now 199/200 (dance-lesson-2 remains the only gap).
+
+**Why (notable calls).**
+- Tracklist source of truth is the MusicBrainz release nearest the album's original year; where a release-group only carries late-reissue data the canonical rg was re-located via artist browse (green-onions, funkadelic, kool-and-the-gang, the-meters, sex-machine, dirty-mind). Clearly marked "(Bonus …)" tracks and [silence] filler were stripped; enter-the-37th-chamber trimmed to its fifteen-track standard edition to match its own verified DNA.
+- Spotify links that resolve to same-album reissues (Rudy Van Gelder / Deluxe / Expanded editions) were accepted; wrong-album traps (Gap Band VI for IV, live versions of studio albums) were caught by the audit and hand-fixed from printed candidates.
+- recCoverManifest/rec albums reference the CAA URLs (not local paths) because AlbumCover only accepts http URLs and maps to self-hosted copies via coverManifest.
+- timelineNavSubtitle copy field removed (nav restructure made it unused).
+
+**Next.** Nothing scheduled. If analytics is ever wanted for Fatback, the Umami id in spec §Open items is the remaining setup.
 
 ## Phase 4 execution log (2026-08-18)
 

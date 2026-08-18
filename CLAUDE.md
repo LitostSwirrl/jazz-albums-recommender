@@ -91,11 +91,12 @@ Bare `dev`, `build`, and `deploy` alias the jazz versions. Each build writes to 
 One codebase, two sites. A site pack (`src/sites/<id>/`) holds everything site-specific — `config.ts`, `theme.css`, `data/`, `public/` — and nothing else in `src/` names a site.
 
 - **Selection**: `VITE_SITE=jazz|funk` at build/dev time. `vite.config.ts` reads it to point the `@site` alias and `publicDir` at that pack, and to fill `%SITE_*%` tokens in `index.html`. Shared code imports data as `@site/data/albums.json` and config as `@site/config` — never a hard-coded path.
-- **Feature flags**: `siteConfig.features` (`connections`, `historicalEvents`, `discover`) gate routes, nav items, and page sections. Jazz has all three on; funk has all three off.
+- **Feature flags**: `siteConfig.features` (`connections`, `historicalEvents`, `discover`) gate routes, nav items, and page sections. Jazz has all three on; funk has `discover` on (themed shelves only), the other two off.
 - **Copy**: every user-facing string that mentions a genre lives in `siteConfig.copy` (see `src/types/site.ts`), so shared components stay genre-neutral.
 - **Validation**: `scripts/validate_site_pack.mjs <id>` runs before each build — checks required fields on albums/artists/eras, presence of the detail and manifest files, and that every album's era exists.
 - **Theme**: `src/index.css` holds the shared design tokens with jazz values as defaults; each pack's `theme.css` (imported via `@site/theme.css` in `main.tsx`) overrides `:root` variables. Fatback: dark roasted-brown palette with burnt-orange/mustard accents, Bricolage Grotesque + Hanken Grotesk + IBM Plex Mono. Loading colors, theme-color, and the Google Fonts href come from site config via `%SITE_*%` tokens.
-- **Sites**: jazz = **Smack Cats** (smack-cats-jazz.web.app), the full 1000-album guide. funk = **Fatback** (fatback-funk.web.app), an instrumental-lean funk & soul guide — 200 verified albums, 110 artists, 4 curated paths.
+- **Sites**: jazz = **Smack Cats** (smack-cats-jazz.web.app), the full 1000-album guide. funk = **Fatback** (fatback-funk.web.app), an instrumental-lean funk & soul guide — 200 verified albums (full MusicBrainz tracklists, Spotify + YouTube links), 110 artists, 4 curated paths, 6 themed home shelves.
+- **Nav**: Home, Artists, Albums, Paths, Eras, Timeline as top-level links; the Explore dropdown holds only flag-gated items (Connection Finder, Jazz & Society) and disappears when none are enabled.
 
 ## Data Sources
 
