@@ -1,0 +1,969 @@
+{
+ "images": {
+  "amy-winehouse": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/960px-Amy_Winehouse_f4962007_crop.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q15897",
+   "mbName": "Amy Winehouse",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1983-09-14"
+  },
+  "anderson-paak": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/%27K-Pops%21%27_director_Anderson_.Paak_at_the_2024_Toronto_International_Film_Festival_5_%28Cropped%29.jpg/960px-%27K-Pops%21%27_director_Anderson_.Paak_at_the_2024_Toronto_International_Film_Festival_5_%28Cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q20810369",
+   "mbName": "Anderson .Paak",
+   "mbDisambig": "American rapper and producer",
+   "mbType": "Person",
+   "mbBegin": "1986-02-08"
+  },
+  "antibalas": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Antibalas_afrobeat_orchestra.jpg/960px-Antibalas_afrobeat_orchestra.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2853143",
+   "mbName": "Antibalas",
+   "mbDisambig": "aka Antibalas Afrobeat Orchestra",
+   "mbType": "Group",
+   "mbBegin": "1998-01"
+  },
+  "average-white-band": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Average_White_Band_Edinburgh.jpg/960px-Average_White_Band_Edinburgh.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q583556",
+   "mbName": "Average White Band",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1971"
+  },
+  "badbadnotgood": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/BadBadNotGood2017.jpg/960px-BadBadNotGood2017.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q4840142",
+   "mbName": "BADBADNOTGOOD",
+   "mbDisambig": "Canadian instrumental band",
+   "mbType": "Group",
+   "mbBegin": "2010"
+  },
+  "bar-kays": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/The_Bar-Kays_1968_press_photo.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2080089",
+   "mbName": "The Bar‐Kays",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1966"
+  },
+  "bernard-purdie": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bernard_Purdie_2020.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q765416",
+   "mbName": "Bernard “Pretty” Purdie",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1939-06-11"
+  },
+  "betty-davis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Betty_Davis_%281974%29.jpg/960px-Betty_Davis_%281974%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q292355",
+   "mbName": "Betty Davis",
+   "mbDisambig": "funk/soul singer",
+   "mbType": "Person",
+   "mbBegin": "1944-07-26"
+  },
+  "bill-withers": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bill_Withers_1976.JPG",
+   "source": "wikidata-p18",
+   "qid": "Q346565",
+   "mbName": "Bill Withers",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1938-07-04"
+  },
+  "black-pumas": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Black_Pumas_%2853973773545%29.jpg/960px-Black_Pumas_%2853973773545%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q76668702",
+   "mbName": "Black Pumas",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2017"
+  },
+  "bob-james": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bob_James%2C_jazz_musician_%282004%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q888012",
+   "mbName": "Bob James",
+   "mbDisambig": "US jazz keyboardist, arranger and producer",
+   "mbType": "Person",
+   "mbBegin": "1939-12-25"
+  },
+  "booker-t-and-the-mgs": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Booker_T._%26_the_M.G%27s_1967_press_photo.jpg/960px-Booker_T._%26_the_M.G%27s_1967_press_photo.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q893007",
+   "mbName": "Booker T. & the MG’s",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1962"
+  },
+  "bootsy-collins": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/William_%22Bootsy%22_Collins_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q452411",
+   "mbName": "Bootsy Collins",
+   "mbDisambig": "US funk musician & songwriter",
+   "mbType": "Person",
+   "mbBegin": "1951-10-26"
+  },
+  "brothers-johnson": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Brothers_Johnson.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2078198",
+   "mbName": "The Brothers Johnson",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1975"
+  },
+  "cannonball-adderley": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Cannonball_Adderley_press_photo_1966.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Cannonball Adderley",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "charles-bradley": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Charles_Bradley_-_The_Menahan_Street_Band_%28Jazz_Fest_Wien_2011%29_27.jpg/960px-Charles_Bradley_-_The_Menahan_Street_Band_%28Jazz_Fest_Wien_2011%29_27.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1063796",
+   "mbName": "Charles Bradley",
+   "mbDisambig": "US funk/soul/R&B singer",
+   "mbType": "Person",
+   "mbBegin": "1948-11-05"
+  },
+  "charles-earland": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Charles_Earland.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q371075",
+   "mbName": "Charles Earland",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1941-05-24"
+  },
+  "chic": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Chicgf.JPG/960px-Chicgf.JPG",
+   "source": "wikidata-p18",
+   "qid": "Q516712",
+   "mbName": "Chic",
+   "mbDisambig": "US disco group",
+   "mbType": "Group",
+   "mbBegin": "1976"
+  },
+  "commodores": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/CommodoresPerformingUpClose.jpg/960px-CommodoresPerformingUpClose.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q287206",
+   "mbName": "Commodores",
+   "mbDisambig": "US funk/soul band with Lionel Richie",
+   "mbType": "Group",
+   "mbBegin": "1968"
+  },
+  "cory-henry": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Cory_Henry_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q23664218",
+   "mbName": "Cory Henry",
+   "mbDisambig": "US organist, keyboardist, producer, songwriter and vocalist",
+   "mbType": "Person",
+   "mbBegin": "1987-02-27"
+  },
+  "cory-wong": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cory_Wong%2C_Fredrikstad_%28Norway%29%2C_2_April_2022_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q80868408",
+   "mbName": "Cory Wong",
+   "mbDisambig": "rhythm guitarist",
+   "mbType": "Person",
+   "mbBegin": "1985"
+  },
+  "curtis-mayfield": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Curtis_Mayfield.png",
+   "source": "wikidata-p18",
+   "qid": "Q310170",
+   "mbName": "Curtis Mayfield",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1942-06-03"
+  },
+  "cymande": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Cymande_2025.jpg/960px-Cymande_2025.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q3008703",
+   "mbName": "Cymande",
+   "mbDisambig": "British funk group",
+   "mbType": "Group",
+   "mbBegin": "1971"
+  },
+  "dam-funk": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/D%C3%A2M-FunK_at_the_Pitchfork_Music_Festival_2010_%284809952574%29.jpg/960px-D%C3%A2M-FunK_at_the_Pitchfork_Music_Festival_2010_%284809952574%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q5320134",
+   "mbName": "DāM‐FunK",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1971-06-15"
+  },
+  "dangelo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg/960px-D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q933598",
+   "mbName": "D’Angelo",
+   "mbDisambig": "US soul singer, songwriter & producer",
+   "mbType": "Person",
+   "mbBegin": "1974-02-11"
+  },
+  "delvon-lamarr-organ-trio": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Delvon_Lamarr_Organ_Trio_INNt%C3%B6ne_12.jpg/960px-Delvon_Lamarr_Organ_Trio_INNt%C3%B6ne_12.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q57721700",
+   "mbName": "Delvon Lamarr Organ Trio",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2015"
+  },
+  "donald-byrd": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Donald_Byrd.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Donald Byrd",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "durand-jones-and-the-indications": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Durand_Jones_%26_the_Indications_am_Haldern_Pop_Festival_2019-01_-_Foto_Martin_Schumann.jpg/960px-Durand_Jones_%26_the_Indications_am_Haldern_Pop_Festival_2019-01_-_Foto_Martin_Schumann.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q98280682",
+   "mbName": "Durand Jones & The Indications",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2012"
+  },
+  "earth-wind-and-fire": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Earth_Wind_and_Fire.jpg/960px-Earth_Wind_and_Fire.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q28974",
+   "mbName": "Earth, Wind & Fire",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1969"
+  },
+  "ezra-collective": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/EzraCollectiveRAH071123_%2848_of_48%29_%2853318217359%29.jpg/960px-EzraCollectiveRAH071123_%2848_of_48%29_%2853318217359%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q78045434",
+   "mbName": "Ezra Collective",
+   "mbDisambig": "jazz fusion group",
+   "mbType": "Group",
+   "mbBegin": "2012"
+  },
+  "fela-kuti": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Fela_Kuti_record.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q313868",
+   "mbName": "Fela Kuti",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1938-10-15"
+  },
+  "funkadelic": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/George_Clinton_2006.jpg/960px-George_Clinton_2006.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q523957",
+   "mbName": "Funkadelic",
+   "mbDisambig": "original funk band",
+   "mbType": "Group",
+   "mbBegin": "1968"
+  },
+  "george-clinton": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/George_Clinton_in_Centreville.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q336272",
+   "mbName": "George Clinton",
+   "mbDisambig": "US funk musician",
+   "mbType": "Person",
+   "mbBegin": "1941-07-22"
+  },
+  "grant-green": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Grant_Green_guitarist.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Grant Green",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "grover-washington-jr": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Grover_Washington_1995.jpg/960px-Grover_Washington_1995.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q463678",
+   "mbName": "Grover Washington, Jr.",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1943-12-12"
+  },
+  "herbie-hancock": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Herbie_Hancock_2023.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Herbie Hancock",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "hiatus-kaiyote": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Nai_Palm_HK_15.jpg/960px-Nai_Palm_HK_15.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q16842912",
+   "mbName": "Hiatus Kaiyote",
+   "mbDisambig": "Australian neo‐soul group",
+   "mbType": "Group",
+   "mbBegin": "2011"
+  },
+  "idris-muhammad": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/PharoahSanders.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1391952",
+   "mbName": "Idris Muhammad",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1939-11-13"
+  },
+  "isaac-hayes": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Issac_Hayes_1971_press_photo.jpg/960px-Issac_Hayes_1971_press_photo.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q206439",
+   "mbName": "Isaac Hayes",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1942-08-20"
+  },
+  "jack-mcduff": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Jack_McDuff_photo.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q1677123",
+   "mbName": "“Brother” Jack McDuff",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1926-09-17"
+  },
+  "james-brown": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jamesbrown4.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q5950",
+   "mbName": "James Brown",
+   "mbDisambig": "The Godfather of Soul",
+   "mbType": "Person",
+   "mbBegin": "1933-05-03"
+  },
+  "jamiroquai": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Jamiroquai_2018_Coachella18W1-121_%2827188172187%29.jpg/960px-Jamiroquai_2018_Coachella18W1-121_%2827188172187%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q202041",
+   "mbName": "Jamiroquai",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1992"
+  },
+  "jimmy-mcgriff": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jimmy_McGriff.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q726100",
+   "mbName": "Jimmy McGriff",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1936-04-03"
+  },
+  "jimmy-smith": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Jimmy_Oscar_Smith_Hammond.JPG",
+   "source": "wikidata-p18-refetch",
+   "qid": "Q318948",
+   "mbName": "Jimmy Smith",
+   "mbDisambig": "US jazz organist",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "johnny-hammond": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Johnnyhammondsmith.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q322489",
+   "mbName": "Johnny “Hammond” Smith",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1933-12-16"
+  },
+  "jungle": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Jungle_at_New_York_2023_%28Jon_Vasquez%29.jpg/960px-Jungle_at_New_York_2023_%28Jon_Vasquez%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q17405943",
+   "mbName": "Jungle",
+   "mbDisambig": "London modern soul collective",
+   "mbType": "Group",
+   "mbBegin": "2013"
+  },
+  "karl-denson": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Karl_Denson_2012.jpg/960px-Karl_Denson_2012.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1700847",
+   "mbName": "Karl Denson",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1956-12-27"
+  },
+  "khruangbin": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Khruangbin_APEVicPark270518-29_%2827746140997%29.jpg/960px-Khruangbin_APEVicPark270518-29_%2827746140997%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q54555985",
+   "mbName": "Khruangbin",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2004"
+  },
+  "kool-and-the-gang": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Kool_%26_the_Gang_-_Leverkusener_Jazztage_2017-1963_%28cropped%29.jpg/960px-Kool_%26_the_Gang_-_Leverkusener_Jazztage_2017-1963_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q850290",
+   "mbName": "Kool & the Gang",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1964"
+  },
+  "lee-fields": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Lee_Fields_%26_The_Expressions_%28Haldern_Pop_2013%29_IMGP3844_smial_wp.jpg/960px-Lee_Fields_%26_The_Expressions_%28Haldern_Pop_2013%29_IMGP3844_smial_wp.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q3228859",
+   "mbName": "Lee Fields",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1950-04-26"
+  },
+  "lee-morgan": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Lee_Morgan_%281959%29.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Lee Morgan",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "lettuce": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lettuce_-_Pool_Deck_-_Jam_Cruise_19_-_Day1_-_Feb_6%2C_2023_-_Phrazz-IMG_01333_%28cropped%29.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q6533861",
+   "mbName": "Lettuce",
+   "mbDisambig": "Boston funk band",
+   "mbType": "Group",
+   "mbBegin": "1992"
+  },
+  "lonnie-liston-smith": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lonnie_Liston_Smith_Glastonbury_2009-1.jpg/960px-Lonnie_Liston_Smith_Glastonbury_2009-1.jpg",
+   "source": "wikidata-p18-refetch",
+   "qid": "Q1242553",
+   "mbName": "Lonnie Liston Smith",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "lonnie-smith": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Lonnie_Smith.jpg/960px-Lonnie_Smith.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1253980",
+   "mbName": "Dr. Lonnie Smith",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1942-07-03"
+  },
+  "lou-donaldson": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lou_Donaldson_Quartet_2015_%2820259143008%29.jpg/960px-Lou_Donaldson_Quartet_2015_%2820259143008%29.jpg",
+   "source": "wikidata-p18-refetch",
+   "qid": "Q723821",
+   "mbName": "Lou Donaldson",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "lyn-collins": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Lyn_Collins.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q469097",
+   "mbName": "Lyn Collins",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1948-06-12"
+  },
+  "maceo-parker": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Maceo_Parker_2002.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q455018",
+   "mbName": "Maceo Parker",
+   "mbDisambig": "US funk/jazz saxophonist",
+   "mbType": "Person",
+   "mbBegin": "1943-02-14"
+  },
+  "marvin-gaye": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Marvin_Gaye_%281973_publicity_photo%29.jpg/960px-Marvin_Gaye_%281973_publicity_photo%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q189758",
+   "mbName": "Marvin Gaye",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1939-04-02"
+  },
+  "medeski-martin-and-wood": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Medeski_Martin_%26_Wood.jpg/960px-Medeski_Martin_%26_Wood.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1916133",
+   "mbName": "Medeski, Martin & Wood",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1991"
+  },
+  "menahan-street-band": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Charles_Bradley_-_The_Menahan_Street_Band_%28Jazz_Fest_Wien_2011%29_01.jpg/960px-Charles_Bradley_-_The_Menahan_Street_Band_%28Jazz_Fest_Wien_2011%29_01.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q3305713",
+   "mbName": "Menahan Street Band",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2007"
+  },
+  "michael-jackson": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2831",
+   "mbName": "Michael Jackson",
+   "mbDisambig": "“King of Pop”",
+   "mbType": "Person",
+   "mbBegin": "1958-08-29"
+  },
+  "miles-davis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Miles_Davis_by_Palumbo_cropped.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Miles Davis",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "ohio-players": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ohio_Players_band.jpg/960px-Ohio_Players_band.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1291507",
+   "mbName": "Ohio Players",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1959"
+  },
+  "parliament": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/George_Clinton_2006.jpg/960px-George_Clinton_2006.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1892425",
+   "mbName": "Parliament",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1968"
+  },
+  "patrice-rushen": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Patrice_Rushen_2010_%28cropped%29.jpg/960px-Patrice_Rushen_2010_%28cropped%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q454419",
+   "mbName": "Patrice Rushen",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1954-09-30"
+  },
+  "prince": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Prince_Brussels_1986_%28retouched%29.jpg/960px-Prince_Brussels_1986_%28retouched%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q7542",
+   "mbName": "Prince",
+   "mbDisambig": "“The Artist Formerly Known as…”",
+   "mbType": "Person",
+   "mbBegin": "1958-06-07"
+  },
+  "ramsey-lewis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ramsey_Lewis.jpg/960px-Ramsey_Lewis.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1936300",
+   "mbName": "Ramsey Lewis",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1935-05-27"
+  },
+  "rick-james": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rick_James_in_Lifestyles_of_the_Rich_1984.JPG",
+   "source": "wikidata-p18",
+   "qid": "Q248207",
+   "mbName": "Rick James",
+   "mbDisambig": "US vocalist, multi‐instrumentalist, composer & producer",
+   "mbType": "Person",
+   "mbBegin": "1948-02-01"
+  },
+  "roger": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Roger_Troutman.jpg",
+   "source": "wikipedia:Roger Troutman",
+   "qid": "",
+   "mbName": "Roger Troutman",
+   "mbDisambig": "American musician (1951–1999)",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "roy-ayers": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Roy_ayers_1976.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Roy Ayers",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "sharon-jones": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg/960px-Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q461256",
+   "mbName": "Sharon Jones",
+   "mbDisambig": "Leader of the Dap-Kings",
+   "mbType": "Person",
+   "mbBegin": "1956-05-04"
+  },
+  "silk-sonic": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Silk_Sonic.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q105813956",
+   "mbName": "Silk Sonic",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2021"
+  },
+  "sly-and-the-family-stone": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Sly_and_the_Family_Stone_%281968_publicity_photo%29.jpg/960px-Sly_and_the_Family_Stone_%281968_publicity_photo%29.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1133807",
+   "mbName": "Sly & the Family Stone",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1967"
+  },
+  "snarky-puppy": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Snarkypuppy-photo-michalgarcia.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q7547407",
+   "mbName": "Snarky Puppy",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2004"
+  },
+  "soulive": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Soulive.jpg/960px-Soulive.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2719925",
+   "mbName": "Soulive",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1999"
+  },
+  "stanley-turrentine": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Stanley_Turrentine_1976.JPG",
+   "source": "wikidata-p18",
+   "qid": "Q638824",
+   "mbName": "Stanley Turrentine",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1934-04-05"
+  },
+  "stevie-wonder": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stevie_Wonder_1994.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q714",
+   "mbName": "Stevie Wonder",
+   "mbDisambig": "",
+   "mbType": "Person",
+   "mbBegin": "1950-05-13"
+  },
+  "the-brand-new-heavies": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Brand_New_Heavies_at_the_Porgy_%26_Bess_in_Vienna_2008h.jpg/960px-Brand_New_Heavies_at_the_Porgy_%26_Bess_in_Vienna_2008h.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q608233",
+   "mbName": "The Brand New Heavies",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1985"
+  },
+  "the-budos-band": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/The_Budos_Band_by_Dan_Depew.png",
+   "source": "wikipedia-summary",
+   "qid": "Q3062682",
+   "mbName": "The Budos Band",
+   "mbDisambig": "US instrumental band",
+   "mbType": "Group",
+   "mbBegin": "2005"
+  },
+  "the-crusaders": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Crusaders.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2118052",
+   "mbName": "The Crusaders",
+   "mbDisambig": "US jazz group",
+   "mbType": "Group",
+   "mbBegin": "1971"
+  },
+  "the-gap-band": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Gap_Band.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q992295",
+   "mbName": "The Gap Band",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1967"
+  },
+  "the-greyboy-allstars": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/The_Greyboy_Allstars_2012.jpg/960px-The_Greyboy_Allstars_2012.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q3521163",
+   "mbName": "The Greyboy Allstars",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1993"
+  },
+  "the-headhunters": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Herbie_Hancock_and_The_Headhunters_1975.JPG",
+   "source": "wikidata-p18",
+   "qid": "Q645865",
+   "mbName": "The Headhunters",
+   "mbDisambig": "US jazz‐funk fusion band",
+   "mbType": "Group",
+   "mbBegin": "1973"
+  },
+  "the-jbs": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Fred_Wesley_%26_the_new_JB%27s_-_Festival_du_Bout_du_Monde_2016_-_010.jpg/960px-Fred_Wesley_%26_the_new_JB%27s_-_Festival_du_Bout_du_Monde_2016_-_010.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q362677",
+   "mbName": "The J.B.’s",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1970"
+  },
+  "the-meters": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Meters_Wikepedia.jpg/960px-Meters_Wikepedia.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q1887369",
+   "mbName": "The Meters",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "1965"
+  },
+  "thundercat": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Thundercat_%2843228969271%29_-_edited.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q15285290",
+   "mbName": "Thundercat",
+   "mbDisambig": "US singer-songwriter & bassist",
+   "mbType": "Person",
+   "mbBegin": "1984-10-19"
+  },
+  "vulfpeck": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Vulfpeck-at-rockwood-october-4-2013.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q17091147",
+   "mbName": "Vulfpeck",
+   "mbDisambig": "",
+   "mbType": "Group",
+   "mbBegin": "2011"
+  },
+  "war": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/WarOriginalLineup_01.jpg",
+   "source": "wikidata-p18",
+   "qid": "Q2295871",
+   "mbName": "War",
+   "mbDisambig": "US funk/rock band",
+   "mbType": "Group",
+   "mbBegin": "1969"
+  },
+  "weather-report": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Weather_Report_19810611_shinjuku_fn23.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Weather Report",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "zapp": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Zapp_band_with_Roger_Troutman.jpg",
+   "source": "wikipedia-summary",
+   "qid": "Q644975",
+   "mbName": "Zapp",
+   "mbDisambig": "US funk band",
+   "mbType": "Group",
+   "mbBegin": "1978"
+  },
+  "ronnie-foster": {
+   "url": "https://live.staticflickr.com/4283/35087297863_6853b6007e_b.jpg",
+   "source": "jazz-pack",
+   "qid": "",
+   "mbName": "Ronnie Foster",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "charles-wright": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Charleswright1.jpg",
+   "source": "wikipedia:Charles Wright & the Watts 103rd Street Rhythm Band",
+   "qid": "",
+   "mbName": "Charles Wright & the Watts 103rd Street Rhythm Band",
+   "mbDisambig": "American soul and funk band",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "tower-of-power": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Tower_of_Power_2018.jpg/3840px-Tower_of_Power_2018.jpg",
+   "source": "wikipedia:Tower of Power",
+   "qid": "",
+   "mbName": "Tower of Power",
+   "mbDisambig": "American R&B and funk band",
+   "mbType": "",
+   "mbBegin": ""
+  },
+  "the-blackbyrds": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/The_Blackbyrds_%281974%29.jpg/960px-The_Blackbyrds_%281974%29.jpg",
+   "source": "commons:The Blackbyrds (1974).jpg",
+   "qid": "",
+   "mbName": "The Blackbyrds",
+   "mbDisambig": "",
+   "mbType": "",
+   "mbBegin": ""
+  }
+ },
+ "misses": [
+  {
+   "id": "butcher-brown",
+   "name": "Butcher Brown",
+   "reason": "no image",
+   "mb": "c0937ba4-6869-456b-afd0-10335ae50245",
+   "mbName": "Butcher Brown",
+   "qid": "Q112050664"
+  },
+  {
+   "id": "dumpstaphunk",
+   "name": "Dumpstaphunk",
+   "reason": "no image",
+   "mb": "94e96fde-f3be-45f1-9c0e-9368c14af6e0",
+   "mbName": "Dumpstaphunk",
+   "qid": "Q16833980"
+  },
+  {
+   "id": "el-michels-affair",
+   "name": "El Michels Affair",
+   "reason": "no image",
+   "mb": "dbf0a5c5-3665-4495-b13b-99438a6a0900",
+   "mbName": "El Michels Affair",
+   "qid": "Q54954450"
+  },
+  {
+   "id": "fatback",
+   "name": "Fatback",
+   "reason": "no image",
+   "mb": "a7290418-82e2-4016-abf4-3fd3e7db926f",
+   "mbName": "Fatback",
+   "qid": "Q1133108"
+  },
+  {
+   "id": "funk-inc",
+   "name": "Funk, Inc.",
+   "reason": "no image",
+   "mb": "ba4b6cca-e93f-451e-bf40-23e5af36f1fb",
+   "mbName": "Funk Inc.",
+   "qid": "Q5509201"
+  },
+  {
+   "id": "galactic",
+   "name": "Galactic",
+   "reason": "no image",
+   "mb": "cabbdf87-5cb2-4f3c-be65-254655c87508",
+   "mbName": "Galactic",
+   "qid": "Q851926"
+  },
+  {
+   "id": "ghost-note",
+   "name": "Ghost-Note",
+   "reason": "no image",
+   "mb": "491b2a25-3be9-4eaa-8235-37cac0b1bcd3",
+   "mbName": "Ghost-Note",
+   "qid": "Q60762626"
+  },
+  {
+   "id": "ronnie-laws",
+   "name": "Ronnie Laws",
+   "reason": "no image",
+   "mb": "e26aa662-2255-4435-8332-85097f8aba0b",
+   "mbName": "Ronnie Laws",
+   "qid": "Q2166019"
+  },
+  {
+   "id": "sault",
+   "name": "Sault",
+   "reason": "no image",
+   "mb": "23b19bc5-813e-4456-bbae-ac3ca118f535",
+   "mbName": "SAULT",
+   "qid": "Q104771175"
+  },
+  {
+   "id": "slave",
+   "name": "Slave",
+   "reason": "no image",
+   "mb": "29da6ed6-2501-40bf-83e9-9f22d872dd5a",
+   "mbName": "Slave",
+   "qid": "Q3486564"
+  },
+  {
+   "id": "sugarman-3",
+   "name": "The Sugarman 3",
+   "reason": "no image",
+   "mb": "083cb33e-c9a2-4156-a21c-cfda976476e9",
+   "mbName": "The Sugarman 3",
+   "qid": "Q2414484"
+  },
+  {
+   "id": "surprise-chef",
+   "name": "Surprise Chef",
+   "reason": "no wikidata",
+   "mb": "be809d9a-5841-4733-ad12-979ad6047a22",
+   "mbName": "Surprise Chef"
+  },
+  {
+   "id": "the-poets-of-rhythm",
+   "name": "The Poets of Rhythm",
+   "reason": "no wikidata",
+   "mb": "96a0ffd8-d1dd-4cc1-aa9b-f43f1fafafcf",
+   "mbName": "The Poets of Rhythm"
+  },
+  {
+   "id": "trouble-funk",
+   "name": "Trouble Funk",
+   "reason": "no image",
+   "mb": "138aaf2c-77b6-451e-ade2-ce18894eeaa7",
+   "mbName": "Trouble Funk",
+   "qid": "Q281888"
+  },
+  {
+   "id": "tuxedo",
+   "name": "Tuxedo",
+   "reason": "no wikidata",
+   "mb": "fa5c2aed-38ae-4e32-b3a1-f50dac411b11",
+   "mbName": "Tuxedo"
+  }
+ ]
+}

@@ -51,15 +51,18 @@ export function ArtistPhoto({
   priority,
   className = '',
 }: ArtistPhotoProps) {
-  const [imageError, setImageError] = useState(false);
+  const [srcIndex, setSrcIndex] = useState(0);
   const [imageLoading, setImageLoading] = useState(true);
 
   const hasValidUrl = imageUrl && imageUrl.startsWith('http');
-  const showFallback = !hasValidUrl || imageError;
-
   const color = getNameColor(name);
   const initials = getInitials(name);
   const width = defaultWidths[size];
+
+  const candidates = hasValidUrl
+    ? [...new Set([getProxiedUrl(imageUrl, width), imageUrl])]
+    : [];
+  const showFallback = candidates.length === 0 || srcIndex >= candidates.length;
 
   return (
     <div
@@ -70,17 +73,21 @@ export function ArtistPhoto({
     >
       {!showFallback && (
         <img
+          key={candidates[srcIndex]}
           loading={priority ? 'eager' : 'lazy'}
           fetchPriority={priority ? 'high' : 'auto'}
           decoding="async"
-          src={getProxiedUrl(imageUrl ?? '', width)}
+          src={candidates[srcIndex]}
           alt={`${name} photo`}
           crossOrigin="anonymous"
           referrerPolicy="no-referrer"
           className={`w-full h-full object-cover transition-opacity duration-300 ${
             imageLoading ? 'opacity-0' : 'opacity-100'
           }`}
-          onError={() => setImageError(true)}
+          onError={() => {
+            setImageLoading(true);
+            setSrcIndex((i) => i + 1);
+          }}
           onLoad={() => setImageLoading(false)}
         />
       )}
