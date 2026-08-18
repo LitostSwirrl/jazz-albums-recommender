@@ -12,7 +12,7 @@
 - **Phase 1 -- Template extraction**: done (2026-08-17), commits 7770dff..5e2d25f, jazz live-verified on template architecture
 - **Phase 2 -- Fatback scaffold**: done (2026-08-17), commits a300365..caae22a, live at https://fatback-funk.web.app (slug `fatback` reserved → fallback). Final whole-branch review clean; merged to main at f0a53c0, branch deleted
 - **Phase 3 -- Content production**: done (2026-08-18), commits ba8bb3e + 8fe095b + 89f6693. 200 albums / 110 artists, two-pass verification clean, covers 198/200 self-hosted, deployed + live-verified at https://fatback-funk.web.app
-- **Phase 4 -- Paths + launch polish**: pending (下方 prompt; its "check if deploy still pending" first step is now a no-op — the deploy landed 2026-08-18)
+- **Phase 4 -- Paths + launch polish**: done (2026-08-18). 4 paths (48 album refs, claims verified against albumDNA), empty-state fixes (Biography, influence lists behind connections flag, /paths empty grid), Era.shortName + eraShortName() chip fix, Fatback design pass (per-site theme.css: #1c1410 brown palette, Bricolage Grotesque + Hanken Grotesk + IBM Plex Mono; era colors brightened; %SITE_*% tokens for theme-color/loading/fonts), per-site outDir dist/<site> + firebase targets, funk sitemap 326 routes. User rulings: keep 110 artists, accept ~58/64% instrumental mix, own typography. Both sites deployed + live-verified; jazz regression-checked. **Pilot complete — no further phases scoped.**
 
 ## Cross-cutting contracts (shared by every session)
 

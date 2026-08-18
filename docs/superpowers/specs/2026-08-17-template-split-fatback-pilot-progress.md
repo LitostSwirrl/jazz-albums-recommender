@@ -24,11 +24,23 @@ One codebase serving per-site packs; Fatback (instrumental-leaning funk/soul, ~2
 - [x] Phase 1: template extraction — DONE + deployed live (2026-08-17, commits 7770dff..5e2d25f on feat/template-split-fatback). Firebase note: ck991004@gmail.com added as project Owner (was GCAA-account only); org-parent check pending (user follow-up).
 - [x] Phase 2: Fatback scaffold — DONE + live at https://fatback-funk.web.app (2026-08-17; slug `fatback` was reserved, fallback per spec). 10 verified placeholder albums, 6 eras, PWA assets, flags off, no analytics. Awaiting final whole-branch review + merge.
 - [x] Phase 3: content production — DONE (2026-08-18, commits ba8bb3e, 8fe095b, 89f6693). Gate: validator exit 0, typecheck + build:funk green, two-pass entity verification clean, covers 198/200, deployed + live-verified (200 albumDNA entries and webp covers confirmed in the served bundle).
-- [ ] Phase 4: paths + launch polish
+- [x] Phase 4: paths + launch polish — DONE + both sites deployed and live-verified (2026-08-18). Pilot complete.
 
 ## Open blockers
 
 None. Open items tracked in spec §Open items (Umami id, typography pass, slug availability).
+
+## Phase 4 execution log (2026-08-18)
+
+**What.** User rulings up front: keep 110 artists, accept the ~58%/64% instrumental mix, give Fatback its own typography. Wrote 4 paths in `src/sites/funk/data/paths.json` (james-brown-tree 13, organ-grease 13, sampled-shelf 10, party-starter 12; all 48 ids verified against the catalog; every factual claim in path copy checked against the already-verified albumDNA before writing — sampling claims in sampled-shelf only where the DNA states them). Empty-state fixes in shared code: Artist page hides the Biography section when bio is empty, hides the Influenced by/Influenced lists behind the connections flag (both no-ops for jazz), Paths page gets an empty-grid message. Era filter chips no longer truncate to the first word: new optional `Era.shortName` + `eraShortName()` helper in utils/strings, used at all 7 chip sites; funk eras got shortName values (jazz has none, so its rendering is bit-identical). Design pass per frontend-design: per-site `theme.css` loaded via `@site` alias in main.tsx overrides the `:root` tokens in index.css (jazz theme.css is an empty ruleset); Fatback palette #1c1410 bg / #f2e7d5 text / #d98136 + #d9a04a accents; fonts Bricolage Grotesque (display/heading) + Hanken Grotesk (body) + IBM Plex Mono; funk era colors brightened to #8a5a2e→#d9a04a (old darkest #5c3a21 was illegible as text on the dark bg); manifest colors aligned. index.html theme-color, loading colors, and fonts href are now `%SITE_*%` tokens fed from three new SiteConfig fields. Per-site outDir: builds write `dist/<site>/`, firebase targets point at their own directory — bare `firebase deploy` can no longer ship one site's bundle to both. Funk sitemap regenerated with all 326 real routes. Gate: validators, typecheck, lint, both builds green; click-through of both sites in fresh browser contexts (funk: home/paths/path/albums/album incl. no-cover dance-lesson-2/artist/eras/timeline/influence-404/discover-redirect; jazz regression: home/albums/artist/paths unchanged); both deployed and live-verified.
+
+**Why (notable calls).**
+- sw.js VERSION not bumped: navigations are network-first, hashed assets change name, and the new Google Fonts href is a different URL (cache miss) — no stale-theme path exists.
+- Loading-screen font stack changed from `'Inter', system-ui` to `system-ui` for both sites (Inter is not loaded on funk; during the pre-JS flash neither site has webfonts yet, so this is visually inert on jazz).
+- eraShortName helper also applied to the graph ArtistNode (jazz-only component) for consistency; output unchanged for jazz.
+- Spotted during click-through, left alone (jazz frozen, pre-existing): one jazz Today's Pick shows "Coleman Hawkins · null" year.
+
+**Next.** Nothing scheduled — the pilot's four phases are complete. Open items live in spec §Open items (Umami id for Fatback if analytics wanted; template-quality debt: EraId union jazz-typed, ERA_DISPLAY_NAMES/genre-era heuristic inert on funk).
 
 ## Phase 3 execution log (2026-08-18)
 
