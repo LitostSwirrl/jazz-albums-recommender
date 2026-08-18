@@ -31,7 +31,7 @@ MIN_SCORE = 90
 
 
 def mb_lookup(session: requests.Session, artist: str, title: str):
-    query = f'releasegroup:"{title}" AND artist:"{artist}"'
+    query = f'releasegroup:"{title}" AND artist:"{artist}" AND primarytype:album'
     resp = session.get(
         MB_SEARCH,
         params={"query": query, "fmt": "json", "limit": 5},
