@@ -15,7 +15,7 @@ export const siteConfig: SiteConfig = {
     '#5c3a21', '#7a4a24', '#985a26', '#b56d28',
     '#c98634', '#d9a04a', '#c2762f', '#8a5527',
   ],
-  features: { connections: false, historicalEvents: false, discover: false },
+  features: { connections: false, historicalEvents: false, discover: true },
   analyticsWebsiteId: '',
   copy: {
     homeTitle: 'Your Funk Library',
@@ -30,7 +30,7 @@ export const siteConfig: SiteConfig = {
     timelineHeading: 'Funk Through Time',
     timelineDescription:
       'Follow the groove from soul-jazz organ trios to the new pocket. Every era kept the rhythm section out front and rebuilt what sat on top of it.',
-    timelineNavSubtitle: 'The groove through the ages',
+    keyTracksHeading: 'Tracks',
     eraTransitions: [
       {
         label: 'Soul-Jazz Roots → Classic Funk',

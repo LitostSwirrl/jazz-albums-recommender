@@ -5,6 +5,30 @@ import { siteConfig } from '@site/config';
 
 const [brandLead, ...brandRest] = siteConfig.name.split(' ');
 
+const NAV_LINKS = [
+  { to: '/', label: 'Home' },
+  { to: '/artists', label: 'Artists' },
+  { to: '/albums', label: 'Albums' },
+  { to: '/paths', label: 'Paths' },
+  { to: '/eras', label: 'Eras' },
+  { to: '/timeline', label: 'Timeline' },
+];
+
+const EXPLORE_LINKS = [
+  {
+    to: '/influence',
+    label: 'Connection Finder',
+    subtitle: 'Trace artist influence',
+    enabled: siteConfig.features.connections,
+  },
+  {
+    to: '/context',
+    label: siteConfig.copy.contextPageTitle,
+    subtitle: 'History & context',
+    enabled: siteConfig.features.historicalEvents,
+  },
+].filter((link) => link.enabled);
+
 export function Header() {
   const [showExplore, setShowExplore] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -40,13 +64,7 @@ export function Header() {
 
           {/* Desktop nav */}
           <div className="hidden lg:flex gap-8 items-center">
-            {[
-              { to: '/', label: 'Home' },
-              { to: '/paths', label: 'Paths' },
-              { to: '/eras', label: 'Eras' },
-              { to: '/artists', label: 'Artists' },
-              { to: '/albums', label: 'Albums' },
-            ].map((link) => (
+            {NAV_LINKS.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
@@ -55,6 +73,7 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
+            {EXPLORE_LINKS.length > 0 && (
             <div className="relative">
               <button
                 onClick={() => setShowExplore(!showExplore)}
@@ -76,37 +95,21 @@ export function Header() {
                   role="menu"
                   className="absolute right-0 mt-3 w-52 rounded-lg overflow-hidden bg-surface border border-border shadow-elevated z-50"
                 >
-                  <Link
-                    to="/timeline"
-                    role="menuitem"
-                    className="block px-4 py-3 text-charcoal hover:text-coral hover:bg-border/30 transition-colors focus:outline-none focus:bg-border/30"
-                  >
-                    <div className="font-medium text-sm">Timeline</div>
-                    <div className="text-xs text-warm-gray mt-0.5">{siteConfig.copy.timelineNavSubtitle}</div>
-                  </Link>
-                  {siteConfig.features.connections && (
+                  {EXPLORE_LINKS.map((link) => (
                     <Link
-                      to="/influence"
+                      key={link.to}
+                      to={link.to}
                       role="menuitem"
                       className="block px-4 py-3 text-charcoal hover:text-coral hover:bg-border/30 transition-colors focus:outline-none focus:bg-border/30"
                     >
-                      <div className="font-medium text-sm">Connection Finder</div>
-                      <div className="text-xs text-warm-gray mt-0.5">Trace artist influence</div>
+                      <div className="font-medium text-sm">{link.label}</div>
+                      <div className="text-xs text-warm-gray mt-0.5">{link.subtitle}</div>
                     </Link>
-                  )}
-                  {siteConfig.features.historicalEvents && (
-                    <Link
-                      to="/context"
-                      role="menuitem"
-                      className="block px-4 py-3 text-charcoal hover:text-coral hover:bg-border/30 transition-colors focus:outline-none focus:bg-border/30"
-                    >
-                      <div className="font-medium text-sm">{siteConfig.copy.contextPageTitle}</div>
-                      <div className="text-xs text-warm-gray mt-0.5">History & context</div>
-                    </Link>
-                  )}
+                  ))}
                 </div>
               )}
             </div>
+            )}
             <SearchBar onOpenChange={handleSearchOpenChange} forceClose={mobileMenuOpen} />
           </div>
 
@@ -140,13 +143,7 @@ export function Header() {
             className="lg:hidden fixed inset-0 top-[65px] bg-cream z-50 px-6 py-8"
           >
             <div className="flex flex-col space-y-1">
-              {[
-                { to: '/', label: 'Home' },
-                { to: '/paths', label: 'Paths' },
-                { to: '/eras', label: 'Eras' },
-                { to: '/artists', label: 'Artists' },
-                { to: '/albums', label: 'Albums' },
-              ].map((link) => (
+              {NAV_LINKS.map((link) => (
                 <Link
                   key={link.to}
                   to={link.to}
@@ -156,13 +153,10 @@ export function Header() {
                   {link.label}
                 </Link>
               ))}
+              {EXPLORE_LINKS.length > 0 && (
               <div className="pt-4 mt-2">
                 <p className="text-xs text-warm-gray uppercase tracking-widest mb-3 font-mono">Explore</p>
-                {[
-                  { to: '/timeline', label: 'Timeline', enabled: true },
-                  { to: '/influence', label: 'Connection Finder', enabled: siteConfig.features.connections },
-                  { to: '/context', label: siteConfig.copy.contextPageTitle, enabled: siteConfig.features.historicalEvents },
-                ].filter((link) => link.enabled).map((link) => (
+                {EXPLORE_LINKS.map((link) => (
                   <Link
                     key={link.to}
                     to={link.to}
@@ -173,6 +167,7 @@ export function Header() {
                   </Link>
                 ))}
               </div>
+              )}
             </div>
           </div>
         )}

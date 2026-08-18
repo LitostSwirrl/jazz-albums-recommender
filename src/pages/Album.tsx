@@ -14,6 +14,7 @@ import { isForwardLooking } from '../utils/discovery';
 import { track } from '../utils/analytics';
 import type { Album as AlbumType, AlbumDetail, Artist, Era } from '../types';
 import { eraShortName } from '../utils/strings';
+import { siteConfig } from '@site/config';
 
 const albums = albumsData as AlbumType[];
 const albumsDetail = albumsDetailData as Record<string, AlbumDetail>;
@@ -193,7 +194,7 @@ export function Album() {
 
       {/* Key Tracks */}
       <section className="mb-12">
-        <h2 className="text-2xl font-heading text-charcoal mb-4">Key Tracks</h2>
+        <h2 className="text-2xl font-heading text-charcoal mb-4">{siteConfig.copy.keyTracksHeading}</h2>
         {keyTracks.length === 0 ? (
           <p className="text-warm-gray/60 font-heading italic text-sm">Key tracks not yet listed.</p>
         ) : (

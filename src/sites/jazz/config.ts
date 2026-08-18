@@ -30,7 +30,7 @@ export const siteConfig: SiteConfig = {
     timelineHeading: 'Jazz Through Time',
     timelineDescription:
       'Explore a century of jazz evolution from New Orleans to the present day. Discover how each era built on what came before while pushing music into new territory.',
-    timelineNavSubtitle: 'Jazz through the ages',
+    keyTracksHeading: 'Key Tracks',
     eraTransitions: [
       {
         label: 'Early Jazz → Swing',

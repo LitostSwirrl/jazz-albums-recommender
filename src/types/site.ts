@@ -22,7 +22,7 @@ export interface SiteCopy {
   timelinePageTitle: string;
   timelineHeading: string;
   timelineDescription: string;
-  timelineNavSubtitle: string;
+  keyTracksHeading: string;
   eraTransitions: EraTransition[];
   contextPageTitle: string;
   contextDescription: string;
