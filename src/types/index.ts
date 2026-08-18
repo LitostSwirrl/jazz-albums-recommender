@@ -11,6 +11,7 @@ export type EraId =
 export interface Era {
   id: EraId;
   name: string;
+  shortName?: string;
   period: string;
   years: [number, number];
   description: string;

@@ -178,6 +178,7 @@ export function Artist() {
       </header>
 
       {/* Biography */}
+      {detail.bio && (
       <section className="mb-12">
         <h2 className="text-2xl font-heading text-charcoal mb-4">Biography</h2>
         <p className="text-lg text-charcoal/80 leading-relaxed [&::first-letter]:text-5xl [&::first-letter]:font-display [&::first-letter]:text-coral [&::first-letter]:float-left [&::first-letter]:mr-3 [&::first-letter]:mt-1 [&::first-letter]:leading-none">
@@ -194,6 +195,7 @@ export function Artist() {
           </a>
         )}
       </section>
+      )}
 
       {/* Influence Network Visual */}
       {siteConfig.features.connections && (
@@ -220,6 +222,7 @@ export function Artist() {
       )}
 
       {/* Influence Lists */}
+      {siteConfig.features.connections && (
       <section className="mb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Influenced By */}
@@ -259,6 +262,7 @@ export function Artist() {
           </div>
         </div>
       </section>
+      )}
 
       {/* Discography */}
       <section>

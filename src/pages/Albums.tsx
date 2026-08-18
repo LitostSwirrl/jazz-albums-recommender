@@ -6,7 +6,7 @@ import { siteConfig } from '@site/config';
 import { AlbumCover } from '../components/AlbumCover';
 import { SEO } from '../components/SEO';
 import { Pagination } from '../components/Pagination';
-import { normalizeSearchStr } from '../utils/strings';
+import { normalizeSearchStr, eraShortName } from '../utils/strings';
 import { track } from '../utils/analytics';
 import type { Album, Era } from '../types';
 
@@ -293,7 +293,7 @@ export function Albums() {
               }`}
               style={selectedEra === era.id ? { backgroundColor: era.color } : {}}
             >
-              {era.name.split(' ')[0]}
+              {eraShortName(era)}
             </button>
           ))}
         </div>
@@ -450,7 +450,7 @@ export function Albums() {
                       color: era.color,
                     }}
                   >
-                    {era.name.split(' ')[0]}
+                    {eraShortName(era)}
                   </span>
                 )}
               </div>

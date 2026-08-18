@@ -8,7 +8,7 @@
     <!-- SEO Meta Tags -->
     <meta name="description" content="%SITE_DESCRIPTION%" />
     <meta name="author" content="%SITE_NAME%" />
-    <meta name="theme-color" content="#1a1917" />
+    <meta name="theme-color" content="%SITE_THEME_COLOR%" />
 
     <!-- Open Graph -->
     <meta property="og:site_name" content="%SITE_NAME%" />
@@ -31,7 +31,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="%SITE_FONTS_HREF%" rel="stylesheet" />
 
     <!-- Preconnect for external resources -->
     <link rel="preconnect" href="https://coverartarchive.org" />
@@ -59,9 +59,9 @@
   </head>
   <body>
     <div id="root">
-      <div style="padding: 40px; text-align: center; font-family: 'Inter', system-ui, sans-serif; background: #1a1917; min-height: 100vh;">
-        <p style="color: #9a9590;">Loading %SITE_NAME%…</p>
-        <p style="color: #9a9590; font-size: 14px;">If this message stays visible, JavaScript may be blocked.</p>
+      <div style="padding: 40px; text-align: center; font-family: system-ui, sans-serif; background: %SITE_THEME_COLOR%; min-height: 100vh;">
+        <p style="color: %SITE_LOADING_TEXT%;">Loading %SITE_NAME%…</p>
+        <p style="color: %SITE_LOADING_TEXT%; font-size: 14px;">If this message stays visible, JavaScript may be blocked.</p>
       </div>
     </div>
     <noscript>

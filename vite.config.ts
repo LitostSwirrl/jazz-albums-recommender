@@ -22,6 +22,9 @@ function siteHtml(config: SiteConfig): Plugin {
     '%SITE_TAGLINE%': config.tagline,
     '%SITE_DESCRIPTION%': config.seoDescription,
     '%SITE_URL%': config.url,
+    '%SITE_THEME_COLOR%': config.themeColor,
+    '%SITE_LOADING_TEXT%': config.loadingTextColor,
+    '%SITE_FONTS_HREF%': config.fontsHref,
     '%SITE_ANALYTICS%': analytics,
   }
   return {
@@ -35,9 +38,9 @@ function sharedPublic(): Plugin {
   return {
     name: 'shared-public',
     closeBundle() {
-      mkdirSync('dist', { recursive: true })
+      mkdirSync(`dist/${site}`, { recursive: true })
       for (const f of readdirSync('public-shared'))
-        copyFileSync(`public-shared/${f}`, `dist/${f}`)
+        copyFileSync(`public-shared/${f}`, `dist/${site}/${f}`)
     },
   }
 }
@@ -54,6 +57,7 @@ export default defineConfig({
     include: ['dagre'],
   },
   build: {
+    outDir: `dist/${site}`,
     commonjsOptions: {
       include: [/node_modules/],
       transformMixedEsModules: true,

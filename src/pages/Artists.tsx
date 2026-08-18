@@ -8,6 +8,7 @@ import { ArtistPhoto } from '../components/ArtistPhoto';
 import { SEO } from '../components/SEO';
 import { Pagination } from '../components/Pagination';
 import { track } from '../utils/analytics';
+import { eraShortName } from '../utils/strings';
 
 const ARTISTS_PER_PAGE = 24;
 
@@ -148,7 +149,7 @@ export function Artists() {
               }`}
               style={selectedEra === era.id ? { backgroundColor: era.color } : {}}
             >
-              {era.name.split(' ')[0]}
+              {eraShortName(era)}
             </button>
           ))}
         </div>
@@ -251,7 +252,7 @@ export function Artists() {
                     color: getEraColor(eraId)
                   }}
                 >
-                  {eras.find((e) => e.id === eraId)?.name.split(' ')[0]}
+                  {eraShortName(eras.find((e) => e.id === eraId))}
                 </span>
               ))}
             </div>

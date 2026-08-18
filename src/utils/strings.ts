@@ -13,3 +13,8 @@ export function normalizeSearchStr(text: string): string {
     .toLowerCase()
     .trim();
 }
+
+export function eraShortName(era: { name: string; shortName?: string } | undefined): string {
+  if (!era) return '';
+  return era.shortName ?? era.name.split(' ')[0];
+}

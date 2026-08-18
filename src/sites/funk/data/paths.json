@@ -1,4 +1,89 @@
 {
   "agenda": "Fatback is written for players, not collectors: the point is the pocket. Routes here read the groove forward from soul-jazz organ trios through classic funk, jazz-funk, P-Funk and boogie, the rare-groove revival, and the bands cutting new instrumental funk today.",
-  "paths": []
+  "paths": [
+    {
+      "id": "james-brown-tree",
+      "title": "The James Brown School",
+      "subtitle": "One bandleader, three generations of the pocket",
+      "rationale": "Funk's rhythm-section language was built inside one organization. \"Cold Sweat\" went down live in one take on essentially one chord, with Maceo Parker in the horns, Jimmy Nolen on guitar and Clyde Stubblefield on drums, and that band kept refining the formula for a decade — on the J.B.'s instrumentals, behind Lyn Collins, on The Payback. Then the school scattered: Bootsy Collins played bass on the studio sides of Sex Machine before leading his own Parliament-Funkadelic offshoot, Maceo and Fred Wesley landed on Mothership Connection as Parliament's new horn section, and the alumni were still working the same language together on stage in the nineties. Follow the personnel and you follow the music.",
+      "forThePlayer": "Drummers, split your study between the two chairs: \"Cold Sweat\" and the \"Funky Drummer\" break are Clyde Stubblefield, The Payback and \"Doing It to Death\" are Jabo Starks. Guitarists, follow Jimmy Nolen from Cold Sweat to The Payback and notice how little he plays. Horn players, the J.B.'s records are the section textbook — and Fred Wesley was still writing horn charts for a new generation on Soulive's Doin' Something a quarter century later.",
+      "albumIds": [
+        "live-at-the-apollo",
+        "cold-sweat",
+        "say-it-loud",
+        "sex-machine",
+        "food-for-thought",
+        "think-about-it",
+        "doing-it-to-death",
+        "the-payback",
+        "damn-right-i-am-somebody",
+        "mothership-connection",
+        "stretchin-out",
+        "roots-revisited",
+        "life-on-planet-groove"
+      ]
+    },
+    {
+      "id": "organ-grease",
+      "title": "Organ Grease",
+      "subtitle": "The Hammond line from Jimmy Smith to Cory Henry",
+      "rationale": "The organ combo is funk's oldest continuous institution. Jimmy Smith stretched a blues to twenty minutes on The Sermon!; Booker T. Jones put the instrument on the pop charts with a twelve-bar blues he wrote at seventeen; and every generation since has rebuilt the same small band around it — Lonnie Smith and Charles Earland working the clubs, Medeski Martin & Wood in the nineties with Soulive right behind them, Delvon Lamarr and Cory Henry now. The format never needed updating: keys, guitar, drums, and a room.",
+      "forThePlayer": "Keyboard players, A/B one day's work: Midnight Special and Back at the Chicken Shack both come from the session of 25 April 1960, one band, two records. Guitarists get a parallel lineage for free — Kenny Burrell with Smith, George Benson's earliest recordings with Jack McDuff, Eric Krasno with Soulive. And The Revival is the outlier worth studying: Cory Henry with the organ, a drummer and a Brooklyn congregation, working through gospel hymns — the instrument taken back to the room it came from.",
+      "albumIds": [
+        "the-sermon",
+        "midnight-special",
+        "back-at-the-chicken-shack",
+        "green-onions",
+        "brother-jack-mcduff-live",
+        "hip-hug-her",
+        "move-your-hand",
+        "black-talk",
+        "melting-pot",
+        "shack-man",
+        "doin-something",
+        "close-but-no-cigar",
+        "the-revival"
+      ]
+    },
+    {
+      "id": "sampled-shelf",
+      "title": "The Sampled Shelf",
+      "subtitle": "Records hip-hop mined for parts",
+      "rationale": "Hip-hop production is funk scholarship by other means, and these are some of its primary texts. Clyde Stubblefield improvised the \"Funky Drummer\" break in a Cincinnati studio in 1969; the drum break and \"Woo! Yeah!\" from Lyn Collins' \"Think (About It)\" became among the most sampled fragments in hip-hop; A Tribe Called Quest built \"Electric Relaxation\" from Ronnie Foster's \"Mystic Brew\"; the Beastie Boys sampled Jimmy Smith's \"Root Down (And Get It)\" for a track of the same name; Jay-Z took the Menahan Street Band's \"Make the Road by Walking\" for \"Roc Boys\". The shelf runs both directions — El Michels Affair closes it by playing Wu-Tang material as live instrumentals, the samples re-performed by a band.",
+      "forThePlayer": "Play each original against the track it became and study what the producers heard: usually two bars, not a song. Drummers, the breaks on \"The Assembly Line\" and \"Think (About It)\" are the assignments. Note what else got mined — Gears gave up a chord progression, \"Everybody Loves the Sunshine\" has been sampled nearly two hundred times for a mood. The lesson for a working band: make sure your record has the two bars worth stealing.",
+      "albumIds": [
+        "in-the-jungle-groove",
+        "think-about-it",
+        "root-down",
+        "two-headed-freap",
+        "machine-gun",
+        "gears",
+        "everybody-loves-the-sunshine",
+        "drop-the-bomb",
+        "make-the-road-by-walking",
+        "enter-the-37th-chamber"
+      ]
+    },
+    {
+      "id": "party-starter",
+      "title": "Safe for the Party",
+      "subtitle": "The records that keep a floor moving",
+      "rationale": "Every other path here is an argument; this one is insurance. These records did their work in the biggest rooms: \"Shining Star\" and \"Good Times\" were number 1 pop singles, Off the Wall is certified diamond, Street Songs held the top of the R&B albums chart for twenty weeks, and 1999 rode synthesizers and the Linn LM-1 into heavy MTV rotation. The set ends where the revival picked the thread back up — Tuxedo working the string-led boogie idiom on purpose, and Silk Sonic sending \"Leave the Door Open\" to number 1 with Bootsy Collins hosting the album.",
+      "forThePlayer": "This is the setlist audit. \"Jungle Boogie\" and \"Hollywood Swinging\" both went gold off one self-produced album — sequencing matters as much as material. \"Pick Up the Pieces\" topped the Hot 100 as an instrumental, so stop apologizing for not having a singer. And the bass chair still gets homework: Louis Johnson on Off the Wall, Bernard Edwards on \"Good Times\", Bootsy Collins producing Zapp's talk-box debut.",
+      "albumIds": [
+        "wild-and-peaceful",
+        "awb",
+        "thats-the-way-of-the-world",
+        "gratitude",
+        "off-the-wall",
+        "risque",
+        "zapp",
+        "street-songs",
+        "gap-band-iv",
+        "1999",
+        "tuxedo",
+        "an-evening-with-silk-sonic"
+      ]
+    }
+  ]
 }

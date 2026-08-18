@@ -2,6 +2,7 @@
   {
     "id": "soul-jazz-roots",
     "name": "Soul-Jazz Roots",
+    "shortName": "Soul-Jazz",
     "period": "Late 1950s - Mid 1960s",
     "years": [
       1956,
@@ -22,11 +23,12 @@
       "grant-green",
       "lou-donaldson"
     ],
-    "color": "#5c3a21"
+    "color": "#8a5a2e"
   },
   {
     "id": "classic-funk",
     "name": "Classic Funk",
+    "shortName": "Classic",
     "period": "1965 - 1974",
     "years": [
       1965,
@@ -48,11 +50,12 @@
       "funkadelic",
       "stevie-wonder"
     ],
-    "color": "#7a4a24"
+    "color": "#9c6528"
   },
   {
     "id": "jazz-funk",
     "name": "Jazz-Funk",
+    "shortName": "Jazz-Funk",
     "period": "Late 1960s - 1970s",
     "years": [
       1969,
@@ -74,11 +77,12 @@
       "grover-washington-jr",
       "fela-kuti"
     ],
-    "color": "#985a26"
+    "color": "#ad722a"
   },
   {
     "id": "pfunk-boogie",
     "name": "P-Funk & Boogie",
+    "shortName": "P-Funk",
     "period": "1975 - 1984",
     "years": [
       1975,
@@ -100,11 +104,12 @@
       "rick-james",
       "zapp"
     ],
-    "color": "#b56d28"
+    "color": "#c07f2c"
   },
   {
     "id": "rare-groove-revival",
     "name": "Rare Groove Revival",
+    "shortName": "Rare Groove",
     "period": "1985 - 2009",
     "years": [
       1985,
@@ -126,11 +131,12 @@
       "dangelo",
       "jamiroquai"
     ],
-    "color": "#c98634"
+    "color": "#cf8f3a"
   },
   {
     "id": "new-pocket",
     "name": "The New Pocket",
+    "shortName": "New Pocket",
     "period": "2010 - present",
     "years": [
       2010,

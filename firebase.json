@@ -2,7 +2,7 @@
   "hosting": [
     {
       "target": "jazz",
-      "public": "dist",
+      "public": "dist/jazz",
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
       "rewrites": [{ "source": "**", "destination": "/index.html" }],
       "headers": [
@@ -26,7 +26,7 @@
     },
     {
       "target": "funk",
-      "public": "dist",
+      "public": "dist/funk",
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
       "rewrites": [{ "source": "**", "destination": "/index.html" }],
       "headers": [

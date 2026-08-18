@@ -7,6 +7,10 @@ export const siteConfig: SiteConfig = {
   url: 'https://fatback-funk.web.app',
   seoDescription:
     'A curated guide to instrumental funk and soul — from soul-jazz roots to the new pocket. Built for the groove, safe for the party.',
+  themeColor: '#1c1410',
+  loadingTextColor: '#b39a7e',
+  fontsHref:
+    'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Hanken+Grotesk:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;700&display=swap',
   fallbackColors: [
     '#5c3a21', '#7a4a24', '#985a26', '#b56d28',
     '#c98634', '#d9a04a', '#c2762f', '#8a5527',

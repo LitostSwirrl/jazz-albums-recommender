@@ -7,6 +7,10 @@ export const siteConfig: SiteConfig = {
   url: 'https://smack-cats-jazz.web.app',
   seoDescription:
     'A curated guide to 1000 jazz albums from New Orleans to today. Explore jazz history, discover artists, and understand how they shaped each other.',
+  themeColor: '#1a1917',
+  loadingTextColor: '#9a9590',
+  fontsHref:
+    'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap',
   fallbackColors: [
     '#6b6358', '#7a7168', '#897f75', '#988d83',
     '#a79b90', '#b6a99d', '#c5b8ab', '#d4c7b9',

@@ -39,6 +39,9 @@ export interface SiteConfig {
   tagline: string;
   url: string;
   seoDescription: string;
+  themeColor: string;
+  loadingTextColor: string;
+  fontsHref: string;
   fallbackColors: string[];
   features: SiteFeatures;
   analyticsWebsiteId: string;

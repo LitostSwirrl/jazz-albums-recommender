@@ -13,6 +13,7 @@ import { getEventsForAlbum } from '../utils/historicalContext';
 import { isForwardLooking } from '../utils/discovery';
 import { track } from '../utils/analytics';
 import type { Album as AlbumType, AlbumDetail, Artist, Era } from '../types';
+import { eraShortName } from '../utils/strings';
 
 const albums = albumsData as AlbumType[];
 const albumsDetail = albumsDetailData as Record<string, AlbumDetail>;
@@ -103,7 +104,7 @@ export function Album() {
                 style={{ borderLeftColor: era.color }}
               >
                 <span className="text-[10px] uppercase tracking-wider font-semibold text-warm-gray">Era</span>
-                <span className="text-sm font-medium text-charcoal">{era.name.split(' ')[0]}</span>
+                <span className="text-sm font-medium text-charcoal">{eraShortName(era)}</span>
               </Link>
             )}
 
@@ -130,7 +131,7 @@ export function Album() {
           {/* Forward-looking indicator */}
           {forwardLooking.ahead && forwardLooking.futureEra && (
             <p className="mt-3 text-sm font-heading italic text-warm-gray">
-              <span className="not-italic">&rarr;</span> Recorded during the {era?.name.split(' ')[0]} period, but pointing toward {forwardLooking.futureEra}
+              <span className="not-italic">&rarr;</span> Recorded during the {eraShortName(era)} period, but pointing toward {forwardLooking.futureEra}
             </p>
           )}
         </div>

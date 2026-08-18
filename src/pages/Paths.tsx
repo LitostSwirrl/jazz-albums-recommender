@@ -23,6 +23,12 @@ export function Paths() {
         <p className="text-lg text-charcoal/80 leading-relaxed">{agenda}</p>
       </header>
 
+      {paths.length === 0 && (
+        <p className="text-warm-gray text-lg">
+          The first paths are still being written. Check back soon.
+        </p>
+      )}
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {paths.map((path, i) => (
           <Link

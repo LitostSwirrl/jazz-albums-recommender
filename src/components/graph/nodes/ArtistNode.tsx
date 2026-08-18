@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import type { Artist, Era } from '../../../types';
 import { eraColors } from '../hooks/useInfluenceGraph';
 import { track } from '../../../utils/analytics';
+import { eraShortName } from '../../../utils/strings';
 
 interface ArtistNodeData {
   artist: Artist;
@@ -67,7 +68,7 @@ function ArtistNodeComponent({ data, selected }: ArtistNodeProps) {
             className="text-xs mt-1 px-2 py-0.5 rounded inline-block"
             style={{ backgroundColor: borderColor + '30', color: borderColor }}
           >
-            {era.name.split(' ')[0]}
+            {eraShortName(era)}
           </div>
         )}
         {influenceCount > 0 && (

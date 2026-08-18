@@ -1,0 +1,23 @@
+:root {
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  --color-cream: #1c1410;
+  --color-surface: #281c13;
+  --color-charcoal: #f2e7d5;
+  --color-warm-gray: #b39a7e;
+  --color-border: #3f2d1d;
+  --color-border-light: #322419;
+
+  --color-coral: #d98136;
+  --color-teal: #d9a04a;
+  --color-mustard: #d9a04a;
+  --color-olive: #8f7a4f;
+  --color-navy: #140e09;
+
+  --shadow-card: 0 1px 3px rgba(20, 14, 9, 0.2), 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-card-hover: 0 4px 16px rgba(20, 14, 9, 0.25), 0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 1px rgba(242, 231, 213, 0.05);
+}
