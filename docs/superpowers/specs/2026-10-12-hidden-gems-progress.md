@@ -42,7 +42,16 @@ session defines them), shared parts were realigned to its contracts:
 - [x] Spec reviewed by Joseph (v1)
 - [x] Spec revision 2: aligned with Fatback contracts
 - [x] Implementation plan: `docs/superpowers/plans/2026-10-12-smack-cats-gems.md`
-- [ ] Revision 2 + plan reviewed by Joseph
+- [x] Revision 2 + plan reviewed by Joseph (2026-10-12, subagent-driven execution)
+- [x] Part A (jazz-only lead sources, taste ordering, era assignment): commits 9d09a31..804539c on feat/jazz-gems, each task reviewed
+- [ ] Part B: gated on Fatback Phase 2 commit
+
+## Part A log (2026-10-13)
+- What: lead format + merge; Bandcamp Daily column scraper; reddit gem-thread filter; sideman trails; affinity math extracted from build_recommendations into affinity_parts and reused by order_picks; era assignment.
+- Live results: Bandcamp Daily 80 articles, 1047 album leads, 0 skipped (2017-2026; 2018 and 2019 thin, 10 and 11 leads, likely older slugs outside the matcher; not widened without a verified slug). Reddit: 1 gem thread, 118 album leads. Sideman: owned albums by top-100 artists = 420; live run waiting.
+- Why: review fixes beyond the plan text: Bandcamp pagination ends on HTTP 404 (live at page 5) and malformed or None player entries skip only the bad player; sideman appearances dedupe on Discogs release id (7 edition pairs such as Kind Of Blue + Legacy Edition would otherwise fake the two-owned-albums threshold); empty normalized titles (CJK) are unresolved rather than matched to the first search hit.
+- Why: sideman live run deferred until the Fatback harvest exits; both share one Discogs token and 60 requests/minute.
+- Next: Part B (site parameter for harvest/score, jazz harvest, jazz calibration), after the Fatback session commits its Phase 2.
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
