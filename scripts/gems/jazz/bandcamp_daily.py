@@ -42,27 +42,44 @@ def albums_in_article(article_html: str) -> list[tuple[str, str]]:
 
 def main() -> None:
     links: list[str] = []
+    ended = False
     for page in range(1, MAX_INDEX_PAGES + 1):
         params = None if page == 1 else {"page": page}
-        new = [u for u in article_links(_get(INDEX, params)) if u not in links]
+        try:
+            index_html = _get(INDEX, params)
+        except requests.RequestException as exc:
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status != 404:
+                print(f"  warning: index page {page} failed ({type(exc).__name__}), stopping pagination")
+            ended = True
+            break
+        new = [u for u in article_links(index_html) if u not in links]
         if not new:
+            ended = True
             break
         links.extend(new)
+    if not ended:
+        print(f"  warning: reached MAX_INDEX_PAGES={MAX_INDEX_PAGES} without the index ending")
     print(f"{len(links)} column articles")
     by_year: dict[str, int] = {}
     leads: list[dict] = []
+    skipped = 0
     for url in links:
         try:
             albums = albums_in_article(_get(url))
-        except requests.RequestException as exc:
+        except (requests.RequestException, ValueError, TypeError, AttributeError) as exc:
             print(f"  skipped {url}: {type(exc).__name__}")
+            skipped += 1
             continue
         year = url.rsplit("-", 1)[-1]
         by_year[year] = by_year.get(year, 0) + len(albums)
         leads.extend(lead(a, t, "bandcamp_daily", url) for a, t in albums)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     common.save_json(LEAD_FILES["bandcamp"], leads)
-    print(f"{len(leads)} album leads by column year {dict(sorted(by_year.items()))}")
+    print(
+        f"{len(leads)} album leads by column year {dict(sorted(by_year.items()))}; "
+        f"{skipped} skipped"
+    )
 
 
 if __name__ == "__main__":
