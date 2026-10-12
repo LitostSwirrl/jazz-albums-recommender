@@ -43,14 +43,31 @@ def leader_masters(page: dict) -> list[dict]:
     ]
 
 
+def record_release(
+    appearances: dict[int, dict], seen: set[int], release: dict, label: str, leader_norm: str
+) -> bool:
+    if release["id"] in seen:
+        return False
+    seen.add(release["id"])
+    url = f"https://www.discogs.com/release/{release['id']}"
+    for pid, name in performers(release, leader_norm):
+        entry = appearances.setdefault(pid, {"name": name, "owned": [], "urls": []})
+        entry["owned"].append(label)
+        entry["urls"].append(url)
+    return True
+
+
 def _owned_release(artist: str, title: str) -> dict | None:
+    target = common.norm_title(title)
+    if not target:
+        return None
     data = _get(
         f"{API_BASE}/database/search",
         {"artist": artist, "release_title": title, "type": "master", "per_page": 5},
     )
     for r in data.get("results", []):
         _, _, found = r.get("title", "").partition(" - ")
-        if common.norm_title(found) == common.norm_title(title):
+        if common.norm_title(found) == target:
             master = _get(f"{API_BASE}/masters/{r['id']}")
             return _get(f"{API_BASE}/releases/{master['main_release']}")
     return None
@@ -68,6 +85,7 @@ def main() -> None:
     ]
     print(f"{len(owned)} owned albums by top-{TOP_ARTISTS} artists")
     appearances: dict[int, dict] = {}
+    seen: set[int] = set()
     unresolved = 0
     for artist, title in owned:
         try:
@@ -77,23 +95,19 @@ def main() -> None:
         if not release:
             unresolved += 1
             continue
-        label = f"{artist} — {title}"
-        url = f"https://www.discogs.com/release/{release['id']}"
-        for pid, name in performers(release, common.norm(artist)):
-            entry = appearances.setdefault(pid, {"name": name, "owned": [], "urls": []})
-            if label not in entry["owned"]:
-                entry["owned"].append(label)
-                entry["urls"].append(url)
+        record_release(appearances, seen, release, f"{artist} — {title}", common.norm(artist))
     print(f"unresolved owned albums: {unresolved}")
     players = pick_players(appearances, MIN_OWNED, MAX_PLAYERS)
     print(f"{len(players)} players on ≥ {MIN_OWNED} owned albums")
     leads: list[dict] = []
+    paging_failed = 0
     for p in players:
         note = f"{p['name']} plays on {p['owned'][0]}" + (f" and {p['owned'][1]}" if len(p["owned"]) > 1 else "")
         for page in range(1, MAX_PAGES + 1):
             try:
                 data = _get(f"{API_BASE}/artists/{p['id']}/releases", {"per_page": 100, "page": page})
             except requests.RequestException:
+                paging_failed += 1
                 break
             for m in leader_masters(data):
                 if common.norm(m["artist"]) != common.norm(p["name"]):
@@ -103,7 +117,7 @@ def main() -> None:
                 break
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     common.save_json(LEAD_FILES["sideman"], leads)
-    print(f"{len(leads)} sideman leads | http {dict(common.http_stats)}")
+    print(f"{len(leads)} sideman leads | players with failed paging: {paging_failed} | http {dict(common.http_stats)}")
 
 
 if __name__ == "__main__":

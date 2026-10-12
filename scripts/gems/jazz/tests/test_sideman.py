@@ -1,4 +1,5 @@
-from scripts.gems.jazz.sideman import leader_masters, performers, pick_players
+from scripts.gems.jazz import sideman
+from scripts.gems.jazz.sideman import leader_masters, performers, pick_players, record_release
 
 
 def test_performers_keep_players_drop_staff_and_leader():
@@ -37,3 +38,31 @@ def test_leader_masters_keep_main_role_masters_only():
         ]
     }
     assert leader_masters(page) == [{"id": 10, "artist": "Curtis Fuller", "title": "Blues-ette"}]
+
+
+def test_same_release_counted_once_per_performer():
+    release = {"id": 99, "extraartists": [{"id": 1, "name": "Cannonball Adderley", "role": "Alto Saxophone"}]}
+    appearances: dict[int, dict] = {}
+    seen: set[int] = set()
+    assert record_release(appearances, seen, release, "Miles Davis — Kind Of Blue", "miles davis")
+    assert not record_release(appearances, seen, release, "Miles Davis — Kind Of Blue (Legacy Edition)", "miles davis")
+    assert appearances[1]["owned"] == ["Miles Davis — Kind Of Blue"]
+    assert appearances[1]["urls"] == ["https://www.discogs.com/release/99"]
+    assert pick_players(appearances, min_owned=2, limit=150) == []
+
+
+def test_distinct_releases_both_counted():
+    appearances: dict[int, dict] = {}
+    seen: set[int] = set()
+    for rid in (1, 2):
+        release = {"id": rid, "extraartists": [{"id": 7, "name": "Paul Chambers", "role": "Bass"}]}
+        record_release(appearances, seen, release, f"L{rid}", "x")
+    assert [p["id"] for p in pick_players(appearances, min_owned=2, limit=150)] == [7]
+
+
+def test_owned_release_empty_normalized_title_returns_none_without_calling_discogs(monkeypatch):
+    def fail(*args, **kwargs):
+        raise AssertionError("_get must not be called")
+
+    monkeypatch.setattr(sideman, "_get", fail)
+    assert sideman._owned_release("Some Artist", "黒斑の侵蝕") is None
