@@ -46,3 +46,10 @@ def test_cap_three_per_artist_across_spellings():
 def test_affinity_field_added():
     out = order_picks([_cand("Grant Green", "Y")], _ctx())
     assert out[0]["affinity"] > 0
+
+
+def test_top_sideman_credit_outranks_no_credits():
+    credits = [{"name": "Curtis Fuller", "role": "Trombone"}]
+    out = order_picks([_cand("A", "X"), _cand("B", "Y", credits=credits)], _ctx())
+    assert out[0]["artist"] == "B"
+    assert out[0]["affinity"] > out[1]["affinity"]

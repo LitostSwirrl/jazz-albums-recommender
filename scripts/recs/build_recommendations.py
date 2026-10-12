@@ -784,10 +784,10 @@ def score_candidate(raw: dict, ctx: Context) -> dict:
 
     parts = affinity_parts(artist, repr_release, cand_labels, ctx)
     pa, artist_c = parts["pa"], parts["artist_c"]
-    perf_credits, credit_norms = parts["perf_credits"], parts["credit_norms"]
+    perf_credits = parts["perf_credits"]
     sideman_c, shared_list = parts["sideman_c"], parts["shared_list"]
     best_label, best_count, label_c = parts["best_label"], parts["best_count"], parts["label_c"]
-    sim, similar_c, tags_c = parts["sim"], parts["similar_c"], parts["tags_c"]
+    sim, similar_c = parts["sim"], parts["similar_c"]
     cand_tags, affinity = parts["cand_tags"], parts["affinity"]
 
     # --- quality components ---
