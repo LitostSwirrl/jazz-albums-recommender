@@ -41,8 +41,11 @@ session defines them), shared parts were realigned to its contracts:
 - [x] Spec written
 - [x] Spec reviewed by Joseph (v1)
 - [x] Spec revision 2: aligned with Fatback contracts
-- [ ] Revision 2 reviewed together with plan
-- [ ] Implementation plan (writing-plans)
+- [x] Implementation plan: `docs/superpowers/plans/2026-10-12-smack-cats-gems.md`
+- [ ] Revision 2 + plan reviewed by Joseph
 
 ## Open
+- Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
+- Jazz owner cutoff may land low (1000-album canon is broader than Fatback's 200); plan stops and reports if fewer than 300 pass the rating gate.
+- Parts B-D gate on Fatback commits (Phase 2, stages 3-5, Phase 6).
 - Do not edit `scripts/gems/` or shared site files while the Fatback session is mid-phase.
