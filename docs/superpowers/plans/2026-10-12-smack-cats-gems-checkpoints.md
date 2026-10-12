@@ -22,3 +22,34 @@
 - **Shared files**: never edit `scripts/gems/harvest.py`, `scripts/gems/score.py`, or shared site files while the Fatback session is mid-phase; only inside a gate task after rebasing onto its commit
 
 ---
+
+## Part B Resume Prompt
+
+(2026-10-13, generated after Part A)
+
+```
+Continue Part B of Smack Cats Hidden Gems: add a site parameter to the shared gems harvest/score, then run the jazz harvest and the jazz owner-cutoff calibration.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems (git worktree, branch feat/jazz-gems). Main checkout: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (the Fatback session works there).
+
+Status:
+- Part A done 2026-10-13, commits 9d09a31..804539c, every task reviewed. Lead files in scripts/gems/cache/jazz/: leads_bandcamp.json (1047), leads_reddit.json (118). Log: docs/superpowers/specs/2026-10-12-hidden-gems-progress.md.
+- Sideman live run may still be pending: it was set to start after the Fatback harvest (pid 14804) exited, writing .superpowers/sdd/2026-10-12-smack-cats-gems/run-sideman.log. If that log does not end with a merged-leads summary line, and `ps aux | grep -E "scripts\.(gems|recs)"` shows no Fatback job, run in the background: `python3 -m scripts.gems.jazz.sideman` then `python3 -m scripts.gems.jazz.leads`, and log owned / unresolved / players / leads / failed-paging counts plus the merged count in the project log.
+- Checkpoints: docs/superpowers/plans/2026-10-12-smack-cats-gems-checkpoints.md (cross-cutting contracts there).
+
+Before starting:
+1. Read CLAUDE.md, the checkpoints file's Cross-cutting contracts, the spec docs/superpowers/specs/2026-10-12-hidden-gems-design.md, plan docs/superpowers/plans/2026-10-12-smack-cats-gems.md (Global Constraints, Review Focus, Part B), and the SDD ledger .superpowers/sdd/2026-10-12-smack-cats-gems/progress.md (rulings and deferred minors so far).
+2. Gate check: `git -C /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends log main --oneline -- scripts/gems/score.py`. If it shows no Fatback commit, stop and tell Joseph Part B is still blocked; do nothing else.
+3. Invoke superpowers:subagent-driven-development and resume at Task B1 (ledger lines say which tasks are complete).
+
+Goal:
+- Task B1: rebase feat/jazz-gems onto main (`git rebase main`; the plan's `git fetch . main:main` line is unnecessary in a worktree). Compare harvest.py/score.py hashes against the plan-time hashes in the ledger; adapt to the committed names if they changed and record each adaptation. Add scripts/gems/sites.py and the --site parameter so funk output and commands are unchanged (funk cache-only regression run, api_calls 0).
+- Task B2: `python3 -m scripts.gems.harvest --site jazz` in the background, only when no Fatback Discogs job is running. Log per-style counts (a style with 0 results is a wrong Discogs name: remove it and note it), label matches, lead resolution counts, total candidates.
+- Task B3: `python3 -m scripts.gems.score --site jazz` in the background. Log canon resolved count, owner distribution, fixed cutoff, share of canon under it (must be <= 10%), band size, passing-rating count. If fewer than 300 pass the rating gate, stop and report the numbers to Joseph; do not relax the gem definition.
+
+Conventions: the plan's Global Constraints bind every task. Sonnet implementers and reviewers; record every ruling in the SDD ledger as "Ruling: what — why — cost if wrong".
+
+Output: scripts/gems/sites.py and parameterized harvest.py/score.py committed on feat/jazz-gems; scripts/gems/cache/jazz/candidates.json, anchors.json, scored.json; numbers in the project log.
+
+When done: checkpoint (ledger + project log What/Why/Next, update Status in the checkpoints file). Then write the Part C resume prompt (Part C gate: Fatback stages 3-5 committed), pbcopy it silently, append it to the checkpoints file under "## Part C Resume Prompt" with a timestamp, and recommend /clear only if the window is worth shedding.
+```
