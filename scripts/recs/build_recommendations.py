@@ -724,42 +724,25 @@ def _mk_reason(rtype: str, data: dict, src: str, ref: str, contribution: float) 
     }
 
 
-def score_candidate(raw: dict, ctx: Context) -> dict:
-    """Score one candidate and build its reasons + badges. Pure over ctx."""
-    norm_key = raw["norm_key"]
-    artist, title, year, in_catalog, catalog, cover, spotify = display_fields(raw, ctx)
+def affinity_parts(artist: str, release: dict | None, cand_labels: list[str], ctx: Context) -> dict:
     art_norm = common.norm(artist)
-    repr_release = raw["discogs"]
-
-    # --- affinity components ---
     pa = ctx.by_norm.get(art_norm)
     artist_c = (pa["score"] / ctx.max_affinity) if pa else 0.0
-
-    perf_credits = performer_credits(repr_release)
+    perf_credits = performer_credits(release)
     credit_norms = {common.norm(n) for n in perf_credits}
     sideman_c = min(1.0, len(credit_norms & ctx.top50_norms) / 5)
-    shared_list = shared_sidemen(repr_release, ctx.profile)
-
-    if repr_release:
-        cand_labels = list(repr_release["labels"])
-    elif in_catalog and catalog.get("label"):
-        cand_labels = [catalog["label"]]
-    else:
-        cand_labels = []
+    shared_list = shared_sidemen(release, ctx.profile)
     best_label, best_count = None, 0
     for label in cand_labels:
         count = ctx.label_map.get(label, 0)
         if count > best_count:
             best_count, best_label = count, label
     label_c = min(1.0, best_count / 8)
-
     sim = best_similar_seed(artist, ctx.lastfm, ctx.profile)
     similar_c = sim[0] if sim else 0.0
-
     cand_tags = set(ctx.lastfm["artist_tags"].get(art_norm, []))
     union = cand_tags | ctx.top15_tags
     tags_c = (len(cand_tags & ctx.top15_tags) / len(union)) if union else 0.0
-
     affinity = (
         AF["artist"] * artist_c
         + AF["sideman"] * sideman_c
@@ -767,6 +750,45 @@ def score_candidate(raw: dict, ctx: Context) -> dict:
         + AF["similar"] * similar_c
         + AF["tags"] * tags_c
     )
+    return {
+        "pa": pa,
+        "artist_c": artist_c,
+        "perf_credits": perf_credits,
+        "credit_norms": credit_norms,
+        "sideman_c": sideman_c,
+        "shared_list": shared_list,
+        "best_label": best_label,
+        "best_count": best_count,
+        "label_c": label_c,
+        "sim": sim,
+        "similar_c": similar_c,
+        "cand_tags": cand_tags,
+        "tags_c": tags_c,
+        "affinity": affinity,
+    }
+
+
+def score_candidate(raw: dict, ctx: Context) -> dict:
+    """Score one candidate and build its reasons + badges. Pure over ctx."""
+    norm_key = raw["norm_key"]
+    artist, title, year, in_catalog, catalog, cover, spotify = display_fields(raw, ctx)
+    repr_release = raw["discogs"]
+
+    # --- affinity components ---
+    if repr_release:
+        cand_labels = list(repr_release["labels"])
+    elif in_catalog and catalog.get("label"):
+        cand_labels = [catalog["label"]]
+    else:
+        cand_labels = []
+
+    parts = affinity_parts(artist, repr_release, cand_labels, ctx)
+    pa, artist_c = parts["pa"], parts["artist_c"]
+    perf_credits, credit_norms = parts["perf_credits"], parts["credit_norms"]
+    sideman_c, shared_list = parts["sideman_c"], parts["shared_list"]
+    best_label, best_count, label_c = parts["best_label"], parts["best_count"], parts["label_c"]
+    sim, similar_c, tags_c = parts["sim"], parts["similar_c"], parts["tags_c"]
+    cand_tags, affinity = parts["cand_tags"], parts["affinity"]
 
     # --- quality components ---
     quality = {}
