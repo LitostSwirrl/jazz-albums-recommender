@@ -132,3 +132,27 @@ def test_warns_when_max_index_pages_reached(monkeypatch, tmp_path, capsys):
 
     _run_main(monkeypatch, tmp_path, fake_get)
     assert "warning" in capsys.readouterr().out.lower()
+
+
+def test_none_tracklist_entries_are_skipped_when_picking_artist():
+    page = _article([_player(band_name="Label", tracklist=[None, {"artist": "Henry Threadgill"}])])
+    assert albums_in_article(page) == [("Henry Threadgill", "Cut You Where You Was")]
+
+
+def test_tracklist_of_only_none_falls_back_to_band_name():
+    page = _article([_player(tracklist=[None])])
+    assert albums_in_article(page) == [("Henry Threadgill", "Cut You Where You Was")]
+
+
+def test_unusable_tracklist_entry_does_not_lose_other_albums():
+    other = _player(title="Other", band_name="Other Band", tracklist=[None])
+    page = _article([_player(tracklist=[None, 5]), other])
+    assert albums_in_article(page) == [
+        ("Henry Threadgill", "Cut You Where You Was"),
+        ("Other Band", "Other"),
+    ]
+
+
+def test_none_player_entry_is_skipped_without_losing_the_rest():
+    page = _article([None, _player()])
+    assert albums_in_article(page) == [("Henry Threadgill", "Cut You Where You Was")]

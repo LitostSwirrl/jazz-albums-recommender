@@ -29,10 +29,13 @@ def albums_in_article(article_html: str) -> list[tuple[str, str]]:
     found: list[tuple[str, str]] = []
     for raw in PLAYER_RE.findall(article_html):
         for player in json.loads(html.unescape(raw)):
-            if player.get("parent_tralbum_type") != "a":
+            if not isinstance(player, dict) or player.get("parent_tralbum_type") != "a":
                 continue
             tracks = player.get("tracklist") or []
-            artist = (tracks[0].get("artist") if tracks else "") or player.get("band_name") or ""
+            artist = next(
+                (t["artist"] for t in tracks if isinstance(t, dict) and t.get("artist")),
+                player.get("band_name") or "",
+            )
             title = player.get("title") or ""
             pair = (artist.strip(), title.strip())
             if pair[0] and pair[1] and pair not in found:
