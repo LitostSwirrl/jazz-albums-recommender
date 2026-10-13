@@ -133,3 +133,5 @@ Conventions: cross-cutting contracts in the checkpoints file. Facts in published
 
 When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 5 resume prompt (covers and tracklists for the picks), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
 ```
+
+**Correction to the Phase 4 prompt above** (2026-10-13): goal 4 says anchor credits are in `scripts/gems/cache/anchors.json`. They are not: that file maps each anchor's catalog id to its Discogs `master_id` only. The session must fetch the anchors' main-release credits through the cached helper in `scripts/recs/common.py` (DISCOGS_TOKEN, 1.5 s pacing as in `harvest.py`). Pick credits are in `round2.json`. The clipboard copy carries this fix.
