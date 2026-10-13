@@ -105,3 +105,31 @@ Conventions: cross-cutting contracts in the checkpoints file. Facts used in publ
 
 When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 4 resume prompt (final pick of ~150, anchors, writing), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
 ```
+
+## Phase 4 Resume Prompt
+
+(2026-10-13 12:44, generated after Phase 3 round 2)
+
+```
+Continue Phase 4 of Fatback Hidden Gems: finish the Spotify check, pick the final ~150, link anchors, write the recommendation text.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems)
+
+Status: plan approved 2026-10-12 (approval covers deploy). Phases 1 and 3 done. Phase 3 result: 487 albums in scripts/gems/out/round2.json, facts files in scripts/gems/out/facts/ (ok 450, unsourced 12, reject 25), raw-page quote check in scripts/gems/out/quote_check.json, independent second pass in scripts/gems/out/facts/<id>.check.json for every ok album (pass 406, fix 43, fail 1). `python3 -m scripts.gems.report` prints the balance. Among the 450 ok: instrumental-or-led 185 (41%) on first-pass labels, 76 (17%) with the vocal balance confirmed by the second pass; instrumental-or-led by region: North America 91, Europe 67, Latin America 11, Asia 11, Africa 2. Spotify check NOT done: the account was blocked until about 23:29 CST 2026-10-13; a background job from a previous session probes at 23:40 and runs `scripts.gems.spotify` only on HTTP 200 (writes scripts/gems/cache/spotify.json and spotify.log). Full detail: docs/superpowers/specs/2026-10-12-fatback-gems-progress.md (read the Phase 3 and Phase 3 round 2 logs). Design: docs/superpowers/specs/2026-10-12-fatback-gems-design.md (Goal, Rulings, Gem definition, Pipeline stage 6, Data model). Checkpoints: docs/superpowers/specs/2026-10-12-fatback-gems-checkpoints.md.
+
+Before starting:
+1. Read CLAUDE.md, the design doc sections above, progress.md Phase 3 and round 2 logs, scripts/gems/report.py, scripts/gems/shortlist.py (region map, two-per-artist cap), and the current funk data shape: src/sites/funk/data/albums.json and albumsDetail.json (one record each), src/types/ for the Album types, scripts/validate_site_pack.mjs.
+2. Context budget: writing ~150 texts in the main loop is large. Checkpoint mid-phase (progress.md + a "stopped partway at X" resume prompt) if context passes ~60%.
+
+Goal, in order:
+1. Spotify. If scripts/gems/cache/spotify.json is missing: check `pgrep -fl scripts.gems.spotify` and scripts/gems/cache/spotify.log (never run two at once); if nothing is running and it is past 23:30 CST 2026-10-13, probe one search and on HTTP 200 run `python3 -u -m scripts.gems.spotify < /dev/null > scripts/gems/cache/spotify.log 2>&1` in the background. spotify.py checks only `passes_rating` candidates in cache/scored.json: confirm every round2.json master id got a match or a rejection, and name any that did not. Spot-check every `score: "loose"` match and a sample of 15 rejections by opening the Spotify URL or search; log the result. Then rerun `python3 -m scripts.gems.report`.
+2. Eligible pool: status ok, second-pass verdict pass or fix, Spotify matched, is_original_album true. Exclude 734820 (fail) and 787820 (sources not about this record). Resolve or drop the field contradictions listed in the round 2 log before an album is picked.
+3. Final pick of ~150 into scripts/gems/out/picks.json (one entry per pick: master_id, region, decade, vocal_balance, reason for inclusion), built by a script (scripts/gems/pick.py) for the counting and quotas, with funk-fit judgment made in the main loop from each file's notes. Rules: at least ~64% instrumental-or-led on first-pass vocal labels ("unknown" counts as not), the same kind of worker tag the 2026-08 catalog figure used; Joseph can override this standard. Global spread: aim for about a third outside North America and Europe (Africa, Latin America & Caribbean, Asia & Middle East each represented, about 12-20 each), spending most of the vocal slots there; every decade from the 1960s present; two per artist at most. Drop clear non-funk flagged in notes (house, rap, turntablism, soft rock, city pop, spiritual jazz or hard bop without a funk element) unless a fetched source ties the record to funk. Print the spread report.
+4. Anchors: 1-2 per pick from the 200 canonical albums (src/sites/funk/data/albums.json; Discogs credits for anchors in scripts/gems/cache/anchors.json, for picks in round2.json). Each anchor note is one sentence on a sourced connection: shared player or producer (Discogs credits, cite the release URL), same label and scene, or influence documented in a facts file. No connection without a source; a pick with no sourced anchor gets none.
+5. Writing, in the main loop (published prose, never delegated): recommendation text per pick, plain English matching the existing funk album copy, using only facts whose quote is verbatim/near in quote_check.json AND whose second-pass result is pass. Write a small helper that prints the usable facts per album so the full files never enter context. No claim beyond the fact; no takeaway sentences.
+6. Data: add tier ("pick" | "anchor"), country, and anchors [{id, note}] per the design doc's Data model, picks into albums.json/albumsDetail.json; all 200 current albums become tier "anchor". Extend scripts/validate_site_pack.mjs (tier, anchor ids exist and are anchors, every pick has a Spotify URL); `npm run build:funk` and `npm run build:jazz` green.
+
+Conventions: cross-cutting contracts in the checkpoints file. Facts in published text must pass both checks. Covers and tracklists are Phase 5; site changes are Phase 6.
+
+When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 5 resume prompt (covers and tracklists for the picks), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
+```
