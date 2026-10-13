@@ -1,0 +1,25 @@
+{
+  "master_id": 1227141,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Italian Wikipedia lists \"1970 - Ritmo dell'industria n°2\" under studio albums."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "English Wikipedia sentence is about Alessandroni generally and does not mention this album."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Italian Wikipedia dates the album 1970; claimed original_year is 1969 (Discogs master). Label Grand Prix not on any page (matches Discogs batch). Italy implied by Italian composer. No page describes the music or vocals.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

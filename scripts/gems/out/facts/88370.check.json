@@ -1,0 +1,40 @@
+{
+  "master_id": 88370,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "juno.co.uk is behind a Cloudflare challenge for WebFetch and curl. Script quote check says verbatim. Cannot confirm 'earlier self-titled record' wording."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Juno blocked (Cloudflare); script quote check verbatim."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Juno blocked (Cloudflare); script quote check verbatim."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "en.wikipedia: Indian sitar player; discography 'Sa-Re-Ga Machan, 1981 (EMI India)'. Page says nothing about vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

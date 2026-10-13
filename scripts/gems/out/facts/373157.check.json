@@ -1,0 +1,35 @@
+{
+  "master_id": 373157,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says 'bandmates Hancock and Maupin'; the Headhunters context is in the page's Headhunters section."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Whirlwind lists 'Black Octopus (1979 Toshiba EMI/Platform) (Re-released 2010 Backdoor)'; note it dates the release 1979."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "NPR: 'Paul Jackson, who as bassist for Herbie Hancock's Headhunters helped secure the first million-selling jazz album, died on March 18 in Japan'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: born Oakland, American bassist; discography lists Black Octopus on Eastworld 1978. Whirlwind says 1979 Toshiba EMI/Platform, so the year conflict the facts file notes is real; Wikipedia and Discogs master both say 1978. Vocal balance not addressed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

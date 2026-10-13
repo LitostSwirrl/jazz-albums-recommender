@@ -1,0 +1,40 @@
+{
+  "master_id": 109242,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: left Europe in 1969 with the goal of going to Zanzibar; journey lasted two years; inspired Moshi."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "French Wikipedia attributes the phrase to Pierre Barouh in the Dix ans de Saravah box set."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "English Wikipedia discography: Moshi (Saravah, 1972); Wilen French, born Nice. Release country France matches Discogs batch (France). Pages do not say whether the record has vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

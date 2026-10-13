@@ -1,0 +1,40 @@
+{
+  "master_id": 622389,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Sentence is a quoted remark by Bryan Farrell; claim's 'a commentator' is accurate."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "English and Japanese Wikipedia: Nippon Columbia, Next Door dated 1983/02/21, ten titled songs. Wikipedia presents her as a singer; no source counts vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

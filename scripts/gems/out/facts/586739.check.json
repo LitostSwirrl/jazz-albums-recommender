@@ -1,0 +1,40 @@
+{
+  "master_id": 586739,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "NTS gives 1968 LP and lists Ode Records beside tracks; no country stated (Discogs pressing: US). Page does not say which songs are sung; only the opener is described as mostly wordless vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

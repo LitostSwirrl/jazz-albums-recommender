@@ -1,0 +1,45 @@
+{
+  "master_id": 194481,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Wilson self-pressed and released it in 1977 (Bearsville, parents' basement); the page lists Motel as label (2002 reissue) and does not mention MCM; Wilson credited with vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

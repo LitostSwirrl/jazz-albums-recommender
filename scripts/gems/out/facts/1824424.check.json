@@ -1,0 +1,40 @@
+{
+  "master_id": 1824424,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Jazzman page: 'the Amsterdam-based keyboardist, DJ & producer', 'his first official album with his own compositions and productions', after 45 records reinterpreting Grandmaster Flash and Mos Def and an ATCQ 45."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: 'Chasing more supreme sounds on this self-released LP'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: reinterpretation of the French sample classic 'Huit Octobre 1971' by Cortex."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'Born With A Desire' as an ode to the late L.A. jazz-fusion multi-instrumentalist Tony Palkovic."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: 'the G-funk-in-space album closer Orbit'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page says Amsterdam-based; the Netherlands is not named. No release year appears on the page, so 2020 is not covered. Self-released LP, catalogue SSRLP001, label Soul Supreme. The page never mentions vocals or says the record is instrumental; it describes keys 'singing' over hip-hop drums, a figure of speech.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

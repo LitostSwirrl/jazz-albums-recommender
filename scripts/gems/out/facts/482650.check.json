@@ -1,0 +1,40 @@
+{
+  "master_id": 482650,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Sentence comes from a review of the Two Originals CD (Happy Girl plus The Hip Walk); Zoltan is track 5 of the Happy Girl session, and the review says it was previously recorded by Young on organ and Shaw on Unity."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Condouant discography: 'Happy Girl (SABA) rec. January 30, 1965 in Villingen (Germany)', personnel flute/tenor, trumpet, bass, piano, drums, no vocalist. Silicon Power: 1965, MPS reissue. Quintet personnel on both pages matches.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

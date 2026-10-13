@@ -1,0 +1,35 @@
+{
+  "master_id": 829538,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Turntable Lab (Eastworld copy): Japanese jazz keyboardist, 1983 album. Page names Eastworld only as the 2021 reissue label; Toshiba EMI and the original label are not stated. Vocal balance not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

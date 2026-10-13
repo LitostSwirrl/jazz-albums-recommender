@@ -1,0 +1,35 @@
+{
+  "master_id": 440128,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Spectrum Culture review of Maniacs On Wheels (14-track biker-themes compilation, Go Fuzz!): 'Chain Fight' from Hell's Belles (1969) is funky and sleazy, with eminently sample-able bass and drums and classic exploitation movie orchestration."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "The 00:23:46 total sits under the Capitol Records ST 6316 listing; the page lists the same title on Sidewalk ST 5919 as well, so the duration belongs to the Capitol pressing."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: American film, music by Les Baxter. Soundtrack Collector lists Sidewalk ST 5919 (release date 1969) and Capitol ST 6316 (title year 1970), so the year and label ambiguity the facts file notes is real. Vocal balance not addressed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

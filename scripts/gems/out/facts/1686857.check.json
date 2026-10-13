@@ -1,0 +1,45 @@
+{
+  "master_id": 1686857,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Piccadilly: Erla - Estudio Rauland of Belem, Brazil, 1978; names vocalist Elinho but no vocal balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 267539,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Force Exposure: 1971, Brazilian (Rio) scene; Agencia Brasil: released 1971 by CBS. Lyrics on race noted; no track-level vocal count.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

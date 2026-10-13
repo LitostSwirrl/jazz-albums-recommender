@@ -1,0 +1,30 @@
+{
+  "master_id": 250079,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "musicismysanctuary: 'This 11 minute track came out on bass player Buster Williams' 1976 record called Crystal Reflections'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same post: Roy Ayers 'composed it and played vibes and arp string ensemble on it'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same post: 'the source for Big L's Put It On produced by Buckwild'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country and label not mentioned on the only cited page. Year 1976 stated. Vocal balance not covered: the post is about one track and does not say if the album is instrumental; 'mostly instrumental' is inferred from Discogs credits (one Voice credit, Suzanne Klewan). Only one source page and three facts from it.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

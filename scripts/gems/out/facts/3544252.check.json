@@ -1,0 +1,45 @@
+{
+  "master_id": 3544252,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says Cole 'would love to have an organ trio be the first project'; the following paragraphs present the session as that project."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Piccadilly: Portage Lounge in Loveland, Ohio; release date 19 Jul '24; label Colemine Records. Vocal balance: page describes Parlor Greens as 'the world of heavy instrumental music' and an organ trio; it does not say anything about the closing cover My Sweet Lord.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

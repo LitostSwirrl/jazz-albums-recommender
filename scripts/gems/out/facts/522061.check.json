@@ -1,0 +1,50 @@
+{
+  "master_id": 522061,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Origin: page says recorded (ION studios, Buenos Aires) and originally released only in Argentina in 1972, and Discogs country is Argentina; but the musicians are Brazilian (page: 'Brazilian guitarist Sebastiao Tapajos'), so origin_country Argentina is the release country, not the artists' home country. Label Trova: Discogs labels; Munster says two albums from these sessions were published on Trova without naming which. Vocal: page does not mention vocals either way; Discogs credits list vocal effects for Pedro Santos.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

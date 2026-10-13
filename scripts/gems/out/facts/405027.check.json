@@ -1,0 +1,40 @@
+{
+  "master_id": 405027,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Vea Music page (Made In Germany Music 3-CD set): \"Afire (1973)\"; Germany is not stated as Niagara origin (the page only mentions the Made In Germany label and German saxophonist Doldinger); the original label (Finger Records) is not on the page; no mention of vocals, inferred from instrumentation list. Fetched with curl because WebFetch returned only a truncated stub.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

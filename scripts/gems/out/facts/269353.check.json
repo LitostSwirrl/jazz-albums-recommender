@@ -1,0 +1,45 @@
+{
+  "master_id": 269353,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page spells the arranger \"Richard Evan\"; claim uses Richard Evans (Discogs credits spelling). Content otherwise matches."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page (Wayback copy of Jazz Music Archives, fetched with curl because WebFetch cannot load web.archive.org): Milwaukee singer, discography lists Portrait Of A Gemini 1974. Label Sidney Records not on the page (page says only \"a Milwaukie Label\"). vocal_balance: page says recorded by a female singer and files her under Vocal Jazz / RnB but gives no track-level vocal information; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 4051855,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp: 'First-time reissue of his private-press, highly sought after grail album'; the page is linked from Ubiquity Records."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'remixed from original tapes by Longineu Parsons'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Reilly Arts Center: 'Dr. Longineu Parsons, II, is Professor of Music at Florida A&M University'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Reilly Arts Center: performed and recorded with Nat Adderley, Cab Calloway, Frank Foster, Billy Harper, Philly Joe Jones, Herbie Mann, David Murray, Sun Ra and others."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Reilly Arts Center: 'the Ubiquity Records reissue of Longineu's eponymous 1980 album'. Bandcamp tags the release Florida and Reilly places Parsons in Florida; no page states the recording location of the 1980 album. Neither page names the original label (Longineu Music Publishing Inc.); Reilly names Tribal Disorder Records as his own label. Neither page says anything about vocals or the album being instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

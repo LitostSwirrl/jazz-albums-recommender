@@ -1,0 +1,45 @@
+{
+  "master_id": 1342793,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Blog says 'just' the drummer and the 16-year-old guitarist joined Belloso in the studio, but also refers to a 'carefully selected group of musicians'; the claim keeps the 'per the blog' attribution."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Vea page (read via direct page text; WebFetch returned only the title): 'Originally released in Argentine in 1973'; Derek's blog: short-lived Pais label 1973, Argentinian band. Neither page mentions vocals; track descriptions list instruments only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

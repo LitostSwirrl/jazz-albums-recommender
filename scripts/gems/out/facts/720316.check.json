@@ -1,0 +1,40 @@
+{
+  "master_id": 720316,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "NPR: Austin band, three named vocalists. First Avenue label bio: album released June 24, 2014, single on Ubiquity Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

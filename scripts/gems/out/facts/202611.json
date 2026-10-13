@@ -1,0 +1,65 @@
+{
+  "master_id": 202611,
+  "artist": "John Birks 'Dizzy' Gillespie* Featuring James Moody",
+  "title": "The Real Thing",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1970,
+  "original_label": "Perception Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "STATED: the Wikipedia track list marks one track, Closer, as both a [vocal] and an [instrumental] version; no other track is marked as vocal.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was recorded in 1969 and first released on the Perception label.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Real_Thing_(Dizzy_Gillespie_album)",
+      "quote": "recorded in 1969 and originally released on the Perception label"
+    },
+    {
+      "claim": "BBE describes The Real Thing as a fusion of jazz, funk and bebop.",
+      "source_url": "https://bbemusic.com/product/dizzy-gillespie-portrait-of-jenny",
+      "quote": "After the fusion of Jazz, funk and Be-bop in the previous album"
+    },
+    {
+      "claim": "It was the first of two Gillespie albums released on Perception in 1970, followed by Portrait of Jenny.",
+      "source_url": "https://bbemusic.com/product/dizzy-gillespie-portrait-of-jenny",
+      "quote": "the 2nd of two Dizzy Gillespie albums released on Perception Records in 1970, following on from ‘The Real Thing’ earlier that year"
+    },
+    {
+      "claim": "Mike Longo made a large contribution on piano to the record.",
+      "source_url": "https://bbemusic.com/product/dizzy-gillespie-portrait-of-jenny",
+      "quote": "Mike Longo returns on piano after his huge contribution on ‘The Real Thing’"
+    },
+    {
+      "claim": "BBE says The Real Thing, Gillespie's debut on Perception, put him in a more contemporary setting.",
+      "source_url": "https://bbemusic.com/product/best-of-perception-records-sampler-matrix-bw-take-it-easy-my-brother-charlie-2",
+      "quote": "his debut ‘The Real Thing’ put him in a more contemporary setting"
+    },
+    {
+      "claim": "Matrix was sampled by the Beatnuts on World Famous.",
+      "source_url": "https://bbemusic.com/product/best-of-perception-records-sampler-matrix-bw-take-it-easy-my-brother-charlie-2",
+      "quote": "It is a well known sample used most effectively by the Beatnuts on their track ‘World Famous’."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Real_Thing_(Dizzy_Gillespie_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://bbemusic.com/product/dizzy-gillespie-portrait-of-jenny",
+      "type": "label"
+    },
+    {
+      "url": "https://bbemusic.com/product/best-of-perception-records-sampler-matrix-bw-take-it-easy-my-brother-charlie-2",
+      "type": "label"
+    },
+    {
+      "url": "https://www.discogs.com/release/1435442",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia track list gives Closer as a [vocal] / [instrumental] pair and names Mike Longo as the composer of most tracks, with Gillespie's N'Bani as an exception. BBE pages are the 2023 reissue and 2012 Perception sampler write-ups. Dusty Groove listing and a Down Beat 1971 review PDF surfaced in search but were not read. One web search used.",
+  "reject_reason": null,
+  "pass": 1
+}

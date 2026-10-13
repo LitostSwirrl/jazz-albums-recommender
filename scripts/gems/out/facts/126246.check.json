@@ -1,0 +1,45 @@
+{
+  "master_id": 126246,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Apple Music note: 'Hale's fourth LP, When Was the Last Time, reflected these changes' (Miami sound turning toward disco)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Apple Music note: 'boasting a clutch of dance floor-ready tunes that stand as some of the best disco funk to emerge from mid-'70s Miami'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Apple Music note: Concrete Jungle 'menacing' with 'foreboding string arrangement and slinky guitar playing', recalling 'some of Fred Wesley's more jazz-influenced numbers with The J.B.'s'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Apple Music note: 'adding sophisticated, jazz-inflected guitar to the languid rhythms and hedonistic atmosphere of Miami funk'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: 'in 1969 was signed by musician and songwriter Willie Clarke to the Cat label, an offshoot of Henry Stone's TK Records, based in Hialeah, near Miami'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "WDET: 'From the 1976 album, When Was The Last Time'; 'Today, he has been sampled many times by hip-hop producers.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Hale born in Forrest City, Arkansas, active in Miami (Wikipedia, Apple note). year: 1976 (Apple Music and WDET). label: no fetched page names the label for this album (Apple copyright lines name Parlophone/Rhino for the reissue; Wikipedia only says he signed to Cat in 1969); Discogs batch data lists Cat. vocal_balance 'unknown': Wikipedia calls Hale guitarist, singer and songwriter and quotes Christgau on his singing; nothing says which tracks are sung.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

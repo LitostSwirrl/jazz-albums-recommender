@@ -1,0 +1,45 @@
+{
+  "master_id": 344530,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "BeatCaffeine: 'originally released on Guinness Records (not related to the drink) in 1977'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "BeatCaffeine: London's early jazz dance scene in the 80s picked up 'Cocoa Funk'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "BeatCaffeine: 'the album fuses together jazz-funk, cosmic disco grooves, and soulful Latin-inspired percussion rhythms'; six tracks listed."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Jazz Room Records: 'Carlos played all the Keyboards, wrote the numbers and was also responsible for all the arrangements'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Jazz Room Records: Cocoa Funk 'eventually appearing on Soul Jazz Records seminal re-issue series London Jazz Classics'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Jazz Room Records: 'became a hit in Germany after being re-issued on a double vinyl by leading label Sonorama Records'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country not covered: BeatCaffeine calls Franzetti an Argentinian composer who moved to New York City but gives no country of release. Year 1977 and label Guinness Records stated by BeatCaffeine (Jazz Room page spells it Guiness). Vocal balance not covered: neither page says whether the album is vocal or instrumental (facts file says unknown). Discogs spells the title 'Grafitti', pages use Graffiti.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

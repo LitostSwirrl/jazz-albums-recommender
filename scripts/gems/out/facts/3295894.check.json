@@ -1,0 +1,45 @@
+{
+  "master_id": 3295894,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page header reads \"Release Date: June 26, 2019 | International Anthem | Bandcamp\"."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "tobirarecords (label text): International Anthem IARC0026, 28 June 2019, \"elegantly-orchestrated lo-fi jazz instrumentals\"; Everything Is Noise: \"Chicago, Illinois\" collective, June 2019, \"jazzy instrumentals\", lineup lists one member as keys/vocals without saying which tracks have vocals. Vocal_balance mostly instrumental is consistent with both pages calling it instrumentals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

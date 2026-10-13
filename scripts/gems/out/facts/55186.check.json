@@ -1,0 +1,45 @@
+{
+  "master_id": 55186,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Flea Market Funk: 'Originally released on Love Records of Finland in 1976, this record is hard to come by'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same post: 'This record became hot in the 90's as the London acid jazz scene picked up the tune Grandma's Rocking Chair'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same post: 'Sides like the title track The Poet and A Day At The Zoo are soul jazz at its finest'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Flow Festival: 'Recorded in Stockholm's Marcus Music Studio in 1976 with producer George Waldenius of Made In Sweden'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Flow Festival: 'one of the most respected Finnish fusion jazz albums'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Flow Festival: 'Ahvenlahti returned to The Poet for the first time in 2006, celebrating the album's 40th anniversary in live concerts'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: 'Love Records of Finland' and 'Finnish fusion jazz albums'. Year 1976 and label Love Records stated by Flea Market Funk. Vocal balance not covered: neither page mentions vocals or says the album is instrumental; the Flow lineup lists instruments only; 'mostly instrumental' is inferred from Discogs credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

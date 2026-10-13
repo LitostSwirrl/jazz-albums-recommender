@@ -1,0 +1,35 @@
+{
+  "master_id": 86262,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Archive copy of JazzTimes (retrieved by curl; WebFetch blocks web.archive.org): 'The music is brisk and bright, the band is tight and disciplined and the whole thing is shot through with all the glorious sounds the organ can make, as provided by the leading Taylor.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Archive copy: 'sax/flute player John Willmott's fluent, playful soloing'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Archive copy: every track opens and closes with 'a statement of a peppy melody, settle quickly into an uptempo groove and yield the floor to extended, somewhat predictable solos'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia discography: 'Message from the Godfather (Ubiquity, 2001)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Wikipedia gives the band's origin as Rochester, Kent, England. year and label: Wikipedia discography Ubiquity, 2001 (JazzTimes review originally published April 2002). vocal_balance: JazzTimes review does not mention singing and does not say the record is instrumental; Wikipedia notes recordings often include vocalist Yvonne Yanney without tying her to this album; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

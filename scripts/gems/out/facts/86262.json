@@ -1,0 +1,47 @@
+{
+  "master_id": 86262,
+  "artist": "James Taylor Quartet",
+  "title": "Message From The Godfather",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United Kingdom",
+  "original_year": 2001,
+  "original_label": "Ubiquity",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: the JazzTimes review describes organ, sax/flute solos and instrumental statements of melodies; it does not mention singing, and Discogs credits list no vocalist",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "JazzTimes calls the music brisk and bright, with Taylor's organ throughout.",
+      "source_url": "https://web.archive.org/web/2024/https://www.jazztimes.com/archives/james-taylor-quartet-message-from-the-godfather/",
+      "quote": "The music is brisk and bright, the band is tight and disciplined"
+    },
+    {
+      "claim": "The review credits sax and flute player John Willmott with fluent, playful soloing.",
+      "source_url": "https://web.archive.org/web/2024/https://www.jazztimes.com/archives/james-taylor-quartet-message-from-the-godfather/",
+      "quote": "sax/flute player John Willmott’s fluent, playful soloing"
+    },
+    {
+      "claim": "The reviewer says tracks follow one pattern: a peppy melody, an uptempo groove and extended solos.",
+      "source_url": "https://web.archive.org/web/2024/https://www.jazztimes.com/archives/james-taylor-quartet-message-from-the-godfather/",
+      "quote": "settle quickly into an uptempo groove and yield the floor to extended, somewhat predictable solos in the middle"
+    },
+    {
+      "claim": "Wikipedia's discography lists the album on Ubiquity in 2001.",
+      "source_url": "https://en.wikipedia.org/wiki/James_Taylor_Quartet",
+      "quote": "Message from the Godfather ( Ubiquity , 2001)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://www.jazztimes.com/archives/james-taylor-quartet-message-from-the-godfather/",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/James_Taylor_Quartet",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "JazzTimes review (Andrew Lindemann Malone, originally published 1 April 2002) fetched through the Wayback Machine because jazztimes.com returned 403. The review is negative about variety. Label and year come from the Wikipedia discography line. Three attempts at a label or shop page failed (Bandcamp search challenge, Dusty Groove 403, AllMusic not tried). Origin UK is the band's home; Discogs pressing is US (Ubiquity).",
+  "pass": 1
+}

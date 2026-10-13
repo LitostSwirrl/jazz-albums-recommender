@@ -1,0 +1,40 @@
+{
+  "master_id": 170329,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bent Crayon: 'originally released in 1971 by the French Neuilly label'; Turntable Lab: 'Neuilly (1971 original)'. Country rests on the French label; no page states the artists' country outright. Vocal: no fetched page mentions vocals either way; 'mostly instrumental' is inferred from the descriptions.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

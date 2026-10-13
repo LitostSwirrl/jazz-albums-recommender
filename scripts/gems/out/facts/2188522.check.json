@@ -1,0 +1,40 @@
+{
+  "master_id": 2188522,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Soundohm: 'first issued in 1972 on the Lumen label, and then reissued, as early as 1973, on Palm, Jef Gilson's own label'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Soundohm: 'The two trips in 1969 would lead to the sessions, recorded on a simple ReVox with two Neuman microphones, which would make up the essential part of this mythical album'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm: 'Apart from the last track, recorded in Paris in 1971 with Malagasy instruments brought back from trips by the trio'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Soundohm: Gilson wanted 'to encourage them to play jazz which was truly Malagasy and which would find its' soul in the island's culture and traditional instruments'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Honest Jon's: 'Avaradoha, a composition by Madagascan saxophonist Serge Rahoerson (who leads this recording), which was the anthem of the rotaka protests in 1972'. Page is the Jef Gilson Malagasy release."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Honest Jon's says the LP was 'born out of several visits to Madagascar by Gilson and fellow musicians from Paris'; Soundohm: trio left from Paris, 1969 sessions recorded in Madagascar, last track in Paris. France as the project's origin is supported, but most sessions were recorded in Madagascar. year/label: 1972, Lumen. vocal_balance: no page mentions singing or says instrumental; track titles include 'Chant Inca'; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,30 @@
+{
+  "master_id": 260418,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: released on CD and vinyl by Soul Jazz Records in 2000; tracks taken from Keep on Dancing (1969), Jackie Mittoo Now (1970), Macka Fat (1971)."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia discography line: Jackie Mittoo Now (Studio One, 1970) (also released on Bamboo label). Country from the artist being born in Brown's Town, Jamaica and the Studio One label; the page does not state where this album was recorded. Vocal: no page mentions vocals on this album; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

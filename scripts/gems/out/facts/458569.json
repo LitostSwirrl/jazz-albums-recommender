@@ -1,0 +1,61 @@
+{
+  "master_id": 458569,
+  "artist": "Mongo Santamaria",
+  "title": "Afro-Indio",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1975,
+  "original_label": "Vaya Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "STATED: the Fania/Craft liner text credits vocals only on the Lady Marmalade cover (Tasha Thomas, Carl Hall, Barbara Maffey); the other nine tracks are described by instrument only.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album opens with a cover of Stevie Wonder's Creepin'.",
+      "source_url": "https://fania.com/record/afro-indio/",
+      "quote": "it opens with Stevie Wonder’s “Creepin’” done as only Mongo could"
+    },
+    {
+      "claim": "Funk Down was Santamaria's attempt to keep up with the disco movement.",
+      "source_url": "https://fania.com/record/afro-indio/",
+      "quote": "“Funk Down” reflects Mongo’s attempts to stay current with the disco movement."
+    },
+    {
+      "claim": "The band covers Lady Marmalade, with guest drummer Bernard Purdie on the track.",
+      "source_url": "https://fania.com/record/afro-indio/",
+      "quote": "here he covers “Lady Marmalade” which was a hit for soul diva Patti Labelle & Labelle. Guest drummer Bernard Purdie lays down the funk"
+    },
+    {
+      "claim": "Los Indios, written by saxophonist Justo Almario, is a slow funk piece built on synthesizer and electric piano.",
+      "source_url": "https://fania.com/record/afro-indio/",
+      "quote": "“Los Indios” by Almario is a foreboding slow funk piece that features synthesizer and Armen’s driving electric piano."
+    },
+    {
+      "claim": "A review by Thom Jurek says this was the first time Santamaria got a 14-musician band to sound like an intimate combo.",
+      "source_url": "https://xiapi.quotsoft.net/album/zr/zRNt50dc9",
+      "quote": "This was the first time he was able to reach his goal of making a large band -- in this case, 14 musicians -- sound like an intimate combo."
+    },
+    {
+      "claim": "The credits list the album as recorded at Bell Sound Studios, engineered by Fred Weinberg.",
+      "source_url": "https://fania.com/record/afro-indio/",
+      "quote": "Recorded at – Bell Sound Studios Engineer – Fred Weinberg"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fania.com/record/afro-indio/",
+      "type": "label"
+    },
+    {
+      "url": "https://xiapi.quotsoft.net/album/zr/zRNt50dc9",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/635779",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Fania.com record page is the Craft Recordings (Concord) reissue text with credits. Jurek's review is read from a NetEase Cloud Music mirror (xiapi.quotsoft.net) that reproduces the AllMusic review; AllMusic itself was not fetched. The Fania page spells the drummer 'Bernard Purdy' in credits and 'Purdie' in text. Fania text also lists William Allen on bass and Steve Berrios on timbales, which Discogs credits omit.",
+  "reject_reason": null,
+  "pass": 1
+}

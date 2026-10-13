@@ -1,0 +1,45 @@
+{
+  "master_id": 189551,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia ECM discography: ECM 1053, 1975-03, recorded September 1974, Windrose studios, Hamburg."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "ecmreviews: Naura described as Lithuanian-born German pianist, recorded Hamburg; Wikipedia ECM discography gives 1975-03. Vocal: page lists an instrumental lineup and reads 'vocal quality' only of the bassoon; it never states the album is all instrumental, so inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 787820,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Pages are Wikipedia on Yuji Ohno and on the Lupin the 3rd Part II series; none names this soundtrack album, its year, label or vocal content. Series aired 1977-1980. Facts about the composer and series hold, but nothing ties them to this specific record.",
+  "same_album": false,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,43 @@
+{
+  "master_id": 14213,
+  "artist": "Kid Koala",
+  "title": "Your Mom's Favorite DJ",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Canada",
+  "original_year": 2006,
+  "original_label": "Ninja Tune",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "INFERRED: Wikipedia credits only turntables, production and design; Okayplayer review mentions sampled dialogue rather than sung lyrics; no page says whether any track has singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Kid Koala's third studio album, issued on Ninja Tune in 2006.",
+      "source_url": "https://en.wikipedia.org/wiki/Your_Mom%27s_Favorite_DJ",
+      "quote": "released on Ninja Tune in 2006"
+    },
+    {
+      "claim": "Three rock-influenced Slew Test tracks were later reused in extended form on The Slew's 2009 debut.",
+      "source_url": "https://en.wikipedia.org/wiki/Your_Mom%27s_Favorite_DJ",
+      "quote": "later included in different, extended form on"
+    },
+    {
+      "claim": "AllMusic's Marisa Brown gave it 4 of 5 stars and called it a celebration of Koala's decade of work.",
+      "source_url": "https://en.wikipedia.org/wiki/Your_Mom%27s_Favorite_DJ",
+      "quote": "as a fun, informative celebration of Koala's decade of work, it's absolutely great."
+    },
+    {
+      "claim": "Okayplayer described its mix of blues, fuzzed guitars, Dixieland and sampled dialogue.",
+      "source_url": "https://en.wikipedia.org/wiki/Your_Mom%27s_Favorite_DJ",
+      "quote": "is laden with blues, fuzzed out guitars, Dixieland, and more sampled dialogue than most records can boast in lyrics."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Your_Mom%27s_Favorite_DJ",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Turntablism/hip hop album recorded in Montreal (Wikipedia infobox: The Record Room, Montreal); Discogs styles include Jazz-Funk but Wikipedia genre is turntablism, hip hop. Borderline fit for a funk site; flag for editorial review. Review quotes are as reproduced on Wikipedia.",
+  "pass": 1
+}

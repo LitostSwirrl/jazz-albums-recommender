@@ -1,0 +1,40 @@
+{
+  "master_id": 666138,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Now-Again: Zambian band, Movin' On 1980, label named is Now-Again (reissue); Shed not mentioned (Discogs: Shed). OkayAfrica: 1980 and Zambia. Neither page addresses vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

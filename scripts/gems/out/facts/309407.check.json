@@ -1,0 +1,45 @@
+{
+  "master_id": 309407,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Stranded says 'Sometimes referred to as The Black Album for its striking cover'; the phrase 'among collectors' is on the Freebird page ('long referred to by collectors as the Blue and Black albums'), not the cited Stranded page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says 'Adam Nana' is the centerpiece on the flip side and runs over 15 minutes; it does not say it is side-long or the closer."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "Freebird page says the albums (originally 1976 and 1977) will be released individually on vinyl and on a CD of both, but gives no 2025 date; the only year on the page is the 2026 footer."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country Ghana (Ghana's musical renaissance; Wikipedia 'Ghanaian highlife musician'). 1977 on Stranded and Wikipedia. Label: Wikipedia says Ofori Brothers label, same as Ofo Bros. Vocals: only 'ghostly vocal refrains' on Adam Nana, no balance given.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

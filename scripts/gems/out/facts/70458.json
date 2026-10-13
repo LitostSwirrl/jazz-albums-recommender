@@ -1,0 +1,61 @@
+{
+  "master_id": 70458,
+  "artist": "The Juju Orchestra",
+  "title": "Bossa Nova Is Not A Crime",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Germany",
+  "original_year": 2007,
+  "original_label": "Agogo Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "The artist bio says the album blends funky samples, live instrumentation and soulful vocals, with guests including Terry Callier and Carolyn Leonhart; the Muziekweb listing credits guest singers on four of eight tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The group was founded in 2004 by Fab DJ Sammy and producer-engineer Oliver Belz.",
+      "source_url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "quote": "The Juju Orchestra was founded in 2004 by Fab DJ Sammy and producer/sound engineer Oliver Belz."
+    },
+    {
+      "claim": "Their first album mixes funky samples, live instrumentation and soulful vocals.",
+      "source_url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "quote": "is a blend of funky samples, live instrumentation, and soulful vocals"
+    },
+    {
+      "claim": "Guest vocalists include Terry Callier, Carolyn Leonhart, Katia B and Robert Smith.",
+      "source_url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "quote": "great vocalists like Terry Callier, Carolyn Leonhart (Steely Dan), Katia B from Brazil and Robert Smith"
+    },
+    {
+      "claim": "The bio places the sound closer to the dance floor than to bossa nova, in a beats-with-jazz mode.",
+      "source_url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "quote": "kind of in a beats-with-Jazz mode"
+    },
+    {
+      "claim": "The bio gives a worldwide release date of 19 March 2007.",
+      "source_url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "quote": "was released worldwide on the 19th March, 2007"
+    },
+    {
+      "claim": "Muziekweb lists the CD on Agogo Records, catalogue AR 001 CD, released April 2007.",
+      "source_url": "https://www.muziekweb.nl/en/Link/JE27587/Bossa-nova-is-not-a-crime",
+      "quote": "Agogo Records AR 001 CD"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://montecarlo.ru/persons/67-the-juju-orchestra",
+      "type": "other"
+    },
+    {
+      "url": "https://www.muziekweb.nl/en/Link/JE27587/Bossa-nova-is-not-a-crime",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/979941",
+      "type": "discogs"
+    }
+  ],
+  "notes": "The montecarlo.ru page is a Russian radio station artist page carrying a promo bio (likely label copy). Release date differs between sources: 19 March 2007 (bio), April 2007 (Muziekweb), 5 March 2007 (Traxsource per search result, not fetched), 12 March 2007 (AllMusic per search result, not fetched). AllMusic, Traxsource, aaemusic and Didier Mary pages returned 403.",
+  "pass": 1
+}

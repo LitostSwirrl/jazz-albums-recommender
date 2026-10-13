@@ -1,0 +1,45 @@
+{
+  "master_id": 3127446,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Noize page: Original release 1982; Vinyl Factory entry reads 'Sandra Sa (RGE, 1982)' and calls it her 1982 sophomore effort; Brazilian boogie/MPB. Neither page describes vocal versus instrumental content.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

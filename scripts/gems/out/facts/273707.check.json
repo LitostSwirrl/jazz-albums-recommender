@@ -1,0 +1,40 @@
+{
+  "master_id": 273707,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Gleaner spells the actor 'Colin Lockhart'; the film's actor is Calvin Lockhart (musicunitesjamaica spells it Calvin)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Jamaican film and musician (Gleaner, Wikipedia). No fetched page gives the soundtrack album's release year or the Leal label. Music Unites Jamaica: two songs recorded with 'a host of musicians and singers' plus additional instrumentals, consistent with mixed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

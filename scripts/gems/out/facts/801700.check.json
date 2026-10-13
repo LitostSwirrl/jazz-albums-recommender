@@ -1,0 +1,40 @@
+{
+  "master_id": 801700,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Roddus (Campbell discography entry 83): Saturn 72579, recorded 7/25/1979, personnel Ra (piano), Richard Williams (bass), Luqman Ali (drums), no vocalist; recording place not stated, so country is not covered. Year taken as 1979 from the recording date and the Flying Teapot post title; a separate release year is not stated. vocal_balance: no vocalist listed, nothing states instrumental outright; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

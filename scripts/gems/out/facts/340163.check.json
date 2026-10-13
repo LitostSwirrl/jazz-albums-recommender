@@ -1,0 +1,40 @@
+{
+  "master_id": 340163,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "oye-records quoting Jazzman: recorded in Sweden, concept album by British pianist/composer/arranger Greg Foat."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page says the debut album by The Greg Foat Group and lists 20.05.2011, but the sentence about demos is a general statement about the label's demo policy; it does not say this album came from a demo."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Forced Exposure (via curl, 403 on WebFetch): 'from Dark Is the Sun (JMAN 041CD/LP, 2011) to The Dancers at the Edge of Time (JMAN 083CD, 2015)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "oye-records: LP 2011, release 20.05.2011, Jazzman, British pianist. Vocal: page lists a 15-piece choir in the instrumentation but never states the vocal balance; inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 630182,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'Jacob Desvarieux's warm and hoarse voice behind the microphone'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Pan-African Music lists the album as (GD Production) (1983) and frames it as music from the French West Indies (Guadeloupe and Martinique); it never says France. Vocal: page says Desvarieux's voice is behind the microphone and the Kassav' team plays instrumentals, but does not give the vocal balance; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

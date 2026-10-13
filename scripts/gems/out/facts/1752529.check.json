@@ -1,0 +1,40 @@
+{
+  "master_id": 1752529,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Reviewer's reading of the credit, as the claim says."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Spectrum Culture: 1978 album, sweet tenor voice plus extended instrumental breaks; the review does not name Ofo Bros or Ghana, those come from Discogs data (country Ghana, labels Ofo Bros / Ofori Brothers, Kumasi, year 1978).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 314847,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Soundohm: '1974 saw Sven Libaek embark on Solar Flares, an amazing library recording for Peer International UK'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Soundohm: 'Possibly best described as the companion piece to Inner Space'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm: 'featured the Australian designed synthesizer, the Qaser, a prototype of the first digital sampler, the Fairlight CMI'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Soundohm: 'Although recorded in Sydney, it only saw a limited library issue in the UK'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "The Roundtable listing (a shop page, not a label page; text matches Soundohm's blurb for the Votary Records reissue): 'Reissue of the very rare 1974 Peer Library LP. 12 Tracks of Spacey Jazz Exotica Featuring the cream of Australian jazz and session musicians.' Wording 'reissue label' is not shown on the page; content supported."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: recorded in Sydney with Australian musicians. year: 1974. label: Peer International / Peer Library (original); reissue is Votary Records. vocal_balance: pages never mention singing or say instrumental; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

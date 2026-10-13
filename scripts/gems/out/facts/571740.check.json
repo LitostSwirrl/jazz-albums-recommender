@@ -1,0 +1,45 @@
+{
+  "master_id": 571740,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "US: Wikipedia calls Gap Mangione an American jazz pianist born in Rochester, NY; Discogs country US. 1968 and GRC: Wikipedia discography '(GRC, 1968)'; Be With also says 1968 recording. Vocal: no cited page says instrumental or mentions vocals; Discogs credits empty.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

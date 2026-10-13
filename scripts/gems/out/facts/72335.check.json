@@ -1,0 +1,40 @@
+{
+  "master_id": 72335,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Above Board page is a 12-inch single sales note for Little Sunflower, stated to be lifted from the 1979 LP The Love Connection; claim wording matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: recorded Feb to Mar 30, 1979 at A&M Studios Los Angeles, label Columbia, Producers Claus Ogerman and Hubbard. vocal_balance: Wikipedia lists Al Jarreau as vocalist without track assignment (it says vocals are by Jarreau but not which tracks); Above Board says Little Sunflower carries his vocal; no page states the other four tracks are instrumental, so mostly instrumental is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 263762,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "nl.wikipedia lists the line under 1968, en.wikipedia lists 1969."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says Franken founded the Organ-Ization in 1967 with Louis Debij (supported), and played in 'a trio with drummer Klaus Weiss' and in 'his own trio'; the page never calls any group an organ trio."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "en.wikipedia: Got the Feelin (Relax, 1969). The nl.wikipedia Franken discography line is dated 1968, so the two sources disagree; 1969 matches Discogs. Country Netherlands is not stated on either page. No vocals mentioned.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

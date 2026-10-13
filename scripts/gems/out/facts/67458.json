@@ -1,0 +1,52 @@
+{
+  "master_id": 67458,
+  "artist": "David Axelrod",
+  "title": "Seriously Deep",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1975,
+  "original_label": "Polydor",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Wikipedia's track list (all six tracks composed, arranged and conducted by Axelrod) and personnel list name only instrumentalists, and the quoted Dusty Groove text describes keyboards, drums, reeds, vibes and strings; no page states there are no vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia says the 1975 Polydor album marks a change from Axelrod's orchestral arrangements to an electric jazz-funk sound.",
+      "source_url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "quote": "the album represents a shift in style from his signature orchestral arrangements to an electric jazz-funk sound"
+    },
+    {
+      "claim": "Dusty Groove's text, reproduced on Wikipedia, calls it one of Axelrod's rarest albums.",
+      "source_url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "quote": "One of the rarest albums ever from funky maestro David Axelrod"
+    },
+    {
+      "claim": "The reissue text describes a more electric jazz-funk approach with keyboards from Joe Sample and drums from Ndugu Chancler.",
+      "source_url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "quote": "has Axelrod working in a jazz funk mode -- much more electric than before, with heavy keyboards from Crusader Joe Sample, thundering drums from Ndugu Chancler"
+    },
+    {
+      "claim": "The same text says sample hunters and record diggers favor the album and that it is hard to find on vinyl.",
+      "source_url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "quote": "The album's a favorite of sample hounds and crate diggers, and is incredibly hard to find on vinyl."
+    },
+    {
+      "claim": "The original liner notes mention a tribute to the filmmaker Ken Russell on the record.",
+      "source_url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "quote": "including a tribute to an equally uncompromising filmmaker, Ken Russell"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Seriously_Deep",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/822472",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only Wikipedia fetched; it reproduces the original liner notes by Jack Schnyder and a Dusty Groove reissue blurb. Wikipedia names Jimmy Bowen and Cannonball Adderley as producers (matches Discogs). Track four is titled Ken Russell. Dusty Groove itself blocks automated fetches and was not fetched.",
+  "reject_reason": null,
+  "pass": 1
+}

@@ -1,0 +1,60 @@
+{
+  "master_id": 1552272,
+  "artist": "Rubba",
+  "title": "In Motion: Modern Progressive Group Sounds Played By Rubba",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "UK",
+  "original_year": 1980,
+  "original_label": "Music De Wolfe",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Audiopile's notes describe composers and studio colleagues only and do not say whether any track has vocals; Discogs credits list a producer only.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Jacky Giordano used the Rubba name to get into De Wolfe's London studios, working with British colleagues.",
+      "source_url": "https://audiopile.ca/?p=53498",
+      "quote": "it’s under the obscure name of the Rubba collective that Jacky Giordano aka Joachim Sherylee sneaked in the londonian De Wolfe studios"
+    },
+    {
+      "claim": "The LP has 13 tracks, mainly composed by Joachim Sherylee (a Giordano alias).",
+      "source_url": "https://audiopile.ca/?p=53498",
+      "quote": "which contains 13 tracks, mainly composed by Joachim “Giordano” Sherylee"
+    },
+    {
+      "claim": "The record became a cult item over time.",
+      "source_url": "https://audiopile.ca/?p=53498",
+      "quote": "This record became cult over time"
+    },
+    {
+      "claim": "Madlib and Freddie Gibbs sampled the track Way Star on Thuggin' in 2011.",
+      "source_url": "https://audiopile.ca/?p=53498",
+      "quote": "with beatmaker Madlib and Freddie Gibbs in 2011 with the track “Thuggin’”, in which he sampled the track “Way Star”"
+    },
+    {
+      "claim": "The Farfalla reissue presents a more progressive and psychedelic side of the composer.",
+      "source_url": "https://audiopile.ca/?p=53498",
+      "quote": "another aspect more progressive and psychedelic of the multi-faceted composer Jacky Giordano"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://audiopile.ca/?p=53498",
+      "type": "shop"
+    },
+    {
+      "url": "https://oye-records.com/releases/rubba-in-motion",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.nts.live/artists/6093-rubba",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/4188053",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Library-music LP on De Wolfe (UK); composer Jacky Giordano is French, so origin_country set to UK based on where it was recorded and released. Farfalla reissue 12 June 2019 per Oye Records. The Audiopile, Oye and NTS texts share the same Erwann Pacaud blurb. Funk labelling is only from Discogs styles; written sources call it library music.",
+  "pass": 1
+}

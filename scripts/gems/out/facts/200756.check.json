@@ -1,0 +1,40 @@
+{
+  "master_id": 200756,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: Blue Note, recorded 1968, orchestra arranged by Monk Higgins"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: RPM Studios, Los Angeles, 19 and 20 Sept 1968"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "personnel list matches"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "AllMusic Jurek quote and casual-listen remark both on page"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "MusicWeb review (Tony Augarde) says over-produced by Higgins, orchestral and vocal backing hindering the trio"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia states no country; recorded in Los Angeles on Blue Note. Recorded 1968, released Sept 21 1968. MusicWeb confirms vocal backing behind the trio.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

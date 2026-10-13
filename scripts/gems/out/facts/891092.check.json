@@ -1,0 +1,40 @@
+{
+  "master_id": 891092,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "strandedrecords: Ghanaian Abookyi label, 1976, Cape Coast band; first time Taylor sang (on Come Along), with band playing.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

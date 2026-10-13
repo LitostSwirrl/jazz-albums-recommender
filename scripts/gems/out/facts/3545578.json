@@ -1,0 +1,56 @@
+{
+  "master_id": 3545578,
+  "artist": "Greg Foat & Ayo Salawu",
+  "title": "Interstellar Fantasy",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United Kingdom",
+  "original_year": 2023,
+  "original_label": "Blue Crystal Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Bandcamp description: a concept album for synthesisers and percussion, with Foat on synths and Salawu on drums (Discogs credits list no one else)",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "A concept album of analogue electronic sci-fi library grooves for synthesisers and percussion.",
+      "source_url": "https://gregfoat.bandcamp.com/track/stasis-loop",
+      "quote": "A concept album of Analogue Electronic Sci Fi Library Grooves for Synthesisers and Percussion."
+    },
+    {
+      "claim": "Commissioned by Sonoton, inspired by the label's 1970s and 80s library catalogue.",
+      "source_url": "https://gregfoat.bandcamp.com/track/stasis-loop",
+      "quote": "Commissioned by Sonoton and inspired by the 70's & 80's Sonoton music Library Catalogue."
+    },
+    {
+      "claim": "Ayo Salawu of Kokoroko plays drums and Greg Foat plays vintage synthesisers.",
+      "source_url": "https://gregfoat.bandcamp.com/track/stasis-loop",
+      "quote": "Featuring Ayo Salawu on Drums (Kokoroko) and Greg Foat with his impressive collection of vintage Synthesisers."
+    },
+    {
+      "claim": "Sonoton says the album landed in the UK Top 100 album charts.",
+      "source_url": "https://sonoton.com/en/blog/interstellar-fantasy",
+      "quote": "It even landed directly in the UK Top 100 album charts."
+    },
+    {
+      "claim": "Sonoton frames it as vintage synths meeting Kokoroko drummer Ayo Salawu's percussion.",
+      "source_url": "https://sonoton.com/en/blog/interstellar-fantasy",
+      "quote": "meet the powerful percussion of Kokoroko drummer Ayo Salawu"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://gregfoat.bandcamp.com/track/stasis-loop",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://sonoton.com/en/blog/interstellar-fantasy",
+      "type": "label"
+    },
+    {
+      "url": "https://www.discogs.com/release/29233513",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Library-music / electronic jazz-funk. Release date differs between sources (Bandcamp track date 8 Dec 2023; a Substack piece says end of December 2023). Sonoton page is the library label that commissioned it.",
+  "pass": 1
+}

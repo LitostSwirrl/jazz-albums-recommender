@@ -1,0 +1,35 @@
+{
+  "master_id": 242337,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page spells 'Axlerod' and 'Ray Bryan'; claim's 'Ray Bryant' is the correct name for 'Above the Rock', same reference."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page confirms 1973 second album and 'Originally released on the Brunswick Record label'. Country not stated (Belgian shop page). Vocals not mentioned.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

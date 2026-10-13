@@ -1,0 +1,52 @@
+{
+  "master_id": 1857405,
+  "artist": "Fat Freddy's Drop",
+  "title": "Lock-In",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "New Zealand",
+  "original_year": 2020,
+  "original_label": "The Drop",
+  "vocal_balance": "unknown",
+  "vocal_basis": "unknown: the Bandcamp notes call the tracks 'songs' but no fetched page says which or how many have vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was a studio session captured at the Michael Fowler Centre in Wellington during the 2020 pandemic lockdown.",
+      "source_url": "https://fatfreddysdrop.bandcamp.com/album/lock-in",
+      "quote": "The studio session was captured at the iconic Michael Fowler Centre in the band’s hometown of Wellington during the pandemic lockdown."
+    },
+    {
+      "claim": "No audience was present.",
+      "source_url": "https://fatfreddysdrop.bandcamp.com/album/lock-in",
+      "quote": "Devoid of audience, it’s a reflection of the surreal times"
+    },
+    {
+      "claim": "The band moved its BAYS studio into the venue and set up in a circle on the stage.",
+      "source_url": "https://fatfreddysdrop.bandcamp.com/album/lock-in",
+      "quote": "The band re-located their BAYS studio to the MFC and set up in a circle on the MFC stage for the recording"
+    },
+    {
+      "claim": "It was recorded by Western Audio and mixed by DJ Fitchie.",
+      "source_url": "https://fatfreddysdrop.bandcamp.com/album/lock-in",
+      "quote": "The crisp multi-track production was recorded by Western Audio, monster mix back at BAYS studio by DJ Fitchie"
+    },
+    {
+      "claim": "Four tracks are studio-live versions of songs from Special Edition Part 1.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "Lock-In features studio live version of several tracks from Special Edition Part 1"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fatfreddysdrop.bandcamp.com/album/lock-in",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Studio-live session album recorded without audience, released as a record (digital and vinyl). Discogs styles are dub/soul-jazz.",
+  "pass": 1
+}

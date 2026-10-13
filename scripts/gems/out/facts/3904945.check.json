@@ -1,0 +1,40 @@
+{
+  "master_id": 3904945,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp: 'an optimistic reminder to tightly hold and embrace the many dualities that occur in life'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'Initially drawing inspiration from a viral social media meme'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: 'The accompanying artwork was painted by Luci Pina'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bandcamp: 'the new album largely pulls from British R&B from the 80s, neo-soul, West African disco, bossa nova, lovers rock and funk'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Bandcamp: their debut Could We Be More 'peaked at No.30 on the UK Albums Chart'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Bandcamp location 'Kokoroko London, UK'. Year: released July 11, 2025. Label: 'via Brownswood Recordings'. Vocal balance not covered: track titles name three features (LULU., Azekel, Demae) and Azekel is credited as co-writer on Three Piece Suit; tags include neo-soul and r&b and no 'instrumental' tag, but no page gives a vocal versus instrumental balance; 'mixed' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

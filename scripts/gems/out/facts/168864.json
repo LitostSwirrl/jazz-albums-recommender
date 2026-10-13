@@ -1,0 +1,42 @@
+{
+  "master_id": 168864,
+  "artist": "Boogaloo Joe Jones",
+  "title": "Right On Brother",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1970,
+  "original_label": "Prestige",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Wikipedia personnel lists guitar, tenor/alto sax, organ, electric bass and drums only; no vocalist credited and the page does not mention singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is the fourth album by guitarist Boogaloo Joe Jones, recorded in 1970 and issued on Prestige.",
+      "source_url": "https://en.wikipedia.org/wiki/Right_On_Brother",
+      "quote": "It was recorded in 1970 and released on the Prestige label."
+    },
+    {
+      "claim": "AllMusic, as quoted by Wikipedia, calls it relaxed, funky soul-jazz and rates it 3 stars.",
+      "source_url": "https://en.wikipedia.org/wiki/Right_On_Brother",
+      "quote": "A mostly original program of solid, relaxed, and funky (if not quite inspirational) soul-jazz"
+    },
+    {
+      "claim": "A 1996 Prestige compilation in the Legends of Acid Jazz series pairs this album with Boogaloo Joe.",
+      "source_url": "https://en.wikipedia.org/wiki/Boogaloo_Joe_Jones",
+      "quote": "compilation of Boogaloo Joe + Right On Brother"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Right_On_Brother",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Boogaloo_Joe_Jones",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Discogs credits (https://www.discogs.com/release/1650293) match Wikipedia personnel: Rusty Bryant, Charles Earland, Jimmy Lewis, Bernard Purdie, produced by Bob Porter, recorded by Rudy Van Gelder. AllMusic page returned 403.",
+  "pass": 1
+}

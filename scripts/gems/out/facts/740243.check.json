@@ -1,0 +1,40 @@
+{
+  "master_id": 740243,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "vinyl.com: originally released in Japan in 1975 by Columbia (page says Columbia; 'Nippon Columbia' is the Discogs form). Vocal: page does not say whether there are vocals; inferred from credits and the 'percussion-heavy versions' wording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

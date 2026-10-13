@@ -2,31 +2,41 @@
   "master_id": 250079,
   "artist": "Buster Williams",
   "title": "Crystal Reflections",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "origin_country": "United States",
+  "original_year": 1976,
+  "original_label": "Muse Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs credits list one 'Voice' credit (Suzanne Klewan) in an otherwise instrumental lineup (bass, drums, two pianos, vibes, percussion); no written source states the vocal balance outright.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Williams made his debut as leader in 1975 with Pinnacle for Muse and led several more sessions for the label.",
-      "source_url": "https://en.wikipedia.org/wiki/Buster_Williams",
-      "quote": "Buster Williams made his recording debut as leader in 1975 with the album Pinnacle for Muse Records"
+      "claim": "The track Vibrations came out on Williams' 1976 record Crystal Reflections.",
+      "source_url": "https://musicismysanctuary.com/?p=19484",
+      "quote": "came out on bass player Buster Williams ‘ 1976 record called Crystal Reflections but Vibrations has really has Roy Ayers written all over it"
+    },
+    {
+      "claim": "Roy Ayers composed Vibrations and played vibes and ARP string ensemble on it.",
+      "source_url": "https://musicismysanctuary.com/?p=19484",
+      "quote": "Vibrations has really has Roy Ayers written all over it, he composed it and played vibes and arp string ensemble on it"
+    },
+    {
+      "claim": "Hip-hop listeners may know the track as the source of Big L's Put It On, produced by Buckwild.",
+      "source_url": "https://musicismysanctuary.com/?p=19484",
+      "quote": "the source for Big L ‘s “Put It On” produced by Buckwild"
     }
   ],
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Buster_Williams",
-      "type": "wikipedia"
+      "url": "https://musicismysanctuary.com/?p=19484",
+      "type": "other"
     },
     {
       "url": "https://www.discogs.com/release/2060125",
       "type": "discogs"
     }
   ],
-  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia's Buster Williams page lists 'Crystal Reflections (Muse, 1976)' in the discography with no prose about the album. Not confirmed: vocal balance (Discogs credits a voice part by Suzanne Klewan), origin details.",
+  "notes": "Written sources found are thin: one blog post about the track Vibrations. Dusty Groove, AllMusic and JazzMusicArchives pages blocked automated fetch (403); a Dusty Groove search snippet and Wikipedia discography were not usable for quoting. Searches tried: Bandcamp not applicable (Muse); WebSearch x2; Wikipedia Buster Williams (discography line only); audaud Pinnacle review (different album). Roster in Discogs: Roy Ayers, Kenny Barron, Billy Hart, Jimmy Rowles, Nobu Urushiyama.",
   "pass": 1
 }

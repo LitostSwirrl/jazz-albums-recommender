@@ -1,0 +1,40 @@
+{
+  "master_id": 1257324,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Red Bull: live album at Roppongi's Pit Inn, heading [1978]; Wikipedia discography table lists label RVC/RCA. Pages say the band performs staples, new songs and covers but state nothing about vocals versus instrumental balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

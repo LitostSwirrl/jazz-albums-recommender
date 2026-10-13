@@ -1,0 +1,40 @@
+{
+  "master_id": 946833,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "ja.wikipedia: Japanese band; Tokyo Sniper 2006-10-18 (HRAD-00019), LP 2007-04-22. Happiness Records appears among the band's labels, not tied to this album. Eguchi Nika is the guest vocalist; vocal balance not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

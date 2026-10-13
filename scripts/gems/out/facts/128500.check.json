@@ -1,0 +1,35 @@
+{
+  "master_id": 128500,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Substack: first album released on Tay-Ster in 1970; places named are Selma, Detroit and New York (no country named). Highlights include a funky title track, the instrumental 'Smash' and the song 'Give Me Another Joint', consistent with mixed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

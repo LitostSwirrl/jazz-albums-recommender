@@ -1,0 +1,45 @@
+{
+  "master_id": 319823,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Page says first real album hit the scene in 1972, recorded live. It names no country for the album and no original label; the only label shown is the reissue label Oom Dooby Dochas. Pino lived and played in Sierra Leone, Ghana and Nigeria. Vocals: funk with soulful vocals, announcements to the audience, organ and lead guitar solos.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

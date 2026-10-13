@@ -1,0 +1,45 @@
+{
+  "master_id": 1429215,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says 'basically minimal G-funk, with overtones of primitive acid house'; the claim says 'minimal funk', dropping 'G-'. The cited quote does not contain the claimed wording."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Be With page: 1974 release; it is a reissue page and names the KPM 1000 Series and Themes International Music catalogue generally, not this album's original label; country not stated; no vocals mentioned.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

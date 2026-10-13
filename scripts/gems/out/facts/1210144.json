@@ -2,16 +2,52 @@
   "master_id": 1210144,
   "artist": "DJ Sotofett Presents Jesse",
   "title": "Twotinos",
-  "status": "unsourced",
+  "status": "ok",
+  "origin_country": "Finland",
+  "original_year": 2017,
+  "original_label": "Keys Of Life",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Resident Advisor's review describes live congas, guitars, drums, flutes, vocoders and synths, and ghostly vocoders on one track; it names no singer.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Resident Advisor describes it as a collaboration between DJ Sotofett and the Finnish duo Jesse.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "On Twotinos , a collaboration with the Finnish duo Jesse"
+    },
+    {
+      "claim": "Sotofett acts as creative director to live musicians who do most of the heavy lifting.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "acting as creative director to a group of live musicians who do most of the heavy lifting"
+    },
+    {
+      "claim": "Jesse play live congas, guitars, drums, flutes, vocoders and synths, with guest players named Hälinen and Kölle.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "Jesse, meanwhile, play live congas, guitars, drums, flutes, vocoders and a variety of synths"
+    },
+    {
+      "claim": "The band recorded at Haista II studio in Helsinki, and Sotofett added finishing touches at his own Wania#1 studio.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "The crew recorded the album at Haista II studio in Helsinki, then Sotofett added finishing touches at his own studio, Wania#1."
+    },
+    {
+      "claim": "The reviewer calls it spacey and sun-kissed, moving between tropical ambience and prog rock grandeur.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "Twotism floats between two distant poles, with tropical ambience on one side and prog rock grandeur on the other."
+    },
+    {
+      "claim": "The reviewer says one track pays off in a blaze of live drums, heavy bass and ghostly vocoders.",
+      "source_url": "https://pt-br.ra.co/reviews/21385",
+      "quote": "in a blaze of live drums, heavy bass and ghostly vocoders"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt-br.ra.co/reviews/21385",
+      "type": "press"
+    }
+  ],
+  "notes": "Single source, Resident Advisor review by Will Lynch (genres tagged Ambient, Disco, Balearic; label catalogue LIFE29). Discogs lists styles Disco, Afrobeat, Leftfield, Psychedelic; the review does not mention afrobeat or funk, so its fit for a funk site is doubtful. Page text uses the typo 'Twotism' in the body.",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source reached.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "The web search tool was unavailable (session search budget exhausted) so fewer than three search queries could be run; direct fetches of likely pages were tried instead. Tried bandcamp guesses (keysoflife, sotofett, fett-distro, djsotofett) and en.wikipedia DJ_Sotofett (404): nothing about Twotinos. Provided Discogs data: Keys Of Life / Fett-Distro, Finland pressing, 2017, styles Disco/Afrobeat/Leftfield/Psychedelic; Sotofett and Jesse credited as writers/performers/producers. Also questionable as funk-family.",
   "pass": 1
 }

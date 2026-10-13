@@ -1,0 +1,61 @@
+{
+  "master_id": 1183807,
+  "artist": "Preservation Hall Jazz Band",
+  "title": "So It Is",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 2017,
+  "original_label": "Legacy Recordings",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No fetched page says whether the album has vocals; Rolling Stone and Wikipedia describe the tracks only through horns, piano, organ and percussion.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Producer Dave Sitek had the band record live in a circle so they could feed off each other.",
+      "source_url": "https://www.rollingstone.com/music/music-features/how-preservation-hall-jazz-band-found-their-new-sound-in-cuba-129571/",
+      "quote": "set them up to record live in the round, so they could build off of each other’s energy in real time"
+    },
+    {
+      "claim": "Rolling Stone describes La Malanga as a hip-shaker with a menacing trombone growl.",
+      "source_url": "https://www.rollingstone.com/music/music-features/how-preservation-hall-jazz-band-found-their-new-sound-in-cuba-129571/",
+      "quote": "the menacing trombone growl on the hip-shaker “La Malanga”"
+    },
+    {
+      "claim": "One Hundred Fires pairs slinky horns with soul-jazz organ.",
+      "source_url": "https://www.rollingstone.com/music/music-features/how-preservation-hall-jazz-band-found-their-new-sound-in-cuba-129571/",
+      "quote": "juxtaposes snaky, slinky horns with slick soul-jazz organ"
+    },
+    {
+      "claim": "Reed player Charlie Gabriel, 84 at the time, has writing credits on six of the seven tracks.",
+      "source_url": "https://www.rollingstone.com/music/music-features/how-preservation-hall-jazz-band-found-their-new-sound-in-cuba-129571/",
+      "quote": "84-year-old fellow reed player Charlie Gabriel, that is, who has writing credits on six of of the album’s seven tracks"
+    },
+    {
+      "claim": "Wikipedia says that besides traditional New Orleans jazz the album has a strong Afro-Cuban influence.",
+      "source_url": "https://en.wikipedia.org/wiki/So_It_Is",
+      "quote": "the album has a strong Afro-Cuban influence as well"
+    },
+    {
+      "claim": "Wikipedia says the album's seven tracks are all original compositions by the band.",
+      "source_url": "https://en.wikipedia.org/wiki/So_It_Is",
+      "quote": "The record contains 7 songs, all of which are original compositions by the Preservation Hall Jazz Band."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rollingstone.com/music/music-features/how-preservation-hall-jazz-band-found-their-new-sound-in-cuba-129571/",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/So_It_Is",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/10183397",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Rolling Stone feature by Alison Fensterstock, 8 May 2017. Wikipedia gives release date 21 April 2017 on Legacy Recordings, producers Dave Sitek and Ben Jaffe, recorded at Sonic Ranch in Tornillo, TX; Rolling Stone says El Paso. The record is New Orleans jazz with Afro-Cuban rhythms, so it sits at the edge of the funk family; kept as ok for the editor to decide. Bandcamp, Sub Pop and Cargo pages surfaced in search but were not read.",
+  "reject_reason": null,
+  "pass": 1
+}

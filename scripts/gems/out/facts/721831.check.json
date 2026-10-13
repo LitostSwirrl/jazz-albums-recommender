@@ -1,0 +1,35 @@
+{
+  "master_id": 721831,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Soundohm: originally released 1979, Japan; page shows Mitsuko & Svetlana (2020 reissue) and does not name Orange House (Discogs: Orange House Records). No vocal information. Wikipedia lists The Golden Dog (1979) in the Filmography section.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

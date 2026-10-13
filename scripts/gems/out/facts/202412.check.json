@@ -1,0 +1,40 @@
+{
+  "master_id": 202412,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "MPS page: one of Davis best albums, recorded 1965 while Davis lived in Europe"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Kansas City school mate Carmell Jones; Song for My Father mention on page"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Boland, Clarke, Woode named as rhythm section; page says underpinning of one of the greatest big bands"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "title track struts along with solos over dense dark chords; While Children Sleep shows Davis as superb balladeer"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "discography page: recorded Sept 1 1965 at SABA Tonstudio Villingen/Germany; producer spelled Behrendt on the page, not Berendt"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country from Villingen recording; year is the recording year (issue SABA 15063 ST, no release year on page); SABA label confirmed by issue number; personnel lists no vocalist, MPS page mentions none.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

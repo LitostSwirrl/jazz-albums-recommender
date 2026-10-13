@@ -1,0 +1,30 @@
+{
+  "master_id": 1276398,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Entry reads 'Copacabana Sadia (RCA Victor, 1982)'; Brazil implied by Banda Black Rio and Rio studio circles. Mendes called a funky singer/composer/producer; no track-level vocal account.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

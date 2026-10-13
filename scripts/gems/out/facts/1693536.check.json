@@ -1,0 +1,45 @@
+{
+  "master_id": 1693536,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: American band, released 2020, GroundUPmusic, won Best Contemporary Instrumental Album, personnel all instrumentalists. Bandcamp release date shown as 12 March 2020 and Wikipedia 6 March 2020; same year. Vocal confirmed via the Grammy instrumental-album category; neither page says in prose that there are no vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

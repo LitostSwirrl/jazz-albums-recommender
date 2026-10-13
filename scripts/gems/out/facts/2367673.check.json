@@ -1,0 +1,45 @@
+{
+  "master_id": 2367673,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "notes say band should record live if possible; recording credited as Caja del Ruido studio session; \"live set\" is the notes' framing"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "notes say Gina Schwarz \"could not make it so early though\" and later that Barcelo realised she was not going to participate; claim wording \"could not arrive in time\" is looser than the page"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Reverence was still being recorded at the time; \"then-unreleased\" is a fair inference"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "musicexport article dated June 24 2021: \"to be released in June\""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: released November 2 2021 on RR Gems (RRGEMS11), recorded in Mallorca; Discogs release country reads Estonia. Credits list only instrumentalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

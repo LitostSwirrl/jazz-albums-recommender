@@ -1,0 +1,45 @@
+{
+  "master_id": 2474755,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Substack: 'The following year he and the Larks recorded their final album together' (the year after Savage! 1973, i.e. Super Slick 1974)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Substack: 'It contained several covers of soul classics including Show And Tell, Just My Imagination, Respect Yourself, and Let's Stay Together'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Substack: 'its super funky title track, which Julian solely wrote'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "10000 Hz Records: 'One of the holy grails of '70s soul-funk collectors finally gets a proper reissue' (2022 Real Gone Music reissue)."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "10000 Hz: Ace Records assembled the Shorty the Pimp score on CD in 1998; seven of the ten Super Slick tracks appear on it."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "10000 Hz: 'the how, when, and where of this recording remain very much a mystery'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: 10000 Hz describes Julian as a Los Angeles-based doo wopper; Substack says he moved to Los Angeles as a teenager. Year 1974 and label Money: stated on 10000 Hz (original release 1974 on Money). Vocal balance not covered: pages mention soaring falsetto harmonies and covers of soul songs but give no vocal versus instrumental balance (the title track is called 'super funky' with no mention of vocals); 'mostly vocal' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 3456944,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "OYE: LP 2024 on Space Grapes (SGP008), Rotterdam-born band. Vocal credits per track are not given; Sarina Voorn is named only as a live member.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

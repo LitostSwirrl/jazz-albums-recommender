@@ -1,0 +1,45 @@
+{
+  "master_id": 149602,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "metrotimes.com returns 403 to WebFetch and curl. Script quote check: verbatim 'Vibes culls a later crop, from 1976, with results almost as delicious'; claim consistent with the quote."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Page unreachable. Quote is verbatim per script; it lists Ranelin, Belgrave, Harrison, Davidson, Lopez Leon, Ron English, Kenny Cox, and the claim matches it."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Page unreachable. Quote is verbatim per script but names only Ralph Armstrong and Harold McKinney; the claim's 'members of Griot Galaxy' cannot be checked from the quote."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Turntable Lab: 'less political than Phil & Wendell Harrison's Message From The Tribe'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Turntable Lab: '18 minute free jazz suite He The One We All Knew encompasses the entire B-side'."
+    },
+    {
+      "index": 5,
+      "result": "page_unreachable",
+      "detail": "Page unreachable. Quote is verbatim per script: 'Most of the same suspects are in the lineup, but the accent is a little further on the funk'; claim matches the quote."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Turntable Lab subtitle '1976 Detroit jazz-funk, official reissue'. Year 1976 from the same subtitle. Label Tribe: page says Ranelin co-founded Tribe Records and the album is part of the Now-Again official Tribe Records reissue program, which implies Tribe without stating the original label outright. Vocal balance not covered: Turntable Lab mentions 'Phil's proto-rap sing-songy vocals' and an 18-minute free jazz B-side suite, but gives no track-level balance. Metro Times unreachable.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

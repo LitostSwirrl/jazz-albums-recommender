@@ -1,0 +1,45 @@
+{
+  "master_id": 253397,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Luaka Bop bio: Milwaukee; Luaka Bop debut album The Outsiders Are Back out April 20, 2010. Bandcamp page (June 2023 reissue) does not name the label itself. Ten-piece with three singers and Black Wolf vocals consistent with mostly vocal.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

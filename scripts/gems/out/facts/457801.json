@@ -2,40 +2,59 @@
   "master_id": 457801,
   "artist": "Stelvio Cipriani",
   "title": "Concorde Affaire '79 (Original Soundtrack Music Of The Film)",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Italy",
   "original_year": 1979,
-  "original_label": "Polydor / Flipper Edizioni Musicali",
-  "vocal_balance": "unknown",
-  "vocal_basis": "Score album; Discogs credits list only composer/conductor Stelvio Cipriani and producer Romano Di Bari. No written source describes vocals.",
+  "original_label": "Polydor (Japan)",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Sources call it a film score and describe disco funk, strings, tropical jazz and synth textures; Discogs release 3703292 credits list only the composer-conductor and a producer. No source states explicitly that there are no vocals.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Wikipedia notes Cipriani was also noted for his score of the 1979 film The Concorde Affair.",
-      "source_url": "https://en.wikipedia.org/wiki/Stelvio_Cipriani",
-      "quote": "Cipriani was also noted for his score of the 1979 film The Concorde Affair"
+      "claim": "The Roman composer's score for the 1979 Deodato film came out on Polydor in Japan only, as a 7-inch with the two main themes and a 15-track LP.",
+      "source_url": "https://www.electronique.it/timeless-beats/13022-concorde-affaire-79-stelvio-cipriani",
+      "quote": "the Roman artist’s score was released by Polydor only in Japan and in two formats: a 7”, containing the two main themes, and a vinyl album with fifteen songs"
     },
     {
-      "claim": "Wikipedia's soundtrack listing for Cipriani includes The Concorde Affair (1979, Ruggero Deodato) on Chris' Soundtrack Corner CSC 012, 2014.",
+      "claim": "Soundohm's copy for the Vombis reissue describes the score as mixing motorik disco funk, soaring strings, tropical jazz and industrial synth textures.",
+      "source_url": "https://www.soundohm.com/product/concorde-affaire-79",
+      "quote": "propulsive motorik disco funk, epic soaring strings, smooth tropical jazz, ominous atmospheric industrial synthscapes, and more!"
+    },
+    {
+      "claim": "The Vombis limited edition replicates the original Japanese release and adds a second LP of 15 bonus tracks, with new liner notes by Cipriani.",
+      "source_url": "https://www.soundohm.com/product/concorde-affaire-79",
+      "quote": "This limited edition replicates the rare original Japanese release and adds a second LP with 15 bonus tracks"
+    },
+    {
+      "claim": "Chris' Soundtrack Corner's 2014 CD edition notes that some bonus cues were previously issued in 1979 on the Polydor LP MPF 1234.",
+      "source_url": "https://www.soundtrackcorner.de/concorde-affaire-79-p6277.htm",
+      "quote": "Previously issued in 1979 on LP Polydor MPF 1234"
+    },
+    {
+      "claim": "English Wikipedia credits Cipriani with the score of the 1979 film The Concorde Affair.",
       "source_url": "https://en.wikipedia.org/wiki/Stelvio_Cipriani",
-      "quote": "1979 The Concorde Affair Ruggero Deodato a.k.a. Concorde Affaire '79 Chris' Soundtrack Corner / CSC 012 / 2014"
+      "quote": "Cipriani was also noted for his score of the 1979 film The Concorde Affair."
     }
   ],
   "sources": [
     {
+      "url": "https://www.electronique.it/timeless-beats/13022-concorde-affaire-79-stelvio-cipriani",
+      "type": "press"
+    },
+    {
+      "url": "https://www.soundohm.com/product/concorde-affaire-79",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.soundtrackcorner.de/concorde-affaire-79-p6277.htm",
+      "type": "shop"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Stelvio_Cipriani",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Concorde_Affaire_'79",
-      "type": "wikipedia"
-    },
-    {
-      "url": "https://www.discogs.com/release/3703292",
-      "type": "discogs"
     }
   ],
-  "notes": "Unsourced: Wikipedia only mentions the score and a 2014 CD issue; no written source describes the music of the original LP. Attempts: one web search (the shared search budget then ran out), Wikipedia articles for Cipriani and the film, Juno and Turntable Lab store searches (no listing for this title), Bandcamp album search (no result). Soundtrack album for a 1979 Italian film (director Ruggero Deodato); original-album status taken from Discogs listing, not confirmed. The Discogs entry is a Japanese Polydor K.K. pressing.",
+  "notes": "Film score LP counted as an original album (soundtrack released as a record). First pressing was Japan only (Polydor); the composer is Roman and the film Italian, so origin_country is Italy while first release country is Japan. Cinevox label was not confirmed.",
+  "reject_reason": null,
   "pass": 1
 }

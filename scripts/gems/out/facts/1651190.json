@@ -1,0 +1,52 @@
+{
+  "master_id": 1651190,
+  "artist": "Fat Freddy's Drop",
+  "title": "Special Edition Part 1",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "New Zealand",
+  "original_year": 2019,
+  "original_label": "The Drop",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Wikipedia's track list marks only one of six tracks as 'Six-Eight Instrumental', which implies the others carry vocals; no source states a vocal count outright.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded in Wellington at the band's own home studio.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "The album was recorded in Wellington, at Bays, Fat Freddy's Drop's home studio."
+    },
+    {
+      "claim": "Conceived as part one of a planned double album.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "Special Edition Part 1 was recorded as part one of a double-album."
+    },
+    {
+      "claim": "Three songs come from the band's live repertoire, alongside three unreleased songs.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "The album features three songs from the band's live performance repertoire"
+    },
+    {
+      "claim": "A reviewer called it a collection of funky jams and festival favourites.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "funky jams and festival favourites"
+    },
+    {
+      "claim": "Reached number four on the New Zealand albums chart.",
+      "source_url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "quote": "reached number four on the New Zealand albums chart"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Special_Edition_Part_1",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/14560439",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only Wikipedia fetched as written source beyond Discogs. The reviewer is Tim Gruar of Ambient Light Blog as cited by Wikipedia (not fetched directly).",
+  "pass": 1
+}

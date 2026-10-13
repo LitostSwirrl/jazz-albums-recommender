@@ -2,16 +2,56 @@
   "master_id": 102302,
   "artist": "Johnny Guitar Watson",
   "title": "Listen",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "United States",
+  "status": "ok",
+  "origin_country": "US",
   "original_year": 1973,
   "original_label": "Fantasy",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia's Johnny Guitar Watson article lists 'Listen (Fantasy 9437)' under 1973 albums but has no album article or description; no other source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Reissue notes describe it as a soul-funk album of songs with Watson's vocals playing against his guitar, and credit Watson and Rudy Copeland on vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The reissue blurb calls it possibly the rarest Watson album and his first of the 1970s, a batch of trippy soul unlike his later funk work.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "Quite possibly the rarest of all Johnny Guitar Watson albums – and his first from the 70s"
+    },
+    {
+      "claim": "The sound is flanged-out and spacious soul, with Watson's vocals and guitar interplaying, likened to Shuggie Otis of the time; Watson was not yet in his funky mode.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "Johnny's not yet in the funky mode here – and he's working in a very cool flanged-out approach that has his vocals tripping lightly with his guitar"
+    },
+    {
+      "claim": "AMG's Alex Henderson writes that Watson recorded it for Fantasy in 1973, three years before his comeback with Ain't That a Bitch.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "he was three years away from the major comeback he would enjoy with 1976's Ain't That a Bitch"
+    },
+    {
+      "claim": "Henderson says Watson was aiming at young R&B audiences, which is why it is a soul-funk record and not a blues one.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "Watson was going after young R&B audiences in 1973, which is why Listen is a soul-funk album and not a blues album."
+    },
+    {
+      "claim": "The LP was produced and arranged by Watson himself, who was tracking what black radio was playing.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "an LP that was produced and arranged by Watson himself and makes it clear that he was paying close attention to what black radio"
+    },
+    {
+      "claim": "Henderson rates it decent but not great and only for serious Watson collectors.",
+      "source_url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "quote": "This LP, although likable, is only recommended to serious Watson collectors."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://mag.highresaudio.com/album/view/85e4xs/johnny-guitar-watson-listen-remastered",
+      "type": "shop"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnny_%22Guitar%22_Watson",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Page is Craft Recordings 2021 reissue listing on HighResAudio, reproducing Dusty Groove-style blurb plus a quoted AllMusic (Alex Henderson) review. Wikipedia discography also lists 1973 Listen (Fantasy 9437). Page lists nine tracks; later in the page personnel includes J.D. Reed, Rudy Copeland, Hank Redd, Emery Thomas, Andre Lewis.",
+  "reject_reason": null,
   "pass": 1
 }

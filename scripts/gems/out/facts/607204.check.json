@@ -1,0 +1,45 @@
+{
+  "master_id": 607204,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Insheeps says Everland hired audio engineer Jessica Thompson 'to make it shimmer'; the word remastering does not appear on the page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page spells the track Dsukaj; Wikipedia spells it Duskaj with stroke. Spelling variant only."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: Insheeps calls him a Serbian producer; Ransom Note ties him to Belgrade. Year 1981 confirmed. Label: English Wikipedia (Zdravo) says ZKP RTLJ; facts file says ZKP RTVL (matches Discogs credits in shortlist). Spelling needs reconciling. Vocals: Wikipedia calls him vocalist, Ransom Note cites jittery vocal delivery.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,51 @@
+{
+  "master_id": 210056,
+  "artist": "Mike Longo",
+  "title": "The Awakening",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1972,
+  "original_label": "Mainstream Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Discogs credits and the German Wikipedia personnel line list trombone, trumpet, saxes, guitar, bass, drums and congas only; no vocalist is credited and no page mentions singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "German Wikipedia's discography lists it as a 1972 Mainstream Records release credited to Mike Longo and His Orchestra.",
+      "source_url": "https://de.wikipedia.org/wiki/Mike_Longo/Diskografie",
+      "quote": "The Awakening Mainstream Records 1972 1972 Mike Longo and His Orchestra"
+    },
+    {
+      "claim": "The same listing names Virgil Jones, Curtis Fuller, James Moody, Al Gafa, Ron Carter and Mickey Roker, with Dizzy Gillespie on conga.",
+      "source_url": "https://de.wikipedia.org/wiki/Mike_Longo/Diskografie",
+      "quote": "Dizzy Gillespie (conga)"
+    },
+    {
+      "claim": "English Wikipedia's discography also lists The Awakening on Mainstream, recorded in 1972.",
+      "source_url": "https://en.wikipedia.org/wiki/Mike_Longo",
+      "quote": "1972 The Awakening Mainstream"
+    },
+    {
+      "claim": "MusicBrainz gives the release group's first release date as 12 April 1972.",
+      "source_url": "https://musicbrainz.org/ws/2/release-group/?query=releasegroup:awakening%20AND%20artist:longo&fmt=json",
+      "quote": "\"first-release-date\":\"1972-04-12\""
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Mike_Longo/Diskografie",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mike_Longo",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://musicbrainz.org/ws/2/release-group/?query=releasegroup:awakening%20AND%20artist:longo&fmt=json",
+      "type": "other"
+    }
+  ],
+  "notes": "Thin sourcing: only discography lines, no descriptive prose about the album found. Attempts: 2 WebSearches; AllMusic and Dusty Groove and JazzMusicArchives all 403 or challenge; Wayback AllMusic not archived; mikelongo.com is script-rendered with no text; Apple Music artist page lists tracks only. Do not confuse with The Awakening (Chicago band, Hear Sense and Feel, Black Jazz). A Jazzberry Patch Bandcamp blurb (not fetched as a fact source for this album) describes Longo's early 70s Mainstream sides as 'Greasy Groove' but is about another record. Treat as weak ok.",
+  "pass": 1
+}

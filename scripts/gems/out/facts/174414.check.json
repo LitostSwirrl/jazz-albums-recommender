@@ -1,0 +1,45 @@
+{
+  "master_id": 174414,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "goodymusic: recorded at C & M Studios, Bari, Italy; Year 1982; Fulltime Production (artist page: produced by Full Time Records). Vocal: album page credits lyrics but lists no vocal credits; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 2021122,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "LJN: 'a ten-piece collective' with African-inflected genres including jazz, highlife, afrobeat and soul."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "LJN: 'formed by cohorts from the Leeds College of Music'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "LJN: 'fronted by a range of guest vocalists of diverse styles'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "LJN: 'Ghanaian vocalist Pat Thomas' takes the lead on Ma Wonka."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "LJN attributes the quote 'Each vocalist on this record explores their own memoirs' to the band's producer and guitarist Tom Excell."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Loud And Quiet describes the album as 'weaving nine tales of personal memoir into one long call for unity'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "UK implied (Leeds roots, UK jazz and soul radio on LJN; London-based on Loud And Quiet) but the country is not named. Strut Records and 2021 on LJN. LJN gives a named lead vocalist for each of the nine tracks and no instrumental track, supporting mostly vocal.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

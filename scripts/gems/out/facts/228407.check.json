@@ -1,0 +1,45 @@
+{
+  "master_id": 228407,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "quote verbatim, includes two hundy"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page says the reviewer likes to call this brand of jazz \"sparkling\"; claim wording acceptable"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "discography line present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Turntable Lab: 1976, Joka imprint, recorded in Upper Darby Pennsylvania. Wikipedia lists Jones as American. No page mentions vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

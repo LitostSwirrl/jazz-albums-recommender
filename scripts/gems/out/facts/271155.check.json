@@ -1,0 +1,40 @@
+{
+  "master_id": 271155,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "WOMEX lists country Brazil; 3345 says originally released 1980. RCA Victor not named (3345 lists the reissue label Music On Vinyl). 'Instrumental soul' is a band-level description; no album-level vocal statement.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

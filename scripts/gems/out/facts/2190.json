@@ -1,0 +1,56 @@
+{
+  "master_id": 2190,
+  "artist": "The Quantic Soul Orchestra",
+  "title": "Tropidélico",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Colombia",
+  "original_year": 2007,
+  "original_label": "Tru Thoughts",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "STATED: Tiny Mix Tapes tracklist credits guest vocals on three of twelve tracks (J-Live on She Said What?, Noelle Scaggs on Lead Us To The End, Kabir on Who Knows?); other tracks carry no vocal credit",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was recorded in Colombia, where Will Holland was living at the time.",
+      "source_url": "https://en.wikipedia.org/wiki/Quantic_(musician)",
+      "quote": "Their album Tropidélico was recorded in Colombia, where Holland was based at the time."
+    },
+    {
+      "claim": "Holland set up an analogue studio called Sonido del Valle in Cali after moving there in 2007 and made the album there.",
+      "source_url": "https://en.wikipedia.org/wiki/Quantic_(musician)",
+      "quote": "He set up an analogue studio called Sonido del Valle and recorded and released the Quantic Soul Orchestra album Tropidélico (2007)"
+    },
+    {
+      "claim": "Tiny Mix Tapes says the record leans into Cumbia, Bugalu, Descarga and Latin sounds rather than the group's earlier funk.",
+      "source_url": "https://www.tinymixtapes.com/music-review/quantic-soul-orchestra-tropidelico",
+      "quote": "Tropidelico is awash with ethnic Cumbia, Bugalu, Descarga, and Latin aesthetics smothering their own soul and hip-hop tendencies almost completely."
+    },
+    {
+      "claim": "Tiny Mix Tapes says it was recorded with select UK Soul Orchestra members and various local musicians.",
+      "source_url": "https://www.tinymixtapes.com/music-review/quantic-soul-orchestra-tropidelico",
+      "quote": "Recording the long-player there with select members of the UK Soul Orchestra branch and various local musicians"
+    },
+    {
+      "claim": "Basic-Soul notes the cast includes Peruvian pianist Alfredo Linares and UK drummer Malcolm Catto.",
+      "source_url": "https://www.basic-soul.co.uk/wp/?p=2849",
+      "quote": "famed Peruvian pianist Alfredo Linares and UK drummer Malcolm Catto"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantic_(musician)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.tinymixtapes.com/music-review/quantic-soul-orchestra-tropidelico",
+      "type": "press"
+    },
+    {
+      "url": "https://www.basic-soul.co.uk/wp/?p=2849",
+      "type": "press"
+    }
+  ],
+  "notes": "origin_country set to Colombia because Wikipedia says Holland was based there when recording; Holland is English and the label Tru Thoughts is in Brighton, UK. Reviews are dated 2008 (Basic-Soul 1 March 2008).",
+  "pass": 1
+}

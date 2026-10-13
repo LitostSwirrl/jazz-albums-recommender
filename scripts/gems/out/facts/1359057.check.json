@@ -1,0 +1,45 @@
+{
+  "master_id": 1359057,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Resonance release page: recorded in Vancouver by a primarily Detroit-based band; the page does not state the artist's country as such. Page lists no vocalist but does not call the album instrumental. Year 2018 and Resonance as the releasing label confirmed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

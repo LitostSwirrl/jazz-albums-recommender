@@ -1,0 +1,45 @@
+{
+  "master_id": 658865,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Hot Casa copy on Bent Crayon says 'a real mindblower from 1976' while describing the original Jofabro/UNICEF release for the International Year of the Child; Wikipedia says Disco Hi-Life was released in 1979. 1976 may be the recording date but the page does not say so. Country Nigeria and Jofabro confirmed. Page names singers (Dora Ifudu Avery, Ade) and Yoruba/English songs but gives no balance; it does not state Ade's gender.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

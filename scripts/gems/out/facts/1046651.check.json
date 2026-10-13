@@ -1,0 +1,40 @@
+{
+  "master_id": 1046651,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Forced Exposure (fetched with a browser user agent after WebFetch returned 403): originally released 1981 by Canadian label Formula Records; Byron is a Canada-based singer.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

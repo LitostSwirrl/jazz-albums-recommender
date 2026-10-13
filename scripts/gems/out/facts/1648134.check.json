@@ -1,0 +1,40 @@
+{
+  "master_id": 1648134,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Interview says 'Since Reverence we grew into a quintet'; it does not say the organist joined after the sessions that led to Reverence, and Discogs lists organ on Reverence itself."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Union liner notes: Golden Rule voted best record of 2018 by UK VIBE; Reverence described as its follow-up."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: moved to Ibiza in 2004 and began recording there; released December 12, 2019 on RR Gems; credits list no vocalist.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

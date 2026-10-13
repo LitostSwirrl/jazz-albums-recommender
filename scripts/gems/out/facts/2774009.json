@@ -1,0 +1,52 @@
+{
+  "master_id": 2774009,
+  "artist": "Charles Stepney",
+  "title": "Step On Step",
+  "status": "reject",
+  "reject_reason": "Posthumous compilation of 23 previously unreleased home-studio demos selected from about 90 reels, not a complete album Stepney recorded as one record.",
+  "origin_country": "United States",
+  "original_year": 2022,
+  "original_label": "International Anthem Recording Company",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "INFERRED: the Wikipedia article describes Stepney's solo demos and credits his daughters with spoken-word reminiscences; no page says which tracks have vocals.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "Wikipedia calls it a compilation of 23 previously unreleased Stepney demos.",
+      "source_url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "quote": "Step on Step is a compilation of previously unreleased Stepney demos, consisting of 23 tracks."
+    },
+    {
+      "claim": "Stepney left about 90 reels of unreleased solo material.",
+      "source_url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "quote": "He left behind 90 reels of unreleased solo material."
+    },
+    {
+      "claim": "The material was recorded as four-track demos in his Chicago home studio.",
+      "source_url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "quote": "They were recorded in his Chicago home studio, as four-track demos."
+    },
+    {
+      "claim": "His daughters found the tapes after his death.",
+      "source_url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "quote": "After his death, his daughters Eibur, Charlene, and Chanté uncovered the tapes."
+    },
+    {
+      "claim": "Record Collector says the release includes spoken-word reminiscences from his daughters.",
+      "source_url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "quote": "Accompanied by spoken word reminiscences from his daughters"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Step_on_Step",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/24471269",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Rejected under the rule that a posthumous assembly of unreleased tapes presented as a new album is not an original album. Wikipedia says Stepney intended a solo album before his death in 1976, but the 2022 release is selected from 90 reels. Wikipedia lists tracks including Maurice White/Philip Bailey co-written Earth, Wind and Fire demos (On Your Face, That's the Way of the World, Imagination). Bandcamp album URL guessed returned 404. One web search used.",
+  "pass": 1
+}

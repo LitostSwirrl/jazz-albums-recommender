@@ -1,0 +1,45 @@
+{
+  "master_id": 85934,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp page (Ubiquity reissue, 22 July 2003) gives Atlanta, Georgia but no country; no 1976 date; Abraxas is mentioned only as the label of productions he is known for, not tied to this LP. Vocal balance only hinted (vocal hook on Bump and Hustle Music).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

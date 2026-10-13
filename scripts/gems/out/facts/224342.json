@@ -2,16 +2,42 @@
   "master_id": 224342,
   "artist": "Synthesis",
   "title": "Synthesis",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "France",
   "original_year": 1976,
   "original_label": "Arc",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia pages for Andre Ceccarelli (EN/FR) mention an album 'Synthesis' dated 1978 with Ivan Jullien, which conflicts with the 1976 Discogs year, so not used; Wikipedia pages for Didier Lockwood and Francois Jeanneau do not mention it. No dedicated source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Jazzdisco lists three lead vocalists and four background vocalists alongside a large horn section and rhythm section; no source gives the vocal share outright.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Jazzdisco's Claude Delcloo catalog lists the album as Synthesis, Arc (F) ZAL 2005, 1976.",
+      "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/",
+      "quote": "Synthesis Arc (F) ZAL 2005 1976"
+    },
+    {
+      "claim": "The rhythm section and soloists include Didier Lockwood on electric violin, Philippe Briche on piano and electric piano, Raymond Gimenes on guitar, Tony Bonfils on bass guitar and André Ceccarelli on drums.",
+      "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/",
+      "quote": "Didier Lockwood, electric violin; Philippe Briche, piano, electric piano; Raymond Gimenes, guitar; Tony Bonfils, bass guitar; Andre Ceccarelli, drums"
+    },
+    {
+      "claim": "The horn section has two trumpets, two trombones, a bass trombone and a French horn.",
+      "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/",
+      "quote": "Kako Bessot, Ivan Jullien, trumpet; Amide Belhocine, Jacques Bolognesi, trombone; Marc Steckar, bass trombone; Andre Cazalet, French horn"
+    },
+    {
+      "claim": "Chantal Alexandre, Paul-Jean Borowsky and Paula Moore are credited as lead vocalists.",
+      "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/",
+      "quote": "Chantal Alexandre, Paul-Jean Borowsky, Paula Moore, lead vocal"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.jazzdisco.org/claude-delcloo/catalog/",
+      "type": "other"
+    }
+  ],
+  "notes": "Thin: a discography listing only; no review or notes. Last.fm's wiki (read through WebFetch, whose raw HTML is blocked to scripts) reportedly says the album is 'a blend of choppy euro fusion, funky big band grooving, and some soulful touches', mostly instrumental with a few scat-style female vocals, and that Delcloo gathered 23 studio musicians; not used as a quoted fact because the quote cannot be checked against raw page text. Jazz Music Archives and ProgArchives returned 403. If confirmed, vocal_balance would move to 'mostly instrumental'. Track titles on the page run together without separators, so they are not used. Jazzdisco also lists four background vocalists and Claude Delcloo as producer.",
+  "reject_reason": null,
   "pass": 1
 }

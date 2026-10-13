@@ -1,0 +1,50 @@
+{
+  "master_id": 555936,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Pass. Page is a library record for a 2007 Malanga Music CD edition ('Algo nuevo: Super son', Juan Pablo Torres); the recording date and personnel it gives match the album."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Cuba: library record says Areito Studios, Havana; Discogs country Cuba. 1977: Rough Trade says originally released in 1977. Label Areito (EGREM): Discogs labels; Rough Trade says Torres released albums predominately on Areito/EGREM, not naming this one specifically. Vocal: Rough Trade mentions skat vocals on 'Y Que Bien' only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

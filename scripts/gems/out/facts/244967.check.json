@@ -1,0 +1,40 @@
+{
+  "master_id": 244967,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: American organist, recorded 19 May 1971 at Van Gelder Studio, Englewood Cliffs, NJ, released 1971 on Blue Note. Vocal: personnel list has a 'voice' credit for James Davis under percussion and no lead vocalist; the page does not state the vocal balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

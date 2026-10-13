@@ -1,0 +1,45 @@
+{
+  "master_id": 1753496,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "GRTR: 'Checker Wrecker (one of two vocal tracks)'. The second vocal track is not named."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "GRTR quotes: 'underpinned by an appealing rhythm and blues groove putting them closer to The Meters'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "GRTR: 'This is their seventh studio album following 2019's Elevate'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Live For Live Music: 'primarily tracked at Colorado Sound Studios in Westminster, CO, and later mixed in New York City'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: 'On the heels of 2019's Grammy-nominated Elevate, this latest release again enlists the talents of renowned super-producer Russ Elevado'. Elevado on Elevate is implied by 'again', not stated as producing it."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page: 'their second full-length LP in under a year's time', with Elevate named as the prior album in the same article."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Recorded in Colorado and mixed in New York (Live For Live Music) supports United States. GRTR is dated May 2020 and its header reads 'Round Hill Records'. GRTR says Checker Wrecker is one of two vocal tracks; Live For Live Music calls the record instrumental dance music with one vocal tune (the Earth, Wind & Fire cover), which differs on the count (one vs two) but both support mostly instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

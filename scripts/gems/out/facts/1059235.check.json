@@ -1,0 +1,30 @@
+{
+  "master_id": 1059235,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia As leader list shows \"1998: The Sisters (Saucerman)\" between 1997 and 1999 entries."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: released October 27, 2022."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp red colored vinyl LP: Limited to 200 units."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia discography gives 1998 on Saucerman; Irvine born Hampton, Virginia, based in New York; Discogs batch also US / Saucerman. Bandcamp page has no notes on the music or vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

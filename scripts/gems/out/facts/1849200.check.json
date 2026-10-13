@@ -1,0 +1,45 @@
+{
+  "master_id": 1849200,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: released October 23, 2020 on Periodica Records (Naples, Italy); page does not say where the band is from. Instrumentals intertwine with vocal performances; Andres Balbucea credited on vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

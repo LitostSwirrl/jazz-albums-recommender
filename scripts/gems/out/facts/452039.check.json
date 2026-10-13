@@ -1,0 +1,40 @@
+{
+  "master_id": 452039,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: mastered by Ted Jensen in New York, identified as a regular contributor to Madonna."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Argentine duo, 1995, Gigolo Productions; hardcore rap/hip-hop with two ballads (Humeda, Abismo) sung by Dante Spinetta and Emmanuel Horvilleur.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

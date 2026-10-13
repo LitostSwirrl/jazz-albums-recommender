@@ -1,0 +1,40 @@
+{
+  "master_id": 1241833,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "All About Jazz: 'a collaboration with the much feted drummer and producer Moses Boyd'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Review names Hutchings (bass clarinet), Golding (tenor), Cross (trombone), Luthert (bass), Edwards (keyboards), Tetteh (guitar) in the personnel."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Review: 'Arise explores the intersections between jazz and rhythms from Jamaica, in particular reggae, kumina and nyabinghi'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Review: Fisherman is a cover of the opening track on the Congos' Lee Perry-produced 'Heart Of The Congos (Black Ark, 1977)'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Review: 'Arise is McFarlane's third album, following Until Tomorrow (2011) and If You Knew Her (2014)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: review calls her a London-based singer and composer. Year 2017 and label Brownswood Recordings stated in the review header. Vocal balance not covered: review praises the layered vocal arrangement on Allies Or Enemies and calls Silhouette a Shabaka Hutchings feature, but gives no vocal versus instrumental balance; 'mostly vocal' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

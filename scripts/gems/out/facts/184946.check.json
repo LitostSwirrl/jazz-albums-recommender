@@ -1,0 +1,40 @@
+{
+  "master_id": 184946,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "ISCHiFi page: 'Label: Worldblend Music', catalog AL 00001, released 1978, Hawaiian group; it does not mention Heaven Records (Discogs data says Heaven Records). Four vocalists credited. Jazzman page is the P-Vine reissue.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 148383,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Label: Hovan refers to 'the two Muse titles' and Smith to the Muse recordings (reissue on 32 Records). Year: reviews give only 'sessions in June and November of 1973' and 'two albums from 1973'; release year 1975 not stated. Country: Hovan writes 'rock and fusion elements being explored here in the States' but neither review says where this album was recorded. Vocal: Smith writes 'The scant vocals provoke humorously from a distance or exhale breathily from the side (both, on \"Shake\")', and 'Shake' is on Spirit of the Times.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

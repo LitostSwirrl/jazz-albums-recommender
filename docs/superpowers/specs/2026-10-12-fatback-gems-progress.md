@@ -4,7 +4,7 @@ End goal and plan: `2026-10-12-fatback-gems-design.md`.
 
 ## Status
 
-Phase 1 done 2026-10-13. Phase 2 waiting on the Spotify rerun (Spotify blocked until ~23:29 2026-10-13). Phase 3 first pass done; top-up round, retries and second pass next.
+Phase 1 done 2026-10-13. Phase 3 done 2026-10-13: 487 albums verified (ok 450), second pass on every ok album. Phase 2's Spotify rerun still pending (blocked until ~23:29 2026-10-13; scheduled job at 23:40). Phase 4 next, after Spotify.
 
 ## Decisions
 
@@ -50,7 +50,7 @@ Phase 1 done 2026-10-13. Phase 2 waiting on the Spotify rerun (Spotify blocked u
 
 - None blocking.
 
-## Phase 3 log (2026-10-13, in progress)
+## Phase 3 log (2026-10-13)
 
 **Setup.** `scripts/gems/batches.py --provisional` splits the 340 into 14 batches of 25, pre-filled with Discogs URLs, credits, label, year and pressing country (workers never need Discogs pages, which block automated fetches). Albums that already have a facts file are skipped, so reruns resume. Worker rules: `scripts/gems/prompts/verify.md`; re-check rules: `scripts/gems/prompts/check.md`.
 
@@ -75,3 +75,33 @@ Phase 1 done 2026-10-13. Phase 2 waiting on the Spotify rerun (Spotify blocked u
 Fix: `scripts/gems/topup.py` picks 150 more from the 357 unverified eligible albums with that profile, by weighted rating, honoring the two-per-artist cap across both lists: `out/shortlist_topup.json`. All North America (79), Europe (59) and other (12); 1970s 88, 1980s 7, 2000s 9, 2010s 18, 2020s 28; weighted 4.41–4.68. Expected ~115 instrumental. Global reach comes from the quota albums already verified; Phase 4 balances the two. `batches.py` now takes `--list <file under out/>`.
 
 **Spotify credentials.** Joseph created a second Spotify app; its first search got 429 with Retry-After 42,942 s, the original countdown minus elapsed time. The block is per developer account or IP, not per app. `.env` left unchanged; the new secret was not stored.
+
+## Phase 3 round 2 log (2026-10-13)
+
+**Retries.** The 30 unsourced facts files were deleted so the rerun picks them up: 102302, 1210144, 163860, 1701393, 174414, 189551, 210852, 224342, 235768, 2372038, 250079, 251859, 260418, 260868, 278053, 287777, 297776, 335164, 344353, 457801, 553974, 55736, 572759, 602970, 616862, 635251, 693285, 740243, 80966, 934683. `out/round2.json` = provisional 340 + top-up 150, deduped by master id (3 overlaps) = 487. `batches.py --list round2.json`: 305 already have a facts file, 182 in 8 batches (30 retries + 5 never written + 147 top-up).
+
+**Spotify.** At session start (11:47) still blocked; the scheduled 23:40 probe-and-run job from the previous session is still waiting.
+
+**First pass, round 2.** Two waves of four Sonnet workers (batches 01–04, then 05–08), about 50 WebSearch calls in all; the budget never ran out. 182 albums: ok 165, unsourced 9, reject 8. Pool totals over the 487: **ok 450, unsourced 12, reject 25.**
+- Still unsourced (no written source about the record after three or more attempts; several blocked only by Dusty Groove/AllMusic Cloudflare): 1272529 Ivan Ave, 180162 Ben & The Platano Group, 2387101 Steve Davis, 325696 Redd Holt Unlimited, 347530 Chicken Curry, 354888 Jean-Claude Pelletier, 409107 Craig T. Cooper Project, 528896 Krystyna Prońko, 540167 Uptown Funk Empire, 55736 Rocket, 78264 Johnny Pate *Outrageous*, 934683 Fela *Fela Fela Fela*. Not worth a third round: the pool already has more ok albums than Phase 4 can use.
+- New rejects: Moodymann *Anotha Black Sunday* (house EP), Cut Chemist *Sound of the Police* (DJ mix), Marvin Gaye *More Trouble* (2020 set of alternate takes), Charles Stepney *Step On Step* (posthumous demo assembly), Trees Speak *Mind Maze* (krautrock; the Soul-Jazz tag comes from the label name).
+- Round 2 weak-fit and edge flags in `notes`, for Phase 4: Folamour and Felipe Gordon (house), Gotts Street Park (neo-soul), Kid Koala (turntablism), Ivan Ave (rap), Pages (soft rock), Preservation Hall Jazz Band, Herbolzheimer (big band), Shamek Farrah, Jimmy Heath, Chip Wickham, Build An Ark (spiritual jazz or hard bop), Libaek *Solar Flares* (exotica), Hamdi & Khan (Songlines says it lacks breaks). Archival albums kept as originals: Monty Alexander 1982 live (released 2020), Tony Allen / Adrian Younge (2023), Allen Toussaint *Live in Philadelphia 1975* (first issued inside a 2003 compilation; borderline under the original-album rule). Mulatu Astatke *Mochilla Presents Timeless*: original form was a 2010 DVD set.
+
+**Quote check.** `quotes.py` over all 487: 2,427 facts, 2,413 verbatim, 6 near, 3 missing, 4 unreachable, 1 Discogs. The 3 missing (Gotts Street Park, earone.com) were found on the page by the second pass; the 4 unreachable were a rate-limited Wayback copy (read by the second pass with curl) and a MusicBrainz API query URL (210056 Mike Longo, fact 3; not citable in prose).
+
+**Second pass, all ok albums.** 17 Sonnet workers (10 on round 1's remaining 260, 7 on round 2's 165), page fetches only, curl with a browser user agent where WebFetch got 403. **pass 406, fix 43, fail 1.**
+- Fail: 734820 (Juno page behind Cloudflare; nothing could be checked, so unverified rather than disproven).
+- Treat as fail: 787820 Yuji Ohno (marked fix, but `same_album: false`; the sources are about the artist and the TV series, not this record).
+- Fixes are almost all one fact claiming a step past its page (a role, a date, an instrument list); the failed fact index is in each `.check.json`. Field contradictions to resolve before writing: 1023331 Claude Rodap label (Granit, not Fregate), 184946 Lemuria label (Worldblend), 327822 Judy Roberts label (Inner City), 237448 Philip Cohran vocal (Discogs credits a vocalist), 111176, 1227141, 572759, 830740, 833019, 2121070 (year conflicts).
+
+**Vocal evidence: two standards.** Many first-pass workers set "mostly instrumental" because the credits list no vocalist and no page mentions singing. In the 2026-08 test, that signal alone was 58% instrumental. From wave 2 on, workers prefix `vocal_basis` with STATED or INFERRED, and the round 2 second pass marks vocal balance `confirmed` only when a page states it. Round 1's second pass ran before that rule, so its "confirmed" is looser (47 of 75 confirmed, against 29 of 110 in round 2).
+
+**Report** (`python3 -m scripts.gems.report`; Spotify not yet applied). Among the 450 ok:
+- Vocal: instrumental 79, mostly instrumental 106, mixed 97, mostly vocal 88, unknown 80. Instrumental-or-led 185 (41%) on the first-pass labels; 76 (17%) with the vocal balance confirmed by the second pass.
+- Region by origin country: North America 177, Europe 121, Latin America & Caribbean 51, Africa 49, Asia & Middle East 45, other 7.
+- Instrumental-or-led by region: North America 91, Europe 67, Latin America 11, Asia 11, Africa 2, other 3.
+- Decade: 1960s 18, 1970s 245, 1980s 72, 1990s 14, 2000s 17, 2010s 43, 2020s 41.
+
+**Reachability of the final 150.** The target of at least ~64% needs 96 instrumental-or-led picks. On first-pass labels (the same kind of worker tag the 2026-08 catalog figure came from), 185 qualify; at the ~75% Spotify match rate seen in the first 300, about 139 remain, so 96 is reachable. A global spread is reachable only by spending the other ~54 slots mostly outside North America and Europe: instrumental records from Africa (2), Latin America (11) and Asia (11) are scarce, so the African picks will be mostly sung. A plausible shape is about 75 North American and European instrumental records, about 20 non-Western instrumental records, and about 45 non-Western records with vocals, which puts roughly a third of the list outside North America and Europe. On the strict standard (vocal balance stated on a page), 76 qualify, about 57 after Spotify, so 64% is not reachable without accepting inferred evidence.
+
+**Next.** Spotify (job at 23:40), then Phase 4.

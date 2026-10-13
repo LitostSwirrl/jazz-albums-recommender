@@ -1,0 +1,45 @@
+{
+  "master_id": 157891,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page spells the name Elisworth; same person."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Shop listing says 2024 reissue by Wanderick Records; never reissued on vinyl before."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: American band from NYC; LP 1981; discography table says 20th Century Fox Records, infobox and Global Groove say 20th Century Records. Three lead vocalists; Grammy category 'with Vocals'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,52 @@
+{
+  "master_id": 36998,
+  "artist": "George Duke",
+  "title": "The Inner Source",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1973,
+  "original_label": "MPS Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: MPS and Jazz Journal personnel lists give keyboards, trombone, brass, reeds, violin, bass, congas and drums only; neither page mentions singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Duke made two recordings from April 1971, while working with the Cannonball Adderley Quintet, and MPS issued them together as a double LP in 1973 against the artists' wishes.",
+      "source_url": "https://www.mps-music.com/releases/the-inner-source/",
+      "quote": "Duke made two recordings over a short timespan that on their release in 1973 as a double LP (against the desire of the artists, by the way)"
+    },
+    {
+      "claim": "The set combines two albums titled Solus and The Inner Source.",
+      "source_url": "https://jazzjournal.co.uk/2021/11/12/george-duke-the-inner-source/",
+      "quote": "The Inner Source is made up of two albums, released as a double LP in 1973"
+    },
+    {
+      "claim": "The track Nigerian Numberumba simulates an African lamellophone with an echoplex and ring modulator.",
+      "source_url": "https://www.mps-music.com/releases/the-inner-source/",
+      "quote": "an African Lamellophone is craftily simulated with an echoplex and ring modulator"
+    },
+    {
+      "claim": "Duke had joined Zappa's Mothers of Invention in 1969 and then Cannonball Adderley in 1971.",
+      "source_url": "https://jazzjournal.co.uk/2021/11/12/george-duke-the-inner-source/",
+      "quote": "Having joined Frank Zappa and The Mothers Of Invention in 1969, Duke then went on to join Cannonball Adderley in 1971"
+    },
+    {
+      "claim": "The MPS note says Feels So Good and My Soul add Latin percussion and horns and reeds from the Thad Jones and Santana circles.",
+      "source_url": "https://www.mps-music.com/releases/the-inner-source/",
+      "quote": "Feels So Good und My Soul are reinforced with Latin percussion, and incisive horn and reed instruments"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mps-music.com/releases/the-inner-source/",
+      "type": "label"
+    },
+    {
+      "url": "https://jazzjournal.co.uk/2021/11/12/george-duke-the-inner-source/",
+      "type": "press"
+    }
+  ],
+  "notes": "Recorded in San Francisco in 1971 (Jazz Journal discography line) and first released on German label MPS in 1973; origin_country is the artist's, not the label's. Counts as original: two sessions made as separate albums (Solus and The Inner Source) but first issued as this double LP; Jazz Journal says 'made up of two albums'. Recording year for the first Solus session: April 1971 per MPS.",
+  "pass": 1
+}

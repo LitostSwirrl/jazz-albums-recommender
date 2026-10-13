@@ -1,0 +1,40 @@
+{
+  "master_id": 260868,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "vinyl-hunter (Music On Vinyl reissue copy): 'Released on RCA Records' and production by Anthony Lockett of Cameo."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: includes the diggers' classic 'Body Rap'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page copy: 'Wynd Chymes' 1982 album Arrival is a standout in the funk and R&B genre'; it is reissue marketing copy, as the claim says."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Honest Jons entry is for the 7-inch 'Baby You're The One' (Celestial Echo): 'A tough, funky, full-throated cross between raw boogie and Modern Soul, out of Jackson, Mississippi'. Page is about the single, not Arrival, and the claim is worded about the single."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Same entry: 'Originally released by Joe Shamwell on his Shakin' label, this was the Chymes' first release, just prior to their deal with RCA'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Honest Jons places the group in Jackson, Mississippi; Discogs pressing country is US. Year: vinyl-hunter says 1982 original album. Label: 'Released on RCA Records'. Vocal balance not covered: neither page says whether the album is vocal or instrumental; 'mostly vocal' is inferred from Discogs credits listing six background vocalists. Honest Jons covers a different record (the group's first single), used only for facts 3 and 4.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

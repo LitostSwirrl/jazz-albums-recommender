@@ -1,0 +1,35 @@
+{
+  "master_id": 121706,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: Freeman born in Chicago, Illinois, U.S.; discography 'As leader' lists Franticdiagnosis (Bam-Boo, 1972). Guitar Player confirms the 1972 solo disc. Vocal: no page describes the sound or vocals of this album; inferred (Discogs credits list no vocalist).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

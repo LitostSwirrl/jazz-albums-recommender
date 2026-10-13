@@ -1,0 +1,35 @@
+{
+  "master_id": 210056,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "de.wikipedia Mike Longo/Diskografie: The Awakening, Mainstream Records, 1972, credited Mike Longo and His Orchestra."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "de.wikipedia: 'mit Virgil Jones, Curtis Fuller, James Moody, Al Gafa, Ron Carter, Mickey Roker, Dizzy Gillespie (conga)'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "en.wikipedia discography table (column 'Year recorded'): 1972, The Awakening, Mainstream."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "MusicBrainz release-group search (script could not load it; WebFetch could): first-release-date 1972-04-12, title The Awakening, artist Mike Longo."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Mike Longo American, born Cincinnati, Ohio (en.wikipedia). year: 1972 (de.wikipedia; MusicBrainz 1972-04-12). label: Mainstream. vocal_balance: no vocals mentioned; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 446906,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page wording is 'The following year, Akimoto released her debut album Cologne'; 1986 follows from the 1985 single and from the Gate piece's March 21, 1986."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Gate: 'Starting out as a backup singer for J-pop legend Yumi Matsutoya'; Paradox single featured two songs written for the Fire Tripper anime OVA."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Gate calls Dress Down 'easily one of the best city pop tracks ever made' and the album 'a hidden gem within the city pop world'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Japanese singer; debut album Cologne 'the following year' after the 1985 debut single, lyrics all self-written; Gate piece gives release date March 21, 1986 and describes her voice on the opener Beginning and a catchy chorus on Dress Down. Neither page names the label Invitation or Victor for this album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

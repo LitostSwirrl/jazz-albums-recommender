@@ -1,0 +1,40 @@
+{
+  "master_id": 1310523,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Japanese Wikipedia: 7th original album, released 5 Dec 1983 by Discomate Records; track list credits lyricists on every track, which implies sung songs, though the page does not say so outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

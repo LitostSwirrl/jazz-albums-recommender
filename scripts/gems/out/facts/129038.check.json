@@ -1,0 +1,40 @@
+{
+  "master_id": 129038,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'an American brass band consisting of the sons of Phil Cohran'; 'formed in Chicago'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'While performing on the street in London, they caught the ear of Honest Jon's Alan Scholefield'. The page does not use the word 'signed', but the album was released through Honest Jon's. 'Staff' refers to Scholefield."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: 're-recordings of the band's earlier material, as well as renditions of Phil Cohran's Alyo and Moondog's Rabbit Hop'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "PopMatters: 'plays an exuberant kind of big-band jazz' and 'the band busked'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "KFJC: 'joined by such luminaries as Tony Allen [6], Malcolm Catto [1,2,11,12], and Damon Albarn [13]'. Bracketed numbers are not labelled but match Wikipedia's guest credits by track."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: American band formed in Chicago; released 26 May 2009 through Honest Jon's (PopMatters shows Honest Jon's 2009-05-26). Vocals: PopMatters names the call-and-response chant on Party Started as the only vocal element it mentions and describes the rest as horns and trombones; Wikipedia credits list brass, drums, bass and synthesizer only. No page says in so many words that the album is otherwise instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

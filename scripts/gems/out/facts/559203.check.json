@@ -1,0 +1,30 @@
+{
+  "master_id": 559203,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Pass. Page is the Vampi Soul reissue listing (VAMPI 252) hosted on a Discogs-based catalogue site; it dates the recording to 1983."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Brazil: page calls him one of the giants of Brazilian music; Discogs country Brazil. 1983: page ('this awesome 1983 recording'). Label Som Livre: Discogs labels only; the page names Vampi Soul as reissue label and never mentions Som Livre. Vocal: only Tim Maia on the opener is mentioned.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

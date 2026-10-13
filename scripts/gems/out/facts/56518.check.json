@@ -1,0 +1,45 @@
+{
+  "master_id": 56518,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Peru: Vea Music, OYE and Forced Exposure all call the band Peruvian. 1971 and Sono Radio: Vea Music. OYE and Forced Exposure pages are singles/band pages by the same band (Viajecito / Too Late). Vocal: OYE says vocals drive 'Too Late' and appear on 'Viajecito'; no split for the album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

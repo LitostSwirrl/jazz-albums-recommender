@@ -1,0 +1,40 @@
+{
+  "master_id": 206504,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "MPS: 'second MPS recording of 1973'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "MPS: 'That Old Bus Smell reeks of funk'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "MPS: 'Babo takes the fusion trail with trombonist Jiggs Whigham going electric'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "MPS: 'Philip Catherine's overpowering guitar solo steals the spotlight on Hi-Jack'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "MPS: 'Wide Open offers up a full course with all the trimmings – luscious arrangements, a vibrant rhythmic foundation, and heady solos'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "MPS page lists release date 01.01.1973 and calls it the band's second MPS recording of 1973. The page never names a country (only a German critic is mentioned). It mentions no vocalists and no vocal tracks and does not say the album is instrumental; instrumental is inferred from the track descriptions and credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

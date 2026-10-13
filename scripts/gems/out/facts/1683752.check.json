@@ -1,0 +1,40 @@
+{
+  "master_id": 1683752,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Forced Exposure page returned 403 to WebFetch; read from the script's cached copy of the same page, all of this confirmed there."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Cached page: 'Originally produced on the Ofo Bros label led by the Ofori brothers in Kumasi'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Cached page lists Part 1 (15:54) and Part 2 (15:34)."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Forced Exposure: Ghana (Ashanti-Akim, Kumasi), recorded 1975, Ofo Bros; Frimpong a songwriter and singer with the Super Complex Sounds band.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

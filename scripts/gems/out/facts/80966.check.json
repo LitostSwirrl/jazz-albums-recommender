@@ -1,0 +1,40 @@
+{
+  "master_id": 80966,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "deejay.de (Larry Nozero page) carries the Eddie Russ text: debut album Fresh Out recorded for the Jazz Masters label, includes The Lope Song."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Rough Trade: recorded in Detroit in 1974, originally released on Jazz Masters. Year: the page gives only the recording year; no release year. Vocal: neither page says; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

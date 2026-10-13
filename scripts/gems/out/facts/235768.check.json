@@ -1,0 +1,45 @@
+{
+  "master_id": 235768,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Forced Exposure (fetched with curl, WebFetch 403): 'originally issued in 1975 and presented here as Number 28 in the Jazzman Holy Grail Series'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same page: Fable 'started in Austin, Texas in the early 1970s by a young trombone player named Michael Mordecai'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same page: 'In autumn 1975 he debuted a trio of albums by Austin bands; with only 1000 of each pressed, and each carrying a different emphasis on soul, funk or jazz'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Hard Pressed Publicity (fetched with curl, WebFetch 403): 'In 1975 they made a bold move to put out three albums in a month with three popular local bands'. Page names the band as '47 Times Its on Weight' and does not name Cumulo Nimbus; the link to this album rests on fact 0."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Same page: 'This Trilogy, hailed by Billboard Magazine as the turning point for contemporary jazz in Austin'; the trilogy is the three 1975 albums."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Forced Exposure: Jazzman spoke with Mordecai and members of all three bands, and 'acquired informative press cuttings and some awesome posters and flyers, compiling them in a booklet'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Fable is described as started in Austin, Texas. Year: originally issued in 1975. Label: Fable's 1975 trio debut is the context of the reissue; page names Fable as the label of the trio. Vocal balance not covered: neither page mentions vocals; 'mostly instrumental' is inferred from Discogs credits listing no vocalist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

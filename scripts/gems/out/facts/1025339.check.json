@@ -1,0 +1,50 @@
+{
+  "master_id": 1025339,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Four Flies: 'Fellini himself asked Sorgini to score his documentary on the living conditions of animals in zoos'; page identifies the director as Riccardo Fellini."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Four Flies: 'Originally broadcast by RAI in three primetime episodes'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Four Flies credits Edda Dell'Orso's voice on Red Old Skies."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Music Mania: 'Recorded in 1974 by Giuliano Sorgini at the Cat and Fox Studio'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Music Mania: 'Giuliano Sorgini himself on organ, keyboards, piano, drums, and percussion'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Music Mania: 'full of rhythmic percussion, acid flute, synth work, dark electronics, drum machines' and calls it a 'highly sought after psych-funk album'."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Record Collector: 'one of the most sought after TV scores of all time' about Zoo Folle."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Italy: Music Mania calls it an Italian TV soundtrack; Four Flies calls Sorgini Italian and mentions Rome and RAI. 1974 on Four Flies, Music Mania, Record Collector. Music Mania: original release 'on Ricordi Label in the same year'. Vocals: Four Flies places Edda Dell'Orso's voice on one named track (Red Old Skies) and describes the rest through instruments, supporting mostly instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 7
+}

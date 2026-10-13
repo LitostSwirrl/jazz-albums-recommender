@@ -1,0 +1,45 @@
+{
+  "master_id": 1005676,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: first Black Disco album a trio with no drummer; second session with drummer Peter Morake for album initially called Black Discovery/Night Express."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp credits show \"1976 Original Release\"; recorded in Johannesburg (Gallo Studios). The page does not name the original label; The Sun / Gallo matches the Discogs batch labels. Lineup listed on page has no vocalist. Fact 3: page says \"a series of 70s releases, three as Black Disco and two as Movement in the City\".",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

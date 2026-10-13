@@ -1,0 +1,57 @@
+{
+  "master_id": 330890,
+  "artist": "Pages",
+  "title": "Pages",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1978,
+  "original_label": "Epic",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "STATED: Wikipedia says Richard Page sang most of the leads, Steve George led on Let It Go and Listen for the Love, and names Interlude as an instrumental among the vocal songs.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The group recorded a demo tape of original jazz-fusion material.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "the group recorded a demo tape of original jazz-fusion material"
+    },
+    {
+      "claim": "The debut, released in October 1978, features tracks ranging from light funk (Clearly Kim) and calypso to driving rock and smooth ballads.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "featured tracks ranging from light funk (\"Clearly Kim\"), calypso (\"Love Dance\") and driving rock (\"Room at the Top\")"
+    },
+    {
+      "claim": "Session musicians included Philip Bailey of Earth, Wind and Fire, Dave Grusin, Victor Feldman and Michael Brecker.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "session musicians including Colomby, Philip Bailey ( Earth, Wind & Fire ), Steve Forman, Dave Grusin , Claudio Slon , Victor Feldman , and Michael Brecker"
+    },
+    {
+      "claim": "Colomby described the group as representing the mainstream of contemporary music.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "Pages represents the mainstream of contemporary music."
+    },
+    {
+      "claim": "The album and its single If I Saw You Again did not reach the Billboard charts.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "Neither Pages nor its single \"If I Saw You Again\" made the Billboard charts."
+    },
+    {
+      "claim": "Page sang most of the lead vocals, with George leading on Let It Go and Listen for the Love.",
+      "source_url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "quote": "Although Page provided most of the lead vocals, George took the lead on \"Let It Go\" and \"Listen for the Love\"."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pages_(band)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2426693",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only Wikipedia (band page, flagged for needing citations) fetched; the section on the debut is uncited prose. Wikipedia calls the band's sound well-crafted pop and jazz-fusion, genre soft rock/pop rock; funk content is limited to the light-funk track Clearly Kim, so it sits at the edge of the funk family. Discogs credits in the batch file list engineers and Colomby as producer only.",
+  "reject_reason": null,
+  "pass": 1
+}

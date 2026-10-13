@@ -1,0 +1,50 @@
+{
+  "master_id": 599704,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "OYE: Indianapolis artist, \"In 1972 Frazier cut his first album Hail Ceasar\", \"Originally released in 1972 on Eastbound Records\"; Wikipedia agrees (1972, Eastbound). Page says Indianapolis while Wikipedia says born in the Bronx and raised in Florida; both United States. vocal_balance: pages do not mention vocals at all; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

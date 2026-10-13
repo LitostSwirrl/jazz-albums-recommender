@@ -1,0 +1,40 @@
+{
+  "master_id": 174067,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Rush Hour says 'mastered in 2008 from the master tapes' and the Sonorama release is a '2014 repress'; the claim says remastered from the master tapes for the 2014 repress. Spiegelei-only first release is correct."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Rush Hour lists Lou Blackburn (Jamaica, 14 years USA, Berlin since 1971, founded Mombasa in 1973) but never names his instrument. 'Trombonist' is on the Forced Exposure page, not this one."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Origin: recorded in Germany 1976 (Rush Hour); Forced Exposure: all albums 1975-1981 recorded in Germany. Year: pages give only the recording year 1976 and the 2014 repress, not the original release year. Label: Rush Hour names Spiegelei; '(Intercord)' appears on neither page. Vocal balance: pages do not say; value 'unknown' is consistent.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

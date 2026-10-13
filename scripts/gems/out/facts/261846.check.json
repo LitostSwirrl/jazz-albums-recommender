@@ -1,0 +1,45 @@
+{
+  "master_id": 261846,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "PMG page: Nigerian scene, 'originally released in 1976', recorded in London in 1975. Afrodisia not named. Vocal credit for Odumosu and velvet-voiced keyboardist noted, no vocal share.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

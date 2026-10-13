@@ -1,0 +1,45 @@
+{
+  "master_id": 508826,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Brazil: Slipcue ('this is a Brazilian album'). 1969 and CBS: Slipcue heading '(CBS Records, 1969)'; Steppin' Into Tomorrow also says 1969 and does not name a label. Instrumental: Slipcue 'easy-listening instrumental album'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

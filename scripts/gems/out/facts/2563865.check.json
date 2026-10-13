@@ -1,0 +1,40 @@
+{
+  "master_id": 2563865,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Review supports San Diego, first Colemine album in 2015; the Build Bridges (2019) follow-up statement is also in the review text."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Review names the title track, The Other Side, Time to Rebuild and Love Age as carrying political messages while calling the group instrumental; the quoted sentence is a general version of this."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Scratched Vinyl: San Diego group, album released 2022 on Colemine Records (8/10), reviewer describes the band as an instrumental outfit with no vocals; Plaid Room: Colemine CLMN-12044, 04/01/2022, fourth LP. Country is inferred from San Diego.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 1183807,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: PHJB of New Orleans, Louisiana; released April 21, 2017 on Legacy Recordings; recorded at Sonic Ranch, Tornillo TX (Rolling Stone says El Paso). Neither page mentions vocals or singing, so vocal_balance unknown is not covered. Rolling Stone loaded via curl (WebFetch redirected to a paywall host).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

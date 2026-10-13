@@ -2,29 +2,41 @@
   "master_id": 635251,
   "artist": "Benedek",
   "title": "Test Pressing",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "United States",
+  "status": "ok",
+  "origin_country": "US",
   "original_year": 2013,
   "original_label": "Peoples Potential Unlimited",
   "vocal_balance": "unknown",
-  "vocal_basis": "No written source describes the vocals.",
+  "vocal_basis": "Discogs entry has no credits and the Bandcamp page lists nine short track titles with no mention of vocalists.",
   "is_original_album": true,
-  "facts": [],
+  "facts": [
+    {
+      "claim": "The artist's own Bandcamp calls the record the 2013 LP that started it all; it was released December 1, 2013 as Untitled (PPU Test Pressing).",
+      "source_url": "https://benedek.bandcamp.com/album/untitled-ppu-test-pressing",
+      "quote": "The 2013 LP that started it all!"
+    },
+    {
+      "claim": "Bandcamp tags place the album in funk, boogie, downtempo, house, soul and synth wave, from Los Angeles.",
+      "source_url": "https://benedek.bandcamp.com/album/untitled-ppu-test-pressing",
+      "quote": "funk boogie downtempo house ppu soul synth wave Los Angeles"
+    },
+    {
+      "claim": "The album opens with Phase (1:53), Wavrunner (3:43), 99 Ranch (2:28) and Breeze (4:07); Bandcamp lists nine tracks in all.",
+      "source_url": "https://benedek.bandcamp.com/album/untitled-ppu-test-pressing",
+      "quote": "1. Phase 01:53 2. Wavrunner 03:43 3. 99 Ranch 02:28 4. Breeze 04:07"
+    }
+  ],
   "sources": [
     {
       "url": "https://benedek.bandcamp.com/album/untitled-ppu-test-pressing",
       "type": "bandcamp"
     },
     {
-      "url": "https://xlr8r.com/?p=25851",
-      "type": "press"
-    },
-    {
-      "url": "https://www.discogs.com/release/5204059",
-      "type": "discogs"
+      "url": "https://benedek.bandcamp.com/track/phase",
+      "type": "bandcamp"
     }
   ],
-  "notes": "Fetched: Bandcamp album page 'Untitled (PPU Test Pressing)' (released December 1, 2013, tags funk, boogie, downtempo, house, Los Angeles; no album notes, 9 tracks) and an XLR8R 2017 news item that calls Benedek an LA-born producer with a full-length debut on Peoples Potential Unlimited but does not name this album, so no quotable fact about this exact album. Searches: 'Benedek Test Pressing Peoples Potential Unlimited 2013 album' plus direct fetches of Bandcamp, Wikipedia and the PPU site (timed out). Shared WebSearch budget ran out before three queries and a review search could be run; a retry with a search budget could find Resident Advisor, Dusty Groove or Boomkat notes.",
+  "notes": "Thin: Bandcamp release page only; no review, notes or interview found (WebSearch 'Benedek Test Pressing Peoples Potential Unlimited 2013 album review' returned only Bandcamp). Discogs title 'Test Pressing' corresponds to Bandcamp's 'Untitled (PPU Test Pressing)'. Vinyl is described as a remastered pressing of the original 2013 LP. Sold out.",
+  "reject_reason": null,
   "pass": 1
 }

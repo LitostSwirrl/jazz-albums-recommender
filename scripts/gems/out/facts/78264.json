@@ -1,0 +1,22 @@
+{
+  "master_id": 78264,
+  "artist": "Johnny Pate",
+  "title": "Outrageous",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1970,
+  "original_label": "MGM Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Discogs credits list only arranger-composer Johnny Pate and instrumentalists (no vocalist); no fetched page describes the album.",
+  "is_original_album": true,
+  "facts": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnny_Pate",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "No fetchable album-level written source. Attempts: (1) WebSearch 'Johnny Pate Outrageous 1970 MGM jazz funk album Bernard Purdie Cornell Dupree review' returned Dusty Groove, Jazz Music Archives and AllMusic URLs; (2) WebSearch 'Johnny Pate Outrageous MGM 1970 Pate soul jazz funk arranger album notes sampled break' returned the same pages plus Wikipedia; (3) Dusty Groove item/498062 returned 403 (Cloudflare challenge) to curl with browser UA, to WebFetch, to Playwright and to a reader proxy; (4) Jazz Music Archives album page returned 403 (Cloudflare); (5) AllMusic MW0000790899 not fetchable (403 on AllMusic domain throughout this batch); (6) last.fm returned a client challenge, RateYourMusic 403, Discogs 403, Bing/DuckDuckGo result pages unusable; (7) en.wikipedia.org/wiki/Johnny_Pate lists Outrageous (MGM, 1970) in the discography only. Search snippets (not fetched, so not usable as facts) suggested Dusty Groove calls it funky and close to his Shaft in Africa and Brother on the Run scores, and that MGM catalogue is SE 4701. Worth retrying when Dusty Groove is reachable.",
+  "pass": 1
+}

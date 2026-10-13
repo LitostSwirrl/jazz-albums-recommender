@@ -1,0 +1,45 @@
+{
+  "master_id": 82327,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page lists three studios (American Star, Merrifield VA; SeaSaint, New Orleans; Music Farm, NY). Claim names only American Star; it is listed, so it passes."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Marina Records, 1978; sessiondays: American R&B singer Al Johnson, Marina Records 1978, studios in VA, LA and NY. Strada spells drummer Bernard Purdy; sessiondays lists Bernard Purdie.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

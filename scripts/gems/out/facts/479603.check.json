@@ -1,0 +1,35 @@
+{
+  "master_id": 479603,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page names Lalibela (1973), King Of Kings (1974) and Birth / Speed / Merging (1976) as self-releases 'sold only at concerts out of the trunks of their cars'; whose cars is not stated, band context assumed."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia Idris Ackamoor page: American band (Ohio, San Francisco); lists three early self-releases including King Of Kings (1974). Label Pyramid Records and vocal balance not covered by the fetched page (Discogs shortlist data lists Pyramid Records and 'The Pyramids (3)' vocals). The page is about the artist, not the album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 153999,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page lead says Makeda peaked within the Billboard R&B top 40 (Commercial section says top 50); lead single and first French-language hit in 25 years confirmed."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page names 'Sugarcane' as the sole English-language track."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Afro-French duo born in Paris, released early 1998 in France, infobox labels OmTown, Higher Octave, Virgin; all but one song in French.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

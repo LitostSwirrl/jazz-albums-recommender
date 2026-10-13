@@ -1,0 +1,35 @@
+{
+  "master_id": 220633,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Palmieri orchestra from 1972, Santana 1976, Tipica 73 in 1977 all on page"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: Cuban-born New York-based; Alfredo 1979, Grammy nominee Best Latin album. Label Criollo not mentioned. Page calls Alfredo both his second and his debut solo album. No vocal info.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

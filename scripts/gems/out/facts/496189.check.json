@@ -1,0 +1,45 @@
+{
+  "master_id": 496189,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Ace page: 'Recorded in the early months of 1976 and released later that year, it is today regarded as a classic latin-fusion album.' The Ace page is the BGP reissue."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Ace page: Mizell recalls Glenn played on most of Byrd's albums with flutes, 'so we decided to get him a deal with Fantasy'. 'Approached' is a mild paraphrase."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Ace page: 'percussionist Bill Summers and Paul Jackson on bass', described as Headhunters members."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Ace page: 'built on a loping funky groove, underpinned by ... ARP synthesiser' and 'careful interplay between Roger's flute and vibes and Larry's Fender Rhodes'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "AAJ: 'entered Fantasy Studios in early 1976 to record his debut as a leader'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "AAJ: 'Rezo Chango ... bata drums and Pete Escovedo's lead vocal'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Neither page states a country. 1976 on both pages. Fantasy: Mizell quote on Ace, 'Record Label: Fantasy Jazz' and Fantasy Studios on AAJ. Vocals: AAJ names Escovedo's lead vocal on the closer and lists him as the only vocals credit under additional instrumentation; no page says the rest is instrumental in so many words.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

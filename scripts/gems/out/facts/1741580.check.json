@@ -1,0 +1,45 @@
+{
+  "master_id": 1741580,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 'later identified as the unsung saxophonist great and flutist Harold Vick'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: originally released in 1973 on Encounter, Bernard Purdie's label."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: 'the spiritual jazz gem Peace, K.D.'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'Keep On Moving On, which Vick re-recorded a year later with Shirley Scott on her classic Strata-East album One For Me'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Rough Trade page states this sentence; page is about this album."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Rough Trade page names Bascomb (bass), Santos (percussion) and Omar Clay (mellow vibes)."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Year 1973 and Encounter label stated on Beatcaffeine. Neither page states the country. Neither page says whether the record is instrumental or has vocals; pages list only instrumentalists and soul covers, so mostly instrumental is inferred from credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

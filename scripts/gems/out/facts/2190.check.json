@@ -1,0 +1,40 @@
+{
+  "master_id": 2190,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'Their album Tropidelico was recorded in Colombia, where Holland was based at the time.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'In 2007, Holland moved to Cali, Colombia.' then 'set up an analogue studio called Sonido del Valle and recorded and released the Quantic Soul Orchestra album Tropidelico (2007)'. Studio-in-Cali link is by sentence order."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Tiny Mix Tapes: 'awash with ethnic Cumbia, Bugalu, Descarga, and Latin aesthetics smothering their own soul and hip-hop tendencies almost completely'; 'Where once they stuck to their funk guns'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Tiny Mix Tapes: 'Recording the long-player there with select members of the UK Soul Orchestra branch and various local musicians' (spells the country 'Columbia')."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Basic-Soul: 'In addition to the usual cast of great musicians is famed Peruvian pianist Alfredo Linares and UK drummer Malcolm Catto.' Page is about this album."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "country: Wikipedia recorded in Colombia. year: 2007 (Wikipedia). label: Tru Thoughts (Wikipedia says all his albums were on Tru Thoughts until 2020; Basic-Soul page title names Tru Thoughts Recordings). vocal_balance: Tiny Mix Tapes tracklist marks guest vocals on three of twelve tracks (She Said What? feat. J-Live, Lead Us To The End feat. Noelle Scaggs, Who Knows? feat. Kabir, described as 'Kabir-sung'); it does not explicitly say the other nine are instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

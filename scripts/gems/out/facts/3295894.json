@@ -1,0 +1,61 @@
+{
+  "master_id": 3295894,
+  "artist": "Resavoir",
+  "title": "Resavoir",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 2019,
+  "original_label": "International Anthem Recording Company",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "STATED: the label text quoted by Tobira calls the album lo-fi jazz instrumentals and Everything Is Noise calls it jazzy instrumentals; the same review lists one member as keys/vocals and two tracks as features (Brandee Younger, Sen Morimoto), without saying which tracks have vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The label describes the album as orchestrated lo-fi jazz instrumentals that began as home recording experiments by the producer and arranger.",
+      "source_url": "https://tobirarecords.com/products/resavoir-s-t-lp",
+      "quote": "elegantly-orchestrated lo-fi jazz instrumentals germinated from home recording experiments"
+    },
+    {
+      "claim": "The label text says the producer overdubbed another dozen friends, including Brandee Younger, Sen Morimoto, Carter Lang, Knox Fortune and Macie Stewart.",
+      "source_url": "https://tobirarecords.com/products/resavoir-s-t-lp",
+      "quote": "he over-dubbed another dozen friends into the mix (including Brandee Younger, Sen Morimoto, Carter Lang, Knox Fortune and Macie Stewart)"
+    },
+    {
+      "claim": "The label compares the orchestrations to David Axelrod and Charles Stepney.",
+      "source_url": "https://tobirarecords.com/products/resavoir-s-t-lp",
+      "quote": "recalling the lush, psychedelic soul jazz orchestrations of David Axelrod & Charles Stepney"
+    },
+    {
+      "claim": "It was released in June 2019 on International Anthem.",
+      "source_url": "https://everythingisnoise.net/reviews/resavoir-resavoir/",
+      "quote": "Release Date: June 26, 2019 | International Anthem"
+    },
+    {
+      "claim": "The core lineup is Will Miller on trumpet and synths, Irvin Pierce on saxophone and Akenya Seymour on keys and vocals, among others.",
+      "source_url": "https://everythingisnoise.net/reviews/resavoir-resavoir/",
+      "quote": "Will Miller on trumpet/synths, Irvin Pierce on saxophone, Akenya Seymour on keys/vocals"
+    },
+    {
+      "claim": "The reviewer says the album is about thirty minutes long.",
+      "source_url": "https://everythingisnoise.net/reviews/resavoir-resavoir/",
+      "quote": "Clocking in at just thirty minutes"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://tobirarecords.com/products/resavoir-s-t-lp",
+      "type": "shop"
+    },
+    {
+      "url": "https://everythingisnoise.net/reviews/resavoir-resavoir/",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/28793692",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Discogs master year 2023 is a later pressing; both fetched pages date the album to June 2019 (Tobira: IARC0026, 28 June 2019; Everything Is Noise review dated 25 June 2019). Tobira page quotes the International Anthem press text. Everything Is Noise names a second drummer and lists Will Miller as also in Whitney. Bandcamp album URLs guessed returned 404.",
+  "reject_reason": null,
+  "pass": 1
+}

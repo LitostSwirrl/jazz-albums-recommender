@@ -1,0 +1,40 @@
+{
+  "master_id": 3545578,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp: 'A concept album of Analogue Electronic Sci Fi Library Grooves for Synthesisers and Percussion.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'Commissioned by Sonoton and inspired by the 70's & 80's Sonoton music Library Catalogue.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: 'Featuring Ayo Salawu on Drums (Kokoroko) and Greg Foat with his impressive collection of vintage Synthesisers.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Sonoton (curl fetch after WebFetch 429): 'It even landed directly in the UK Top 100 album charts.'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Sonoton: 'Foat's impressive collection of vintage synthesisers meet the powerful percussion of Kokoroko drummer Ayo Salawu.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp artist bio gives London, UK and the track page shows 'released December 8, 2023' and 'more from Blue Crystal Records'; Sonoton cites the UK Top 100. Neither page says the record is instrumental or discusses vocals; the description names only synthesisers and percussion, so instrumental is inferred from that wording and the credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

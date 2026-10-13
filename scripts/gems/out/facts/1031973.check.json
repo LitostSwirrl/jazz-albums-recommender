@@ -1,0 +1,35 @@
+{
+  "master_id": 1031973,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Jazz in Belgium bio: 'In 1971 he made his first record under his name, \"Stream\"'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Jazz in Belgium bio: 'in 1971 Jean-Luc Ponty asked him to join his quintet'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: 'He released his debut album, Stream, in 1972.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Jazz in Belgium discography line reads \"STREAM ('70) Warner 46049\"; the Warner catalogue number is supported."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Wikipedia 'Belgian jazz rock guitarist' (born in London to an English mother and Belgian father). year: Wikipedia says Stream released 1972; Jazz in Belgium is internally inconsistent (bio 1971, discography '70), so the 1972 release year rests on Wikipedia alone. label: Wikipedia As leader discography Warner Bros.; Jazz in Belgium 'Warner'. vocal_balance: neither page mentions vocals on Stream; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

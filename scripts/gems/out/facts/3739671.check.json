@@ -1,0 +1,45 @@
+{
+  "master_id": 3739671,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page puts the eight current members as the subject of 'combining funk, soul, reggae, rock and jazz' in the quoted wording; reading it as the record's blend is also possible. Accepted as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Rhythm Passport: released via BMG on 31/01 (page header and URL say January 2025; review dated 11/02/2025). Classic Pop: 'Legendary British band', via BMG, set for release on 31 January (page byline date 27 March 2025 is inconsistent with that, but not used as a fact). Vocal: both pages describe lead vocals and lyrics; Patterson, Scipio and Raymond Simpson listed as vocalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

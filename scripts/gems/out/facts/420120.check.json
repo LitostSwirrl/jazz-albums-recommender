@@ -1,0 +1,40 @@
+{
+  "master_id": 420120,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Shop page names the sextet (Fuller trombone, Fennell cello, Cowell piano, Cranshaw bass, Higgins drums) but calls Heath only 'saxophonist'; tenor, soprano and flute are not on this page. They appear in the Wikipedia personnel list, which is a different cited page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Scott Yanow quote is on the Wikipedia page as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Herb Nolan, DownBeat 17 Jan 1974, quote present."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: 'saxophonist Jimmy Heath', 1973, Muse MR 5028, recorded RCA Studios, New York City. Vocal balance: Wikipedia personnel and six-title track list show no vocalist and the pages never mention singing, so the value is inferred only.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

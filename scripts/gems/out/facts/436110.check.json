@@ -1,0 +1,45 @@
+{
+  "master_id": 436110,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 'Originally released by the French private label Disques Esperance'; 1975 given."
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Cited Beatcaffeine page says only 'the vibrant local Free Jazz scene' and never names Paris. Paris appears on the Audiopile page (fact 5), not here."
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Beatcaffeine says 'first and only international recording' for the Jamaican-born, UK-raised drummer, not that it was his only album. Audiopile says 'first and only full length album' but is not the cited source for this fact."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'backed ... by Brazilian alto saxophonist Jorge Joao, Japanese trumpeter Itaru Oki'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Audiopile: 'a one of a kind spiritual jazz funk record with a fusion touch'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Audiopile: 'Living in Paris during the early 70s, he became one of the most sought after drummers of the vibrant local Free Jazz scene'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "French private label Disques Esperance (Beatcaffeine, Audiopile) and McGhie living in Paris (Audiopile) support France. 1975 stated on both pages. Neither page says anything about vocals or that the record is instrumental; mostly instrumental is inferred from credits.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

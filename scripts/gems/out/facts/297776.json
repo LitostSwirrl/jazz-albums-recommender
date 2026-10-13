@@ -2,16 +2,56 @@
   "master_id": 297776,
   "artist": "The Silhouettes",
   "title": "Conversations With The Silhouettes",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "United States",
+  "status": "ok",
+  "origin_country": "US",
   "original_year": 1971,
   "original_label": "Segué",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Direct fetches of guessed reissue and Wikipedia pages (George Bacasa, Nathan Davis) returned 404 or nothing about this album; no WebSearch available. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Teleport City describes wordless female vocals, flute, vibraphone and some covers with lyrics, and names Cathy Martin as the band's vocalist; Discogs release 1074902 credits Cathy Martin on vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The Silhouettes were three high-school friends from Pittsburgh who played in an Air Force Band, where they switched from polka to jazz.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "where they honed their skills and made the switch from polka to jazz"
+    },
+    {
+      "claim": "Bacasa played flute, Secen vibraphone and Thomas bass, and the group added drummer Lenny Rogers and vocalist Cathy Martin.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "Bacasa excelled at the flute, Secen took up the vibraphone, and Thomas played bass."
+    },
+    {
+      "claim": "The album was produced by Pittsburgh jazz saxophonist Nathan Davis, who had played with Bacasa on a couple of albums.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "produced by Pittsburgh jazz saxophonist Nathan Davis, with whom Bacasa played on a couple of albums"
+    },
+    {
+      "claim": "The reviewer describes the sound as light and breezy, with a touch of bossa nova and a splash of psychedelia.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "Light and breezy, with a touch of bossa nova and a splash of psychedelia"
+    },
+    {
+      "claim": "The group covers the Beatles' Norwegian Wood, which the reviewer rates as a really great version.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "the Silhouettes did. However, they eschew the usual suspects and turn in a really great version of “Norwegian Wood.”"
+    },
+    {
+      "claim": "The reviewer says the sound resembles modern lounge act Martini Kings but with more wah-wah guitar.",
+      "source_url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "quote": "If you’ve heard the more modern-day lounge act Martini Kings, you’ll have an idea of what the Silhouettes were up to, only with more wah-wah guitar."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://teleport-city.com/conversations-with-the-silhouettes/",
+      "type": "press"
+    },
+    {
+      "url": "https://soul-sides.com/2007/07/frank-cunimondo-the-silhouettes-commuversations.html",
+      "type": "press"
+    }
+  ],
+  "notes": "Year conflict: Teleport City says 1971 (matches Discogs); Soul-Sides lists the record as 'Segue, 1969'. Left at 1971, unresolved. Teleport City was fetched as raw HTML; the Substack copy of the same review is by Keith. Teleport City tags it Easy Listening and Psychedelic; funk credentials are weak.",
+  "reject_reason": null,
   "pass": 1
 }

@@ -1,0 +1,35 @@
+{
+  "master_id": 734820,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "Juno page blocked (403 / Cloudflare challenge)."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Juno page blocked (403 / Cloudflare challenge)."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Juno page blocked (403 / Cloudflare challenge)."
+    },
+    {
+      "index": 3,
+      "result": "page_unreachable",
+      "detail": "Juno page blocked (403 / Cloudflare challenge)."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "juno.co.uk returned 403 to WebFetch and a Cloudflare challenge page to curl with a browser user agent, so no fact could be checked and no field was confirmed. Discogs batch: Japan pressing, 1981, Climax Records. Result is unverified, not contradicted.",
+  "same_album": null,
+  "verdict": "fail",
+  "pass": 2
+}

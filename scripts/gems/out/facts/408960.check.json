@@ -1,0 +1,30 @@
+{
+  "master_id": 408960,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Full sentence: 'The backing band is an equally formidable force with each adding to the melting pot as it builds into a frenzy on third track In the Mouth of the Beast.' Subject of 'builds' is slightly loose, accepted."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Jazzman page sells the P-Vine reissue (Label: P-Vine, Origin: Japan refers to that reissue). 1972 first release confirmed; Instrumental tag present. Alafia as original label and US as origin rest on the Discogs shortlist data (release country US, labels Alafia, Alafia Enterprises, Dell Studios); the Jazzman page does not state the original label or the artist's country. Discogs credits Walker, Jeffers and Hamilton with vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

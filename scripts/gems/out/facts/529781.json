@@ -1,0 +1,52 @@
+{
+  "master_id": 529781,
+  "artist": "Abdullah Ibrahim / Dollar Brand",
+  "title": "The Journey",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1978,
+  "original_label": "Chiaroscuro Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "STATED: Wikipedia calls it a long-form instrumental jazz album; Discogs credits list no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album is a long instrumental jazz record composed and led by the South African pianist Abdullah Ibrahim, also known as Dollar Brand, after he moved to New York.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "quote": "long-form instrumental jazz album composed and led by South African pianist Abdullah Ibrahim (also known as \"Dollar Brand\") after his move to New York City"
+    },
+    {
+      "claim": "The studio session took place the day after the Alice Tully Hall concert shown on the cover.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "quote": "This studio recording was made the day after the 17 September 1977 Alice Tully Hall concert pictured on the cover"
+    },
+    {
+      "claim": "Other members of Ibrahim's group Universal Silence joined him: Don Cherry, Johnny Dyani and Carlos Ward.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "quote": "included other veterans of Ibrahim's group Universal Silence: Don Cherry , Johnny Dyani , and Carlos Ward"
+    },
+    {
+      "claim": "The addition of leading New York players made the record much more avant-garde.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "quote": "the addition of many leading-edge New York jazzmen made The Journey a much more avant-garde affair"
+    },
+    {
+      "claim": "The 22-minute closing piece, Hajj (The Journey), has a Middle Eastern flavor and is built on a hypnotic piano riff.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "quote": "The 22-minute closer \"Hajj (The Journey)\" is a Middle Eastern–flavored work centred on a hypnotic piano riff"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Journey_(Abdullah_Ibrahim_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1491249",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia gives release year 1978 and recording date 18 Sept 1977; Discogs master year is 1977. Studio recorded in New York (Downtown Sound). Only one non-Discogs written source (Wikipedia) fetched; origin_country is United States as recorded and released in New York by a South African expatriate.",
+  "reject_reason": null,
+  "pass": 1
+}

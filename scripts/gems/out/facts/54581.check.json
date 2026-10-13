@@ -1,0 +1,40 @@
+{
+  "master_id": 54581,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "US: Discogs country US and Desco 440 Studios NYC; Wikipedia page text fetched did not state the country. 2000: Wikipedia (Discogs batch data shows 1999). Desco: Wikipedia. Instrumental: Wikipedia 'focusing more on funk/jazz instrumentals'; Discogs credits list only instrumentalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

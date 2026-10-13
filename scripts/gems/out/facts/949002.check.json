@@ -1,0 +1,40 @@
+{
+  "master_id": 949002,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "organicmusic: debut album released in 1978 by Japanese singer Haruko Kuwana, Philips (Japan); Strada: Tokuma Japan is the reissue label.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 352907,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "OffBeat: Boston band, lone album Brighter Days 1977, label named only as the reissue label Cultures of Soul; Outrageous Records is on neither page. Cultures of Soul mentions 'the beautiful vocals of Brighter Days' among mostly instrumental descriptions; OffBeat mentions cackling laughter and a catchy chorus on Funky Fried Tofu.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

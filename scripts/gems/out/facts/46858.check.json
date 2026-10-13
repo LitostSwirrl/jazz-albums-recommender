@@ -1,0 +1,40 @@
+{
+  "master_id": 46858,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Lead sentence on the page: 'recorded at Top of the Hill Studios in Nashville, Tennessee, and was released in 1996 by Compass Records.' The saved quote only covers the debut part, the rest is in the next sentence."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: debut album, recorded at Top of the Hill Studios in Nashville, Tennessee, released 1996 by Compass Records; bass with only vocal accompaniment. Page does not state Wooten's nationality; origin rests on the Tennessee recording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

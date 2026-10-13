@@ -1,0 +1,40 @@
+{
+  "master_id": 1746686,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Jazz Journal: 'Wickham, who mixed and produced the entire album, channels the mood and tone of Alice Coltrane with an abundance of luscious harp arpeggios'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Jazz Journal: 'predominantly filled with reflective and meditative music but there are notably funkier exceptions'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Textura: 'all six tracks were written, arranged, and produced by Wickham'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Textura: 'crisp drumming from Sons of Kemet member Jon Scott'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Jazz in Europe: 'Wickham plays the flute throughout, backed by Dan Goldman's Fender Rhodes and Amanda Whiting's harp'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Textura calls Wickham 'Brighton-born and Manchester-based' (UK implied, not named). Lovemonk Records on all three pages; Jazz in Europe gives release date 8 May 2020. None of the three pages states that the record is instrumental or discusses vocals; the credits list only instruments, so instrumental is inferred. Textura mentions the leader's 'voice-inflected turn' on Double Cross, which reads as a phrasing description of the instrument.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

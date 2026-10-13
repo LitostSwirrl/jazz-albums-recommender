@@ -1,0 +1,45 @@
+{
+  "master_id": 496788,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 'made up entirely of serving prisoners in the Ohio State Penitentiary' and 'It was founded in 1971.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: 'Both Reynard and Logan had been to music conservatory'; Logan Rollins named as nephew of Sonny Rollins; Reynard Birtha named as co-leader context."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: visiting Ohio State University Band jammed with inmates and returned to make a record; funding from a club owner; microphones and studio equipment brought in from outside; recorded in prison chapel auditorium."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page quotes Reynard: 'the number 511 was the PO box address of the prison'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: no payment, 'to this day he has not even seen let alone owned a copy of the LP', 'sole recorded output'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page: 'four long tracks, each allowing the soloists to express themselves without restriction'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Ohio State Penitentiary (Ohio) stated. year: page calls it a 'privately-pressed LP from 1971' (Discogs batch data says 1972). label: page does not name Aragorn or any original label (Jazzman is the 2012 reissue label); Discogs batch labels list Aragorn only. vocal_balance: page never mentions narrator, vocals or singing and does not say the record is instrumental; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 548871,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: Soul Express review does not state where it was made. Year 1978 and 'second for Epic' are on the page. Vocal balance: page names female backing vocals on Hideaway, female-led There's A Happy Feeling, full-blown vocals on the title track, spoken Believe In Yourself, big instrumental intro on Seasons and gentle instrumental Loving. Review is of the 2008 Expansion CD reissue of the same album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

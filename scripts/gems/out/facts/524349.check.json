@@ -1,0 +1,45 @@
+{
+  "master_id": 524349,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Fail. Page says 'the Brecker brothers' and 'Both of them solo on Landgren's track You Dig'; Michael and Randy are not named on the page (Discogs credits do list Michael Brecker and Randy Brecker as guests)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Sweden: Radio Swiss Jazz lists Nils Landgren as born in Degerfors, Sweden; Discogs release country is Germany (ACT is a German label). 1996 and ACT: Radio Swiss Jazz (Produktionsjahr 1996, Act Music+Vision); the Diverse Vinyl page is a 2021 reissue. Mostly instrumental: Radio Swiss Jazz credits no sung vocals (Cannonball Adderley as spoken voice); Discogs credits one member on vocals plus sampled voices.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 529781,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Present on the page as a critic view citing the 1978 Buffalo Jazz Report, not the article own voice; claim wording is acceptable."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page gives 22-minute closer, Middle Eastern flavored, hypnotic piano riff; track length listed 21:56, so 22-minute is rounding."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded at Downtown Sound, New York City, 18 Sept 1977; infobox year 1978 (page categories also tag it 1977); label Chiaroscuro Records; lead calls it a long-form instrumental jazz album and no vocalist is listed. Country is inferred from the New York recording and the artist move to New York, not stated as a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 354956,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Sessiondays: recorded in Los Angeles in 1977 for Soul Train Records; soul/funk vocal duo with background vocalists Carrie Lucas and Walter Scott. Names in fact 0 appear on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 238111,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "fr.wikipedia: Beroard en choeur on Soleil on Lague mwen 1980"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page also says first album at start of 1979 in the lead, internal inconsistency"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "English Wikipedia: \"too ethnic\" sentence present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "fr.wikipedia infobox France (Guadeloupe); Lague mwen second album 1980; Freddy Marshall vocalist 1979-1981. Label FM Productions not mentioned. Vocal group with chorus; no track split.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 287777,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Jazzman page: Origin United Kingdom; Music De Wolfe; no original release year on the page. Vocal: page says 'unsung instrumental funk magnum opus' and lists Instrumental as a genre.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

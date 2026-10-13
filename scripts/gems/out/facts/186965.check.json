@@ -1,0 +1,40 @@
+{
+  "master_id": 186965,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Oye: Baltimore-born Levy; Wikipedia infobox: studio New York City, released 1974, Groove Merchant GM 526. Vocal balance: neither page mentions singing; personnel lists no vocalist; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

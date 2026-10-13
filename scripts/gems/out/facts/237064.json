@@ -1,0 +1,48 @@
+{
+  "master_id": 237064,
+  "artist": "Spin",
+  "title": "Spin",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Netherlands",
+  "original_year": 1976,
+  "original_label": "Ariola",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Discogs credits and the Dutch Wikipedia member list give trumpet, reeds, guitar, keyboards, bass, cello, drums and percussion only; no vocalist is credited and the page does not mention singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The Dutch jazz-rock group Spin formed in 1976 out of Ekseption, founded by Rein van den Broek with Ekseption members Hans Hollestelle, Hans Jansen and Jan Vennik plus a rhythm section.",
+      "source_url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "quote": "De groep werd opgericht door Rein van den Broek"
+    },
+    {
+      "claim": "Spin traded Ekseption's classical influences for jazz influences.",
+      "source_url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "quote": "klassieke invloeden werden ingeruild voor jazzinvloeden"
+    },
+    {
+      "claim": "The self-titled album Spin came out on Ariola in 1976.",
+      "source_url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "quote": "Nog in 1976 kwam het titelloze album Spin uit op Ariola"
+    },
+    {
+      "claim": "The track Grasshopper became a small hit in the United States.",
+      "source_url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "quote": "De track Grasshopper werd zowaar een klein hitje in de Verenigde Staten"
+    },
+    {
+      "claim": "Island Records was to handle distribution in the UK and US but pulled out.",
+      "source_url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "quote": "Island Records zou de distributie van uitgebrachte werken in het Verenigd Koninkrijk en de Verenigde Staten op zich nemen maar trok zich terug"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://nl.wikipedia.org/wiki/Spin_(band)",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Single source: Dutch Wikipedia article on the band (Spin (jazzrockgroep)); claims paraphrased into English from the Dutch quotes. The band released two albums, Spin (1976) and Whirlwind (1977), then split.",
+  "pass": 1
+}

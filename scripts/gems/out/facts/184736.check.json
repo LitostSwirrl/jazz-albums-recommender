@@ -1,0 +1,45 @@
+{
+  "master_id": 184736,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "PopMatters: 'only the Darondo assisted Love Of A Woman features any words'; the vocals 'are not in rap form'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "PopMatters: 'Walking Backwards is the sound of Miles Davis (late '60s) and Fink jamming with ?uestlove (The Roots)'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "PopMatters: 'No one knows who or what it is, and this is already whoever-it-is' second official album'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Basic Soul: opener 'Sounds Of The Ghost' is 'a dark mid-tempo instrumental that is drenched in funk with sketches of jazz layered underneath'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "OC Weekly: 'that could just be a smokescreen for an anonymous side project of Ubiquity's Shawn Lee and Todd Simon'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Wikipedia: 'in early 2008, noted funk label Ubiquity Records released Walking Backwards, a full-length album of new Clutchy music, featuring guest vocals from Darondo'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: Wikipedia says 'based out of California' but treats it as unconfirmed for an anonymous project. Year 2008 and label Ubiquity: Wikipedia, PopMatters (release date 2008-02-05). Vocal balance: Basic Soul says 'Love A Woman is the only track with vocals, courtesy of Darondo'; PopMatters agrees. Title: sources use Walking Backwards, Discogs lists Walking Sdrawkcab (reversed title), same album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

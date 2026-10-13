@@ -1,0 +1,45 @@
+{
+  "master_id": 88200,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "forcedexposure: Washington D.C. trio, self-titled 1982 album at Columbia; ballads and dance grooves. classic45s: Columbia 03156, 1982. The chart for #75 is not named on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

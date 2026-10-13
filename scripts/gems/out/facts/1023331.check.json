@@ -1,0 +1,40 @@
+{
+  "master_id": 1023331,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page says Martinique private press, 1982. Page lists the label as Granit Records (SK 001), not Fregate Studio; the Discogs batch lists Fregate Studio / Placide Musique. The facts notes argue Granit is a reissue label, but the cited page does not say so. Page lists no vocalist and does not say instrumental. Fact 2: page description names Roland, Casio, Arp, Avatar, Odyssey; credits name Roland, ARP Avatare, Poly-Six, Yamaha, Mini Moog, Hammond (no Casio or Odyssey in credits) - claim matches the description.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

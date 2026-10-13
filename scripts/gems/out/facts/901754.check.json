@@ -1,0 +1,40 @@
+{
+  "master_id": 901754,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "strandedrecords: HME private press, originally released 1969, LA. beatcaffeine: original 1969 on H.M.E. Vocals not addressed (primarily acoustic jazz pieces).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 1091872,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Catalogue number SDBANU 002 and 'second album' are on the Force Exposure Future Flora page; the label name SDBAN ULTRA is implied by the catalogue prefix."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Qobuz: 'Belgian quintet'; Qobuz and Force Exposure both say 2017's Artifacts (Discogs master year 2016 is not on either page). Label from SDBANU catalogue prefix. Vocal balance: neither page says anything about vocals on Artifacts (Qobuz mentions vocals only on a 2021 single); inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

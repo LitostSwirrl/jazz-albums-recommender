@@ -1,0 +1,40 @@
+{
+  "master_id": 469751,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Portuguese Wikipedia: Brazilian, first LP 1972 on Phonogram; Qobuz bio: Brazilian musician, first solo LP 1972. Page names Phonogram, not Philips; Philips is Phonogram's label per the Discogs listing.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

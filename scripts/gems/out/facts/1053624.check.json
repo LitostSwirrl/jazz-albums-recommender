@@ -1,0 +1,40 @@
+{
+  "master_id": 1053624,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Forced Exposure (fetched with a browser user agent after WebFetch returned 403): \"originally released in 1976\" but also \"First released in 1978\" on the same page; Jos, Nigeria. Label EMI (Nigeria) not on the page; matches the Discogs batch labels (EMI, EMI (Nigeria) Ltd.). Page describes vocal tracks but gives no ratio.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

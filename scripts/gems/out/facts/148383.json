@@ -1,0 +1,61 @@
+{
+  "master_id": 148383,
+  "artist": "Dom Um Romao",
+  "title": "Spirit Of The Times (Espirito Du Tempo)",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1975,
+  "original_label": "Muse Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Derrick A. Smith's review of the Muse reissue, which covers this album and the debut, refers to 'the scant vocals', with one vocal moment named on 'Shake' from this album. Other tracks described are percussion monologues and instrumental solos.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Both Muse albums (the self-titled debut and Spirit of the Times) come from sessions in June and November 1973.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-c-andrew-hovan",
+      "quote": "both culled from sessions in June and November of 1973"
+    },
+    {
+      "claim": "On this album Romao contributes two solo percussion pieces, Ginga Gingou and Cosinha.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-c-andrew-hovan",
+      "quote": "For Spirit of the Times Romao contributes two more stunning percussion monologues, \"Ginga Gingou\" and \"Cosinha.\""
+    },
+    {
+      "claim": "Joe Beck's wah-wah guitar is among the electronic touches blended in.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-c-andrew-hovan",
+      "quote": "electronic elements, such as Joe Beck’s wah-wah guitar, fit tastefully into the mix"
+    },
+    {
+      "claim": "A reviewer calls the vocals sparse, with a humorous distant voice and a breathy one on Shake.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-derrick-a-smith",
+      "quote": "The scant vocals provoke humorously from a distance or exhale breathily from the side"
+    },
+    {
+      "claim": "Dom Salvador's melodies and natural funk are highlights of the second of the two albums, which was recorded at the same sessions as the first.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-derrick-a-smith",
+      "quote": "whose thoughtful melodies and natural funk are such highlights of the second album"
+    },
+    {
+      "claim": "Hovan describes the Muse sessions as seeking a hybrid of samba street rhythms with rock and fusion elements being explored in the US.",
+      "source_url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-c-andrew-hovan",
+      "quote": "a mixing of samba street rhythms with the rock and fusion elements being explored here in the States"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-derrick-a-smith",
+      "type": "press"
+    },
+    {
+      "url": "https://www.allaboutjazz.com/the-complete-muse-recordings-dom-um-romao-32-records-review-by-c-andrew-hovan",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/855674",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Both sources review the 1999 32 Jazz reissue The Complete Muse Recordings, not the LP itself. Release year: Slipcue and Wikipedia's Dom Salvador discography give 1975; Wikipedia's Dom Um Romao discography and the reissue reviews give 1973 (session year). Used 1975 per Discogs master year. Artist is Brazilian; sessions in New York for Muse (US label), so origin_country set to US. Dusty Groove, Jazzwise and AllMusic returned 403 or connection errors. The 'second album' claim assumes the review's track order (Spirit of the Times listed second).",
+  "pass": 1
+}

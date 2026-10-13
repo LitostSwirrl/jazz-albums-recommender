@@ -2,21 +2,55 @@
   "master_id": 1701393,
   "artist": "The Mysterious Flying Orchestra",
   "title": "The Mysterious Flying Orchestra",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "origin_country": "United States",
+  "original_year": 1977,
+  "original_label": "RCA Victor",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "The SomehowJazz personnel list for the album names only instrumentalists (bass, guitars, keys, drums, percussion, saxes, flute, brass, strings); no vocalist is credited and the six titles are instrumental pieces.",
   "is_original_album": true,
-  "facts": [],
+  "facts": [
+    {
+      "claim": "SomehowJazz describes it as Bob Thiele, John Coltrane's producer, working with studio session musicians on a jazz-funk record.",
+      "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/",
+      "quote": "John Coltrane’s legendary producer Bob Thiele on work with great studio session musicians producing a feast of jazz funk"
+    },
+    {
+      "claim": "The trumpets are Jon Faddis and Lew Soloff.",
+      "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/",
+      "quote": "Trumpet – Jon Faddis, Lew Soloff"
+    },
+    {
+      "claim": "Three drummers are credited: Wilby Fletcher, Charles Collins and Andy Newmark.",
+      "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/",
+      "quote": "Drums – Wilby Fletcher, Charles Collins, Andy Newmark"
+    },
+    {
+      "claim": "The arrangers are Horace Ott and Glenn Osser.",
+      "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/",
+      "quote": "Arrangers – Horace Ott, Glenn Osser"
+    },
+    {
+      "claim": "The album was released in 1977 by RCA Victor Records.",
+      "source_url": "https://somehowjazz.com/themysterious-flying-orchestra-a-dream-deferred/",
+      "quote": "released in 1977 by RCA Victor Records"
+    }
+  ],
   "sources": [
+    {
+      "url": "https://somehowjazz.com/mysterious-flying-orchestra/",
+      "type": "other"
+    },
+    {
+      "url": "https://somehowjazz.com/themysterious-flying-orchestra-a-dream-deferred/",
+      "type": "other"
+    },
     {
       "url": "https://www.discogs.com/release/1899125",
       "type": "discogs"
     }
   ],
-  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia's Bob Thiele page does not mention the Mysterious Flying Orchestra and there is no Wikipedia article for the group or album. Nothing else was fetched.",
+  "notes": "Both sources are the same jazz blog (SomehowJazz); personnel list there differs slightly from other catalogues. Library catalog record (lib.ecu.edu) returned 503 so was not used.",
   "pass": 1
 }

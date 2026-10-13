@@ -1,0 +1,35 @@
+{
+  "master_id": 3586783,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Plaid Room: 'For their first album since Live at The Liquid Room (Tokyo) in 1997, Rob Gallagher and his partner, vocalist Valerie Etienne, are joined by Galliano stalwarts'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Plaid Room: 'responding to the kaleidoscopic global jazz scene - from Total Refreshment Centre in London to International Anthem in Chicago'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Plaid Room names Jason Yarde and Crispin 'Spry' Robinson as guests and Ernie McKone (bass), Crispin Taylor (drums), Ski Oakenfull (keys)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: released 30 August 2024; 'co-produced by Rob Gallagher (lead vocals) and Ski Oakenfull (keyboards)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Wikipedia calls Galliano a British/London-based group. year: 30 August 2024. label: Brownswood (Wikipedia table; Plaid Room 'Gilles Peterson's Brownswood Recordings'). vocal_balance: pages name Gallagher and Etienne as vocalists but give no track-by-track breakdown; 'mixed' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

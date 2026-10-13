@@ -1,0 +1,45 @@
+{
+  "master_id": 1094986,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Reviewer wording is \"first record out 5 years after the passing of\" Bertrami; claim paraphrases it as first record in five years since his death."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Far Out text says \"10-track journey\" while the HRA listing shows 11 tracks; claim repeats the label text."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Music Is My Sanctuary review dated Dec 2016; Far Out Recordings; album release 2016 (HRA reissue listing is Fenix (De Tarde), same album). Pages do not state the band is Brazilian (Discogs batch country is UK, the label location). Vocals not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 1164883,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "The review links the Tribe sample and the 1993 cult status by sequence only; it never says the sample started the cult following. Reword."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Program as stated, with two originals by bassist Mike Moore."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Bandcamp Daily: Wilkins worked closely with engineer Ernie Wilkins, foregoing Shad as producer."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp Daily places the release in 1973; All About Jazz names Mainstream and lists guitar-bass-drums trio with no vocalist. US not stated on pages; matches Discogs batch.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

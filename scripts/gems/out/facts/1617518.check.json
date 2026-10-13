@@ -1,0 +1,40 @@
+{
+  "master_id": 1617518,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says 'Commander Virgile Raffaelli's bass lines guided their journey' in a space-voyage metaphor; it does not say the bass lines guide the record's groove."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: released June 14, 2019 on Favorite Recordings (French label, Paris tag); page does not state where the band is from. Quartet of bass, drums, percussion, keyboards; only 'ethereal choruses' hints at voices.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

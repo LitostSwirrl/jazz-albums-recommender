@@ -1,0 +1,25 @@
+{
+  "master_id": 125482,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'recorded in 1973 and released on the Capricorn label'; infobox Recorded October 1973, Label Capricorn CP 0122."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: Ginell, AllMusic: 'open-ended and almost free, heavily electronic, spiritual in intent, and enormously stimulating'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: American trumpeter, recorded at Different Fur Trading Company, San Francisco. year: infobox Released 1974 (the 'recorded in 1973' text and Realization (1973) chronology entry are consistent with that). label: Capricorn. vocal_balance: no vocalist credited; page never says instrumental; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

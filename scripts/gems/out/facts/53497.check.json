@@ -1,0 +1,45 @@
+{
+  "master_id": 53497,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Ghana: BBE calls Buari a Ghanaian sportsman. 1979: BBE ('the 1979 album') and Derek's Music Blog; Discogs master data in the batch file shows 1977, which no cited page supports. Polydor: BBE ('A switch to Polydor in 1979 produced Disco Soccer'). Mostly vocal: BBE 'Ga vocals and West African percussion all the way'. The Rough Trade listing in sources returned HTTP 429 and was not fetched; no fact cites it.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

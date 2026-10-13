@@ -1,0 +1,30 @@
+{
+  "master_id": 861369,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "ja.wikipedia: Kasai is a Japanese jazz singer; Tokyo Special (CBS/Sony) 1977, reissued 2007. en.wikipedia agrees.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

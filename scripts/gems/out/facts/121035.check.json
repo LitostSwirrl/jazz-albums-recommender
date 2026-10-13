@@ -1,0 +1,45 @@
+{
+  "master_id": 121035,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Something Else!: 'cobbled together a collective of about 20 local area musicians he named Build An Ark'; Nino identified as L.A. producer."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page quotes Nino: 'we came together to make music that hopes to inspire peace and love in this world'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: 'The music is a wonderful mixture of hippie folk, funk-jazz and African rhythms.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page lists 'trombone, flute, violin, guitar, bass, Fender Rhodes, lead and backup vocalists, and percussionists galore' as what is on the record; reading it as the ensemble is a mild inference but supported."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "XLR8R: 'this collection of brief but warm jazz jams' and 'organic, largely acoustic session (led by producer Carlos Nino and vocalist Dwight Trible)'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "XLR8R: Vibes From the Tribe 'features legendary trombonist Phil Ranelin'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Something Else! calls Nino an 'L.A. producer' with 'local area musicians' (country not named, Los Angeles is in the US) and gives 2003. No cited page names a label; the facts file has none. Vocals: the review lists lead and backup vocalists and says the Pharoah Sanders track features passionate vocals from Dwight Trible, alongside instrumental jams, which supports mixed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 174419,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia band page, not an album page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Band-level statement."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia band page: Los Angeles; Hit the Floor 2005 on Ubiquity; the page says Tackett sings with Mix Master Wolf but does not tie it to this album, and says it is not the debut.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

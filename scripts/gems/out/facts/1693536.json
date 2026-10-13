@@ -1,0 +1,61 @@
+{
+  "master_id": 1693536,
+  "artist": "Snarky Puppy",
+  "title": "Live At The Royal Albert Hall",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2020,
+  "original_label": "GroundUP Music",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "The album won the Grammy for Best Contemporary Instrumental Album, and the Wikipedia personnel list names only instrumentalists.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded at a sold-out London show on 14 November 2019.",
+      "source_url": "https://snarkypuppy.bandcamp.com/album/live-at-the-royal-albert-hall",
+      "quote": "on November 14th, 2019, Snarky Puppy recorded their sold-out show from the iconic Royal Albert Hall in London"
+    },
+    {
+      "claim": "The band played with an extended 15-member line-up.",
+      "source_url": "https://snarkypuppy.bandcamp.com/album/live-at-the-royal-albert-hall",
+      "quote": "Featuring an extended line-up of 15 of their 18 regular members"
+    },
+    {
+      "claim": "It draws many tracks from the studio album Immigrance.",
+      "source_url": "https://snarkypuppy.bandcamp.com/album/live-at-the-royal-albert-hall",
+      "quote": "the record includes many tracks from their recent studio album"
+    },
+    {
+      "claim": "It was the group's first live, in-concert album for general release.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Royal_Albert_Hall_(Snarky_Puppy_album)",
+      "quote": "the group's first live, in-concert album for general release"
+    },
+    {
+      "claim": "It won the Grammy for Best Contemporary Instrumental Album.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Royal_Albert_Hall_(Snarky_Puppy_album)",
+      "quote": "The release won a Grammy Award for the Best Contemporary Instrumental Album"
+    },
+    {
+      "claim": "The Royal Albert Hall seats 5,500 and the show sold out.",
+      "source_url": "https://snarkypuppy.bandcamp.com/album/live-at-the-royal-albert-hall",
+      "quote": "sell out the 5,500-capacity venue at Royal Albert Hall"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://snarkypuppy.bandcamp.com/album/live-at-the-royal-albert-hall",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Live_at_the_Royal_Albert_Hall_(Snarky_Puppy_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/14880252",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Live album, counts as an original album. Discogs master credits not fetched. Wikipedia infobox lists genre as jazz fusion and funk.",
+  "pass": 1
+}

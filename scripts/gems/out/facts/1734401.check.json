@@ -1,0 +1,40 @@
+{
+  "master_id": 1734401,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Songlines (Six Degrees, review dated Aug/Sept 2020) and Shepherd Express (June 2020) review the 2020 release and give no 2019 year or Slap label; Songlines describes atmospheric vocals framed by minimal electronics; album called definitely Brazilian.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 1404821,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Shop text: Krems, Lower Austria; initially out 1986 on Spray Records. Vocals by Linda Sharrock on 'Waiting' only; the page has no track list or personnel, so the vocal balance of the rest is not covered.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

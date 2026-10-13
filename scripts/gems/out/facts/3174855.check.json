@@ -1,0 +1,35 @@
+{
+  "master_id": 3174855,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp: released September 29, 2023, Stockholm-based, Sweden tag, Piano Piano Records via the 'more from' link. The description names no vocalist but also does not say the album is instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

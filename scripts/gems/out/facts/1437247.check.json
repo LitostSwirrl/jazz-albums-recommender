@@ -1,0 +1,50 @@
+{
+  "master_id": 1437247,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: originally released 2014 by Melting Records (Greece), reissued by Lewis Recordings; page header lists Skinshape in London, UK and bio says Swanage, England. Vocal credits on tracks 1, 3, 4, 6 (Dorey), 5 (Aaron Paul), 7 (Anina); tracks 2, 8, 9 uncredited.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

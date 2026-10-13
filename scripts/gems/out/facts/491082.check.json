@@ -1,0 +1,40 @@
+{
+  "master_id": 491082,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: Forced Exposure calls him an Indian artist. Year 1980: Wikipedia, Scroll and the Subah Zindagi reissue note on Forced Exposure; the Polydor listing there says 'late 1970s'. Label Polydor: Forced Exposure and Discogs labels. Vocal mixed: Discogs credits Kanchan and Nandu Bhende on vocals; Scroll says the orchestra mostly played film instrumentals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

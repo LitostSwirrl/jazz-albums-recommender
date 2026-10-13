@@ -1,0 +1,45 @@
+{
+  "master_id": 174900,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "The 1976 date is on the page; the New York location comes from other text on the same page ('from New York City'), not from this sentence. The page also has a bullet reading 'Rare 1970 melange'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Above Board: 'veteran of the New York salsa and Latin jazz scene', record 'from New York City', pressed on Don King and Lloyd Price's TSG Records. Year: pages say recorded in 1976 but give no release year, and one Above Board bullet reads 'Rare 1970 melange', which conflicts with 1976. Vocal: pages credit Nancy O'Neil lead vocals and Marrero vocals and call Babalonia a 'vocal hook', with no per-track breakdown; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

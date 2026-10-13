@@ -1,0 +1,40 @@
+{
+  "master_id": 830740,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia infobox: 'Released 1972', recorded August 1972 at Mercury Sound Studios, New York City, label Milestone MSP 9043; the facts file says original_year 1973. Vocal: personnel list has no vocalist but no page states instrumental; inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 5
+}

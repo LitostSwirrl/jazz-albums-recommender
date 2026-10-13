@@ -1,0 +1,40 @@
+{
+  "master_id": 412978,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: Houston, Texas; discography lists Zero Point (1972). Label: Wikipedia infobox lists Kram Records and Now-Again for the band but does not tie Zero Point to Kram; shops show the P-Vine reissue. Vocal balance: no page mentions vocals; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

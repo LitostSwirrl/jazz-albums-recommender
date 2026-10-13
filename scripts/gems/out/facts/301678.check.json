@@ -1,0 +1,45 @@
+{
+  "master_id": 301678,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Rough Trade: Rio de Janeiro group; 'Noite do Prazer' described as one of the biggest hits of 1983 but the page gives no album release year. Elektra not named. Vocalists listed among members; no vocal share.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

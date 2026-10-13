@@ -2,36 +2,55 @@
   "master_id": 740243,
   "artist": "Akira Ishikawa",
   "title": "Back To Rhythm",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Japan",
   "original_year": 1975,
   "original_label": "Columbia (Nippon Columbia)",
-  "vocal_balance": "unknown",
-  "vocal_basis": "Discogs credits list Ishikawa on drums, percussion and vocals alongside horns, guitars and synthesizer; no written source describes the vocal share.",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs release 2727137 credits give Ishikawa 'Drums, Percussion, Vocals' and no other vocalist among 11 players; the shop copy calls the tracks percussion-heavy covers. No source states the vocal share outright.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Wikipedia's discography lists Back to Rhythm as a 1975 album by Akira Ishikawa.",
-      "source_url": "https://en.wikipedia.org/wiki/Akira_Ishikawa",
-      "quote": "Back to Rhythm (1975)"
+      "claim": "Back To Rhythm was first released in Japan in 1975 by Columbia and is described as an ultra-rare jazz-funk/fusion album.",
+      "source_url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "quote": "Originally released in Japan in 1975 by Columbia, this is now extremely difficult to find in it's original format"
     },
     {
-      "claim": "From the late '60s Ishikawa recorded under his own name, with collaborators including Hiromasa Suzuki, Kiyoshi Sugimoto and Masaoki Terakawa.",
-      "source_url": "https://en.wikipedia.org/wiki/Akira_Ishikawa",
-      "quote": "with, among others, Hiromasa Suzuki, Kiyoshi Sugimoto and Masaoki Terakawa."
+      "claim": "The album was the last record of Ishikawa's African-influenced period, made with his band Count Buffalos and arranger Hiromasa Suzuki.",
+      "source_url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "quote": "'Back To Rhythm' was the final recording in Ishikawa's African-influenced period."
+    },
+    {
+      "claim": "The band on the record included Kiyoshi Sugimoto, Takeru Muraoka and Larry Sunaga, with Suzuki as arranger.",
+      "source_url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "quote": "featuring Kiyoshi Sugimoto, Takeru Muraoka, Larry Sunaga and arranger Hiromasa Suzuki"
+    },
+    {
+      "claim": "It is built from percussion-heavy covers, including Let's Start, Bongo Rock and Pick Up The Pieces.",
+      "source_url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "quote": "Featuring percussion-heavy versions of 'Let's Start', 'Bongo Rock' and 'Pick Up The Pieces'."
+    },
+    {
+      "claim": "Other covers come from The Beatles, Simon & Garfunkel, BT Express, Stevie Wonder, Average White Band, Incredible Bongo Band and Fela Kuti.",
+      "source_url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "quote": "Includes excellent cover versions of The Beatles, Simon & Garfunkel, BT Express, Stevie Wonder, Average White Band, Incredible Bongo Band and Fela Kuti."
     }
   ],
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Akira_Ishikawa",
-      "type": "wikipedia"
+      "url": "https://vinyl.com/products/akira-ishikawa-back-to-rhythm",
+      "type": "shop"
     },
     {
-      "url": "https://www.discogs.com/release/2727137",
-      "type": "discogs"
+      "url": "https://goodtasterecords.com/products/akira-ishikawa-back-to-rhythm-vinyl-lp",
+      "type": "shop"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Akira_Ishikawa",
+      "type": "wikipedia"
     }
   ],
-  "notes": "Unsourced: only a discography line in Wikipedia. Attempts: one web search (the shared search budget then ran out), Wikipedia article for Akira Ishikawa, Juno and Turntable Lab store searches (only other Ishikawa titles such as African Rock), Bandcamp album search (no result). Discogs credits list Hiromasa Suzuki on synthesizer and Kiyoshi Sugimoto on guitar, the same names Wikipedia gives as early collaborators, but no source ties them to this record.",
+  "notes": "Shop copy is Mr Bongo's reissue text (official Mr Bongo reissue, licensed from Nippon Columbia). Wikipedia discography also lists Back to Rhythm (1975). Mr Bongo and Dusty Groove pages not fetched directly.",
+  "reject_reason": null,
   "pass": 1
 }

@@ -1,0 +1,56 @@
+{
+  "master_id": 2998022,
+  "artist": "Trees Speak",
+  "title": "Mind Maze",
+  "status": "reject",
+  "reject_reason": "Not funk-family music: the label and band describe krautrock, German electronic music, No Wave, spy-film and horror soundtrack influences; the Soul-Jazz tag comes from the Soul Jazz Records label name.",
+  "origin_country": "United States",
+  "original_year": 2023,
+  "original_label": "Soul Jazz Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No fetched page says whether the album has vocals; the interview mentions 70s synthesizers and vocoders in the band's sound generally.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Mind Maze is Trees Speak's fifth album on Soul Jazz Records in a little over two years.",
+      "source_url": "https://www.piccadillyrecords.com/148003/Trees-Speak-Mind-Maze-Soul-Jazz",
+      "quote": "Trees Speak’s fifth album to be released on Soul Jazz Records in the space of little over two years"
+    },
+    {
+      "claim": "The album was recorded in Brooklyn, New York, with guests including Gabriel Sullivan, Alex Pope, Craig Dreyer, Ben Nisbet and Stephani Guilmette.",
+      "source_url": "https://www.piccadillyrecords.com/148003/Trees-Speak-Mind-Maze-Soul-Jazz",
+      "quote": "‘Mind Maze’ was recorded in Brooklyn, New York with special guests Gabriel Sullivan, Alex Pope, Craig Dreyer, Ben Nisbet and Stephani Guilmette."
+    },
+    {
+      "claim": "Trees Speak are a duo based in Tucson, Arizona: Daniel Martin Diaz and Damian Diaz.",
+      "source_url": "https://www.piccadillyrecords.com/148003/Trees-Speak-Mind-Maze-Soul-Jazz",
+      "quote": "Trees Speak are a musical duo based in Tucson, Arizona, composed of Daniel Martin Diaz and Damian Diaz."
+    },
+    {
+      "claim": "The label lists 1970s German electronic music among the sounds on the record.",
+      "source_url": "https://www.piccadillyrecords.com/148003/Trees-Speak-Mind-Maze-Soul-Jazz",
+      "quote": "Here you will find the myriad sounds of 1970s German electronic music"
+    },
+    {
+      "claim": "The Psychedelic Baby Magazine interview introduction describes the band's sound as krautrock motorik beats, post-punk attitude, 60s spy soundtracks, jazz, 70s synthesizers and vocoders.",
+      "source_url": "https://www.psychedelicbabymag.com/2023/03/trees-speak-interview-new-album-mind-maze.html",
+      "quote": "German krautrock motorik-beat rhythms, angular New York post-punk attitude, 60s spy soundtracks, psych, rock, jazz, and 70s synthesizers and vocoders"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.piccadillyrecords.com/148003/Trees-Speak-Mind-Maze-Soul-Jazz",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.psychedelicbabymag.com/2023/03/trees-speak-interview-new-album-mind-maze.html",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/26255408",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Rejected for genre only; it is a studio album (is_original_album true) released 10 March 2023 (Piccadilly CD, cat SJRCD527). Jazz appears once in the interview's list of influences; no source reads as funk. The Soul Jazz Records product page and Boomkat blocked fetches. The interview (27 March 2023) calls Mind Maze the sixth record whereas the label's text calls it the fifth on Soul Jazz.",
+  "pass": 1
+}

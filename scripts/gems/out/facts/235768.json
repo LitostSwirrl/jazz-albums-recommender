@@ -2,21 +2,60 @@
   "master_id": 235768,
   "artist": "Forty Seven Times Its Own Weight",
   "title": "Cumulo Nimbus",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "origin_country": "United States",
+  "original_year": 1975,
+  "original_label": "Fable Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs credits list only instrumentalists (bass, drums, piano, saxes and bass clarinet, trumpet and synthesizer) and no vocalist; neither written source mentions vocals.",
   "is_original_album": true,
-  "facts": [],
+  "facts": [
+    {
+      "claim": "Cumulo Nimbus was originally issued in 1975 and reissued by Jazzman Records as number 28 in its Holy Grail Series.",
+      "source_url": "https://forcedexposure.com/Catalog/JMAN.112CD.html",
+      "quote": "originally issued in 1975 and presented here as Number 28 in the Jazzman Holy Grail Series"
+    },
+    {
+      "claim": "Fable was started in Austin, Texas in the early 1970s by trombonist Michael Mordecai.",
+      "source_url": "https://forcedexposure.com/Catalog/JMAN.112CD.html",
+      "quote": "Fable is a small independent record label started in Austin, Texas in the early 1970s by a young trombone player named Michael Mordecai"
+    },
+    {
+      "claim": "In autumn 1975 Mordecai debuted three albums by Austin bands, 1000 copies of each, each with a different emphasis on soul, funk or jazz.",
+      "source_url": "https://forcedexposure.com/Catalog/JMAN.112CD.html",
+      "quote": "only 1000 of each pressed, and each carrying a different emphasis on soul, funk or jazz"
+    },
+    {
+      "claim": "In 1975 Fable put out three albums in a month by three popular local bands.",
+      "source_url": "https://hardpressedpublicity.com/fable-records",
+      "quote": "In 1975 they made a bold move to put out three albums in a month with three popular local bands"
+    },
+    {
+      "claim": "Billboard hailed the trilogy as the turning point for contemporary jazz in Austin.",
+      "source_url": "https://hardpressedpublicity.com/fable-records",
+      "quote": "hailed by Billboard Magazine as the turning point for contemporary jazz in Austin"
+    },
+    {
+      "claim": "Jazzman interviewed Mordecai and members of all three bands and compiled press cuttings, posters and flyers in a booklet for the reissue.",
+      "source_url": "https://forcedexposure.com/Catalog/JMAN.112CD.html",
+      "quote": "The label acquired informative press cuttings and some awesome posters and flyers, compiling them in a booklet"
+    }
+  ],
   "sources": [
+    {
+      "url": "https://forcedexposure.com/Catalog/JMAN.112CD.html",
+      "type": "shop"
+    },
+    {
+      "url": "https://hardpressedpublicity.com/fable-records",
+      "type": "press"
+    },
     {
       "url": "https://www.discogs.com/release/521833",
       "type": "discogs"
     }
   ],
-  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. No Wikipedia article for Forty Seven Times Its Own Weight or Cumulo Nimbus (404). Nothing else was fetched.",
+  "notes": "Soulbrother.com (403) not fetchable. The Hard Pressed Publicity page misspells the band as '47 Times Its on Weight'. Vocal balance rests on credits, not an explicit written statement.",
   "pass": 1
 }

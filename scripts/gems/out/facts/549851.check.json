@@ -1,0 +1,40 @@
+{
+  "master_id": 549851,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text: It Is Just The Way I Feel (sampled by 14Kt on Blessed); title track is the album track, claim wording matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Qobuz biography states his tenure with Klugh was interrupted by three solo albums on Capitol, then resumed; same artist."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia Gene Dunlap: Detroit-born American drummer; discography lists It Is Just the Way I Feel 1981, Capitol Records. Northern Soul Direct page covers both Capitol albums on one CD (Expansion 2014) and lists featured vocalists Ridgeway Sisters and Philippe Wynne without track assignment; no per-track vocal information, so mixed is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

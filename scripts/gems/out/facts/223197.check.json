@@ -1,0 +1,45 @@
+{
+  "master_id": 223197,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "P-Vine spells the band Starview"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Everland: $400 going up, rarely a decent copy once a year"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "P-Vine: Chicago funk band, 1980. Neither page names Midwest International Records; Everland shows copyright \"1980 Lil Ric Music\". Sweet vocals/harmonies and lead singer with swirling backing vocals support mostly vocal.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

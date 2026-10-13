@@ -1,0 +1,45 @@
+{
+  "master_id": 295003,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Sister Ray: 'Originally released in New York in 1974 (400 copies only ever pressed!), the LP is an extraordinary one-off solo album, pressed on the artist's own Supernal Records.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Sister Ray: slogan 'Seeking creative progress' and dedication 'to peace and freedom'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Sister Ray: 'blends the deep experimentalism of John Coltrane and Sun Ra with the pulsating second-line and parade rhythms of New Orleans'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Sister Ray: moved to New York, played in Roy Ayers' Ubiquity, then the loft jazz scene with Leon Thomas and Lonnie Liston Smith."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "HHV Mag: 'the only solo album by David Lee Jr.'; 'a mix of free jazz, spiritual jazz, funk and experimental pieces that don't fit into any of the usual genres'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "HHV Mag: 'draws on the marching music of his native New Orleans and contributes his ultra-heavy drums to many of the tracks' (claim drops the word 'of the')."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: 'released in New York'. year 1974 and label Supernal both on Sister Ray and HHV Mag. vocal_balance 'unknown': neither page says anything about vocals; nothing to confirm.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

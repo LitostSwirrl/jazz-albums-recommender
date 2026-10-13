@@ -1,0 +1,35 @@
+{
+  "master_id": 1171807,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Twisted Soul: recorded in Paris spring/summer 1975; no original release year and no mention of Le Chant Du Monde or vocals on the page. 1975 and Le Chant Du Monde match the Discogs batch only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

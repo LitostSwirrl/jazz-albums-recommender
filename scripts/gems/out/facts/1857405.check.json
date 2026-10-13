@@ -1,0 +1,40 @@
+{
+  "master_id": 1857405,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp: 'The studio session was captured at the iconic Michael Fowler Centre in the band's hometown of Wellington during the pandemic lockdown.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'Devoid of audience, it's a reflection of the surreal times that's halted tour life 2020.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: the band 're-located their BAYS studio to the MFC and set up in a circle on the MFC stage for the recording'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bandcamp: 'The crisp multi-track production was recorded by Western Audio, monster mix back at BAYS studio by DJ Fitchie'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: Lock-In 'features studio live version of several tracks from Special Edition Part 1: Special Edition, SixEight, 114 and Trickle Down'; four named, 'several' stated."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: band 'hail from New Zealand', session in Wellington. year: Bandcamp release date 16 October 2020. label: Bandcamp does not name The Drop; Wikipedia lists The Drop only for Special Edition Part 1. vocal_balance 'unknown': Bandcamp calls the tracks 'conscious songs'; no page says which have vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

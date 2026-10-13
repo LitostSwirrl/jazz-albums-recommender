@@ -1,0 +1,45 @@
+{
+  "master_id": 3181056,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp: released April 14, 2023 on Athens Of The North; recorded in Edinburgh; Foat based in London. Fact 0: 'Plans were hatched during lockdown' is on the page. No vocalists mentioned; page does not say instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

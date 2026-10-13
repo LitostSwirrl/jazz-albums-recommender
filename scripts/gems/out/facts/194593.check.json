@@ -1,0 +1,45 @@
+{
+  "master_id": 194593,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says 'a couple of years later' after the 1979 hit; five-song EP."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Review calls it a 1983 album and a five-song EP on the Salsoul imprint; does not state a country. Dayo's vocal described on Rollalong Songs and the title track.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

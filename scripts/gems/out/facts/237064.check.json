@@ -1,0 +1,40 @@
+{
+  "master_id": 237064,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "nl.wikipedia: 'De groep werd opgericht door Rein van den Broek'; group formed in 1976 out of Ekseption with Hans Hollestelle, Hans Jansen, Jan Vennik plus rhythm section Jan Hollestelle and Cees Kranenburg."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "nl.wikipedia: 'klassieke invloeden werden ingeruild voor jazzinvloeden'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "nl.wikipedia: 'Nog in 1976 kwam het titelloze album Spin uit op Ariola'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "nl.wikipedia: 'De track Grasshopper werd zowaar een klein hitje in de Verenigde Staten'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "nl.wikipedia: Island Records would handle distribution in the UK and US but 'trok zich terug'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Nederland (infobox). year/label: 1976, Ariola. vocal_balance: member list shows no vocalist and the page never mentions zang; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

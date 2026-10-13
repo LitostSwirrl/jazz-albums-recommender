@@ -1,0 +1,40 @@
+{
+  "master_id": 1247282,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says 'with multiple 45's ... nice to finally have a full long play'; 'first' is implied, not stated."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp: artist from Tallinn, Estonia; released 3 September 2017; Nostalgia King names Funk Night Records. Bandcamp credits list female vocals and Panfilov vocals but give no share of sung versus instrumental material.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

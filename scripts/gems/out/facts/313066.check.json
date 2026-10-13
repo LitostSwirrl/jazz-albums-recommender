@@ -1,0 +1,40 @@
+{
+  "master_id": 313066,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Copy says 'arguably best illustrated'; claim drops 'arguably'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: Nicolai listed among Italian composers; Italian studio musicians; Italian/Spanish co-production. Year and label: page is the 2013 Finders Keepers LP (FKR069LP) and does not mention 1970 or SR Records. Vocal balance: 'full-length instrumental songs' with Edda Dell'Orso's breathy onomatopoeic vocals. Page is the 2013 Finders Keepers edition of the same score.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

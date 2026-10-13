@@ -1,0 +1,40 @@
+{
+  "master_id": 1651190,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says three live-repertoire songs 'alongside three unreleased songs', but the same page lists 'Trickle Down' as a single released 20 July 2018 and 'Kamo Kamo' as a single released 10 October 2019, so 'unreleased' is not reliable for the other three songs."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: sixth studio album by New Zealand band Fat Freddy's Drop, label The Drop, 2019, recorded in Wellington. Vocal balance: the page lists a track titled 'Six-Eight Instrumental' and says nothing else about vocals; the 'mixed' value is inferred from the title only.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

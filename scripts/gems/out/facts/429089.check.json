@@ -1,0 +1,35 @@
+{
+  "master_id": 429089,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 1984年4月21日に発売された角松敏生通算4作目のスタジオ・アルバム."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Infobox: Oricon peak 18."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Japanese Wikipedia: released 1984-04-21; label field reads 'AIR / RVC' (LP RAL-8812), consistent with Air Records. Page lists chorus, rap and vocoder credits but states no vocal/instrumental balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

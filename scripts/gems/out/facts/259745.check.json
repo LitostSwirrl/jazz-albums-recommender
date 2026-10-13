@@ -1,0 +1,45 @@
+{
+  "master_id": 259745,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page attributes the quote to a review (Encyclopedia of Progressive Rock text reprinted on the band site); claim says a review quoted on the band site, which is accurate."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "ragnarokprogg.se/texter: Swedish band, first album released on the Silence label, recorded 1976; Wikipedia: Swedish prog band formed in Kalmar, first album 1976 on Silence Records. vocal_balance: quoted review says the LP is \"full of great instrumental pieces\" but the band history lists vocalist Liselott Larsen in the first lineup (1972-1978) and no page says there are no vocals; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

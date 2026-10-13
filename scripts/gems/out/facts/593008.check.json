@@ -1,0 +1,35 @@
+{
+  "master_id": 593008,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page credits the three arrangers; it does not say how arrangements were divided, 'split among' is loose but not contradicted."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Crash Records: 1985 album, Japanese import. In Sheep's Clothing: Moon Records MOON-28024, credits female vocals Junko Yagami and male vocals J.J. Stanley.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

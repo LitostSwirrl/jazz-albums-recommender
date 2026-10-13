@@ -1,33 +1,53 @@
 {
   "master_id": 210852,
-  "artist": "Orkiestra PR I TV W Łodzi / Henryk Debich",
+  "artist": "Orkiestra PR i TV w Łodzi, dyryguje Henryk Debich",
   "title": "String Beat",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Poland",
   "original_year": 1975,
   "original_label": "Polskie Nagrania Muza",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No fetched source describes the album.",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Forced Exposure describes an orchestra-led jazz-funk record (horns, rhythm section, arrangements) and Discogs release 1399284 credits list only a conductor and the orchestra; the text never mentions a vocalist, but it also never says there are none.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Polish Wikipedia says the Łódź Polish Radio and Television entertainment orchestra was active 1950 to 1991 and recorded 50 records and music for over 20 films.",
-      "source_url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
-      "quote": "orkiestra działająca w latach 1950–1991 przy Polskim Radiu Łódź . Występowała w Polsce i za granicą, nagrała 50 płyt i muzykę do ponad 20 filmów"
+      "claim": "First issued in 1975, it was reissued on vinyl by Bureau B in 2008, mastered from the original tapes held by the Polish label Muza.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "The vinyl was mastered from the original tapes belonging to the Polish Muza label."
     },
     {
-      "claim": "Henryk Debich was the orchestra's artistic director, conductor and composer of hundreds of its pieces from 1952 to 1991.",
-      "source_url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
-      "quote": "Od 1952 do 1991 kierownikiem artystycznym Orkiestry, jej dyrygentem oraz kompozytorem setek wykonywanych przez nią utworów, był Henryk Debich"
+      "claim": "Bureau B licensed it after a tip-off from Roskow Kretschmann of Jazzanova, and calls it one of the most legendary, sought-after treasures of Polish jazz funk.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "thanks to a friendly tip-off by Roskow Kretschmann of Jazzanova"
+    },
+    {
+      "claim": "Debich, an established director and arranger, made it with the Lodz Radio Orchestra in 1975 with no prior funk experience.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "The established director and arranger Henryk Debich created this jazz funk monster in 1975 together with the Lodz Radio Orchestra, with no previous experience as a funkateer."
+    },
+    {
+      "claim": "The original liner-note author Andrzej Jaroszewski wrote that he had never heard such an orchestra play in such a style.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "We have never before heard such an orchestra playing in such a style"
+    },
+    {
+      "claim": "The description singles out razor sharp horns, a surgically precise rhythm section and clear arrangements.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "razor sharp horns, a surgically precise rhythm section and crystal clear arrangements"
+    },
+    {
+      "claim": "The mid-1970s was a particularly fruitful period for Polish jazz, and String Beat is said to capture its peak.",
+      "source_url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "quote": "A particularly fruitful period for the Polish scene was the mid-'70s and Debich's String Beat captures the pinnacle of that era."
     }
   ],
   "sources": [
     {
-      "url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
-      "type": "wikipedia"
+      "url": "https://www.forcedexposure.com/Catalog/henryk-debich-string-beat-lp/BB.011LP.html",
+      "type": "shop"
     }
   ],
-  "notes": "The web search tool was unavailable (session search budget exhausted) so fewer than three search queries could be run; direct fetches were tried instead: pl.wikipedia Henryk Debich, pl.wikipedia orchestra page, en.wikipedia Henryk Debich (404). Neither Polish page mentions String Beat. The two facts describe the orchestra, not this album. Year, label and country come from the provided Discogs data only.",
+  "notes": "Forced Exposure text reproduces Bureau B's reissue notes (BB 011LP, 27 May 2008). The track list on the page includes covers: Melodia Z Filmu Shaft, Kameleon (Herbie Hancock), Obladi-Oblada. Discogs credits the Orkiestra Polskiego Radia I Telewizji W Łodzi with Henryk Debich conducting; liner notes by Andrzej Jaroszewski.",
+  "reject_reason": null,
   "pass": 1
 }

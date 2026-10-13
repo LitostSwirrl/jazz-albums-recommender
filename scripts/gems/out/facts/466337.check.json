@@ -1,0 +1,40 @@
+{
+  "master_id": 466337,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: released 1996 on Columbia; vocal credits on tracks 2, 3, 6, 8, 10 (Catherine Russell lead and backing vocals on 8; others unspecified or backing/Zulu). 'Mostly instrumental' is a judgment on credits covering half the tracks; 'mixed' would also be defensible. Wikipedia does not state the artist's nationality; American is not in question.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

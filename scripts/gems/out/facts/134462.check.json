@@ -1,0 +1,45 @@
+{
+  "master_id": 134462,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "Banquet Records returned HTTP 403."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Banquet Records returned HTTP 403."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Banquet Records returned HTTP 403; Rough Trade and Gridface pages state the same Rams Horn 200-copy pressing."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Banquet page returned 403, so facts 0-2 could not be read (quote_check lists them verbatim; fact 2 is corroborated by the Rough Trade and Gridface pages, which both say Rams Horn in the Netherlands pressed 200 copies). Rough Trade: recorded for Salsoul in 1984, vocalists Kemp, Washington, Allen hired. No fetched page states the US origin or the year of the Rams Horn pressing.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 232078,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'recorded in Stockholm ... and released on the Swedish Four Leaf Clover label'. Note the lead sentence says 1977 while the infobox and body say recorded January 1978."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'recorded at Europa Film Studio in Stockholm, Sweden on January 6 & 7, 1978'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia quotes AllMusic: 'this was Szabo's last fine moment on record, but what a moment it was'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia personnel list: Pekka Pohjola - bass."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Swedish label and Stockholm recording on Wikipedia. Year 1978 per infobox and recording dates; the lead sentence's '1977' is an inconsistency on the page itself. Four Leaf Clover FLC-5030. Wikipedia's track list and personnel list name no vocalist but never state that the record is instrumental, so mostly instrumental is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

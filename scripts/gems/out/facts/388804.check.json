@@ -1,0 +1,30 @@
+{
+  "master_id": 388804,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Row reads 'SES 19754 / Billy Parker's Fourth World / Freedom of Speech / Cecil McBee, Cecil Bridgewater, Ronald Bridgewater, Dee Dee Bridgewater'. No year given."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: label founded in 1971 by Charles Tolliver and Stanley Cowell; released over 50 albums in the 1970s."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Label-level statement, accepted as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia Strata-East page: discography row gives catalogue SES 19754, no year column. Label confirmed from the page. Origin and vocal balance not addressed; the page says nothing about the sound or recording of this album. All three facts are about the label or list the album only by name, so the sourcing is thin.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

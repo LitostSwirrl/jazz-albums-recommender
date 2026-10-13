@@ -1,0 +1,45 @@
+{
+  "master_id": 458569,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text puts \"Guest drummer Bernard Purdie lays down the funk\" in the sentence directly after Lady Marmalade; credits list Bernard Purdy on drums without assigning tracks, so on-the-track is read from adjacency."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Fetched page is a NetEase mirror of the AllMusic review; byline Thom Jurek shown; sentence present."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "fania.com: \"This 1975 release on Vaya Records\"; credits line \"Vocals on Lady Marmalade - Tasha Thomas, Carl Hall, Barbara Maffey\" and no other vocal credit, which states where the vocals are (one of ten tracks). Country not stated on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 3160674,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page says 'There are moments that remind one of Allen's 70s work, but much of it is its own beast, being more of a piece with previous Jazz Is Dead releases by 70s legends'; the claim's 'rather than with Allen's own 70s work' slightly overstates."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Under the Radar (fetched via web.archive.org copy because the live site returns a Cloudflare 403): describes Jazz Is Dead as a label and the release as part of its series. Country, release year and vocals are not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

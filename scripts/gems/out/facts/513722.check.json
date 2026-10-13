@@ -1,0 +1,35 @@
+{
+  "master_id": 513722,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Brazil: Rolling Stone Brasil calls Bebeto a pioneer of samba-rock; Discogs country Brazil. 1977 and Copacabana: Slipcue heading. Vocal: Slipcue gives no vocal breakdown; Discogs credits empty.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

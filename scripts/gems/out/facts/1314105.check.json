@@ -1,0 +1,40 @@
+{
+  "master_id": 1314105,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Jazzman Records page (Africa Seven reissue listing): 'Funky Disco Music was Eko's third LP'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: 'Eko then cut his teeth making jazz funk and disco records in the mid-seventies'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: 'Punchy horns, afro rhythms and groovy bass (From Vicky Edimo) power this groover along'; this describes the title track."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'the Jazz-Funk-Disco hybrid Ndolo Embe Mulemadolo' (track 2)."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: 'Taking its cue from the age - Paris 1979 - Une Chanson Sans Paroles is a French power pop meets afro swing belter'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "The page is the Africa Seven reissue listing. It says 'we take a trip to 1979' (year supported loosely, no explicit release date). Paris appears only as a stylistic and period reference for one track and in Eko's training; the page says the team found Eko in Cameroun, so the recording country is not stated. Dragon Phenix is not mentioned. The page says nothing about singing or lyrics; the facts file's vocal_balance is unknown, consistent with that.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

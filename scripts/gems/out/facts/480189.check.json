@@ -1,0 +1,45 @@
+{
+  "master_id": 480189,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says 'newly reissued by Far Out Recordings'; the 2020 year comes from the article date (September 2, 2020) in the URL, not from the body text."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page spells it 'Richard Rogers'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Spectrum Culture: originally released 1976, reissued by Far Out Recordings; born Porto Alegre, moved to Minnesota in 1965; wordless vocals throughout. Page does not name T&M Productions.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

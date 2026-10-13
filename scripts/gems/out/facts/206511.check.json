@@ -1,0 +1,40 @@
+{
+  "master_id": 206511,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "the post credits Davis on sax and flute, Laboriel basslines, Palmar drums on the three songs Tragic Magic, Stick Buddy and Mardi Gras, which it calls excellent soul-jazz songs"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Post says If was Davis third album recorded in the U.S., Tomorrow Int'l, 1976. No mention of vocals or singers.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

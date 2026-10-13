@@ -1,0 +1,35 @@
+{
+  "master_id": 611854,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Turntable Lab: originally 1978, sessions in New York, billed as Japanese fusion, Japan import; the page names Great Tracks / Sony Japan as the 2026 reissue label, Alfa not mentioned (Discogs credits list Alfa). Page silent on vocals. Note: Discogs credits in shortlist_provisional list vocalists Deborah McDuffie, Frank Floyd, Lani Groves, Ullanda McCullough, Zachary Sanders, so vocal_basis ('no vocalist') is wrong.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

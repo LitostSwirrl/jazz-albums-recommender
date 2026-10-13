@@ -1,0 +1,35 @@
+{
+  "master_id": 302948,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Deezer says he returned to Poland; label is Polskie Nagrania Muza. Year: Polish Wikipedia gives Easy! (1975, Polskie Nagrania Muza - SX 1069); Deezer gives (1974), which reads as the recording year. Neither page describes Easy! itself or its vocals; the two instrument-year facts (2, 3) are about the artist, not the album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

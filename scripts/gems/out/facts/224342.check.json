@@ -1,0 +1,35 @@
+{
+  "master_id": 224342,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Jazzdisco heading: Synthesis, Arc (F) ZAL 2005, 1976; (F) is France. Vocal: page lists three lead and four background vocalists but gives no balance; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 4134325,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Dancing Vinyl copy (Mr Bongo notes, fetched with curl after WebFetch summarised only): 'having moved to Warsaw due to political unrest in their homeland of Belarus and the outbreak of war in Ukraine'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Copy: change the language 'from Russian ... to his native Belarusian'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Copy: 'Laid down directly to tape, these sessions featured prominent Brazilian musicians Sessa, Biel Basile, and Marcelo Cabral'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Copy: 'Rhodes parts were added by Chumak at Sven Wunder's studio in Stockholm'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Copy: 'KROK is not a Brazilian or MPB album. It blends the band's Eastern European roots with jazz, folk and global influences'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Copy: 'The cinematic library jazz of Voo Livre, with ghostly vocals sung by Ciça Góes and Ina'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country not covered as a record origin: page calls Belarus the band's homeland, says they resettled in Warsaw, and that the album was recorded in Sao Paulo, Warsaw and Stockholm on UK label Mr Bongo; Poland is neither stated nor contradicted as the origin. Year not covered: the shop listing gives no release year (ships from 15 Oct 2026 per the listing; sessions began late 2024). Label: Mr Bongo, SKU MRBLP318. Vocal balance: copy says 'nine songs' written in Belarusian and names vocal features (Tim Bernardes, Manami Kakudo, Ciça Góes and Ina).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

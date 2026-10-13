@@ -1,0 +1,45 @@
+{
+  "master_id": 539626,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "India: Wikipedia film page and Film Companion Bollywood list; Discogs country India. 1971: Wikipedia (4 June 1971) and Film Companion. Label: Wikipedia says Saregama, Film Companion says Saregama HMV; Discogs batch data lists Odeon and EMI Group. Mostly vocal: Wikipedia tracklist credits Asha Bhosle, Kishore Kumar, Lata Mangeshkar and Usha Uthup on every track.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

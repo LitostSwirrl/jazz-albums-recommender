@@ -1,0 +1,40 @@
+{
+  "master_id": 320095,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Worldwide Stereo page (2026 reissue copy) says \"In typical 1970s fashion, this soundtrack will surely satisfy fans of the jazz-funk and library music found on labels such as KPM and Music de Wolfe\"; claim wording acceptable."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Review text matches, but the review is of the Cinephile complete-score CD (15 tracks, 2006 review), not the original 1974 LP; claim only says a reviewer sorts the music, which holds."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "origin_country: Wikipedia Roy Budd calls him an English jazz pianist, which supports UK for the artist; but soundtrackcollector lists the first LP as Italian (Fonit Cetra ILS 9032, Italy, 1974) and a US Project 3 LP also 1974, so UK is the artist nationality and not the release country. original_year 1974 and label Fonit Cetra confirmed on soundtrackcollector (earliest listed release is a Dec 1973 Japanese 45rpm single, not an LP). vocal_balance: gullbuy states one female vocal track (Black Is Beautiful) among 15, but that is the Cinephile complete-score CD, not the 1974 LP, so the original LP vocal balance is not covered.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

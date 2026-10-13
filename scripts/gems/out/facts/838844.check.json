@@ -1,0 +1,40 @@
+{
+  "master_id": 838844,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Soundohm page is the Schema Records 2015 reissue write-up (SCEB 924LP2): it does not state a country, a 1974 date or the original label (Vedette appears only in connection with the separate High Tension series). Italy is plausible (Italian library LP, Italian rapper Fabri Fibra sample, Discogs lists Vedette Records Italy 1974) but not stated on the page. vocal_balance: page never mentions vocals; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

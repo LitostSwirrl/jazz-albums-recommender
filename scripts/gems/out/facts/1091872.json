@@ -1,0 +1,52 @@
+{
+  "master_id": 1091872,
+  "artist": "Black Flower",
+  "title": "Artifacts",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Belgium",
+  "original_year": 2017,
+  "original_label": "Sdban Ultra",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Qobuz biography and Force Exposure notes describe the music (Ethiopian folk melodies, improvisation) without mentioning singing; Discogs credits list instrumentalists only (including daf, ney, kaval, violin).",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Artifacts centered on Ethiopian folk melodies joined to skittering beats and soulful improvisation.",
+      "source_url": "https://www.qobuz.com/lu-de/interpreter/black-flower/2097141",
+      "quote": "2017's Artifacts centered on Ethiopian folk melodies joined to skittering beats and soulful improvisation"
+    },
+    {
+      "claim": "Artifacts followed the 'inbetweener' Ghost Radio by a few months; its music was influenced by a trip Nathan Daems took to Greece.",
+      "source_url": "https://www.qobuz.com/lu-de/interpreter/black-flower/2097141",
+      "quote": "The proper album Artifacts followed a few months later. Its music was influenced by Daems' nearly mystical trip to Greece earlier that year."
+    },
+    {
+      "claim": "Artifacts was the band's second album on Sdban Ultra, catalogue SDBANU 002.",
+      "source_url": "https://forcedexposure.com/Catalog/SDBANU.009CD.html",
+      "quote": "Receiving critical acclaim for their second album Artifacts (SDBANU 002CD/LP, 2017)"
+    },
+    {
+      "claim": "The label describes the debut Abyssinia Afterlife and Artifacts as steeped in psychedelics, mythical figures and ancient sounds.",
+      "source_url": "https://forcedexposure.com/Catalog/SDBANU.009CD.html",
+      "quote": "Artifacts bathed in an atmosphere of psychedelics, mythical figures, ancient sounds, and modern cultures"
+    },
+    {
+      "claim": "Saxophonist and flutist Nathan Daems, who plays Western, Turkish and Ethiopian flutes, founded the band in 2014; Texas-born cornetist Jon Birdsong is a member.",
+      "source_url": "https://www.qobuz.com/lu-de/interpreter/black-flower/2097141",
+      "quote": "Nathan Daems (Ragini Trio, Echoes of Zoo), a conservatory-educated composer and multi-instrumentalist, founded Black Flower in 2014."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.qobuz.com/lu-de/interpreter/black-flower/2097141",
+      "type": "other"
+    },
+    {
+      "url": "https://forcedexposure.com/Catalog/SDBANU.009CD.html",
+      "type": "shop"
+    }
+  ],
+  "notes": "Release year conflict: Discogs master gives 2016; Qobuz and Force Exposure both say 2017 (Ghost Radio is 2016, Artifacts a few months later; exact date not fetched). Qobuz and Force Exposure both call the band Belgian. Sources do not say vocals absent, hence INFERRED.",
+  "pass": 1
+}

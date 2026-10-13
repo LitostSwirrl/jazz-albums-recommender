@@ -1,0 +1,45 @@
+{
+  "master_id": 616862,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "trunkrecords.com refused the connection (WebFetch ECONNREFUSED, curl exit 7)."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Same host unreachable."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Same host unreachable."
+    },
+    {
+      "index": 3,
+      "result": "page_unreachable",
+      "detail": "Same host unreachable."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "BeatCaffeine lists Barbara Thompson on saxophones, flute and clarinet, Barry Morgan on drums, Fiachra Trench on keyboards."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "BeatCaffeine: only sold a few copies (rumor has the number around 10)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "BeatCaffeine calls it a British jazz-fusion album, London's Trunk Records. It calls it a '1978' album; the 1979 release year rests on the unreachable Trunk page (quote script found the text there), so it is not covered here. Label Hobo appears only on the Trunk page. Vocal: BeatCaffeine names no vocalists but does not say instrumental; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

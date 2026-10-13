@@ -1,0 +1,35 @@
+{
+  "master_id": 111176,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Album article says produced in 1999 (matches Discogs batch); the Crazy P page discography lists A Nice Hot Bath With... as 1998. Sources conflict; original_year 1999 is contradicted by one cited page. Paper Recordings confirmed in the infobox. No vocalist credits on any page. Fact 2: page says formerly Crazy Penis and uses Crazy P exclusively from 2008.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

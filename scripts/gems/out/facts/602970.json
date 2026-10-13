@@ -2,16 +2,47 @@
   "master_id": 602970,
   "artist": "Arawak",
   "title": "Accadde A.......",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Italy",
   "original_year": 1979,
-  "original_label": "Squirrel Records",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Guessed Wikipedia pages returned 404; Pino Minafra and Roberto Ottaviano Wikipedia pages (credited in the Discogs data) do not mention the album. No dedicated source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "original_label": "Squirrel Records (Edizioni Leonardi)",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "The Redi Edizioni Musicali label notes quoted on Turntable Lab say the album consists of twelve instrumental tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was first published in 1979 on Edizioni Leonardi's Squirrel Records label and is among the most sought-after library music LPs.",
+      "source_url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "quote": "Originally published in 1979 on Edizioni Leonardi's Squirrel Records label"
+    },
+    {
+      "claim": "The composer is Benito Simoncini, working under the pseudonym Arawak.",
+      "source_url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "quote": "The composer of this album tracks is Benito Simoncini, who appears here under the pseudonym Arawak."
+    },
+    {
+      "claim": "The album has twelve instrumental tracks, mainly jazz-funk, from relaxed acoustic-guitar arpeggio pieces to fast drum-break cuts with flute.",
+      "source_url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "quote": "consists of twelve instrumental tracks mainly jazz/funk-based"
+    },
+    {
+      "claim": "The label says the faster tracks evoke typical Italian 1970s detective films.",
+      "source_url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "quote": "evoking typical Italian detective 70s movies scenarios"
+    },
+    {
+      "claim": "The track Accadde a Bali has been sampled by numerous rap and hip-hop artists.",
+      "source_url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "quote": "The track 'Accadde a Bali' in particular has been sampled by numerous artists from the Rap/Hip Hop scene."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://turntablelab.com/products/arawak-accadde-a-vinyl-lp",
+      "type": "shop"
+    }
+  ],
+  "notes": "Library (sync) music LP counted as an original album. Text is the Redi Edizioni Musicali label blurb for the 2025 Record Store Day red-vinyl reissue as reproduced by Turntable Lab. Snowsovgethen blog post returned 401 on fetch, so its Madlib / Quasimoto claim is not used.",
+  "reject_reason": null,
   "pass": 1
 }

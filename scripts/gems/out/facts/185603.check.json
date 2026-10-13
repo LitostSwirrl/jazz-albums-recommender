@@ -1,0 +1,35 @@
+{
+  "master_id": 185603,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Label-level statement."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Label-level statement."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: Ridley born Indianapolis; Sum of the Parts listed as 1975 on Strata-East (SES 19759). No source describes the sound or vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

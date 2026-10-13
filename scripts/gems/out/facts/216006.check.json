@@ -1,0 +1,45 @@
+{
+  "master_id": 216006,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "Page (Music Mania product, label shown as Liuto Records) says \"This album marks the final collaboration between Piero Umiliani and Easy Tempo producer Rocco Pandiani\"; it never calls this an Easy Tempo reissue, so the claim wording adds the reissue attribution"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Seven45rpm: recorded the soundtrack in 1973, Zeudi in lead role as Maryam"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Seven45rpm: Italian single Bla Bla BBR 1338, Italy 1973; the two vocal recordings did not end up on the soundtrack LP. Music Mania lists label Liuto Records for the product but does not say whether that is the original 1973 label. Tracklist includes Cantata Per Maryam, no vocal credit found.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

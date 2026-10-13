@@ -1,0 +1,40 @@
+{
+  "master_id": 3943640,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page reads 'elegant pop-jazz arrangements'; the claim drops 'elegant', which does not change the meaning."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: based in Stockholm, Sweden tag; released September 26, 2025; 'more from Piano Piano Records' link (label not named outright in credits). Instrumentation described with no vocalist; tags include jazz-funk, rare groove, funk.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

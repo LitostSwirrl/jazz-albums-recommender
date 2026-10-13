@@ -1,0 +1,35 @@
+{
+  "master_id": 327250,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Guest oboe, bassoon and string players are listed, but the page does not describe the other lineup members as the Kurtalan Ekspres rhythm section (Kurtalan Ekspres appears only in a navbox link and an unrelated earlier-recording remark)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Turkish Wikipedia: 1981, Turkuola, 13-track list with one instrumental (Hamburger), backing vocalist on one track, Manco on vocals.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

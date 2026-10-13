@@ -1,0 +1,35 @@
+{
+  "master_id": 282749,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: film country Italy; film is 1974 but the page gives no release year or label for the soundtrack album (CAM not named). Track list credits vocals (Warren Wilson) on Bargain With The Devil only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

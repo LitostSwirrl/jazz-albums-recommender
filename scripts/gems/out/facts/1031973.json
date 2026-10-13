@@ -1,0 +1,47 @@
+{
+  "master_id": 1031973,
+  "artist": "Philip Catherine",
+  "title": "Stream",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Belgium",
+  "original_year": 1972,
+  "original_label": "Warner Bros. Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Discogs credits list guitar, electric piano, bass, drums and trombone only; neither fetched page mentions singing",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Stream was Philip Catherine's first record under his own name.",
+      "source_url": "https://jazzinbelgium.be/en/people/musicians/54/philip-catherine",
+      "quote": "In 1971 he made his first record under his name"
+    },
+    {
+      "claim": "That same year Jean-Luc Ponty asked Catherine to join his quintet.",
+      "source_url": "https://jazzinbelgium.be/en/people/musicians/54/philip-catherine",
+      "quote": "in 1971 Jean-Luc Ponty asked him to join his quintet"
+    },
+    {
+      "claim": "Wikipedia names Stream as Catherine's debut album.",
+      "source_url": "https://en.wikipedia.org/wiki/Philip_Catherine",
+      "quote": "He released his debut album"
+    },
+    {
+      "claim": "The Jazz in Belgium discography lists Stream on Warner 46049.",
+      "source_url": "https://jazzinbelgium.be/en/people/musicians/54/philip-catherine",
+      "quote": "STREAM ('70) Warner 46049"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jazzinbelgium.be/en/people/musicians/54/philip-catherine",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Philip_Catherine",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Year conflict: Jazz in Belgium says 1971 in prose and ('70) in its discography; Wikipedia and Discogs say 1972. Kept 1972 (Discogs master year, Wikipedia). Fact 3 quote is partial; the full Wikipedia sentence reads 'He released his debut album, Stream, in 1972.' Both sources are artist biographies, no album review found; one WebSearch found only retailer and biography pages (Guerssen page returned no text). Origin Belgium is the artist's base; Discogs pressing shown as France.",
+  "pass": 1
+}

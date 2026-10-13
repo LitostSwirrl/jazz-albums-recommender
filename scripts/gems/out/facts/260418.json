@@ -2,16 +2,41 @@
   "master_id": 260418,
   "artist": "Jackie Mittoo",
   "title": "Now",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Jamaica",
   "original_year": 1970,
   "original_label": "Studio One",
   "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "vocal_basis": "Discogs release 1135624 credits name Mittoo on organ and piano plus engineer and producer, with no vocalist listed; no written source describes the vocal content.",
   "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "No written source with album-specific content found. Tried: en.wikipedia Jackie_Mittoo (discography line only: 'Jackie Mittoo Now (Studio One, 1970), also released on Bamboo'), en.wikipedia Studio_One_(record_label) (no mention of the album), reggaecollector artist page and reggaetrain biography (no album entry), last.fm blocked. The shared web search quota ran out before any WebSearch for this album, so the three-query minimum was NOT met. Retry in pass 2 after the quota refills.",
+  "facts": [
+    {
+      "claim": "Wikipedia's Mittoo discography lists the album as Jackie Mittoo Now, issued on Studio One in 1970 and also on the Bamboo label.",
+      "source_url": "https://en.wikipedia.org/wiki/Jackie_Mittoo",
+      "quote": "Jackie Mittoo Now (Studio One, 1970) (also released on Bamboo label)"
+    },
+    {
+      "claim": "Soul Jazz's 2000 compilation The Keyboard King at Studio One drew tracks from this album alongside Keep on Dancing and Macka Fat.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Keyboard_King_at_Studio_One",
+      "quote": "Tracks are taken from Mittoo solo albums like Keep on Dancing (1969), Jackie Mittoo Now (1970), and Macka Fat (1971)."
+    },
+    {
+      "claim": "Mittoo was a member of the Skatalites and musical director of the Studio One label.",
+      "source_url": "https://en.wikipedia.org/wiki/Jackie_Mittoo",
+      "quote": "He was a member of the Skatalites and musical director of the Studio One record label."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jackie_Mittoo",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Keyboard_King_at_Studio_One",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Thin sourcing: no album-specific review or liner notes found. AllMusic (403 Cloudflare), Dusty Groove (403) and Bandcamp (challenge page) blocked. Third fact is artist context, not about this record. Wikipedia lists a Studio One 1970 release; Mittoo was based in Toronto from 1968 so recording location was not verified.",
+  "reject_reason": null,
   "pass": 1
 }

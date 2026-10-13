@@ -2,24 +2,49 @@
   "master_id": 278053,
   "artist": "Sun Ra Quartet  Featuring John Gilmore",
   "title": "New Steps",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "origin_country": "Italy",
+  "original_year": 1978,
+  "original_label": "Horo Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "The AllMusic review quoted on Wikipedia says 'When There Is No Sun' is the only track with vocals.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Horo Records was an Italian jazz label run by Aldo Sinesio, and its catalogue lists this title in the HDP series.",
-      "source_url": "https://en.wikipedia.org/wiki/Horo_Records",
-      "quote": "Horo Records was an Italian jazz record label, operated by Aldo Sinesio."
+      "claim": "It is a double album by Sun Ra's quartet, recorded in Italy in 1978 and originally issued on the Italian label Horo.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "recorded in Italy in 1978 and originally released on the Italian Horo label"
+    },
+    {
+      "claim": "It was recorded on 2 and 7 January 1978 at Horo Voice Studio in Rome.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "Recorded January 2 & 7, 1978 Horo Voice Studio, Rome"
+    },
+    {
+      "claim": "AllMusic's Sean Westergaard says the album comes from one of several sessions with this basic lineup in January 1978.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "New Steps is one of several albums done with this basic lineup in January of 1978"
+    },
+    {
+      "claim": "The program is Sun Ra originals plus two standards.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "There are two standards amongst a program of Ra originals"
+    },
+    {
+      "claim": "Moon People is the only track where Ra emphasizes synthesizer over piano.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "the only track where Ra emphasizes synthesizer over piano"
+    },
+    {
+      "claim": "Westergaard singles out Luqman Ali's understated drumming for holding things together.",
+      "source_url": "https://en.wikipedia.org/wiki/New_Steps",
+      "quote": "Luqman Ali's understated drumming really holds things together nicely"
     }
   ],
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Horo_Records",
+      "url": "https://en.wikipedia.org/wiki/New_Steps",
       "type": "wikipedia"
     },
     {
@@ -27,6 +52,6 @@
       "type": "discogs"
     }
   ],
-  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia's Horo Records page only lists 'HDP 25-26 Sun Ra Quartet featuring John Gilmore New Steps' with no prose on the album; the-temple.net, sunra.com and AllMusic gave nothing usable or returned 403. Discogs styles are Free Jazz and Soul-Jazz, so funk-family fit is also doubtful. Not confirmed: origin country, original year, vocal balance.",
+  "notes": "Origin country: Sun Ra's Arkestra was US-based; the quartet recorded and first released this album in Italy (Horo), so Italy is entered. Free jazz / soul-jazz, weak funk fit. AllMusic page itself blocked (403), so quotes are from the AllMusic review as reproduced on Wikipedia.",
   "pass": 1
 }

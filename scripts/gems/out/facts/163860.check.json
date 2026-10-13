@@ -1,0 +1,40 @@
+{
+  "master_id": 163860,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "thefindmag: album with his mentor Sadao Watanabe in 1978 called Hunt Up Wind."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "thefindmag: second track from the B-side, a sexy slow grooved jam written by Fukumura; Buckwild flip for O.C. Jewelz most famous."
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page says Watanabe 'joined the Yamaha Music Institute in 1966' and Fukumura 'attended the school while he was also a law student'. It does not say Watanabe helped set the school up."
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page quotes match, but nothing says White Clouds is on the closing side; the page does not give its side or position on the record."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: Hunt Up Wind with Sadao Watanabe (Flying Disk, 1978)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "musicismysanctuary credits Victor Musical Industries, Tokyo, recorded June 25 1978, printed in Japan; Wikipedia gives Flying Disk 1978 and Fukumura born in Tokyo. Vocal: no page states instrumental; inferred from credits and the mellow/Rhodes descriptions.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 3
+}

@@ -1,0 +1,43 @@
+{
+  "master_id": 1014425,
+  "artist": "Max Graef Band",
+  "title": "Dog",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Germany",
+  "original_year": 2015,
+  "original_label": "Money $ex Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "INFERRED: Resident Advisor lists the six-piece lineup as bass, drums, electric piano, sampler/effects/percussion, synths/percussion and guitar with no vocalist; the tracklist includes several tracks titled Skit, which suggests spoken bits, but no page describes them",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Dog is the Max Graef Band's debut LP, a six-piece fronted by bassist Max Graef.",
+      "source_url": "https://www.residentadvisor.net/news.aspx?id=32248",
+      "quote": "Fronted by bassist Graef"
+    },
+    {
+      "claim": "The lineup is Kickflip Mike on drums, Valentin Handrick on electric piano, Ludwig Labuzinski on sampler, effects and percussion, Alex Seidel on synths and percussion, and Gerry Franke on guitar.",
+      "source_url": "https://www.residentadvisor.net/news.aspx?id=32248",
+      "quote": "Kickflip Mike (drums), Valentin Handrick (electric piano), Ludwig Labuzinski (sampler/effects/percussion), Alex Seidel (synths/percussion) and Gerry Franke (guitar)"
+    },
+    {
+      "claim": "According to the label, the eight tracks came out of various free-wheeling studio sessions and convey the group's love of funk and appreciation of a good groove.",
+      "source_url": "https://www.residentadvisor.net/news.aspx?id=32248",
+      "quote": "conveys the group's shared love of funk and their \"finely honed appreciation of the good groove,\" according to the label"
+    },
+    {
+      "claim": "Money $ex Records, which released it on 14 December 2015, is run by Graef with Delfonic and Glenn Astro.",
+      "source_url": "https://www.residentadvisor.net/news.aspx?id=32248",
+      "quote": "Money $ex Records, which Graef runs alongside Delfonic and Glenn Astro"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.residentadvisor.net/news.aspx?id=32248",
+      "type": "press"
+    }
+  ],
+  "notes": "Single source: Resident Advisor news item, 17 November 2015, which is an announcement rather than a review. DJ Mag announcement (from search) returned 403 to both curl and WebFetch. The RA page does not say Berlin; origin Germany rests on the Discogs pressing country. Wikipedia has no article for the band. 1 WebSearch used.",
+  "pass": 1
+}

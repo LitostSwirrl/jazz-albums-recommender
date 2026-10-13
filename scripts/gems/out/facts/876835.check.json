@@ -1,0 +1,40 @@
+{
+  "master_id": 876835,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "NTS bio: Rio de Janeiro; Black Soul Brothers 1977. NTS lists Black Soul Brothers under 'Underground 1977' (tag) while the bio says Copacabana Records invited him to record it; the file's label Underground matches the tag.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

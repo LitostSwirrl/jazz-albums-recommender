@@ -1,0 +1,40 @@
+{
+  "master_id": 62262,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Sticky Black Tarmac gives the film as 1974 (the LP date on the page is a 2025 reissue); vendor listed is Schema; no country or Sound Work Shop mention (Discogs batch: Italy, 1974, Sound Work Shop). Page describes jazz/funky moods with instrumental ballads.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

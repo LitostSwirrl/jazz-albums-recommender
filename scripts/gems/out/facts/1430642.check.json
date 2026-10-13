@@ -1,0 +1,40 @@
+{
+  "master_id": 1430642,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Blue Note and uDiscover: released 28 September 2018 on Blue Note (his fifth Blue Note album); 12 Bill Withers songs with Lalah Hathaway guesting. Recorded at Capitol's Studio B, but the pages do not state James's country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

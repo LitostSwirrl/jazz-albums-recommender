@@ -2,32 +2,60 @@
   "master_id": 344353,
   "artist": "Piero Piccioni",
   "title": "Il Dio Sotto La Pelle (The Original Complete Motion Picture Soundtrack)",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
   "origin_country": "Italy",
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "Discogs credits list Catherine Howe (Vocals) on the Easy Tempo release (https://www.discogs.com/release/1341089); no written source found describing the vocal content.",
-  "is_original_album": null,
+  "original_year": 2000,
+  "original_label": "Easy Tempo",
+  "vocal_balance": "mixed",
+  "vocal_basis": "The Vinyl Factory says the score features vocals from Catherine Howe and Edda Dell'Orso; the HHV review describes a sung opening track and instrumental passages elsewhere. No track-by-track count was found.",
+  "is_original_album": true,
   "facts": [
     {
-      "claim": "The song It's Possible from Il Dio Sotto la Pelle was sampled by Hollywood JB for DJ Khaled's Jermaine's Interlude.",
-      "source_url": "https://en.wikipedia.org/wiki/Piero_Piccioni",
-      "quote": "The song \"It's Possible\" from \"Il Dio Sotto la Pelle\" was sampled by Hollywood JB for DJ Khaled 's \"Jermaine's Interlude\""
+      "claim": "The album was first released in 2000 through Easy Tempo.",
+      "source_url": "https://www.thevinylfactory.com/news/ipiero-piccioni-new-reissue-dio-sotto-la-pelle-vinyl",
+      "quote": "First released in 2000 via Easy Tempo"
     },
     {
-      "claim": "Wikipedia's filmography lists the 1974 film God Under the Skin (Carlo Alberto Pinelli, Folco Quilici) with a Quartet Records release, QR471, 2021.",
-      "source_url": "https://en.wikipedia.org/wiki/Piero_Piccioni",
-      "quote": "1974 God Under the Skin Carlo Alberto Pinelli , Folco Quilici Quartet Records / QR471 / 2021"
+      "claim": "The Vinyl Factory credits vocals to Catherine Howe and Edda Dell'Orso.",
+      "source_url": "https://www.thevinylfactory.com/news/ipiero-piccioni-new-reissue-dio-sotto-la-pelle-vinyl",
+      "quote": "features vocal from from English singer-songwriter Catherine Howe and Italian singer Edda Dell’Orso"
+    },
+    {
+      "claim": "The later reissue was remastered from the original master tapes and added 12 previously unreleased tracks.",
+      "source_url": "https://www.thevinylfactory.com/news/ipiero-piccioni-new-reissue-dio-sotto-la-pelle-vinyl",
+      "quote": "remastered from the original master tapes, and includes 12 previously unreleased tracks"
+    },
+    {
+      "claim": "HHV Mag says the opening track It's Possible is sung by the then 24-year-old Catherine Howe.",
+      "source_url": "https://hhv-mag.com/review/piero-piccioni-ost-il-dio-sotto-la-pelle-2/?lang=en",
+      "quote": "the then 24-year-old Catherine Howe sings about the original pleasure of roaming through nature"
+    },
+    {
+      "claim": "The HHV reviewer says that when the listening gets too easy, Piccioni adds jazz chords and the music turns atonal or funky.",
+      "source_url": "https://hhv-mag.com/review/piero-piccioni-ost-il-dio-sotto-la-pelle-2/?lang=en",
+      "quote": "If the listening experience becomes too easy, he intersperses jazz chords, you are in danger of sinking into the lounge cushion, it becomes either atonal or funky"
+    },
+    {
+      "claim": "HHV places the score alongside Piero Umiliani as the other great Piero of Italian film music.",
+      "source_url": "https://hhv-mag.com/review/piero-piccioni-ost-il-dio-sotto-la-pelle-2/?lang=en",
+      "quote": "alongside Piero Umiliani, the other great Piero of Italian film music"
     }
   ],
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Piero_Piccioni",
-      "type": "wikipedia"
+      "url": "https://www.thevinylfactory.com/news/ipiero-piccioni-new-reissue-dio-sotto-la-pelle-vinyl",
+      "type": "press"
+    },
+    {
+      "url": "https://hhv-mag.com/review/piero-piccioni-ost-il-dio-sotto-la-pelle-2/?lang=en",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/1341089",
+      "type": "discogs"
     }
   ],
-  "notes": "Only the composer's Wikipedia page was read. No album-specific written source found and the original 1974 release (label, whether an LP was issued at the time) is unconfirmed; the Discogs master here is the 2000 Easy Tempo 'Original Complete Motion Picture Soundtrack' CD, whose relationship to any original LP is unknown. Web searches for this album were refused by the shared session search limit, so fewer than three real queries were run. Needs a second pass.",
+  "notes": "Borderline is_original_album: a 1974 documentary score first issued as an album in 2000 (Easy Tempo, 'original complete soundtrack'); counted true as a complete score recorded as one work, not a compilation of singles. Film attribution differs between sources (HHV: Folco Quilici and Carlo Alberto Pinelli; Vinyl Factory: Luigi Polidoro), so the film director is left out. Weak fit for an instrumental funk guide (lounge, soul-jazz, vocal tracks).",
   "pass": 1
 }

@@ -2,16 +2,42 @@
   "master_id": 287777,
   "artist": "Keith Papworth",
   "title": "Hard Hitter",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "United Kingdom",
+  "status": "ok",
+  "origin_country": "UK",
   "original_year": 1975,
   "original_label": "Music De Wolfe",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia has no Keith Papworth article; the Music De Wolfe article does not mention the album. No dedicated source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Jazzman calls it Papworth's unsung instrumental funk magnum opus and lists the genre as Instrumental.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It began as an obscure library music record by Keith Papworth for Music De Wolfe, the label created by Dutch composer and oboist Meyer De Wolfe.",
+      "source_url": "https://jazzmanrecords.co.uk/keith-papworth-hard-hitter",
+      "quote": "At first an obscure library music curio made by Keith Papworth under the aegis of Music De Wolfe"
+    },
+    {
+      "claim": "Jazzman describes it as Papworth's unsung instrumental funk magnum opus that long flew under the radar.",
+      "source_url": "https://jazzmanrecords.co.uk/keith-papworth-hard-hitter",
+      "quote": "long flew under the radar as Papworth's unsung instrumental funk magnum opus"
+    },
+    {
+      "claim": "The record was reissued in 2022 by Fat Beats, and again by Dynamite Cuts.",
+      "source_url": "https://jazzmanrecords.co.uk/keith-papworth-hard-hitter",
+      "quote": "until it was reissued in 2022 by Fat Beats, and again now by Dynamite Cuts"
+    },
+    {
+      "claim": "Jazzman calls it a favourite sample source for beatmakers.",
+      "source_url": "https://jazzmanrecords.co.uk/keith-papworth-hard-hitter",
+      "quote": "cementing its legacy as a favourite sample source for beatmakers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jazzmanrecords.co.uk/keith-papworth-hard-hitter",
+      "type": "label"
+    }
+  ],
+  "notes": "Source is the Dynamite Cuts (Jazzman) product page for a 2023 7-inch single (cat. 7135, Hard Hitter b/w Decisive Action), whose text describes the 1975 De Wolfe library LP. The year 1975 comes from Discogs; the page itself gives no original year. A web-search summary mentions Dynamite Cuts and Fat Beats reissues and a Monty Python credit that were not on the fetched page and are not used.",
+  "reject_reason": null,
   "pass": 1
 }

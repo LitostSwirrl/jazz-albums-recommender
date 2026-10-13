@@ -1,0 +1,40 @@
+{
+  "master_id": 132649,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Quote covers students/graduates and ex-Beat Combo members; the page also states 1971, Santiago and direction by Sergio Arellano."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Spanish Wikipedia: founded in Santiago, 1971; discography lists Combo Xingu (1971) and Xingu (1972); DICAP and IRT listed as labels but the page does not say which label issued the 1972 album. Vocalist Fernando Fiori 1972-1973; no vocal/instrumental breakdown.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

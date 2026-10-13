@@ -1,0 +1,35 @@
+{
+  "master_id": 2597225,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: band from San Diego, California; A Town Called Earth 1997 on Greyboy Records (2022 reissue by Knowledge Room). No vocals mentioned.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

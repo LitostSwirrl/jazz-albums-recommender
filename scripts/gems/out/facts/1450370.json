@@ -1,0 +1,57 @@
+{
+  "master_id": 1450370,
+  "artist": "Maisha",
+  "title": "There Is A Place",
+  "status": "ok",
+  "origin_country": "United Kingdom",
+  "original_year": 2018,
+  "original_label": "Brownswood Recordings",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: the Bandcamp credits list only instrumentalists (drums, sax/flute, guitar, piano, bass, percussion, strings, harp) and the notes describe five instrumental pieces with no mention of singing.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was recorded over three days in mid-2018.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "It was recorded across three days in mid-2018."
+    },
+    {
+      "claim": "The tracks grew out of the group's live sets over the previous year or two.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "The songs have grown out of their live sets over the past year or two"
+    },
+    {
+      "claim": "Osiris draws on Egyptian mythology via old books drummer Jake Long found at his grandparents' house.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "On ‘Osiris’, the track’s beguiling melodies are framed in terms of Egyptian mythology, imagery prompted by old books that Long found in his grandparents’ house"
+    },
+    {
+      "claim": "Eaglehurst Place refers to a house share with musical peers including Joe Armon-Jones, Femi Koleoso and Rosie Turton.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "is reference to a house share with musical peers like Joe Armon-Jones, Femi Koleoso and Rosie Turton"
+    },
+    {
+      "claim": "The notes place the band in the spiritual jazz line of Pharoah Sanders and say they mix in influences from jazz to Afrobeat.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "channelling the greats like Pharoah Sanders, while filtering their own influences – which range from jazz to Afrobeat"
+    },
+    {
+      "claim": "The credits say it was recorded, mixed and produced at Soup Studios by David Holmes.",
+      "source_url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "quote": "Recorded at Soup Studios by David Holmes Mixed and Produced at Soup Studios by David Holmes and Jake Long"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://maisha.bandcamp.com/album/there-is-a-place",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://www.discogs.com/release/12769670",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Bandcamp page of the band (about text and credits; release date November 9, 2018). The page lists Brownswood Recordings under 'more from' but the label for the original release is from Discogs. Brownswood bandcamp album URL returned 404. Wikipedia has no Maisha article.",
+  "reject_reason": null,
+  "pass": 1
+}

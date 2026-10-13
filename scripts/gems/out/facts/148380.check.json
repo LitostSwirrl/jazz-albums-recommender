@@ -1,0 +1,45 @@
+{
+  "master_id": 148380,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Hovan (All About Jazz): the two Muse titles were 'both culled from sessions in June and November of 1973'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Hovan: 'The more divergent of the two records, Dom's self-titled set explores a rich tapestry of moods and hints at his many influences'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Hovan: 'The centerpiece is clearly the one-man show Romao puts on for Braun-Blek-Blu, where multi-tracking allows him to become his own samba section'."
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Hovan: 'Family Talk features some lovely flute work and crisp harpsichord provided by Joao Donato'. The same page's personnel list credits Lloyd McNeill on flute and Joao Donato on piano; the claim 'flute work and harpsichord by Joao Donato' can be read as Donato on flute. Reword as flute work and harpsichord, harpsichord by Donato."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Smith (All About Jazz): 'Joe Beck's wah-wah guitar on Dom's Tune at some point progresses from isolated notes to funky moist strumming'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Hovan: 'At the time of these Muse dates, Romao was working with Weather Report'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country not covered. Year not covered: reviews date the sessions to 1973 and review the 1999 32 Records reissue; the original LP year is not given. Label: Hovan refers to 'the two Muse titles' and 'these Muse dates'. Vocal balance not covered for this album: Smith mentions 'scant vocals' and gives Shake, which belongs to Spirit of the Times, as the example; Hovan mentions no vocals; 'mostly instrumental' is inferred. Both reviews cover the combined reissue, which includes this self-titled album.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

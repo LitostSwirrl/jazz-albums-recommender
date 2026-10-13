@@ -1,0 +1,45 @@
+{
+  "master_id": 3397651,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp: Location New York, released February 23, 2024, \"more from Colemine Records\". Karma Chief Records (the facts-file label) is not named on the page; Discogs credits list Karma Chief, Colemine and Ghostload Sound as labels. vocal_balance: no singer credited and none mentioned; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

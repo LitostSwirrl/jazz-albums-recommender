@@ -1,0 +1,45 @@
+{
+  "master_id": 1053854,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "OffBeat: 'Originally released as a part of Rhino's 2003 compilation, Allen Toussaint: The Complete Warner Recordings'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "OffBeat: 'Recorded during a 1975 concert in Phialdelphia, the 180-gram LP includes classics like Southern Nights and Brickyard Blues'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "OffBeat (dated 15 April 2016, Record Store Day 2016 piece): 'liner notes by singer/songwriter Billy Vera'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "No Depression: 'RSD 2016 brought forth Allen Toussaint's Live in Philadelphia 1975'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "No Depression: 'Toussaint starts with \"Pine Top Boogie Woogie\", morphs into \"Java,\" then \"Girl of My Dreams,\" and finally \"Honky Tonk\"' (four-song medley)."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "No Depression: 'The medley also contains cracking sax from Gary Brown'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: 1975 concert in Philadelphia, New Orleans artist. year: OffBeat says originally released in Rhino's 2003 compilation. label: pages say Rhino compilation, not Rhino Handmade, and name no label for the 2016 LP. vocal_balance: OffBeat tracklist includes Allen and Gary Brown Medley and Allen's Closing Remarks; no page states vocal balance; 'mixed' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

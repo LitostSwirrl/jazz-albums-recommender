@@ -1,0 +1,50 @@
+{
+  "master_id": 49126,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Pass. Page spells the De La Soul song 'A Rollerskating Jam Named Saturday'; claim uses 'Saturdays'. Same sentence supports the sampling."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Origin: vinyl.com says Florida; Discogs country US. Year 1978: Discogs; vinyl.com cites the 1978 liner notes. Label Sun Glo Records Inc.: Discogs labels only, no cited page names it (Turntable Lab shows a Luv N' Haight 2014 reissue, Sound Shelter a P-Vine 2023 reissue). Vocal: Sound Shelter marks only track 8 as instrumental, no source states the split.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

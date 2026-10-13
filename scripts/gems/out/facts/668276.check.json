@@ -1,0 +1,45 @@
+{
+  "master_id": 668276,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Forced Exposure: originally released 1974, original Brazilian version Fermata 1974, Brazilian arranger; 'dabadaba vocals' on one cut, otherwise guitars, flute, percussion. Wikipedia infobox gives label Continental, release 14 May 1974 (fact 4); facts file field says Fermata. Conflict between the two pages on label is unresolved.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

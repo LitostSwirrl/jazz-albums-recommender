@@ -1,0 +1,45 @@
+{
+  "master_id": 121775,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Turntable Lab: original release year 1979, originally released on French label Palm; Lancaster heard on flute, piano and even vocals (minor). Fact 5: the phrase \"full of blues and soul\" sits in the same sentence as the two track titles.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

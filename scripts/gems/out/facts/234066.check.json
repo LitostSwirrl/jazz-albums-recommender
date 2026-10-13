@@ -1,0 +1,45 @@
+{
+  "master_id": 234066,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp 2015 Africa Seven edition titled \"Jake Sollo\""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "released July 9, 2015"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Source page is the Africa Seven Bandcamp release titled \"Jake Sollo\" (1979, produced for Pye / Disques Esperance, London) on which Show Me How is track 7; treated as the same 1979 album as master Show Me How (Discogs labels include Taretone, Tabansi, Pye Studios) but the page does not use the title Show Me How. Taretone not mentioned. Nigerian musician per page. Page lists no vocal credits; Discogs credits give Sollo on vocals plus backing vocalist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

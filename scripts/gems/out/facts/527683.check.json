@@ -1,0 +1,45 @@
+{
+  "master_id": 527683,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: no cited page states the country. Splinters & Candy calls Benini Italian-born and Berlin-based and tags the post Germany; Discogs country is Germany; willwork4funk says recorded between Germany and Italy. Italy is unconfirmed. Year 2013: all three pages are dated March 2013. Label Agogo: willwork4funk, Splinters & Candy, The Ear. Mixed: The Ear says the first four tracks carry Anthony Joseph's voice, Sara Syed (page spelling) adds the conventional soul quotient, and the juiciest funk is in instrumental passages.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

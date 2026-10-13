@@ -1,0 +1,45 @@
+{
+  "master_id": 989449,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "LFLM: 'holed up in the fantastic Studio G, with venerable engineer Joel Hamilton at the helm', after returning to Brooklyn to record."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "LFLM: 'Lettuce themselves produced Crush'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "LFLM attributes 'We recorded analog, live to 2 inch tape' to saxophonist Ryan Zoidis."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "LFLM attributes 'we cut it live and did very little overdubbing' to Ryan Zoidis."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Daily Vault: 'While vocals are sparse here, they do make an appearance on Sounds Like A Party'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Daily Vault: the album 'sat at the top spot on the U.S. Jazz Albums chart'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Recorded in Brooklyn (LFLM) and charting on the US Jazz Albums chart (Daily Vault) support the United States; country is not named as such. Daily Vault lists label Lettuce Records and year 2015; LFLM review is dated November 2015. LFLM names Nigel Hall on Sounds Like a Party and Alecia Chakour on He Made a Man Out of Me as the vocal leads; Daily Vault says vocals are sparse and mentions brief instrumental interludes.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

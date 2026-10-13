@@ -1,0 +1,61 @@
+{
+  "master_id": 529042,
+  "artist": "Junior Mance",
+  "title": "With A Lotta Help From My Friends",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1970,
+  "original_label": "Atlantic",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Wikipedia's personnel list (piano, guitar, electric bass, drums) and seven-track list show no vocalist; DownBeat describes a quartet; Discogs credits list no singer.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is a rock/jazz/funk fusion album by pianist Junior Mance released on Atlantic in 1970.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "is a rock/jazz/funk fusion album by jazz pianist"
+    },
+    {
+      "claim": "Wikipedia's infobox gives the recording dates as March 16 to 19, 1970 at Atlantic Studios, New York City.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "March 16–19, 1970"
+    },
+    {
+      "claim": "DownBeat says Mance led a quartet with guitarist Eric Gale, electric bassist Chuck Rainey and drummer Billy Cobham.",
+      "source_url": "https://downbeat.com/news/detail/remembering-junior-mance",
+      "quote": ", Mance led a quartet with guitarist Eric Gale, electric bassist Chuck Rainey and drummer Billy Cobham."
+    },
+    {
+      "claim": "Drummer Billy Cobham and bassist Chuck Rainey co-wrote Don't Rush Us with Mance.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "(Junior Mance, Billy Cobham, Chuck Rainey)"
+    },
+    {
+      "claim": "The track list includes a version of Spinning Wheel.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "Spinning Wheel"
+    },
+    {
+      "claim": "AllMusic gave the album three stars.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "Allmusic awarded the album 3 stars."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://downbeat.com/news/detail/remembering-junior-mance",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Junior_Mance",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Wikipedia album article; produced by Joel Dorn (Wikipedia infobox/category) and catalogued as Atlantic SD 1562. Track list includes Thank You (Falettinme Be Mice Elf Agin) by Sylvester Stewart (Sly Stone) and Never Say Naw by Percy Mayfield. Wikipedia infobox genre is Jazz; the article text calls it fusion.",
+  "pass": 1
+}

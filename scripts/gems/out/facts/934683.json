@@ -1,26 +1,22 @@
 {
   "master_id": 934683,
-  "artist": "Fela Ransome-Kuti* And His Africa '70",
+  "artist": "Fela Ransome-Kuti And His Africa '70",
   "title": "Fela Fela Fela",
   "status": "unsourced",
-  "reject_reason": null,
   "origin_country": "Nigeria",
   "original_year": 1970,
   "original_label": "His Master's Voice (EMI Nigeria)",
   "vocal_balance": "unknown",
-  "vocal_basis": "No written source found.",
-  "is_original_album": null,
+  "vocal_basis": "No written source describing the content found.",
+  "is_original_album": false,
   "facts": [],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Fela_Kuti_discography",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://www.discogs.com/release/3279171",
-      "type": "discogs"
     }
   ],
-  "notes": "Searched: three WebSearch queries on the exact title (with 'review', with 'EMI Nigeria', with 'His Master's Voice LP 1970 tracks'), plus Wikipedia (Fela Kuti, Fela Kuti discography, no Fela Fela Fela article), felakuti.com and Fela's Bandcamp (not listed). The only non-Discogs mention is the Wikipedia discography row: 1970, Fela Fela Fela, Fela Ransome-Kuti And His Africa '70, made by EMI Nigeria Ltd, His Master's Voice, with no description. A search snippet shows Album of the Year dating it 1969 (page not fetched). Whether it is an original album or a collection of singles is not established. Discogs and AllMusic pages could not be fetched.",
+  "notes": "Attempts: (1) WebSearch 'Fela Kuti Africa 70 Fela Fela Fela 1970 album Lonnie Bolden review' found only the Wikipedia discography row (1970, Fela Ransome-Kuti And His Africa '70, EMI Nigeria Ltd, His Master's Voice) with no description or track list; (2) WebSearch 'Fela Ransome-Kuti Fela Fela Fela HMV LP rare original Nigeria pressing' found nothing on this LP; (3) fetched Wikipedia Fela Kuti discography (row only), openedition and Vinyl Factory result pages (no mention); Bing/DuckDuckGo/Brave blocked or empty. is_original_album left false because it is unverified, not because it is known to be a compilation.",
+  "reject_reason": null,
   "pass": 1
 }

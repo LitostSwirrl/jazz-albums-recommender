@@ -2,16 +2,51 @@
   "master_id": 80966,
   "artist": "Eddie Russ",
   "title": "Fresh Out",
-  "status": "unsourced",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 1974,
+  "original_label": "Jazz Masters",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs release 2623601 credits list a keyboardist-led jazz band with horns and rhythm section and no vocalist; the fetched pages describe a jazz-dance and jazz-funk record without mentioning singing.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Rough Trade's listing says Russ's debut album was recorded in Detroit in 1974.",
+      "source_url": "https://shop.roughtrade.com/de/products/fresh-out-2",
+      "quote": "eddie russ's debut album 'fresh out' was recorded in detroit in 1974."
+    },
+    {
+      "claim": "The album features the group The Mixed Bag, which Russ assembled in 1972 from Detroit's local jazz community.",
+      "source_url": "https://shop.roughtrade.com/de/products/fresh-out-2",
+      "quote": "the mixed bag, which russ put together in 1972 from members of the local detroit jazz community"
+    },
+    {
+      "claim": "It first appeared on the independent Jazz Masters label and became Soul Jazz Records' debut release when they reissued it in 1992.",
+      "source_url": "https://shop.roughtrade.com/de/products/fresh-out-2",
+      "quote": "originally released on the independent jazz masters label, also later became the debut release for soul jazz records when they first released the album in 1992"
+    },
+    {
+      "claim": "Russ and the Mixed Bag followed it with two more jazz-funk albums in the mid-1970s.",
+      "source_url": "https://shop.roughtrade.com/de/products/fresh-out-2",
+      "quote": "eddie russ and the mixed bag released two more seminal classic jazz-funk albums"
+    },
+    {
+      "claim": "The deejay.de description of Russ says the album was recorded for Jazz Masters and includes the jazz dance classic The Lope Song.",
+      "source_url": "https://www.deejay.de/Larry+Nozero",
+      "quote": "His debut album 'Fresh Out' was recorded for the Jazz Masters label and includes the jazz dance classic 'The Lope Song'"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://shop.roughtrade.com/de/products/fresh-out-2",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.deejay.de/Larry+Nozero",
+      "type": "shop"
+    }
+  ],
+  "notes": "Rough Trade listing is for a digitally remastered reissue and its text is in lowercase on the page. Pittsburgh-born Russ based in Detroit. Larry Nozero (flute, soprano sax per Discogs credits) has a Qobuz bio crediting him with sessions for Eddie Russ, but that page does not name this album.",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source reached.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "The web search tool was unavailable (session search budget exhausted) so fewer than three search queries could be run; direct fetches of likely pages were tried instead. en.wikipedia 'Eddie Russ' is a football player; no musician page found. Provided Discogs data: Jazz Masters label, US, 1974, Soul-Jazz, Detroit-area players (Larry Nozero, Danny Spencer, Dan Yessian Jazz Horns).",
   "pass": 1
 }

@@ -1,0 +1,45 @@
+{
+  "master_id": 149596,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "metrotimes.com returns 403 to WebFetch and curl. Quote verbatim per script: 'a band, a record company and a magazine publication'; claim matches the quote."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Page unreachable. Quote verbatim per script: 'its nine cuts recorded in late 1973 and early 1974'; claim matches."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Page unreachable. Quote verbatim per script; claim matches the quote."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "HHV: 'the avant-garde jazz record inspired, composed and arranged by Phil Ranelin in 1974'; review is of the P-Vine reissue."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "HHV: 'the artists' association and label Tribe, which Phil Ranelin founded with Wendell Harrison in 1972'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "HHV: 'a piano that plays in loops, committed to percussive strokes' at the start of the album."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country not covered: HHV does not mention Detroit or the US. Year 1974: HHV says composed and arranged in 1974. Label: HHV calls The Time Is Now 'the manifesto of the artists' association and label Tribe', which implies Tribe without a release-credit line. Vocal balance not covered: HHV says the start of the album 'doesn't contain a single word' but not whether the rest has vocals; 'mostly instrumental' is inferred. Metro Times unreachable.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

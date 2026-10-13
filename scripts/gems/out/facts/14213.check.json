@@ -1,0 +1,35 @@
+{
+  "master_id": 14213,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'third studio album by Canadian turntablist Kid Koala, released on Ninja Tune in 2006'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: three rock-influenced Slew Test tracks later appear in different, extended form on The Slew's 2009 debut 100%."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: Marisa Brown, AllMusic, 4 of 5, 'a fun, informative celebration of Koala's decade of work, it's absolutely great'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: Okayplayer's Brian Hull: 'laden with blues, fuzzed out guitars, Dixieland, and more sampled dialogue than most records can boast in lyrics'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Kid Koala is Canadian; recorded at The Record Room in Montreal. year/label: 2006, Ninja Tune. vocal_balance: page does not address vocals; the Okayplayer line about sampled dialogue versus lyrics is suggestive only; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

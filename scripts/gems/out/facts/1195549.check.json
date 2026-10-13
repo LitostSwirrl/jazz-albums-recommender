@@ -1,0 +1,45 @@
+{
+  "master_id": 1195549,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page header shows Favorite France and post date is June 2017; page does not state the label name explicitly but describes the two-record reissue with English on record one and Croatian versions on disc two."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "OYE: originally released 1981 by PGP RTB (Belgrade), recorded fully in New York. Music Is My Sanctuary: bilingual album of disco and boogie songs, eight original tracks. OYE text says \"4 songs ready\" while Music Is My Sanctuary says eight original tracks (unreconciled, not part of any claim).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

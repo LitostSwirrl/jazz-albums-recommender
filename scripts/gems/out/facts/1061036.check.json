@@ -1,0 +1,45 @@
+{
+  "master_id": 1061036,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "The James Mason comparison appears on both Music Is My Sanctuary and Hardwax, but neither page attributes it to Soul Jazz; Soul Jazz is named only as the reissuing label. Reword to \"reissue press copy\"."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Hardwax lists exactly these seven tracks."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Music Is My Sanctuary: released in Nigeria in 1980, private press of 1000 copies, own label SKJ Records. Fact 0: also says it remains practically unknown outside Nigeria. Vocals not described on the pages; Marjorie Barnes lead vocal is from the Discogs batch.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 833019,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page contradicts itself on year: Orange House Records blurb says 'released quietly in 1979'; shop bullet says 'original release year: 1980'. Orange House Records appears as the 2023 reissue label ('music label: Orange House Records 2023'); the original label is not named. Japan implied by City Pop and artists, not stated outright.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

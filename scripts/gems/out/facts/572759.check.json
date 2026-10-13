@@ -1,0 +1,45 @@
+{
+  "master_id": 572759,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page says 'Paul and Bluey went their separate ways'; Paul 'Tubbs' Williams appears in the page's past-members list but the sentence itself says Paul."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Review: 'basically Incognito's 1982 follow up to this album under another name'; names Destination."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "UK: not stated on the cited pages as the album's country (incognito.london calls the band a great British story and names UK label Dome). Year: incognito.london says 'In 1983, Incognito went back into the studio to record their second album' (released as Behind the Mask by The Warriors), while a customer review on the jazz-funk page says 1982 follow-up; recording in 1983 conflicts with an original year of 1982. Label Ensign: udiscovermusic interview names Chris Hill and Ensign. Vocal: no cited page gives the vocal share.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 6
+}

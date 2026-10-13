@@ -1,0 +1,56 @@
+{
+  "master_id": 314847,
+  "artist": "Sven Libaek And His Orchestra",
+  "title": "Solar Flares",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Australia",
+  "original_year": 1974,
+  "original_label": "Peer International Library",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Discogs credits list only the composer; the shop pages describe 'spacey jazz exotica' and 'studio and jazz musicians' and do not mention singing.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The shop says Libaek made it in 1974 as a library recording for Peer International UK.",
+      "source_url": "https://soundohm.com/product/solar-flares-lp",
+      "quote": "1974 saw Sven Libaek embark on Solar Flares, an amazing library recording for Peer International UK"
+    },
+    {
+      "claim": "The shop calls it a companion piece to Inner Space.",
+      "source_url": "https://soundohm.com/product/solar-flares-lp",
+      "quote": "Possibly best described as the companion piece to Inner Space"
+    },
+    {
+      "claim": "It used the Qaser, an Australian-designed synthesizer that was a prototype of the Fairlight CMI sampler.",
+      "source_url": "https://soundohm.com/product/solar-flares-lp",
+      "quote": "featured the Australian designed synthesizer, the Qaser, a prototype of the first digital sampler, the Fairlight CMI"
+    },
+    {
+      "claim": "It was recorded in Sydney but only issued as a limited library pressing in the UK.",
+      "source_url": "https://soundohm.com/product/solar-flares-lp",
+      "quote": "Although recorded in Sydney, it only saw a limited library issue in the UK"
+    },
+    {
+      "claim": "The reissue label describes the sound as spacey jazz exotica played by Australian studio and jazz musicians.",
+      "source_url": "https://thee-roundtable.com/product/sven-libaek-solar-flares/",
+      "quote": "Reissue of the very rare 1974 Peer Library LP. 12 Tracks of Spacey Jazz Exotica Featuring the cream of Australian jazz and session musicians."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://soundohm.com/product/solar-flares-lp",
+      "type": "shop"
+    },
+    {
+      "url": "https://thee-roundtable.com/product/sven-libaek-solar-flares/",
+      "type": "shop"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sven_Libaek",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Library LP (Peer International, UK issue) by an Australia-based composer, recorded in Sydney; origin_country set to Australia, first pressing was UK library issue. Reissued by Votary Records (VOT007). Soundohm gives reissue year 2016 and Kudos lists 2019; not used. Styles on Discogs are Soul-Jazz/Space-Age; sources describe jazz exotica, not funk. Wikipedia page for Libaek does not mention this album. Naming of musicians not found.",
+  "pass": 1
+}

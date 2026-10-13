@@ -1,0 +1,40 @@
+{
+  "master_id": 445723,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Rough Trade: 'When Porter left to set up Eastbound Records in Detroit - as a branch of Westbound Records - Sparks followed'; same page places Sparks at Prestige (Weinstock's label) under Porter, so leaving Prestige is implied by context."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Rough Trade: joined Bob Weinstock's label at Porter's request in 1970 after working with Jack McDuff, Lou Donaldson and Reuben Wilson (Prestige named elsewhere on the page)."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Rough Trade: rhythm section Idris Muhammad, Sonny Phillips, Caesar Frazier, Wilbur Bascombe; horns Cecil Bridgewater (tenor sax) and John Faddis (trumpet)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Rough Trade: includes 'Whip! Whop!', the title track 'Texas Twister' and a rendition of the Four Tops' 'Ain't No Woman (Like The One I Got)'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Rough Trade: rediscovered by the acid jazz scene in the late 80s; brought to Europe to tour with the BGP All-Stars."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: no country named; Eastbound is in Detroit and Sparks is Texas-born, so US is implied by place names. year: 'recording Texas Twister in 1973 as his label debut'. label: Eastbound. vocal_balance: page does not say the album is instrumental or mention singing; value is inferred from the instrument listing.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,57 @@
+{
+  "master_id": 1053854,
+  "artist": "Allen Toussaint",
+  "title": "Live In Philadelphia 1975",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2003,
+  "original_label": "Rhino Handmade",
+  "vocal_balance": "mixed",
+  "vocal_basis": "INFERRED: sources describe a song-based concert set ('Southern Nights', 'Brickyard Blues') that also includes an instrumental-sounding piano and sax medley; no page says which tracks have vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "OffBeat says the recording was originally released in a 2003 Rhino compilation.",
+      "source_url": "https://www.offbeat.com/news/record-store-days-louisiana-offerings/",
+      "quote": "Originally released as a part of Rhino’s 2003 compilation"
+    },
+    {
+      "claim": "It was recorded at a 1975 concert in Philadelphia and includes 'Southern Nights' and 'Brickyard Blues'.",
+      "source_url": "https://www.offbeat.com/news/record-store-days-louisiana-offerings/",
+      "quote": "Recorded during a 1975 concert in Phialdelphia, the 180-gram LP includes classics like “Southern Nights” and “Brickyard Blues,”"
+    },
+    {
+      "claim": "The 2016 LP carries liner notes by Billy Vera.",
+      "source_url": "https://www.offbeat.com/news/record-store-days-louisiana-offerings/",
+      "quote": "liner notes by singer/songwriter Billy Vera"
+    },
+    {
+      "claim": "The LP was a Record Store Day 2016 release.",
+      "source_url": "https://nodepression.org/allen-toussaint-on-vinyl-new-from-1975/",
+      "quote": "RSD 2016 brought forth Allen Toussaint's Live in Philadelphia 1975"
+    },
+    {
+      "claim": "The reviewer singles out a four-song medley running from 'Pine Top Boogie Woogie' to 'Honky Tonk'.",
+      "source_url": "https://nodepression.org/allen-toussaint-on-vinyl-new-from-1975/",
+      "quote": "Toussaint starts with \"Pine Top Boogie Woogie\", morphs into \"Java,\" then \"Girl of My Dreams,\" and finally \"Honky Tonk\""
+    },
+    {
+      "claim": "Gary Brown plays saxophone on the medley.",
+      "source_url": "https://nodepression.org/allen-toussaint-on-vinyl-new-from-1975/",
+      "quote": "The medley also contains cracking sax from Gary Brown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.offbeat.com/news/record-store-days-louisiana-offerings/",
+      "type": "press"
+    },
+    {
+      "url": "https://nodepression.org/allen-toussaint-on-vinyl-new-from-1975/",
+      "type": "press"
+    }
+  ],
+  "notes": "Counted as an original album: one 1975 concert issued as a record (standalone from 2016, earlier in the 2003 box set The Complete Warner Recordings), with a few bonus tracks per OffBeat. original_year is the first release (2003); recording date is 1975. Label name 'Rhino Handmade' taken from the Discogs data; OffBeat says 'Rhino'. Dusty Groove, AllMusic and Discogs blocked fetches.",
+  "pass": 1
+}

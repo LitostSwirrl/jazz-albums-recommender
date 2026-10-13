@@ -1,0 +1,40 @@
+{
+  "master_id": 457801,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "electronique.it: Polydor released it only in Japan, as a 7-inch with two main themes and an LP with fifteen songs; about Deodato's film."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "The page carries the note 'Previously issued in 1979 on LP Polydor MPF 1234' on marked tracks, but nowhere mentions 2014 and does not call them bonus cues; the page footer shows only a 2018 shop copyright."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: Cipriani was also noted for his score of the 1979 film The Concorde Affair."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Italy: Wikipedia says Italian composer born in Rome. Year 1979 from the soundtrackcorner note (Polydor MPF 1234, 1979); electronique.it says Polydor Japan only. Vocal: pages call it a score with orchestral/synth cues but none states there are no vocals; inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

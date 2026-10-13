@@ -1,0 +1,40 @@
+{
+  "master_id": 2783930,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: Japanese electone player, The Word II (1975), Special Sound Series for Nippon Columbia. Soundohm: Vol. 2: The Word, Nippon Columbia 1975-1977. No page discusses vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

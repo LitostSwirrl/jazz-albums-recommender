@@ -1,0 +1,45 @@
+{
+  "master_id": 2637485,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp: 'a vibrant and verdant suite of multi-textural, jazz-laced psychedelic instrumental folk-funk'; debut album of Panama-born, Chicago-based drummer and DJ Daniel Villarreal."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'Villarreal named the collection Panama 77, an homage to his birth place and year.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: he DJs on 18th Street in Pilsen; '18th & Morgan' is 'an homage to that strip'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bandcamp text: Honer 'wrote string arrangements and recorded a Curtis Mayfield-style symphony of violins and violas'; per-track credits list her string arrangements and violin/viola; per-track 'Recorded by' lines name Ben Lumsdaine, but the album-level credits list Honer among recorders."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Fader: Uncanny 'draws heavily on the west African funk of the '70s and '80s, propelled by a percussive bassline from Chicano Batman's Bardo Martinez'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Fader: album 'was recorded between 2019 and now'; article dated 2022-03-16 in URL and text, so 2022 is implied rather than stated."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "country: Chicago-based artist and Chicago label (no explicit release country). year: Bandcamp 'released May 20, 2022'. label: International Anthem. vocal_balance: Bandcamp tags and text call it instrumental; the only track with vocals in the credits is Uncanny (Villarreal and Bardo Martinez backing vocals).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

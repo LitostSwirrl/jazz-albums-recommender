@@ -1,0 +1,45 @@
+{
+  "master_id": 487927,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page says 'In 1966 Fela Kuti was a jobbing musician... When Geraldo Pino came to town, it changed his life.' Quote is exact; 1966 is attached to Fela's situation, so Pino's arrival in 1966 is implied by context rather than stated. The claim paraphrases 'get my shit together' as 'get his act together'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Wax Poetics: Afro Soco Soul Live (1972) was the debut; Let's Have a Party cover is a portrait of a woman in an evening gown."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "P-Vine: second album released by EMI Nigeria in 1974 (2017 CD reissue listing). Music Is My Sanctuary: reviews Let's Have A Party (1974); names Heavy Heavy Heavy, Let Them Talk, Power To The People; 'extended call out to each Heartbeat'. Page does not describe vocals in detail. Pino's Sierra Leonean birth is not in the fetched pages; the album was made for EMI Nigeria.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

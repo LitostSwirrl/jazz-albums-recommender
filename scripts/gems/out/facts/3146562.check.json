@@ -1,0 +1,40 @@
+{
+  "master_id": 3146562,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Scratched Vinyl: Paris-born, Brooklyn-based, label Unity Records, year 2023, 'singer and songwriter', lyricism praised. Line of Best Fit: released 3 March 2023, lyrics about being a woman of colour in the United States. Fact 4: the guitar vamps and Latin percussion are on 'Dumpalltheguns'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

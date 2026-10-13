@@ -1,0 +1,40 @@
+{
+  "master_id": 237196,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp Daily: 'On the occasion of Khan's visit to Cairo in 1979, Hamdi rearranged some of his own compositions to feature the sitar player as a prominent soloist'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp Daily: 'the sitar and tabla, pillars of Indian music, comfortably coexist alongside the qanun, arghul, and ney of Egypt and the Middle East'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp Daily: 'a beautifully melodic and heavily percussive orchestral album featuring half a dozen hand-picked soloists improvising over centuries-old modal systems'; 'Hamdi sets real-time parameters for the instrumentalists'."
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Songlines says 'Khan and his uncredited tambura and tabla players are the guests here'. Magid Khan, the sitar player, is named and credited; the uncredited players are the tambura and tabla players. The claim lists 'the sitar and tambura players' as uncredited. The West Meets East comparison is supported."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Songlines: 'the album is not full of breaks (to sample) or tunes that club DJs favour'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "country: Bandcamp Daily 'recorded in Cairo', 'released exclusively in France'; Songlines: recorded in Cairo with Egyptian musicians. year: 1980 on both pages. label: Playa Sound is not named; pages name only Altercat (reissue). vocal_balance: Songlines 'The six entirely instrumental compositions here'.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

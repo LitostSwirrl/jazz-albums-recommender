@@ -1,0 +1,45 @@
+{
+  "master_id": 3879025,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Tobira: 'second studio album Ordinary Drugs on February 1st 2019', on his own label FHUO Records. The page is the Ordinary Drugs 2xLP listing (url slug is 'food')."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Tobira: 'his unique fusion of sunny house, soulful disco and space jazz'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Tobira: 'Formally trained on drums, bass, guitar and percussion', in the artist bio."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Chat Noir: 'fuses glowing jazz keys and lingering trumpet motifs with low slung beats'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Chat Noir: 'Guests like Wayne Snow add vocal pain to the forlorn and abstract ambiance of Underwater Memories'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Clash (Feb 2021 piece on a later single): 'Folamour had already begun moving away from the strictly sample-based sound of Umami when Ordinary Drugs dropped'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Clash calls him a 'French producer' and FHUO a 'French imprint'; Chat Noir lists the release as France. Year 2019 on both Tobira (Feb 1) and Chat Noir (Feb 15, France), the two dates differ by two weeks. Chat Noir names Wayne Snow on Underwater Memories, Mark Borgazzi on I Only Remember U When I Sleep and filtered vocal samples on These Are Just Places To Me Now, alongside non-vocal tracks, supporting mixed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

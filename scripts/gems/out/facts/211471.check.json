@@ -1,0 +1,40 @@
+{
+  "master_id": 211471,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Now-Again page (2009 reissue page); wording present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Now Toronto review by Tim Perlich dated March 21 2002"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Festivalinfo: 2001, small run on Soul-Fire Records, label folded before repress"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Festivalinfo calls the group a side project of the German collective Poets of Rhythm; Now Toronto names New York's Soul Fire label. Now-Again page gives no city or original year/label (it is a reissue page). Only one vocalist (Jeff Silverman) listed on Now-Again; no page describes vocal balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

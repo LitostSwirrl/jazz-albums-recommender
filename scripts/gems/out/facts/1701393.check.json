@@ -1,0 +1,40 @@
+{
+  "master_id": 1701393,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "SomehowJazz: 'John Coltrane's legendary producer Bob Thiele on work with great studio session musicians producing a feast of jazz funk'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Personnel line: 'Trumpet - Jon Faddis, Lew Soloff'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Personnel line: 'Drums - Wilby Fletcher, Charles Collins, Andy Newmark'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Personnel line: 'Arrangers - Horace Ott, Glenn Osser'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Second SomehowJazz page is about the track A Dream Deferred from the same album: 'released in 1977 by RCA Victor Records'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country not stated on either page. Year 1977 and label RCA Victor stated on the second page. Vocal balance not covered: pages list instrumentalists only and do not say the album is instrumental; 'instrumental' is inferred from the absence of a vocalist in the credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

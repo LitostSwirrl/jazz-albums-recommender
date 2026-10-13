@@ -1,0 +1,45 @@
+{
+  "master_id": 352475,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp (cited URL redirects to the band's own Bandcamp page): 'Heavily inspired by the sounds of 1970's West Africa, Ethiopia and the pioneering avant-garde jazz artists of the same period'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp: 'somewhere in between the heavy Afrobeat of Fela Kuti and the Ethio-Jazz of Mulatu Astatke'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: line-up 'comprises of a three piece horn section, 5 piece rhythm section and three percussionists'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: 'Later in 2011, they were signed to Freestyle records and saw the release of their debut album, Flight of the Ancients'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia ARIA table: 2011, Flight of the Ancients, Best World Music Album, Nominated."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Bandcamp: 'first echoed across the dance floors of Australia in late 2008'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: Wikipedia infobox Australia, Bandcamp Adelaide, Australia. Year: Wikipedia 24 June 2011, Bandcamp 'released June 27, 2011'. Label: Wikipedia Freestyle Records. Vocal balance: Bandcamp tags include 'instrumental'; Wikipedia lists no vocalist. Note the cited freestylerecords.bandcamp.com URL 301-redirects to theshaolinafronauts.bandcamp.com, so the page is the band's own, not the label's.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

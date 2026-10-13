@@ -1,0 +1,28 @@
+{
+  "master_id": 271366,
+  "artist": "Cut Chemist",
+  "title": "Sound Of The Police",
+  "status": "reject",
+  "reject_reason": "DJ mix of other artists' records (Wikipedia lists it under Cut Chemist DJ mixes), not an original album",
+  "origin_country": "United States",
+  "original_year": 2010,
+  "original_label": null,
+  "vocal_balance": "unknown",
+  "vocal_basis": "unknown: no page fetched describes vocal content",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "Wikipedia describes it as a 2010 DJ mix recorded with turntable, mixer and loop pedal.",
+      "source_url": "https://en.wikipedia.org/wiki/Cut_Chemist",
+      "quote": "It was recorded using a turntable, a mixer, and a loop pedal."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cut_Chemist",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Wikipedia discography section files Sound of the Police under DJ mixes, separate from studio albums. Bandcamp search page returned no usable results. Pitchfork and AllMusic reviews are cited there but were not fetched.",
+  "pass": 1
+}

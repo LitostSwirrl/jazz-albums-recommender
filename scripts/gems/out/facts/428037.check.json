@@ -1,0 +1,45 @@
+{
+  "master_id": 428037,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page quotes the sentence verbatim."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: 'came from Germany, Austria, Holland, England and America'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page says 'Sunbirds recorded eight tracks in one day'. Note the page also says only six made the album, so 'the eight tracks' of the claim means the recording session, which matches the page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'Luckily, Klaus Weiss had connections at BASF, one of Germany's biggest labels'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: 'At most, only a few thousand copies of Sunbirds were sold' and it 'sunk without trace'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page: a decision was made that Sunbirds would remain a studio project."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Munich-based band, BASF label, 1971 all stated in the opening sentence. The page never says the record is instrumental and never mentions singing; the track notes only describe instrumentation, so instrumental is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

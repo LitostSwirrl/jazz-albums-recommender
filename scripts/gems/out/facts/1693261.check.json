@@ -1,0 +1,40 @@
+{
+  "master_id": 1693261,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "NTS also calls de Grand IV the bandleader."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "NTS and Bandcamp: Miami FL, released April 12, 2016, Cosmic Chronic Records; Bandcamp lists no vocal credits but Discogs credits list four vocalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 1002039,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Bandcamp page text matches; the label link on the page is Westbound Records."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Forced Exposure (Be With reissue blurb): \"originally released in 1975\"; Bandcamp: released May 2, 1975, \"more from Westbound Records\", tag Indianapolis (country inferred from the city). vocal_balance: blurb says Funk It Down has an \"I can feel the funk\" vocal refrain and Summer Breeze is lushly instrumental, but it does not say the other four tracks are instrumental or have vocals; mostly instrumental is not stated. Forced Exposure returned 403 to WebFetch; read via curl.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

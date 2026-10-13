@@ -1,0 +1,45 @@
+{
+  "master_id": 53826,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "OkayAfrica: recorded in 1976 in London, originally released on Orbitone Records; slug and article are about the Secret Stash reissue and give 1976 as the album year (separate release year not stated). vocal_balance: page names vocalists on Afro-Funk but does not say how many other tracks have vocals or are instrumental, so mixed is not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

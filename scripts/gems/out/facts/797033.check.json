@@ -1,0 +1,45 @@
+{
+  "master_id": 797033,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "The Nomusa Xaba licensing sentence and the Matsuli Music remastered 2015 release are in adjacent sentences on the page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Far Out: 'During his time in America, Ndikho only recorded one album', released 1971, Trilyte label. Audiopile: original 1971 edition of 100 copies. Vocal: Audiopile mentions 'spiritual invocations' and 'wrenching soul' but neither page says whether tracks are sung; 'unknown' value is consistent but not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

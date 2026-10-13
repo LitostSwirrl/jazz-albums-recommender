@@ -1,0 +1,40 @@
+{
+  "master_id": 305060,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page says 1977 album, Brazilian, Black Rio. No label is named, so Polydor is not covered. Fact 3: page says 'The Cortes brothers', so Getulio is Gerson's brother. Vocals: page implies lyrics (political statements) but gives no balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

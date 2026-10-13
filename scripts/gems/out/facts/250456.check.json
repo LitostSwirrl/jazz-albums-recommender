@@ -1,0 +1,30 @@
+{
+  "master_id": 250456,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "WebFetch got 403; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same as fact 0; passage present as quoted."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia and Force Exposure place Allen in Nigeria and No Discrimination in 1979 (Wikipedia running text says recorded 1980, discography says 1979). Grandstar not named on any page. No page describes vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

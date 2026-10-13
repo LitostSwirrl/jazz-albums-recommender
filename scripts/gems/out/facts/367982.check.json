@@ -1,0 +1,40 @@
+{
+  "master_id": 367982,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page calls Hum Bewafaa Hargiz Na The, sung by Kishore Kumar, an evergreen song of this album."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Rahul Dev Burman page: 'Shalimar proved to be a box office bomb despite having melodious songs' (1978 context)."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Indian composer and Hindi film; film released 8 Dec 1978; soundtrack table assigns songs to Kishore Kumar, Lata Mangeshkar, Asha Bhosle, Mohammed Rafi, Usha Uthup. Neither Wikipedia page names the label or the soundtrack release year; Polydor and 1978 match the Discogs master data (labels Polydor, Polydor of India; year 1978, country India).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

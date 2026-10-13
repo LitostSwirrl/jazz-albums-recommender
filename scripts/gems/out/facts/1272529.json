@@ -1,0 +1,26 @@
+{
+  "master_id": 1272529,
+  "artist": "Ivan Ave",
+  "title": "Every Eye",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "Norway",
+  "original_year": 2017,
+  "original_label": "Jakarta Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "INFERRED: Scratched Vinyl's review of his next album describes him as an artist who raps and sings; Discogs credits for Every Eye list no instrumentalists; no fetched page describes this album's tracks.",
+  "is_original_album": true,
+  "facts": [],
+  "sources": [
+    {
+      "url": "https://scratchedvinyl.com/reviews/ivan-ave-double-goodbyes",
+      "type": "press"
+    },
+    {
+      "url": "https://www.besteveralbums.com/thechart.php?a=127524",
+      "type": "other"
+    }
+  ],
+  "notes": "No album-level written source found. Attempts: (1) WebSearch 'Ivan Ave Every Eye Jakarta Records 2017 album review' found no review; (2) WebSearch with producer names (Fredfades, Mndsgn, Sasac) surfaced a Jakarta Bandcamp page and a Kudos Records page, but both returned HTTP 404 to curl and to WebFetch; (3) fetched ivanave.bandcamp.com/music and jakartarecords.bandcamp.com/music (script-rendered, no album text); (4) fetched Scratched Vinyl review of Double Goodbyes (2020), which only mentions Every Eye as the previous album from three years earlier; (5) fetched Music Is My Sanctuary 2015 post on the single Machines (not this album); (6) fetched Newtone and Rush Hour listings for other Ivan Ave releases, no Every Eye text; (7) The Find Magazine interview page had no Every Eye text. Release year 2017 rests on Scratched Vinyl (Double Goodbyes in 2020, 'three years after') and BestEverAlbums (2017-11-10, search snippet). Genre is rap / jazzy hip-hop, so funk-family fit is doubtful.",
+  "pass": 1
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 778331,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Oye and Jazzman: Fable Records, Austin, Texas, debuted autumn 1975 (Discogs batch dates it 1976). Neither page addresses vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

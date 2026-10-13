@@ -1,0 +1,45 @@
+{
+  "master_id": 1380866,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Clash and Exclaim reviews (June 2018) place the recording in London (Abbey Road) but state no country. Clash calls 22a Tenderlonious's imprint but does not say the album came out on it; Exclaim lists the release as '(Independent)'. Neither review mentions a vocalist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

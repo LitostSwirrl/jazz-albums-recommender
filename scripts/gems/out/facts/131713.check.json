@@ -1,0 +1,35 @@
+{
+  "master_id": 131713,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Soul Express header reads 'UK Capitol 1982 / 2004' (the reissue); the page does not state the group's country, so the US origin is not covered but also not contradicted. Label Capitol and year 1982 shown; review refers to the singers' soulful vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

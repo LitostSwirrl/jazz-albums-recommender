@@ -1,0 +1,40 @@
+{
+  "master_id": 309550,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia discography: 1975, Polskie Nagrania Muza SX 1278; Polish musician. Facts 1-4 come from the Bandcamp page for the companion release Pretekst, which refers to 'that legendary album' released on LP in 1975 and says the orchestra was 'led by Jerzy Milian'. Bandcamp mentions a 'superb sounding vocal section' but no balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

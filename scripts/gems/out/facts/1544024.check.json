@@ -1,0 +1,45 @@
+{
+  "master_id": 1544024,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page says 'Featuring Simon Ljungman and Friends as a male choir'; it does not say the choir is led by Ljungman."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: Greg Foat London UK; released May 3, 2019; first solo album for Athens of the North; one guest singer (Kathy Garcia) and a male choir, no other vocals described.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

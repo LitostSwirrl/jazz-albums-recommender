@@ -1,0 +1,45 @@
+{
+  "master_id": 3297901,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Psychedelic Baby: 'Reminiscent of film scores from the 1960s and 70s'."
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Page says the artist worked with co-producer Timor Litzenberger 'to channel the influence of film composers such as Francois de Roubaix, Brian Bennet & David Axelrod'. This is press copy; it does not say the producer names these composers as influences."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: 'composer and photographer Felix Müller travelled the Atlantic coastline in the south of France with his analogue camera'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page, in the artist's own words: 'I wrote about 30 demos, kicked half of it'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Force Exposure (curl fetch after WebFetch 403): 'the music moves from dramatic cues to fragile romanticism'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Force Exposure: 'psychedelic spaciness, retro soul and hip-hop sensibilities informed by The Offline's extensive record collection'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Both pages place Müller in Hamburg (Germany is not named). Psychedelic Baby (Nov 2023): out November 3 via Root Records; Force Exposure lists label DEEPMATTER, release date 12/8/2023, 'Co-released with Root Records'. Neither page says the record is instrumental or mentions vocals or the Kimo Eiserbeck feature; the vocal basis in the facts file rests on a Sound Shelter tracklist not cited in the facts, so mostly instrumental is inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 5
+}

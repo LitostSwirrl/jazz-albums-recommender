@@ -1,0 +1,50 @@
+{
+  "master_id": 555238,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "US: Sound City Studios in Los Angeles; Discogs country US. 1976: Bandcamp Daily. Label Candor Records: Discogs labels only, the Bandcamp Daily page names only WeWantSounds as reissuer. Mostly vocal: Bandcamp Daily 'blazing funk chanteuse'; Discogs credits Jaye P. Morgan on lead vocals and eight backing vocalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

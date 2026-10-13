@@ -1,0 +1,40 @@
+{
+  "master_id": 436250,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "VEA: 'The album was based on the very successful 1971 stage dramatization of Yarbrough's one-woman/spoken word show'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "VEA: Billboard quote 'Yarbrough has stylish traces of Nina Simone and Gil Scott-Heron but her own style of singing and recitation ...are outstanding'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "VEA: best known for 'Take Yo' Praise', which Fatboy Slim remixed as 'Praise You' in 1998."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Craft/Universal Canada: 'the first-ever vinyl reissue of The Iron Pot Cooker--the 1975 LP'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Craft/Universal Canada: 'In 1971, Yarbrough wrote and starred in a one-woman, spoken-word show'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "country: no page names a country (African American Griot show title and Vanguard imply US only). year: 1975 on both pages. label: Vanguard (VEA label line; Craft 'since its 1975 release on Vanguard Records'). vocal_balance: Billboard via both pages: 'her own style of singing and recitation', 'Her songs are all thought provoking'; Craft: 'Part R&B, part street poetry'. No track count is given, so 'mostly vocal' rests on that description.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

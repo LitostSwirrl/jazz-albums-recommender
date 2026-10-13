@@ -1,0 +1,40 @@
+{
+  "master_id": 278598,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Verified in the HTML: the title piece Neptune carries the conga credit; Naima and others list personnel without conga."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "jazzdisco: Philadelphia sessions, Cobblestone CST 9010 dated 1972; personnel lists instruments only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 167866,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Reviewer hedges ('as far as I'm aware'); claim states it flatly."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Blog review does not give country, year or label. Vocal balance: review says the front line is 'predominantly composed of majestic vocal arrangements', 'creamy choral arrangements', with some instrumental solos (e.g. Moog in Next Please); qualitative, no track count.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

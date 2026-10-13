@@ -1,0 +1,45 @@
+{
+  "master_id": 493167,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin Nigeria: Wikipedia calls Fela a Nigerian composer, album recorded at Arc Studio, Lagos. Year 1971 and label African Sounds: Wikipedia infobox (Discogs master shows 1974 and African Songs Ltd, a later pressing). Vocal mixed: Wikipedia credits Fela on electric piano and vocals, two pieces of 15:15 and 12:56.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

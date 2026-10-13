@@ -1,0 +1,45 @@
+{
+  "master_id": 3270745,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "uDiscover: Richmond, VA, Concord Jazz, 6 October 2023. Vocal balance: uDiscover names Vanisha Gould as vocalist on the lead track I Can Say To You; In Search of Media names guest features on Eye Never Knew, MOVE (RIDE) and Turismo; no count of vocal tracks across the 17.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

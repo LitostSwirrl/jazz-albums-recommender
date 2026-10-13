@@ -1,0 +1,40 @@
+{
+  "master_id": 521767,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Japan: Rubadub and Ultimae call Better Days a Japanese avant-garde label and Takada Japanese; Discogs country Japan. 1981 and Better Days: Rubadub. Instrumental: neither page mentions vocals; Discogs credits list only marimba, vibraphone, gongs, tom tom, keyboards, percussion and programming.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

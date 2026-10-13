@@ -1,0 +1,35 @@
+{
+  "master_id": 89769,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Bandcamp artist page gives Berlin, Germany; Qobuz: Soul Center alias begun 1999, first album on W.v.B Enterprises. Bandcamp lists the album as SoulCenter*, release 1 January 1999. Vocal balance not addressed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 1014425,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "RA is a pre-release announcement ('will release Dog on December 14th, 2015'); claim says 'released it'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Origin: RA does not name a country. Year: announcement dated 17 Nov 2015 for release 14 Dec 2015. Label: Money $ex Records. Vocal balance: lineup lists no vocalist; the tracklist has several 'Skit' titles; page does not describe them; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

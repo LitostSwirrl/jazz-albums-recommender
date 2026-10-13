@@ -1,0 +1,45 @@
+{
+  "master_id": 436589,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "PopMatters calls it 'the first true song' after the intro 'Dial In'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: neither review states where it was made. Year: PopMatters 22 July 2012 and Okayplayer 19 July 2012 review it as a new album. Label: PopMatters header line reads 'Omniverse 2012-04-14' and tags 'BBE Music'; no page says BBE released it, so the label is unverified. Vocal balance: Okayplayer 'most of this album is instrumental'; PopMatters names vocal tracks (Back in Time, Shine) and an instrumental one (Come and Play in the Milky Night).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

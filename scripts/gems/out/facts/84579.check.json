@@ -1,0 +1,40 @@
+{
+  "master_id": 84579,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Page parenthetical 'who would later join Earth Wind and Fire in their early incarnation' follows only Louis Satterfield. Claim extends it to Myrick; page does not say so. Cosey/Agharta/Pangaea part is supported."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "musicmaniarecords: 1967 album, Chicago sound; turntablelab: original released in 1967 on Zulu Records. Musicmania mentions one vocal-led track (Motherhood) among four; overall balance not stated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

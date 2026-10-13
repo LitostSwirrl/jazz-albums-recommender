@@ -1,0 +1,40 @@
+{
+  "master_id": 57332,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Fail. The Kudos page says 'In 1974 Weldon released his In Harmony. These two tracks are high line early 70s Weldon' and that the 7-inch releases music from his Nodlow label; it never says 'Fat Mouth' is taken from In Harmony."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Pass on wording ('Turkish Bath' laid-back jazz groove, lead Rhodes), but the page does not tie the track to In Harmony either."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "US: Discogs country US; deejay.de calls Strata-East a legendary spiritual jazz outlet (no country stated). 1974 and Strata-East: deejay.de. Vocal: no cited page describes vocal content; Discogs credits show only production, engineering and design roles.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

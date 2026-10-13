@@ -1,0 +1,40 @@
+{
+  "master_id": 779321,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: American musician James Mtume, released 1977 (recorded 1974), Third Street Records. Vocal balance: Guardian quote says side-two tracks including Umoja have vocals from Jean Carne; personnel lists several vocalists; Body Sounds is a percussion piece; Sais is described only as lengthy.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

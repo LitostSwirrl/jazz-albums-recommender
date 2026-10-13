@@ -1,0 +1,40 @@
+{
+  "master_id": 303212,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Japan from 'the Japanese composer'; 1978 from 'originally released in 1978'; Electric Bird label stated in the reissue-series and catalog wording (King Record is the parent). No vocalist credits on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 202611,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "BBE Portrait Of Jenny page: \"After the fusion of Jazz, funk and Be-bop in the previous album\"; previous album is The Real Thing per the same page, so the claim is supported by context."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Sampler page credits Mike Longo Matrix as the sampled track, in a paragraph on Dizzy Gillespie The Real Thing; Matrix is track 2 on the album per Wikipedia."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: American trumpeter, recorded 1969 and originally released 1970 on Perception (PLP 002); track list marks track 4 Closer as both [vocal] and [instrumental] versions and marks no other track as vocal, no vocalist named in personnel. BBE pages confirmed separately (Portrait Of Jenny page and 2012 Perception sampler page).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

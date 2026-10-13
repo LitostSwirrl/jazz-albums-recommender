@@ -1,0 +1,40 @@
+{
+  "master_id": 572928,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Brazil: Slipcue calls it a landmark of Brazilian MPB; Discogs country Brazil. 1975 and Philips: Slipcue heading '(Philips, 1975) (LP)'. Vocal: Slipcue does not say; Discogs credits list Donato on lead vocals, Gilberto Gil on harmony vocals and As Gatas on backing vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

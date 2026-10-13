@@ -1,0 +1,40 @@
+{
+  "master_id": 327822,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Label: Wikipedia says the first album was published by Inner City in 1979 and MusicWeb reviews Inner City Records IC 1078 (copyright date 1980); neither page mentions Madonna Records, which appears only in the Discogs data. Year 1979 from Wikipedia (MusicWeb gives copyright 1980). Country: Chicago-based American per Wikipedia. Vocals: echo-chamber vocals on the opener, wordless vocals on Dandelion, keyboard-led tracks.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

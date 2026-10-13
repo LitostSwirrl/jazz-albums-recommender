@@ -1,0 +1,35 @@
+{
+  "master_id": 1016720,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Turntable Lab: original release year 1976, label Nippon Columbia, active in Japanese music world. Page is silent on vocals; Kayoko Ishu vocal credit is from the Discogs batch only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

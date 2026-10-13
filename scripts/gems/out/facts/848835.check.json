@@ -1,0 +1,35 @@
+{
+  "master_id": 848835,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "forcedexposure: Calabar/Oron, southeastern Nigeria; 1975; Voodoo Funk UK is the reissue label. Original label SESCULT not named. Vocal balance not stated beyond the artist fronting a band.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -2,16 +2,51 @@
   "master_id": 693285,
   "artist": "Donny Hathaway",
   "title": "Live At The Bitter End 1971",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
   "origin_country": "United States",
   "original_year": 2014,
   "original_label": "Rhino Records",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia's Donny Hathaway discography lists 'Live at the Bitter End, 1971' (2014, no chart data) and the 1972 album Live (recorded in part at The Bitter End on October 7, 1971), but gives no description of the 2014 release; Rhino, AllMusic and uDiscover pages returned 403 or 404. Whether it is a complete show or an assembly of tapes is unverified. original_year is the 2014 archival release, not the 1971 recording. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Soulmusic.com describes a concert album built around Hathaway's singing and interpretations of songs by Marvin Gaye, Carole King and John Lennon plus his own songs; Discogs credits list a rhythm section behind him.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The 10 tracks were not released until 2014, as part of a career-spanning box set.",
+      "source_url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "quote": "the 10 tracks heard on Live at The Bitter End 1971 did not see release until 2014, as part of a career-spanning box set"
+    },
+    {
+      "claim": "Soulmusic.com names guitarist Cornell Dupree, bassist Willie Weeks and drummer Fred E. White as the band.",
+      "source_url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "quote": "a crack band that included guitarist Cornell Dupree (who played on nearly all of Hathaway's self-titled sophomore album), legendary session bassist Willie Weeks and drummer Fred E. White"
+    },
+    {
+      "claim": "Soulmusic.com says the release keeps the running order of an actual Hathaway live set.",
+      "source_url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "quote": "the flow of an actual Hathaway live set is preserved"
+    },
+    {
+      "claim": "Arif Mardin is quoted praising the musicianship.",
+      "source_url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "quote": "The musicianship is fantastic,” said Arif Mardin"
+    },
+    {
+      "claim": "Jerry Wexler is quoted calling it funk in excelsis.",
+      "source_url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "quote": "I would call it ‘funk in excelsis"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://soulmusic.com/albums-black-history-donny-hathaway-live-bitter-end-1971/",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/5614207",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Borderline is_original_album: archival live set recorded 1971 at the Bitter End, first issued 2014 in a box set (standalone digital 2021); set presented in running order as one live album, so counted true. Mostly a vocal soul record, weak fit for an instrumental-lean funk guide.",
   "pass": 1
 }

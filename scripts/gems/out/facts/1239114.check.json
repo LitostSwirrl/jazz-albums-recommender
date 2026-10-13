@@ -1,0 +1,35 @@
+{
+  "master_id": 1239114,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page says Amsterdam-based label Music From Memory but gives no artist country or album release year (post dated 27 June 2017). No vocal description. Fact 0 and 1 are the label's words quoted by the reviewer, as the claim states.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

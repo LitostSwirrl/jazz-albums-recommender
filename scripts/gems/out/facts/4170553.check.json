@@ -1,0 +1,45 @@
+{
+  "master_id": 4170553,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: London, UK; released March 20, 2026, Strut Records. Tracklist features: Eniola on 1, 4, 9; Bootie Brown; Diawara (credited 'Fatouma' in the tracklist); M.anifest; Mr Williamz; Zawose Queens; Rushen on Threads; Armon-Jones on Rhythm Of You; Sunlight and Echoes no feature. The page's discography also shows a Chasing Shadows entry dated Oct 2025 (a single), separate from the album dated Mar 2026.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

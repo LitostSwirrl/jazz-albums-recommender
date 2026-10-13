@@ -1,0 +1,30 @@
+{
+  "master_id": 343017,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "The pages describe the 1968 French film and credit its music to Loussier; none mentions a soundtrack album, so the LP's year, label and vocals are not covered (1968 is the film's year). Loussier is French per French Wikipedia; Decca appears there only as his general label.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

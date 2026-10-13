@@ -1,0 +1,40 @@
+{
+  "master_id": 505058,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Brazil: OYE says he moved to Rio de Janeiro in 1946; Discogs country Brazil. 1977 and Copacabana (page spells Copacobana): OYE. Vocal: page calls him composer, singer and percussionist but gives no split; Discogs credits list backing vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

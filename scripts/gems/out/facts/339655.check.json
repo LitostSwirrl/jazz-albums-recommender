@@ -1,0 +1,40 @@
+{
+  "master_id": 339655,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Shop page: 1984 debut, Italy, sang in English, Survivor hit. Wikipedia: Italian singer born in Florence; discography lists the album as first album, 1984, but names no label (RCA appears only in the artist infobox). The shop page itself shows a 2025 Music on Vinyl reissue. WebFetch returned a truncated shop page; the full page was read with curl.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

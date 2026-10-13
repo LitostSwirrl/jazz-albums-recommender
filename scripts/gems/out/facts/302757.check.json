@@ -1,0 +1,40 @@
+{
+  "master_id": 302757,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: WDET gives Pittsburgh, Penn. Year: wegofunk says both Monument albums were made in 1976 but also dates Take A Look At Yourself to 1978, and WDET dates that one to 1978 and gives no year for See The Light, so 1976 rests on an internally inconsistent page. Label Monument stated on both pages. Vocals: the page names vocalists only for the other album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

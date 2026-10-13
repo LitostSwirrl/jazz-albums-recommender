@@ -1,0 +1,45 @@
+{
+  "master_id": 433905,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Vinyl Exchange: 'rare privately pressed solo LP in 1975'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Vinyl Exchange: 'Marshall handles synthesizer, electric piano, alto sax, flute, some percussion, and even some vocals on this recording'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Jazzman: 'an electric blend of spiritual jazz, rhythmic black psychedelia and far-out exotica'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Jazzman: 'instruments that Owen built himself', naming Hose-a-phone, Tube-phone, Ply-tar and Boonet."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "EIL: 'It was independently produced with no studio or label push or pressure'. 'No label involvement' is a slight tightening but is consistent with the quote and the 'US first private press' wording."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "EIL: 'Jazzman Gerald in the UK felt compelled to get the album officially reissued in 2012 as part of his Holy Grail series'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "EIL calls it a '1975 US first private press'; Vinyl Exchange gives 1975. No cited page names Aditi Records as the original label; the pages say private press, and name Jazzman only as the 2012 reissue label. Vinyl Exchange says Marshall plays 'even some vocals' but gives no track or count, so the vocal balance is inferred. The page title on EIL is 'Captain Puff In The Naked Truth'; Vinyl Exchange and Jazzman use 'The Naked Truth'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

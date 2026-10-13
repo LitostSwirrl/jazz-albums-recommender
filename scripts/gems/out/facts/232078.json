@@ -1,0 +1,47 @@
+{
+  "master_id": 232078,
+  "artist": "Gabor Szabo",
+  "title": "Belsta River",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Sweden",
+  "original_year": 1978,
+  "original_label": "Four Leaf Clover",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Wikipedia track list (24 Carat, Django, First Tune in the Morning, Stormy) and personnel list (two guitars, keys, bass, percussion, drums) include no vocalist; no source states explicitly that it is instrumental",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Szabo recorded it in Stockholm and it came out on the Swedish label Four Leaf Clover.",
+      "source_url": "https://en.wikipedia.org/wiki/Belsta_River",
+      "quote": "featuring performances recorded in Stockholm in 1977 and released on the Swedish Four Leaf Clover label"
+    },
+    {
+      "claim": "Wikipedia gives the session dates as 6 and 7 January 1978 at Europa Film Studio in Stockholm.",
+      "source_url": "https://en.wikipedia.org/wiki/Belsta_River",
+      "quote": "The album was recorded at Europa Film Studio in Stockholm, Sweden on January 6 & 7, 1978"
+    },
+    {
+      "claim": "AllMusic's review, quoted by Wikipedia, calls it Szabo's last fine moment on record.",
+      "source_url": "https://en.wikipedia.org/wiki/Belsta_River",
+      "quote": "this was Szabo's last fine moment on record, but what a moment it was"
+    },
+    {
+      "claim": "Pekka Pohjola plays bass.",
+      "source_url": "https://en.wikipedia.org/wiki/Belsta_River",
+      "quote": "Pekka Pohjola - bass"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belsta_River",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1239103",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Dates conflict: the Wikipedia page gives the recording as 1977 in the lead and January 1978 in the body, album year 1978; Discogs master dates it 1979. Original year recorded as 1978 per Wikipedia. Dusty Groove, All About Jazz, Jazz Music Archives and AllMusic pages blocked automated fetch (403 or bot challenge); only Wikipedia was read.",
+  "pass": 1
+}

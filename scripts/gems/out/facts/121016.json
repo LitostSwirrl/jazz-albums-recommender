@@ -1,0 +1,48 @@
+{
+  "master_id": 121016,
+  "artist": "The Mystic Moods",
+  "title": "Erogenous",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1974,
+  "original_label": "Warner Bros. Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Wikipedia describes the group as an orchestra mixing orchestral pop and environmental sounds; Discogs credits list producers and writers but no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Erogenous was released on Warner Bros. in 1974 as an LP.",
+      "source_url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "quote": "Erogenous Released: 1974 Label: Warner Bros. Formats: LP"
+    },
+    {
+      "claim": "The LP came with an inner sleeve showing a nude couple in soft focus.",
+      "source_url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "quote": "The 1974 release Erogenous came with an inner sleeve that, when pulled out, showed a nude couple in soft focus."
+    },
+    {
+      "claim": "On Warner, the group's content shifted to mellow covers of current pop hits.",
+      "source_url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "quote": "The musical content shifted to mellow covers of current hits"
+    },
+    {
+      "claim": "Wikipedia says Warner changed the packaging of the group's albums to signal they were records to accompany sex.",
+      "source_url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "quote": "Warner's modified the packaging of the albums to make sure there was no mystery that these were records to serve as the preamble or accompaniment to sexual intercourse"
+    },
+    {
+      "claim": "The group was created by audiophile Brad Miller.",
+      "source_url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "quote": "It was created by audiophile Brad Miller."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mystic_Moods_Orchestra",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Only Wikipedia (group page) had usable written text; AllMusic, Dusty Groove and Discogs blocked fetches; a 45worlds link returned 404. Wikipedia groups it under easy listening; the Discogs funk tag is not confirmed by any fetched page. Discography lists a 1975 Sound Bird reissue.",
+  "pass": 1
+}

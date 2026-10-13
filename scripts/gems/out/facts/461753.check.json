@@ -1,0 +1,45 @@
+{
+  "master_id": 461753,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Spoken by Issei Noro in the interview."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page continues 'どうやって飽きずに聴いてもらえるか' (how to keep listeners from getting bored); matches the claim."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Interviewer's line, with Noro's reply confirming Alfa's request for the New York campaign theme."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Interviewer's line. Drummer 佐々木隆 appears on the same page; Takashi Sasaki is the name used on English Wikipedia."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: Japanese jazz fusion band, second album Super Flight released 25 Nov 1979, Alfa. Noro (Otonano) discusses instrumental music without lyrics. Discogs guest vocalist not independently checked.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

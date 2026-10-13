@@ -1,0 +1,45 @@
+{
+  "master_id": 344353,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Vinyl Factory: 'First released in 2000 via Easy Tempo'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says the reissue 'features vocal from from English singer-songwriter Catherine Howe and Italian singer Edda Dell'Orso'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: 'remastered from the original master tapes, and includes 12 previously unreleased tracks'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "HHV: 'It begins with It's Possible ... in which the then 24-year-old Catherine Howe sings'; It's Possible is the opening track."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "HHV has the two parts of the sentence as worded: jazz chords interspersed when listening gets too easy; then atonal or funky."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "HHV: 'The soundtrack is, alongside Piero Umiliani, the other great Piero of Italian film music'; sentence is loosely worded but the claim matches it."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Vinyl Factory calls Piccioni an Italian composer and HHV says Italian film music; label country not stated, Discogs pressing country (batch file) is Italy. Year and label: Vinyl Factory 'First released in 2000 via Easy Tempo'. Vocal balance: pages show vocals are present and HHV names the opening track as sung, but neither gives which other tracks are sung or a count; 'mixed' is inferred, and HHV does not describe any track as instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

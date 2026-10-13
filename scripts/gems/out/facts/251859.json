@@ -2,21 +2,42 @@
   "master_id": 251859,
   "artist": "Darwin's Theory",
   "title": "Darwin's Theory",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "unknown",
-  "original_year": null,
-  "original_label": "unknown",
-  "vocal_balance": "mixed",
-  "vocal_basis": "Discogs credits list lead vocals for Billy Bruner, Darwin Jones and Ronald Smith plus backing vocals; no written source fetched.",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 2009,
+  "original_label": "Lotus Land",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs release 2036790 credits list Billy Bruner, Darwin Jones and Ronald Smith on lead vocals, with backing vocals as well; the shop copy describes modern soul with originals titled as songs. No source states the vocal share outright.",
   "is_original_album": true,
-  "facts": [],
-  "sources": [
+  "facts": [
     {
-      "url": "https://www.discogs.com/release/2036790",
-      "type": "discogs"
+      "claim": "The Lotus Land release was the first time this lost soul session from a late-70s Tulsa group came out.",
+      "source_url": "https://ifmusic.co.uk/product/darwins-theory",
+      "quote": "The first-ever release of this lost soul treasure — a rare session from a late 70s group from Tulsa, recording in LA at the studio of Sly Stone!"
+    },
+    {
+      "claim": "The shop describes the sound as a mature modern soul sparkle, in the vein of the best groups of the time.",
+      "source_url": "https://ifmusic.co.uk/product/darwins-theory",
+      "quote": "A mature, modern soul sparkle that’s totally great almost the sort of vibe you’d find from some of the best groups"
+    },
+    {
+      "claim": "All tracks are originals, balancing mellow steppers with tighter groovers.",
+      "source_url": "https://ifmusic.co.uk/product/darwins-theory",
+      "quote": "The tracks are all originals, and they balance out mellow steppers and tighter groovers nicely"
+    },
+    {
+      "claim": "Tracks include Funky Sounds, Accept The Truth and Keep On Smiling.",
+      "source_url": "https://ifmusic.co.uk/product/darwins-theory",
+      "quote": "Titles include “Funky Sounds”, “Accept The Truth”, “Keep On Smiling”"
     }
   ],
-  "notes": "No written source found. Tried direct fetches of Wikipedia (two titles), Bandcamp (darwinstheory, lotusland, modernsoulmasters; Lotus Land page is empty, others do not exist or have no listing) and a Forced Exposure guess (404). One WebSearch for 'Darwin's Theory Lotus Land Modern Soul Masters' could not run because the shared search budget was exhausted. Discogs data shows 2009 as the master year with Lotus Land / Modern Soul Masters as labels, which look like reissue labels; origin and original year are not established.",
+  "sources": [
+    {
+      "url": "https://ifmusic.co.uk/product/darwins-theory",
+      "type": "shop"
+    }
+  ],
+  "notes": "Archival release of a previously unissued late-1970s session presented as a complete album (shop calls it an album of all originals); counted as an original album. Recording date is 'late 70s' per shop; first release 2009 on Lotus Land (LL-1011). Single shop page; Modern Soul Masters series name not confirmed.",
+  "reject_reason": null,
   "pass": 1
 }

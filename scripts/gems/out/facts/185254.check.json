@@ -1,0 +1,40 @@
+{
+  "master_id": 185254,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Paul Service named as the replacement on the page's wording ('At the time that Kenny Banks was replaced by Paul Service in 1978')."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "URL redirects to the GQ article: The Bronx, New York; Soul on Your Side 1976 on Vigor, De-Lite subsidiary; all four members credited with vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

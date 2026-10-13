@@ -1,0 +1,45 @@
+{
+  "master_id": 3281665,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "EarOne (script quote check said 'missing', but the passage is on the page): 'What began as an outlet for their shared love for sixties Motown'. Claim says 'Leeds trio'; page says formed in Leeds by three named members."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "EarOne (script said 'missing', passage found): 'Debut album On The Inside is a 12-track window into Gotts Street Park's world'; Italian text says out 13 ottobre via Blue Flowers; 2023 from the post's 'Concentrati sul 2023' and radio date 30/05/2023."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "EarOne (script said 'missing', passage found): 'since the group was formed in Leeds by Josh Crocker, Tom Henry and Joe Harris'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Joy of Violent Movement, October 2023 post on Olive Jones: 'Acclaimed and rapidly rising British neo-soul and hip-hop instrumental outfit'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Same post: 'we had the instrumental tracked out a few years ago and she jumped on recently'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Same post: 'dusty, Motown-meets-Daptone-like soulful groove' describing Tell Me Why. The tag page also holds a 2026 post on a different album, not used."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: EarOne says the group was formed in Leeds, and calls it the Yorkshire scene. Year: 13 October with 2023 implied by the post (radio date 30/05/2023 and 'Concentrati sul 2023'). Label: Blue Flowers. Vocal balance: the EarOne track list shows seven of twelve tracks with a named featured vocalist (Rosie Lowe, Olive Jones, Pip Millett twice, ENNY, Flikka, Partenope); the other five carry no credit and the page does not call them instrumental.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

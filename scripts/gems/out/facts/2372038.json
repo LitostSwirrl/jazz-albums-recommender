@@ -2,25 +2,45 @@
   "master_id": 2372038,
   "artist": "Emílio Santiago",
   "title": "Mais Que Um Momento",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Brazil",
   "original_year": 1983,
   "original_label": "Philips",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No page found describing the album's sound or credits.",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Wikipedia describes Santiago as a Brazilian singer whose instrument is vocals; Discogs release 1883192 credits list only arranger, producers and engineers, with no band personnel. No source describes this album's tracks directly.",
   "is_original_album": true,
-  "facts": [],
+  "facts": [
+    {
+      "claim": "English Wikipedia's discography lists Mais que um momento as Santiago's 1983 album, between Ensaios de amor (1982) and Tá na hora (1984).",
+      "source_url": "https://en.wikipedia.org/wiki/Em%C3%ADlio_Santiago",
+      "quote": "1982 – Ensaios de amor 1983 – Mais que um momento 1984 – Tá na hora"
+    },
+    {
+      "claim": "Santiago moved to Philips/Polygram the year after his 1975 CID debut and stayed until 1984, releasing ten albums there that Wikipedia says had little effect.",
+      "source_url": "https://en.wikipedia.org/wiki/Em%C3%ADlio_Santiago",
+      "quote": "staying on this label until 1984, by which released ten albums – all with little effect"
+    },
+    {
+      "claim": "Brazilian outlet Catraca Livre likewise says he stayed on Philips/Polygram until 1984 and released ten albums, all with little repercussion.",
+      "source_url": "https://catracalivre.com.br/vila-mundo/emilio-santiago-recebe-homenagem-em-show-neste-fim-de-semana/",
+      "quote": "permanecendo neste selo até 1984, pelo qual lançou dez álbuns – todos com pouca repercussão"
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Em%C3%ADlio_Santiago",
       "type": "wikipedia"
     },
     {
-      "url": "https://magazine.waxpoetics.com/listen/lincoln-olivetti-brazilian-boogie-boss-1978-1984",
+      "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Santiago",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://catracalivre.com.br/vila-mundo/emilio-santiago-recebe-homenagem-em-show-neste-fim-de-semana/",
       "type": "press"
     }
   ],
-  "notes": "Searched: 'Emilio Santiago Mais Que Um Momento 1983 album'; same with Lincoln Olivetti/funk terms; 'Mais que um momento LP Polygram Philips faixas'; 'wikipedia pt'; 'review blog'. Only English Wikipedia's discography list (1983, between Ensaios de amor and Tá na hora) mentions the title. Wax Poetics says Santiago made a hat trick of albums with Lincoln Olivetti in the early 80s starting with the 1982 Ensaios de Amor, but never names Mais Que Um Momento. Allmusic/Dusty Groove returned 403 to direct fetch.",
+  "notes": "Thin: no album-specific review, notes or track description found. Searches: two WebSearch queries (Portuguese and English), pt/en Wikipedia, Catraca Livre, Cravo Albin dictionary (404). Facts are label-era context only; a writer has nothing about the sound of this record. Discogs lists style Funk; no source confirms that.",
+  "reject_reason": null,
   "pass": 1
 }

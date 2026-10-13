@@ -1,0 +1,37 @@
+{
+  "master_id": 409107,
+  "artist": "Craig T. Cooper Project",
+  "title": "Love Dues",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1989,
+  "original_label": "Valley Vue Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No written source describes the record. Discogs credits show Craig T. Cooper on guitars, guitar synth, drums, percussion, keyboards, bass, piano, programming and a vocoder sampler, with no vocalist credited.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia's Valley Vue Records catalogue lists a 1989 Craig T. Cooper album, Craig T. Cooper Project, as Valley Vue D1-72947.",
+      "source_url": "https://en.wikipedia.org/wiki/Valley_Vue_Records",
+      "quote": "Craig T. Cooper - Craig T. Cooper Project - Valley Vue Records – D1-72947 (1989)"
+    },
+    {
+      "claim": "Valley Vue was a small California-based label in Palm Springs, founded by Hillery Johnson in 1983.",
+      "source_url": "https://en.wikipedia.org/wiki/Valley_Vue_Records",
+      "quote": "Valley Vue Records was a record label in California founded by Hillery Johnson in 1983"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Valley_Vue_Records",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/966698",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Unsourced: no written source about the record itself. Attempts: (1) WebSearch for Craig T. Cooper Project Love Dues 1989 Valley Vue boogie reissue returned only label background; (2) WebSearch for the title with 'review guitarist synth funk' returned unrelated results; (3) Wikipedia Valley Vue Records page, which only lists the album in its catalogue (as 'Craig T. Cooper Project', same catalogue number D1-72947 as the Discogs 'Love Dues' entry); (4) Muzilla mirror of Discogs (no description); AllMusic, Discogs and Last.fm blocked automated fetch (403 or script challenge). No Bandcamp, label or shop page found.",
+  "pass": 1
+}

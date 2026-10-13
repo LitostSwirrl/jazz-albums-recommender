@@ -1,0 +1,45 @@
+{
+  "master_id": 631435,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Same page also says the reissue uses artwork from the Mexican Pentagrama Records edition."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Rough Trade/Mr Bongo: Cuban group, debut LP 1975, Cuban edition on state-run Areito. Page names song/credit people but no vocal information.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

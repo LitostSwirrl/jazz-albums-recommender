@@ -1,0 +1,40 @@
+{
+  "master_id": 247773,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Soundohm: 'is a 1975 movie directed by Stelvio Massi, the first of a successful trilogy featuring Franco Gasparri as main character'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Soundohm: Cipriani 'had already worked with Massi the previous year for Squadra volante'. Claim says 'scored'; page says 'worked with', in a note about the composer."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm: 'pervaded, in its most energetic tracks, by a strong funky groove that recalls the typical sound of the US blaxploitation phenomenon'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Soundohm: 'the classical/orchestral component isn't present here, in favor of a mix of rock music, wind instruments and keyboards like Hammond and Harpsichord'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Soundohm: 'originally released in '75 by Cinevox Record'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: page calls the film a great Italian poliziottesco classic; Discogs pressing country (batch file) is Italy; no record country on the page. Year and label: 'originally released in '75 by Cinevox Record'. Vocal balance not covered: page does not mention vocals or singing; 'mostly instrumental' is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

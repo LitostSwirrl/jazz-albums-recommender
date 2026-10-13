@@ -1,0 +1,45 @@
+{
+  "master_id": 233986,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Vinyl Factory: 1978 via Columbia; Spotted by producer John Hammond"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Be With page also describes the title track with strings, horns, backing singers"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "sampled in 2001 for We Gonna Make It"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Des Moines-raised (who13); Columbia 1978 (Vinyl Factory, who13). Be With page is a 2019 reissue and does not name Columbia. Johnson called a keyboardist-singer, title track with backing singers.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 2176687,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Songlines: Dahomey now Benin, Cotonou; recorded and issued 1974 on Albarika. Songlines mentions chants; Acid Jazz page does not mention vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

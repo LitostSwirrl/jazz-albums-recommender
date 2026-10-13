@@ -1,0 +1,40 @@
+{
+  "master_id": 146751,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: UK band formed 1978; discography lists 'En Trance (LP) - MCA Records (1981)'. Page mentions singer Tony Antoniou in general but nothing about En Trance's vocal balance.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

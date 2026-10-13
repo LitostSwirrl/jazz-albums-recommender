@@ -1,0 +1,45 @@
+{
+  "master_id": 1109639,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "OYE: 1976 self-titled album on Discos Fuentes for the Costeno Colombian market; a Miami Records release the year before means the 1976 LP is not the very first. Vocalists named but no ratio.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

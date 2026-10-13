@@ -1,0 +1,35 @@
+{
+  "master_id": 760938,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'American funk/jazz quartet from Philadelphia, Pennsylvania, whose material presaged the work of later jazz fusion artists.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: discovered by Skip Drinkwater, 'who signed them to Muse Records after hearing them play at a club in West Philadelphia'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: second album in 1973 on Muse, Perception; Johnson had left to join Weather Report and was replaced by Tyrone Brown."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: comparisons to Coltrane, Weather Report and Return to Forever; 'a cult following had grown up around the band by this time' in the paragraph about the 1973 album."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: band from Philadelphia, Pennsylvania. year/label: Perception (Muse, 1973) in Wikipedia discography. vocal_balance: Wikipedia lists Eddie Green as keyboards and vocals only for the 1972 debut LP; nothing on vocals for Perception; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

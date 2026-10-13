@@ -1,0 +1,45 @@
+{
+  "master_id": 344478,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "OYE and World Music: Cotonou, Benin (formerly Dahomey); first LP recorded in 1973 in Lagos; Albarika. Review lists swirling organ, cowbells, drums, bass, declamatory vocals and guitar licks.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

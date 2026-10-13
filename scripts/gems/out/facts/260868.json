@@ -2,27 +2,55 @@
   "master_id": 260868,
   "artist": "Wynd Chymes",
   "title": "Arrival",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": "United States (Jackson, Mississippi per Bandcamp artist page)",
+  "origin_country": "United States",
   "original_year": 1982,
   "original_label": "RCA Victor",
-  "vocal_balance": "unknown",
-  "vocal_basis": "Discogs credits list six backing vocalists plus instrumentalists (https://www.discogs.com/release/691524); no written source on the album itself.",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs credits list six background vocalists on the album, and Honest Jons calls the group's earlier single 'full-throated'; no source gives a track-by-track vocal count.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Bandcamp lists Wynd Chymes as based in Jackson, Mississippi, and tags their music boogie, disco, funk and modern soul.",
-      "source_url": "https://wyndchymes.bandcamp.com",
-      "quote": "about Wynd Chymes Jackson, Mississippi"
+      "claim": "The album was released on RCA Records with production by Anthony Lockett of Cameo.",
+      "source_url": "https://vinyl-hunter.common-ground.io/release/31759607/wynd-chymes-arrival",
+      "quote": "Released on RCA Records, the album features the recognizable and addictive production of Anthony Lockett of Cameo"
+    },
+    {
+      "claim": "Arrival includes Body Rap, described as a diggers' classic.",
+      "source_url": "https://vinyl-hunter.common-ground.io/release/31759607/wynd-chymes-arrival",
+      "quote": "includes the diggers' classic \"Body Rap\""
+    },
+    {
+      "claim": "The Music On Vinyl reissue copy calls Wynd Chymes' 1982 album Arrival a standout in funk and R&B.",
+      "source_url": "https://vinyl-hunter.common-ground.io/release/31759607/wynd-chymes-arrival",
+      "quote": "Wynd Chymes' 1982 album Arrival is a standout in the funk and R&B genre"
+    },
+    {
+      "claim": "Honest Jons describes the group's first single, Baby You're The One, as raw boogie meeting modern soul from Jackson, Mississippi.",
+      "source_url": "https://honestjons.com/shop/category/Soul_Funk/A-Z/46",
+      "quote": "A tough, funky, full-throated cross between raw boogie and Modern Soul, out of Jackson, Mississippi"
+    },
+    {
+      "claim": "That first single was released by Joe Shamwell on his Shakin' label, just before the group's deal with RCA.",
+      "source_url": "https://honestjons.com/shop/category/Soul_Funk/A-Z/46",
+      "quote": "Originally released by Joe Shamwell on his Shakin’ label, this was the Chymes’ first release, just prior to their deal with RCA"
     }
   ],
   "sources": [
     {
-      "url": "https://wyndchymes.bandcamp.com",
-      "type": "bandcamp"
+      "url": "https://vinyl-hunter.common-ground.io/release/31759607/wynd-chymes-arrival",
+      "type": "shop"
+    },
+    {
+      "url": "https://honestjons.com/shop/category/Soul_Funk/A-Z/46",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.discogs.com/release/691524",
+      "type": "discogs"
     }
   ],
-  "notes": "No written source about the album Arrival found. The only relevant page found is the Bandcamp page for a 2025 official reissue of a Wynd Chymes 7-inch (Baby You're The One / Ride), which calls the single a highly sought-after modern soul classic only ever bootlegged before; that concerns the single, not the LP. Year and label come from Discogs, not verified in prose. Every web search for this album was refused by the shared session search limit, so no real search queries were run. Needs a second pass.",
+  "notes": "The Music On Vinyl description (mirrored by vinyl-hunter, after the musiconvinyl.com page which is script-rendered) is reissue marketing copy. Wynd Chymes are described by Honest Jons as out of Jackson, Mississippi; US entered. Searches: WebSearch x2, Honest Jons, Music On Vinyl, Classic45s, The Star Top 10 article (no mention).",
   "pass": 1
 }

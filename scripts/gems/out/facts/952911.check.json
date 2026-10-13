@@ -1,0 +1,50 @@
+{
+  "master_id": 952911,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Newtone: '\"Rhythms\" was created in 1973 by bassist Tonio Rubio' (2023 Be With reissue listing)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Soundohm: 'the inaugural release in Be With's new partnership with legendary French library label Tele Music'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm: 'the devastating, deep, hypnotic minimalist groove of \"Bass In Action N°1\"'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Soundohm: Bass In Action N°2 'features Tonio's own vocal scat performance'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Soundohm: Tonio 'got his start playing the double bass in jazz clubs'; 'In 1962, Tonio joined the Golden Stars, the first backing band of France's teenage idol Johnny Hallyday'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Soundohm: 'the loping, rumbling bassline and sweet electric piano over clean, crisp drums making it one of those tracks that sounds like a hip-hop beat 20 years ahead of time'."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Soul Sides: 'From Rhythms (Tele Music, 1973)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "country: Tele Music is a French library label; Rubio worked in Hallyday's French backing band; no page states a country outright. year: 1973 (Newtone, Soul Sides). label: Tele Music (Soul Sides; Soundohm). vocal_balance: Soundohm and Newtone put the scat vocal on Bass In Action N°2 (B3) and Soul Sides says No. 2 is like No. 1 'except for the added scat singing'; other tracks are described only in instrumental terms. Discogs credit of a second voice (Christiane Cour) is not on any page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 7
+}

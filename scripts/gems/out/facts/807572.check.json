@@ -1,0 +1,45 @@
+{
+  "master_id": 807572,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "dereksmusicblog: 'released as a private press, in 1973', recorded at Studio Davout in Paris, French songwriter Boris Bergman; Forced Exposure (curl): 'originally released in 1973', 'An impossible to find rarity from France'. Label: pages say private pressing 'with help from the Futura label'; 'Disques TM' does not appear on the fetched pages. Vocal: Sylvain Krief and Jean-Pierre Mas sing named tracks, choir on Israel Suite and Autrefois, guest vocalists Fugain and Croisille.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

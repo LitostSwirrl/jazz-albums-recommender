@@ -1,0 +1,45 @@
+{
+  "master_id": 1210144,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "RA review: Finnish duo Jesse, recorded at Haista II studio in Helsinki, Keys Of Life (LIFE29), released July 2017. Vocal: review mentions vocoders but never says whether anyone sings; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

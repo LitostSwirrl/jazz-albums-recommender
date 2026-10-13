@@ -1,0 +1,40 @@
+{
+  "master_id": 56550,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Peru: Forced Exposure. 1974: Forced Exposure ('released in 1974 with a quadraphonic sound'). Label Sono Radio: Discogs labels; the page says the second album used 'the label's' studios, following mention of Sono Radio as the first album's label. Vocal: page praises Pacho Mejia's voice and says most songs are his; Discogs credits several vocalists; proportion of instrumental tracks not stated, so 'mixed' is not directly supported.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

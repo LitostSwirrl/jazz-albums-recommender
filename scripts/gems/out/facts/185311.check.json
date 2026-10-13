@@ -1,0 +1,45 @@
+{
+  "master_id": 185311,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Elusive Disc confirms 'Recorded at Sound Ideas Studios, April 1976' but says nothing about a 1977 release or Strata-East SES 19771; those are on the Audiophile Audition page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Audiophile Audition: debut First Impressions 1974, 'His next album' is this one; 'signed to Strata'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Audiophile Audition: Farrah 'got started in the New York City jazz scene'; recording country not stated. Strata-East SES 19771 (1977). Vocal balance: review is track-by-track instrumental and never mentions singing; inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

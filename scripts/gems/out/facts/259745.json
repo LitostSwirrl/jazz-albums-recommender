@@ -1,0 +1,61 @@
+{
+  "master_id": 259745,
+  "artist": "Ragnarök",
+  "title": "Ragnarök",
+  "status": "ok",
+  "origin_country": "Sweden",
+  "original_year": 1976,
+  "original_label": "Silence",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "INFERRED: a review quoted on the band's site calls the LP full of instrumental pieces and Wikipedia lists the band as instrumental rock, but no page says outright that there are no vocals; the first lineup also lists a vocalist, Liselott Larsen.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "A review quoted on the band's site describes the LP as made of instrumental pieces, mostly acoustic, with jazzy electric piano.",
+      "source_url": "http://www.ragnarokprogg.se/texter",
+      "quote": "A beautiful LP full of great instrumental pieces all dominated by an acoustical setting and chilled out jazzy electric pianos"
+    },
+    {
+      "claim": "The band's own history says the first album was recorded in 1976 by Anders Lind of Silence.",
+      "source_url": "http://www.ragnarokprogg.se/texter",
+      "quote": "The first album was recorded 1976 by Anders Lind, Silence."
+    },
+    {
+      "claim": "The first album was exported to the United States.",
+      "source_url": "http://www.ragnarokprogg.se/texter",
+      "quote": "The first album was exported to the U S A."
+    },
+    {
+      "claim": "A CD edition appeared in South Korea twenty years later, and a Swedish CD followed the year after.",
+      "source_url": "http://www.ragnarokprogg.se/texter",
+      "quote": "Twenty years later it was released on cd in South Corea. The Swedish cd was released the year after."
+    },
+    {
+      "claim": "The band became professional in 1975.",
+      "source_url": "http://www.ragnarokprogg.se/texter",
+      "quote": "Ragnarök became professionals in 1975."
+    },
+    {
+      "claim": "Ragnarök formed in Kalmar in 1972; its first album was released in 1976 by Silence Records.",
+      "source_url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k_(Swedish_band)",
+      "quote": "founded in Kalmar in 1972, by Peter Bryngelsson, Henrik Strindberg and Staffan Strindberg. Their first album was released 1976 by Silence Records"
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://www.ragnarokprogg.se/texter",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k_(Swedish_band)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2344443",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Main source is the band's own site (ragnarokprogg.se/texter), which reprints reviews (Encyclopedia of Progressive Rock, ProgArchives and others) and a band history; the reviews are quoted second-hand there and their original pages were not fetched. Wikipedia en page is thin. Discogs styles tag it Folk Rock/Prog Rock/Jazz-Funk; the funk link is weak on the evidence read. The band site track list includes 'Fabriksfunky'.",
+  "reject_reason": null,
+  "pass": 1
+}

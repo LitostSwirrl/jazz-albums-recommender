@@ -1,0 +1,45 @@
+{
+  "master_id": 1332845,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Blog confirms 1974 and twelve tracks composed by the pair, but only says Be With reissued ten albums 'from across the KPM 1000 Series and the Themes International Music catalogue', including Synthesis; it does not say which catalogue Synthesis belongs to."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Blog misspells Hawkshaw as 'Brian Hawkshaw'; content matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Blog: 'British library music scene', KPM Records / KPM Music, released in 1974. Vocal balance: blog never mentions vocals or singing; inferred.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

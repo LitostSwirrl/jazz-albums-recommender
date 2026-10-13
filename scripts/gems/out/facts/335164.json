@@ -2,16 +2,55 @@
   "master_id": 335164,
   "artist": "Daniel Salinas",
   "title": "Atlantis",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Brazil",
   "original_year": 1973,
-  "original_label": "Top Tape",
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "original_label": "Top Tape Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs release 3920228 credits list only arranger, rhythm section, strings, flutes, oboe, horns, trombones and trumpets, with no vocalist; label notes describe orchestral covers and an original 'Baião' without mentioning singers.",
   "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "No written source about this album found. Tried: one WebSearch (the shared web search quota ran out after that, so the three-query minimum was NOT met); en.wikipedia Daniel_Salinas (no mention of Atlantis); pt.wikipedia Daniel_Salinas (lists 'Atlantis (1973)' in the discography only, no description); last.fm pages blocked (JS challenge); AllMusic/Discogs blocked. Year 1973 and label Top Tape come from the Discogs batch data and the pt.wikipedia listing only. Retry in pass 2 after the search quota refills.",
+  "facts": [
+    {
+      "claim": "Atlantis came out in 1973 on Top Tape Records in Brazil; the track Straussmania was Salinas's take on Also Sprach Zarathustra, inspired by Eumir Deodato's hit of the same year.",
+      "source_url": "https://mrbongo.bandcamp.com/album/atlantis",
+      "quote": "It was inspired by Eumir Deodato's global hit of the same year"
+    },
+    {
+      "claim": "Straussmania was picked up by rare groove and breakbeat collectors.",
+      "source_url": "https://mrbongo.bandcamp.com/album/atlantis",
+      "quote": "went on to be adopted by various scenes becoming a classic within rare groove circles as well as amongst breaks and beats diggers"
+    },
+    {
+      "claim": "Salinas worked as conductor, pianist, arranger and producer across several kinds of Brazilian music.",
+      "source_url": "https://mrbongo.bandcamp.com/album/atlantis",
+      "quote": "A conductor, pianist, arranger, and producer, he has worked across several genres within Brazil’s rich musical tapestry"
+    },
+    {
+      "claim": "The album was also issued in the US on Cadet in 1974 with different yellow sleeve art; Mr Bongo's reissue copies the Brazilian original.",
+      "source_url": "https://mrbongo.bandcamp.com/album/atlantis",
+      "quote": "'Atlantis' was also issued by the American record label Cadet in 1974 with alternative yellow sleeve artwork"
+    },
+    {
+      "claim": "The title track is a breakbeat-driven version of Donovan's Atlantis, and the only original Salinas composition is the orchestrated groover Baião.",
+      "source_url": "https://coldcutshotwax.uk/products/daniel-salinas-atlantis",
+      "quote": "Salinas' own Baião sits alongside versions of Donovan's Atlantis and Bridge over Troubled Waters"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://mrbongo.bandcamp.com/album/atlantis",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://coldcutshotwax.uk/products/daniel-salinas-atlantis",
+      "type": "shop"
+    },
+    {
+      "url": "https://sisterray.co.uk/products/atlantis-2023-reissue",
+      "type": "shop"
+    }
+  ],
+  "notes": "Vocal balance inferred from credits plus label copy, not an explicit 'instrumental' statement. Mr Bongo reissue MRBLP257, 2023.",
+  "reject_reason": null,
   "pass": 1
 }

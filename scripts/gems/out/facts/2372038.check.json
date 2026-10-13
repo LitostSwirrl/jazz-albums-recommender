@@ -1,0 +1,30 @@
+{
+  "master_id": 2372038,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia discography lists 1982 Ensaios de amor, 1983 Mais que um momento, 1984 Tá na hora."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: moved the following year to Philips/Polygram, stayed until 1984, ten albums with little effect; first record released by CID in 1975."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Catraca Livre sentence matches; page is about the singer but does not mention this album."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: Wikipedia gives Rio de Janeiro, Brazil. Year 1983 from the discography list only. Label: no fetched page ties this album to Philips (Wikipedia lists labels generally). Vocal: inferred from Wikipedia calling him a singer (instrument: vocals); no page describes this album's tracks.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

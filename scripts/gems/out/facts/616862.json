@@ -2,16 +2,64 @@
   "master_id": 616862,
   "artist": "Magician",
   "title": "Magician",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
   "origin_country": "United Kingdom",
   "original_year": 1979,
   "original_label": "Hobo",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia pages for Barbara Thompson, Mo Foster, Fiachra Trench and Barry Morgan do not mention the album. No dedicated source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Trunk Records' personnel list and the Discogs credits name only instrumentalists (brass, saxes, keyboards, guitars, bass, drums); no vocalist is credited. Trunk calls it 'a cool funky jazz album'.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded at Morgan Studios in Willesden, London, in January 1978.",
+      "source_url": "https://trunkrecords.com/releases/magician_22/magician.php",
+      "quote": "Originally recorded at Morgan Studios, Willesden, London, January 1978"
+    },
+    {
+      "claim": "The Hobo label was set up by producer Monty Babson to release music no other label wanted.",
+      "source_url": "https://trunkrecords.com/releases/magician_22/magician.php",
+      "quote": "the label Hobo was set up by producer Monty Babson, so he could release music no other labels were interested in issuing"
+    },
+    {
+      "claim": "Jonny Trunk traces the band and album name to television.",
+      "source_url": "https://trunkrecords.com/releases/magician_22/magician.php",
+      "quote": "The origins of the band and LP name come from the TV"
+    },
+    {
+      "claim": "It was the first release on Hobo (HO501) and eventually came out in 1979.",
+      "source_url": "https://trunkrecords.com/releases/magician_22/magician.php",
+      "quote": "Magician was the first issue (Hobo HO501) on Babson’s fledgling label (Babson also co owned Morgan studios where it was recorded) and eventually the LP came out in 1979"
+    },
+    {
+      "claim": "Barbara Thompson played saxophones, flute and clarinet alongside session players including drummer Barry Morgan and keyboardist Fiachra Trench.",
+      "source_url": "https://beatcaffeine.com/trunk-records-reissues-extremely-rare-1978-british-jazz-fusion-album-magician/",
+      "quote": "the legendary Barbara Thompson on saxophones, flute, and clarinet"
+    },
+    {
+      "claim": "BeatCaffeine reports only a few copies sold at the time of release, with a rumour of around ten.",
+      "source_url": "https://beatcaffeine.com/trunk-records-reissues-extremely-rare-1978-british-jazz-fusion-album-magician/",
+      "quote": "only sold a few copies (rumor has the number around 10)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://trunkrecords.com/releases/magician_22/magician.php",
+      "type": "label"
+    },
+    {
+      "url": "https://beatcaffeine.com/trunk-records-reissues-extremely-rare-1978-british-jazz-fusion-album-magician/",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stan_Butcher",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/4291101",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Release year conflict: Trunk's essay says recorded Jan 1978, LP 'eventually came out in 1979'; BeatCaffeine labels it 1978. Used 1979 (Trunk liner text, Discogs, Wikipedia).",
   "pass": 1
 }

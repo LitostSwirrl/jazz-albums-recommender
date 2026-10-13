@@ -1,0 +1,45 @@
+{
+  "master_id": 228740,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Force Exposure (curl fetch after WebFetch 403): 'Drummer, bandleader and activist Bubbha Thomas had toured America with R&B revues'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Force Exposure: 'his fourth LP with his Lightmen band is his most accessible, a mixture of funk and spiritual jazz'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Force Exposure lists the second disc of bonus tracks, alternate synth-lead mixes of songs from his first two LPs."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Now-Again blog: Thomas 'attended Booker T. Washington Senior High School'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Now-Again blog: 'In 1975, now recording under the name Bubbha Thomas and The Lightmen, he released his altogether funkiest album, Country Fried Chicken.'"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Force Exposure: 'Jazz, funk, disco and boogie from the unlikely city of Houston, Texas'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Houston, Texas stated on both pages; 1975 stated on the Now-Again blog. The blog says Thomas formed Lightin' Records after leaving Judnell and pursued his recording from there, but does not say Country Fried Chicken was issued on it. Neither page says whether the record has vocals or is instrumental; mostly instrumental is inferred from credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

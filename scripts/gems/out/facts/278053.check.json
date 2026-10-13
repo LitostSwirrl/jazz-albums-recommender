@@ -1,0 +1,45 @@
+{
+  "master_id": 278053,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia lead: 'recorded in Italy in 1978 and originally released on the Italian Horo label'; also a double album by Sun Ra and his Quartet."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: recorded January 2 and 7, 1978 at Horo Voice Studio, Rome."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia reproduces the AllMusic review: 'New Steps is one of several albums done with this basic lineup in January of 1978'. Claim says 'sessions'; review says 'albums done', close enough."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Review: 'There are two standards amongst a program of Ra originals'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Review: 'Moon People, the only track where Ra emphasizes synthesizer over piano'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Review: 'Luqman Ali's understated drumming really holds things together nicely'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: recorded in Rome and released on the Italian Horo label per Wikipedia. Year: 1978. Label: Horo. Vocal balance: the AllMusic review on Wikipedia says 'When There Is No Sun' is the only track with vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

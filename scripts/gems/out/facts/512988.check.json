@@ -1,0 +1,45 @@
+{
+  "master_id": 512988,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Japan: Soundohm describes the Japanese jazz scene and Tokyo Studio Centre recording; Discogs country Japan. 1970: Soundohm. Label Columbia: Soundohm lists Columbia, deejay.de lists Nippon Columbia reissue HMJY212, Discogs labels. Instrumental: deejay.de and Discogs credits list only instrumentalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

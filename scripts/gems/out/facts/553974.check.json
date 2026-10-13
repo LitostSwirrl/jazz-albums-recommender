@@ -1,0 +1,45 @@
+{
+  "master_id": 553974,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Douban page reproduces the blurb: 'Killer fusion from keyboardist Jorge Dalto - who plays some especially great Fender Rhodes on the album, plus a bit of moog and Arp as well'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Blurb: 'most tracks are instrumental, and feature the keyboards very strongly in the lead'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Blurb names Seldon Powell on tenor, Jerry Dodgion on alto and flute, Victor Paz on trumpet, and Bernard Purdie on drums."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Blurb: 'Ronnie Foster plays a bit of minimoog on the set'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Organic Music note on a different Dalto album (New York Nightline): 'Dalto, who had already delivered a tropical crossover sound on his classic 1976 album Chevere'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Wikipedia: 'the former musical director and keyboardist (together with Ronnie Foster) for George Benson'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country not covered: Wikipedia says Dalto is from Argentina (born Roque Perez); no page states where the album originated. Year 1976 stated by Wikipedia discography, Organic Music and Douban. Label not covered: Douban lists EMI as publisher (likely a reissue), Wikipedia names no label; United Artists not stated. Vocal balance: blurb says 'slight vocals ... sung by Ruben Blades, Dalto and Adela' and 'most tracks are instrumental'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

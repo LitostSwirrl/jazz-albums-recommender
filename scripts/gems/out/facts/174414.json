@@ -2,16 +2,64 @@
   "master_id": 174414,
   "artist": "Rainbow Team",
   "title": "A Song For You",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
   "origin_country": "Italy",
   "original_year": 1982,
   "original_label": "Full Time Records",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No written source found describing the album's vocal content.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "WebSearch budget (shared, 200 per session) was exhausted before searches for this album could be run, so fewer than three search queries were made. Wikipedia 'Rainbow Team' resolves to an unrelated video-game article. No dedicated source found. origin_country, original_year and original_label are taken from the Discogs-provided batch data, unverified.",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs credits list Kynsha on lead vocals plus four background vocalists and lyricists; the label page lists lyrics by Francesco Scaramuzzi and Luciana Cirrillo for the nine songs.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The label lists the original LP as Fulltime Production FTM 31707, 1982, in the Italo Disco genre.",
+      "source_url": "https://www.goodymusicproduction.com/album.php?id=108",
+      "quote": "Catalog number: FTM 31707 LP Barcode: 2300000039900 Label: Fulltime Production Support: Vinyl LP Year: 1982 Genres: Italo Disco"
+    },
+    {
+      "claim": "All songs were composed by Michele Violante, who also arranged and conducted.",
+      "source_url": "https://www.goodymusicproduction.com/album.php?id=108",
+      "quote": "All songs composed by Michele Violante - Lyrics by; Francesco Scaramuzzi - Luciana Cirrillo Arranged and condutced by: Michele Violante"
+    },
+    {
+      "claim": "It was recorded at C & M Studios in Bari, Italy and mixed at Seventynine Studios in Miami Beach.",
+      "source_url": "https://www.goodymusicproduction.com/album.php?id=108",
+      "quote": "Recorded at \"C & M\" Studios - Bari - Italy Mixed at: Seventynine Studios, in Miami Beach"
+    },
+    {
+      "claim": "Goody Music describes Rainbow Team as an excursion into funky disco, with a debut single, Dreaming, that shapes the early Italian disco and funky sound with jazz influences.",
+      "source_url": "https://www.goodymusicproduction.com/artist.php?id=36",
+      "quote": "their music is an excursion into the funky and disco. Their debut single Dreaming shapes the early italin disco and funky sound with Jazz influences"
+    },
+    {
+      "claim": "The label says releases such as Bite the Apple are classic pieces that gained their place in disco history.",
+      "source_url": "https://www.goodymusicproduction.com/artist.php?id=36",
+      "quote": "Their releases, such as, Bite the Apple, are classic pieces that gained their place in disco history"
+    },
+    {
+      "claim": "The label lists a 2019 vinyl LP edition of the album on Fulltime Production (FTM 2019-10).",
+      "source_url": "https://www.goodymusicproduction.com/album.php?id=723",
+      "quote": "Catalog number: FTM 2019-10 Barcode: 8068381718664 Label: Fulltime Production Support: Vinyl LP Year: 2019"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.goodymusicproduction.com/album.php?id=108",
+      "type": "label"
+    },
+    {
+      "url": "https://www.goodymusicproduction.com/album.php?id=723",
+      "type": "label"
+    },
+    {
+      "url": "https://www.goodymusicproduction.com/artist.php?id=36",
+      "type": "label"
+    },
+    {
+      "url": "https://www.discogs.com/release/1400602",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Sources are the current rights holder's catalogue pages (Goody Music Production, which owns the Full Time Records catalogue); these are catalogue entries rather than editorial reviews. Attempts: WebSearch, last.fm (JS challenge), AllMusic (403), Goody Music artist and album pages.",
   "pass": 1
 }

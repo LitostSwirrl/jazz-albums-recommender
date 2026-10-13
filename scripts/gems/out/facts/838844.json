@@ -1,0 +1,52 @@
+{
+  "master_id": 838844,
+  "artist": "Lesiman",
+  "title": "Here And Now Vol. 2",
+  "status": "ok",
+  "origin_country": "Italy",
+  "original_year": 1974,
+  "original_label": "Vedette Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: the Soundohm text describes library music tracks (Playcar swing and lounge mood) with no mention of vocals, and Discogs credits list only Lesiman as composer and director; no page states outright that there are no vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The records carry a library-music disclaimer saying the music was made for film, television, radio, publicity and industrial use.",
+      "source_url": "https://www.soundohm.com/product/here-now-vol-2",
+      "quote": "Music especially created for films, television, radio, publicity and industrial use"
+    },
+    {
+      "claim": "Lesiman is the alias of Paolo Renosto, who wrote both Here and Now albums.",
+      "source_url": "https://www.soundohm.com/product/here-now-vol-2",
+      "quote": "Paolo Renosto , the person behind the moniker Lesiman and the author of these two albums"
+    },
+    {
+      "claim": "The Here and Now series is described as devoted to funk and criminal-jazz.",
+      "source_url": "https://www.soundohm.com/product/here-now-vol-2",
+      "quote": "Besides the Here And Now series, devoted to funk and criminal-jazz"
+    },
+    {
+      "claim": "Volume two includes Playcar, which rapper Fabri Fibra sampled, with a swing and lounge mood.",
+      "source_url": "https://www.soundohm.com/product/here-now-vol-2",
+      "quote": "Volume two, on the other hand, features the famous Playcar – which was sampled by rapper Fabri Fibra – with its swing and lounge mood"
+    },
+    {
+      "claim": "Other volume two pieces named in the text are Permanenza, Controcorrente, Ciclo interrotto and Cristalli.",
+      "source_url": "https://www.soundohm.com/product/here-now-vol-2",
+      "quote": "but also Permanenza, Controcorrente, Ciclo interrotto and Cristalli"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.soundohm.com/product/here-now-vol-2",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.discogs.com/release/1020127",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Soundohm page is the 2015 Schema Records reissue (SCEB 924LP2) write-up covering Here and Now 1 and 2. The original 1974 Vedette (Italy) date is from the MusicBrainz release record (Here and Now, Vol. 2, 1974, Vedette Records) and the Discogs batch entry; no fetched prose page states the year. The record is a library-music LP, counted as an original album because it was a complete LP issued as a record. Attempts: two WebSearch queries, Wikipedia (Paolo Renosto, en and it), deejay.de, Soundohm search, Forced Exposure, MusicBrainz, Brave search results.",
+  "reject_reason": null,
+  "pass": 1
+}

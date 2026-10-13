@@ -1,0 +1,35 @@
+{
+  "master_id": 997060,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "en.wikipedia: 1974 solo album; vocalists Lisac, Zgur, Marolt, Topic, Boncina plus instrumentalists. Page names no label for the album and no country for the release (Zagreb musicians; Jugoton appears only in the infobox for his work overall).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

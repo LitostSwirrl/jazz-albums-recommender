@@ -1,0 +1,57 @@
+{
+  "master_id": 269353,
+  "artist": "Penny Goodwin",
+  "title": "Portrait Of A Gemini",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1974,
+  "original_label": "Sidney Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "INFERRED: Jazz Music Archives describes the album as recorded by a female singer and files her under vocal jazz; no page states how many tracks have vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was recorded by Penny Goodwin, a little-known singer from Milwaukee.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "recorded by Penny Goodwin, an obscure female singer from Milwaukee"
+    },
+    {
+      "claim": "Arranger Richard Evans, guitarist Phil Upchurch and drummer Morris Jennings are named as key contributors to the session.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "the great arranger Richard Evan, who helped out a lot on the session, along with Phil Upchurch, and Morris Jennings"
+    },
+    {
+      "claim": "The writer places the sound in the Chicago sophisti-soul style.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "The feel is very much in the Chicago sophisti-soul mode"
+    },
+    {
+      "claim": "The original release was on a Milwaukee label and only 2,000 copies were pressed.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "Originally released on a Milwaukie Label, only 2000 copies were pressed."
+    },
+    {
+      "claim": "Used copies of the original once sold for around five hundred dollars.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "were going for five hundred dollars in the collectors market at one point"
+    },
+    {
+      "claim": "The track Too Soon You're Old was a jazz dance favorite for many years.",
+      "source_url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "quote": "It includes the great original 'Too Soon You're Old' - a jazz dance classic for many years"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2025/https://jazzmusicarchives.com/artist/penny-goodwin",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/6927229",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Source is Jazz Music Archives (user-contributed artist blurb), read through the Internet Archive copy because jazzmusicarchives.com returns 403 to automated fetches. The blurb names the arranger 'Richard Evan'; Discogs credits give Richard Evans. The blurb spells the city 'Milwaukie' for the label; label name Sidney Records is from Discogs. Bandcamp search blocked by client challenge, Dusty Groove 403; one web search run; DuckDuckGo blocked. Single non-Discogs source.",
+  "reject_reason": null,
+  "pass": 1
+}

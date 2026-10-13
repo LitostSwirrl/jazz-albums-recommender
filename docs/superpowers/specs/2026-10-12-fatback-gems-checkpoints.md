@@ -8,9 +8,9 @@
 
 - **Phase 0 -- Research and plan**: done (2026-10-12), plan approved
 - **Phase 1 -- Harvest and score**: done (2026-10-13), cutoff 2,020 owners, 1,105 pass rating
-- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending (blocked until ~23:29 2026-10-13)
-- **Phase 3 -- Per-album verification**: first pass done on 340 (ok 285, unsourced 30, reject 20); round 2 (top-up 150 + 35 retries) and second pass next
-- **Phase 4 -- Final pick, anchors, writing**: not started
+- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending (blocked until ~23:29 2026-10-13; scheduled job probes at 23:40)
+- **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
+- **Phase 4 -- Final pick, anchors, writing**: next (after the Spotify rerun)
 - **Phase 5 -- Covers and tracklists**: not started
 - **Phase 6 -- Site changes, verification, deploy**: not started
 

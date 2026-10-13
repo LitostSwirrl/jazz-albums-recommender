@@ -2,36 +2,56 @@
   "master_id": 189551,
   "artist": "Michael Naura",
   "title": "Vanessa",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Germany",
-  "original_year": null,
-  "original_label": "ECM",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No fetched source describes the music or vocals.",
+  "original_year": 1975,
+  "original_label": "ECM Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "ECM Reviews lists a piano, vibraphone, bass, drums and bassoon lineup and discusses only instrumental tracks; no vocalist is named.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "German Wikipedia's Naura discography lists Vanessa on ECM, with Naura's quintet including bassoonist Klaus Thunemann alongside Wolfgang Schlüter, Eberhard Weber and Joe Nay.",
-      "source_url": "https://de.wikipedia.org/wiki/Michael_Naura/Diskografie",
-      "quote": "Vanessa ECM 1972 1974 Michael Naura Quintet , mit Klaus Thunemann , Wolfgang Schlüter, Eberhard Weber, Joe Nay"
+      "claim": "The lineup was Naura on piano, Wolfgang Schlüter on vibraphone, marimba and percussion, Eberhard Weber on bass, Joe Nay on drums and Klaus Thunemann on bassoon, recorded in September 1974 at Windrose Studios, Hamburg.",
+      "source_url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "quote": "Michael Naura piano Wolfgang Schlüter vibraphone, marimba, percussion Eberhard Weber bass Joe Nay drums Klaus Thunemann bassoon Recorded September 1974 at Windrose Studios, Hamburg"
     },
     {
-      "claim": "German Wikipedia's article on Naura lists Vanessa among his albums under the year 1974, with the same core trio as the earlier Call and Rainbow Runner plus Klaus Thunemann.",
-      "source_url": "https://de.wikipedia.org/wiki/Michael_Naura",
-      "quote": "Vanessa (wie oben, außerdem Klaus Thunemann ), 1974"
+      "claim": "The reviewer calls it Schlüter's first and only album for ECM proper.",
+      "source_url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "quote": "his first and only album for ECM proper"
+    },
+    {
+      "claim": "The opener Salvatore pairs electric piano and marimba with Weber's electric bass and Thunemann's bassoon improvisations.",
+      "source_url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "quote": "The unmistakable electrobass of Eberhard Weber provides just enough ground for Klaus Thunemann’s stellar bassoon improvisations."
+    },
+    {
+      "claim": "The reviewer finds the recording mix sometimes weak.",
+      "source_url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "quote": "The only downside to the album is its sometimes weak recording mix."
+    },
+    {
+      "claim": "ECM 1053 was released in March 1975, recorded in September 1974 at Windrose Studios in Hamburg.",
+      "source_url": "https://en.wikipedia.org/wiki/ECM_Records_discography",
+      "quote": "ECM 1053 1975-03 Michael Naura Vanessa Recorded septembre 1974, Windrose studios, Hambourg"
+    },
+    {
+      "claim": "The reviewer calls it a keeper for anyone who can find a copy in its hot pink fishnet sleeve.",
+      "source_url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "quote": "a keeper if you can track down one of these hot pink, fishnet sleeves"
     }
   ],
   "sources": [
     {
-      "url": "https://de.wikipedia.org/wiki/Michael_Naura/Diskografie",
-      "type": "wikipedia"
+      "url": "https://ecmreviews.com/2010/11/17/vanessa/",
+      "type": "press"
     },
     {
-      "url": "https://de.wikipedia.org/wiki/Michael_Naura",
+      "url": "https://en.wikipedia.org/wiki/ECM_Records_discography",
       "type": "wikipedia"
     }
   ],
-  "notes": "Web search budget ran out after one query for this album; only German Wikipedia discography pages could be fetched (AllMusic 403, ECM catalogue page empty without JavaScript, no English Wikipedia page). Years conflict: Discogs 1975; de.wikipedia main article 1974; de.wikipedia discography table row reads 'ECM 1972 1974' (release and recording columns unclear). No source describing the sound or confirming funk content found. original_year left null.",
+  "notes": "Discogs lists year 1975, matching ECM's March 1975 release. ECM Reviews is a blog (Tyran Grillo). The fusion/electric piano element is the funk-adjacent part; not a funk record in the strict sense.",
+  "reject_reason": null,
   "pass": 1
 }

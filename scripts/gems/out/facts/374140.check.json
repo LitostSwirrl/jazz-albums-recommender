@@ -1,0 +1,45 @@
+{
+  "master_id": 374140,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Forced Exposure returned 403 to WebFetch; fetched with curl and a browser user agent. Text matches. Page is the Vampisoul 2025 reissue listing (release date 5/2/2025)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Page: 'Brazilian soul music', third studio album released in 1976. Original label Polydor not stated on the fetched page. Vocal: page cites smooth soulful vocal style and names vocal hit A Lua e Eu; no vocal count.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

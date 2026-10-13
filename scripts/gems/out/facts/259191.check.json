@@ -1,0 +1,45 @@
+{
+  "master_id": 259191,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Full sentence: 'flutes, vibes, gentle percussion, and a melancholy wordless vocal chorus'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Plaid Room: 'Harlem, NY-based' group, originally released 1971; shop lists Ubiquity as the reissue label. Wikipedia discography: 'Yaina (Right-On Records, 1971; reissued on CuBop/ Ubiquity in 1996)'. Vocal: the shop page mentions only a wordless vocal chorus on 'Cease the Bombing' and gives no balance; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -2,27 +2,55 @@
   "master_id": 553974,
   "artist": "Jorge Dalto",
   "title": "Chevere",
-  "status": "unsourced",
+  "status": "ok",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "",
+  "origin_country": "United States",
+  "original_year": 1976,
+  "original_label": "United Artists Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "The description reproduced on the Douban record page says the album has slight vocals sung by Ruben Blades, Dalto and Adela, but most tracks are instrumental with keyboards in the lead.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Wikipedia's discography line for Chevere lists Adela Dalto on vocals, Bernard Purdie on drums and Ronnie Foster on keyboards.",
-      "source_url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
-      "quote": "Chevere , with Adela Dalto (vocals), Bernard Purdie (drums), Ronnie Foster (keyboards)"
+      "claim": "The description calls it killer fusion with especially great Fender Rhodes from Dalto, plus some Moog and ARP.",
+      "source_url": "https://music.douban.com/subject/3605425",
+      "quote": "Killer fusion from keyboardist Jorge Dalto – who plays some especially great Fender Rhodes on the album, plus a bit of moog and Arp as well"
     },
     {
-      "claim": "Dalto was the musical director and keyboardist, with Ronnie Foster, for George Benson.",
+      "claim": "Most tracks are instrumental, with the keyboards strongly in the lead.",
+      "source_url": "https://music.douban.com/subject/3605425",
+      "quote": "But most tracks are instrumental, and feature the keyboards very strongly in the lead"
+    },
+    {
+      "claim": "The horn and rhythm players include Seldon Powell on tenor, Jerry Dodgion on alto and flute, Victor Paz on trumpet and Bernard Purdie on drums.",
+      "source_url": "https://music.douban.com/subject/3605425",
+      "quote": "Seldon Powell on tenor, Jerry Dodgion on alto and flute, Victor Paz on trumpet, and Bernard Purdie on drums"
+    },
+    {
+      "claim": "Ronnie Foster plays some minimoog on the record.",
+      "source_url": "https://music.douban.com/subject/3605425",
+      "quote": "Ronnie Foster plays a bit of minimoog on the set"
+    },
+    {
+      "claim": "An Organic Music shop note calls Chevere a classic 1976 album with a tropical crossover sound.",
+      "source_url": "https://organicmusic.jp/en/collections/all/products/jorge-dalto-new-york-nightline",
+      "quote": "Dalto, who had already delivered a tropical crossover sound on his classic 1976 album Chevere"
+    },
+    {
+      "claim": "Dalto had been George Benson's musical director and keyboardist, together with Ronnie Foster.",
       "source_url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
-      "quote": "the former musical director and keyboardist (together with Ronnie Foster"
+      "quote": "the former musical director and keyboardist (together with Ronnie Foster ) for George Benson"
     }
   ],
   "sources": [
+    {
+      "url": "https://music.douban.com/subject/3605425",
+      "type": "other"
+    },
+    {
+      "url": "https://organicmusic.jp/en/collections/all/products/jorge-dalto-new-york-nightline",
+      "type": "shop"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
       "type": "wikipedia"
@@ -32,6 +60,6 @@
       "type": "discogs"
     }
   ],
-  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia has no prose about the Chevere album itself, only a personnel line in the artist's discography, so it was not counted as a source about this exact album. Origin: Dalto is described as a pianist from Argentina; the album itself was a US (United Artists) release.",
+  "notes": "The Douban page reproduces a record-store blurb (the wording matches Dusty Groove's style) but the original Dusty Groove page returned 403, so Douban is cited. Dalto was Argentine-born, New York-based; album released by United Artists in the US.",
   "pass": 1
 }

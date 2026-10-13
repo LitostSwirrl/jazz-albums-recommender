@@ -1,0 +1,40 @@
+{
+  "master_id": 217828,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "The page ties the alumni to Porter's 'famed 1949 orchestra' in the same sentence."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Elusive Disc: 'The album is from 1971'; Jazzman: 'The band's 1971 debut LP'. Neither page names the original label (Chelan) or country; Elusive Disc lists P-Vine as the reissue label and Jazzman lists Mo-Jazz. Vocal: neither page mentions vocals; inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

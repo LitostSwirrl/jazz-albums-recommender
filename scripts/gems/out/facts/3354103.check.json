@@ -1,0 +1,35 @@
+{
+  "master_id": 3354103,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "No Treble: 'Most of the albums I've made have all been recorded live in a room or on the set of my YouTube variety show'; this one in a more controlled and isolated studio environment."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "No Treble: wanted a setup that 'showcases more of my chops as a producer'; 'The spirit of this album is in collaboration'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "No Treble: 12-track record with appearances by Allen Stone, O.A.R., dodie, Louis Cole, Ben Rector, Ariel Posen, Brasstracks and Big Gigantic."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "No Treble: 'Wong handles bass on about half of the record, while the rest is taken up by regular collaborators Seth Tackaberry and Yohannes Tona'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: not stated on the page. year: article dated 23 August 2023 and says 'available now digitally'; release year 2023 is implied by article date. label: self-release not stated (page says available digitally through iTunes, Amazon MP3). vocal_balance: tracklist marks eight of twelve tracks 'feat.' guests but the page does not say which have vocals; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

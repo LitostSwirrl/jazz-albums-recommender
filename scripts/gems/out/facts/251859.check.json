@@ -1,0 +1,35 @@
+{
+  "master_id": 251859,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "ifmusic: group from Tulsa recorded in LA at Sly Stone's studio; first-ever release on Lotus Land (product header LOTUS LAND, SKU LL-1011). Page gives no release year, so 2009 is not covered. Vocal: page does not say; inferred from credits and song titles.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

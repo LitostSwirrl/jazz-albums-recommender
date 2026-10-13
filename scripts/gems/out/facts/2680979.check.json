@@ -1,0 +1,45 @@
+{
+  "master_id": 2680979,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "WebFetch blocked for pitchfork.com; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "WebFetch blocked for pitchfork.com; fetched with a browser user-agent and the passage is present as quoted."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "WebFetch blocked for pitchfork.com; fetched with a browser user-agent and the passage is present as quoted."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Pitchfork: Japanese singer-songwriter, Label: Moon, 2022. Wikipedia: Yamashita on lead vocals on every track; label listed as Warner/Moon.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

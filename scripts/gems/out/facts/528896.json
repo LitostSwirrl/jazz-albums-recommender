@@ -1,0 +1,26 @@
+{
+  "master_id": 528896,
+  "artist": "Krystyna Prońko",
+  "title": "1980",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "Poland",
+  "original_year": 1980,
+  "original_label": "Wifon",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "INFERRED: Krystyna Prońko is a singer (popkult.org biography) and the Discogs credits list lyricists and arrangers with backing bands; no fetched page describes this album's tracks.",
+  "is_original_album": true,
+  "facts": [],
+  "sources": [
+    {
+      "url": "https://pl.wikipedia.org/wiki/Krystyna_Prońko",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://popkult.org/krystyna-pronko/",
+      "type": "other"
+    }
+  ],
+  "notes": "No album-level written source found. Attempts: (1) WebSearch 'Krystyna Prońko 1980 Wifon album Sendecki Waglewski soul jazz' returned only biographies; (2) WebSearch in Polish for a review ('płyta 1980 Wifon recenzja ...') returned only biographies and concert pages; (3) fetched pl.wikipedia.org/wiki/Krystyna_Prońko: its discography lists '1980 – LP 1980 (Wifon)' and the bio says she was named singer of the year in 1980, but nothing about this record; (4) popkult.org biography has no album details; (5) pl.wikipedia album page 1980_(album_Krystyny_Prońko) returned 404; (6) last.fm wiki returned an empty page; (7) Discogs and Empik returned 403; (8) MusicBrainz API confirms an Album named 1980 first released 1980, no notes. Funk/soul-jazz character unverified (Discogs styles Soul-Jazz, Jazz-Rock only).",
+  "pass": 1
+}

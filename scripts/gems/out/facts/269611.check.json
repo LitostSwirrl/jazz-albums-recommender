@@ -1,0 +1,45 @@
+{
+  "master_id": 269611,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Piccadilly/Mr Bongo copy: CBS Records Brazil, 1975. Mentions '70s cop show instrumentals' and big band jazz-funk; no statement about vocals on the whole album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

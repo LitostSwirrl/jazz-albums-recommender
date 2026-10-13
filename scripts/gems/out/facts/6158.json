@@ -1,0 +1,46 @@
+{
+  "master_id": 6158,
+  "artist": "Moody",
+  "title": "Anotha Black Sunday",
+  "status": "reject",
+  "reject_reason": "Five-track 12-inch EP of house-leaning tracks rather than a full album; Gridface reviews it as an EP in a singles roundup under House, while one Irish Times mention calls it an album. Not funk-family music as described by the written sources.",
+  "origin_country": "US",
+  "original_year": 2009,
+  "original_label": "KDJ",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Gridface notes a smattering of vocals on Mamma's Hand and José James singing on Desire; other tracks are described as interludes.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "A reviewer calls it an EP whose draw is Desire.",
+      "source_url": "https://gridface.com/?p=560",
+      "quote": "“Desire” makes this EP essential."
+    },
+    {
+      "claim": "José James sings on the track Desire.",
+      "source_url": "https://gridface.com/?p=560",
+      "quote": "José James breathily sings"
+    },
+    {
+      "claim": "The Irish Times calls it an album and describes it as a smoky excursion into freestyle, far-out sounds.",
+      "source_url": "https://www.irishtimes.com/culture/music/rock-pop/hype-1.1243923",
+      "quote": "last year's Anotha Black Sunday album was a deep, smoky excursion into freestyle, far-out sounds"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://gridface.com/?p=560",
+      "type": "press"
+    },
+    {
+      "url": "https://www.irishtimes.com/culture/music/rock-pop/hype-1.1243923",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/1669208",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Artist 'Moody' is Moodymann (Kenny Dixon Jr.), Detroit, label KDJ. Gridface review is filed under Reviews: House and says 'I never thought I'd be reviewing so many singles'. Conflict between Gridface (EP) and Irish Times (album) is why this is a judgment reject; reviewer may want to override.",
+  "pass": 1
+}

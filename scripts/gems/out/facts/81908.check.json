@@ -1,0 +1,35 @@
+{
+  "master_id": 81908,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia lists Gemini II (Tribe Records, 1974) under 'As leader'; Belgrave is American, Detroit. Tribe Records is Detroit-based. Vocal balance not addressed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

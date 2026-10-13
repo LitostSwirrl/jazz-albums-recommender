@@ -1,0 +1,40 @@
+{
+  "master_id": 1172427,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: second album, released 1977, Mercury, recorded at Different Fur, San Francisco. Wikipedia does not state whether any track has lead vocals; Gumbs piano is on one track (Lament).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

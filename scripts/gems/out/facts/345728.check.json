@@ -1,0 +1,45 @@
+{
+  "master_id": 345728,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Sessiondays: released in 1997, Warner Bros copyright lines. All About Jazz lists 'Year Released: 1998' (review dated January 1, 1998), a conflict with the 1997 figure. AAJ tags United States and Warner Bros. Vocalists are listed but not mapped to tracks.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

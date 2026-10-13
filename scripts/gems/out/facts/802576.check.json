@@ -1,0 +1,45 @@
+{
+  "master_id": 802576,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: turntablelab says Japan Import, domestically pressed, original release year 1983; Wikipedia gives 1983 in the discography. Label Air Records is named on neither page. Vocal: Wikipedia calls Kokubu a vocalist; turntablelab names ballad Love Song.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

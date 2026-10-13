@@ -1,0 +1,40 @@
+{
+  "master_id": 357932,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Discography row 'Key to Nowhere (Divine, 1983)' under As leader. The page does not name the Sounds Of Awareness band for this record."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page lists the Byrd, Coltrane, Gil Evans, Sun Ra session work; 'French hornist' means French horn player. Facts 1-4 describe the artist, not the album."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Wikipedia: American (born Kinston NC); discography lists Key to Nowhere (Divine, 1983) as leader release. Vocal balance not addressed by any page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

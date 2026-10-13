@@ -1,0 +1,45 @@
+{
+  "master_id": 2121070,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Four Four: blends 'complex jazz instrumentation with acid-licked basslines, golden-age house aesthetics and the cultural sounds of South America' from Bogota."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Four Four: 'from his home in the Colombian capital of Bogota'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Four Four: 'A Landscape Onomatopeya was crafted through the concept of a painting'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Four Four quotes Gordon: 'something with soul, deepness and an inherent melancholia to it. More organic, more human.' The quote in the facts file stops before 'More organic, more human', which follows in the same passage."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Four Four: Momma, It's A Long Journey 'meanders through subtle acid stabs, radiant atmospherics and an oxymoronic blend of mournful, hopeful vocals'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Bandcamp (Tezeta page): 'we released his triple repressed debut album A Landscape Onomatopeya in 2022'. The page is for a later release (Tezeta) but the sentence is about this album."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Year: Four Four is dated 5 February 2021 and describes the debut album as being prepared for release, which points to 2021, while the Bandcamp Tezeta page says it was released in 2022 (likely the repress or loose wording) and the Discogs entry in the batch data is a Repress. The facts file's 2022 is therefore doubtful and the original release year needs checking. Country: Gordon based in Bogota, Colombia. Label: Shall Not Fade (Bristol, UK imprint per Four Four). Vocals: Four Four names vocals on Momma, It's A Long Journey and 'bold jazz instrumentals' on the closing side, so mixed is supported.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 6
+}

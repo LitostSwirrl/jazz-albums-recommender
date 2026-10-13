@@ -2,16 +2,64 @@
   "master_id": 572759,
   "artist": "The Warriors",
   "title": "Behind The Mask",
-  "status": "unsourced",
+  "status": "ok",
+  "origin_country": "UK",
+  "original_year": 1982,
+  "original_label": "Ensign",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Discogs release 2644797 credits list lead vocals by Mattie Collins and Paul 'Tubbs' Williams plus three backing vocalists alongside a horn and rhythm section; no fetched source gives the vocal share.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Bluey says the band had been listening to jazz fusion, and the Brecker Brothers, Billy Cobham, Jeff Lorber and Gino Vannelli were a big influence on the new lineup.",
+      "source_url": "https://www.udiscovermusic.com/?p=2663685",
+      "quote": "The Brecker Brothers, Billy Cobham, Jeff Lorber, Gino Vannelli were having a huge influence on the band"
+    },
+    {
+      "claim": "Incognito's follow-up to Jazz Funk went in a jazz-rock-fusion direction, which the record company judged too far from Incognito, so it came out as a one-off under the name The Warriors.",
+      "source_url": "https://www.incognito.london/incognito",
+      "quote": "which the record company deemed too much of a stylistic departure to be released as Incognito"
+    },
+    {
+      "claim": "Maunick recalls being told the record would not be released as Incognito, and the band was renamed The Warriors.",
+      "source_url": "https://www.udiscovermusic.com/?p=2663685",
+      "quote": "they would not release it as Incognito and renamed the band The Warriors"
+    },
+    {
+      "claim": "Maunick says he does not regret making the record and calls it a great album and a huge learning curve.",
+      "source_url": "https://www.udiscovermusic.com/?p=2663685",
+      "quote": "I don’t regret making that record as it’s a great album and a huge learning curve!"
+    },
+    {
+      "claim": "The band's own bio says Paul 'Tubbs' Williams and Bluey went their separate ways soon after.",
+      "source_url": "https://www.incognito.london/incognito",
+      "quote": "Soon after that, Paul and Bluey went their separate ways."
+    },
+    {
+      "claim": "A customer review on the Incognito shop page calls it basically Incognito's follow-up under another name and mentions the British jazz-funk classic Destination.",
+      "source_url": "https://www.incognito.london/jazz-funk",
+      "quote": "'Behind The Mask' by The Warriors (featuring the British Jazz Funk Classic 'Destination')"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.udiscovermusic.com/?p=2663685",
+      "type": "press"
+    },
+    {
+      "url": "https://www.incognito.london/incognito",
+      "type": "other"
+    },
+    {
+      "url": "https://mag.highresaudio.com/artist/view/062e17a2-b18b-443f-b75a-76b7c0a277e4/incognito-feat-tony-momrelle",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.incognito.london/jazz-funk",
+      "type": "shop"
+    }
+  ],
+  "notes": "Year conflict: Discogs says 1982; uDiscover's interview question and HighResAudio's Incognito bio place the sessions in 1983 ('planned second album Behind the mask in 1983'), and a customer review on incognito.london calls it Incognito's 1982 follow-up. Release year left at the Discogs 1982 and not verified. A Piccadilly Records listing naming Expansion Records (reissue) appeared in search but returned 404. The sixth fact comes from a customer review, not editorial.",
   "reject_reason": null,
-  "origin_country": null,
-  "original_year": null,
-  "original_label": null,
-  "vocal_balance": "unknown",
-  "vocal_basis": "Discogs credits list vocalists (Mattie Collins, backing vocals) but no written source was reached.",
-  "is_original_album": null,
-  "facts": [],
-  "sources": [],
-  "notes": "The web search tool was unavailable (session search budget exhausted) so fewer than three search queries could be run; direct fetches of likely pages were tried instead. Fetched en.wikipedia pages for The Warriors (disambiguation, no band entry), Jean-Paul Maunick, Richard Niles and Ensign Records: none mention this album. Provided Discogs data: Ensign 1982, UK, Jazz-Funk/Boogie, horn arrangements Richard Niles, mixed in part by Jean-Paul Maunick.",
   "pass": 1
 }

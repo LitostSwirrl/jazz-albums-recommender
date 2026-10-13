@@ -1,0 +1,45 @@
+{
+  "master_id": 293736,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Now-Again: Jones 'overdubbed horns on the album, remixed and augmented it with additional music, and issued it as the better-known Positive Vibes'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Now-Again: Court Is Closed 'had a limited release of 500 copies'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Now-Again: 'Overdubs recorded circa 1973 at Electric Lady, Manhattan, by Bernie Kirsh'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Now-Again: Positive Vibes 'Originally released circa 1974 on Hikeka Records HR-3331, DM 68474'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Scratched Vinyl: 'Del Jones is a musician from Philadelphia who unfortunately has been largely lost to time'. Review is of the 2023 Court Is Closed reissue, the earlier version of this recording."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Scratched Vinyl: 'The song Court is Closed can certainly be classified as proto-hip hop'; Court Is Closed is the title of the album reviewed."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Country: both pages place Jones and the recording sessions in Philadelphia and Manhattan; no country named. Year: 'circa 1974'. Label: Hikeka Records. Vocal balance not covered: Now-Again credits Del Jones on vocals with backing vocals by Wayman Jones and Deke Jones, and Scratched Vinyl calls him a spoken word poet and a vocalist leading a full funk band, but neither says which or how many tracks carry vocals; 'mostly vocal' is inferred. Sources cover Court Is Closed and the anthology as well as Positive Vibes.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

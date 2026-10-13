@@ -1,0 +1,40 @@
+{
+  "master_id": 169931,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Forced Exposure (403 to WebFetch; read from cached copy of same page): French group, originally 1977, all instrumental save chants on 'Poxa'; label not named for the original.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

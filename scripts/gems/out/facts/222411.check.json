@@ -1,0 +1,45 @@
+{
+  "master_id": 222411,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Derek's Music Blog: 'Newban were founded by Albert Duke Jones Jr, and Peter Carroll Jr, while still high students in Greenburgh, New York'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Blog: 'Newban spent two months recording at the famous Bell Sound Recording Studios'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Blog: 'These sessions yielded not one, but two albums, Newban and Newban 2'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Blog: Peter Carroll Jr and most of the band were offered a deal with A&M Records, 'and Atlantic Starr were born'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Blog: both albums 'popular in clubs' but 'weren't a commercial success'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Blog: 'Newban features a funkier style of music' while Newban 2 moves toward jazz."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Country: Greenburgh, New York. Year and label: Guinness Records released both albums in 1977 (BBE reissued in 2012). Vocal balance: blog names lead vocals on Central Park, Fatback Sally and Home With You, and describes Father Time as opening with drums and Hammond organ. The post covers both Newban and Newban 2.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

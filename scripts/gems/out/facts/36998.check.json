@@ -1,0 +1,40 @@
+{
+  "master_id": 36998,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "MPS: 'Beginning in April of that year, Duke made two recordings over a short timespan that on their release in 1973 as a double LP (against the desire of the artists, by the way)'; same passage says he was engaged by the Cannonball Adderley Quintet in 1971."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Jazz Journal: 'made up of two albums, released as a double LP in 1973, one titled Solus and the other The Inner Source'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "MPS: 'in Nigerian Numberumba ... an African Lamellophone is craftily simulated with an echoplex and ring modulator'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Jazz Journal: 'Having joined Frank Zappa and The Mothers Of Invention in 1969, Duke then went on to join Cannonball Adderley in 1971'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "MPS: 'Feels So Good und My Soul are reinforced with Latin percussion, and incisive horn and reed instruments (luminaries from the Thad Jones and Santana entourages)'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "country: Jazz Journal personnel line 'San Francisco, 1971'; label is the German MPS. year: 1973 release (both pages). label: MPS. vocal_balance: personnel lists no vocalist; neither page mentions singing; value is inferred.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

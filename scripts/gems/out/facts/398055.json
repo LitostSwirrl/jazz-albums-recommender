@@ -1,0 +1,52 @@
+{
+  "master_id": 398055,
+  "artist": "Larry Willis",
+  "title": "A New Kind Of Soul",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1970,
+  "original_label": "LLP Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "INFERRED: Wikipedia's personnel list names only instrumentalists (piano, three flugelhorns, guitar, bass, drums) and no vocalist; no page states outright that there are no vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is pianist Larry Willis's debut album, recorded in 1970 and first issued on LLP, then reissued on Brunswick in 1972.",
+      "source_url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "quote": "is the debut album by American jazz pianist Larry Willis recorded in 1970 and originally released on the LLP label before being reissued US on Brunswick Records in 1972"
+    },
+    {
+      "claim": "The infobox lists Bell Studios in New York as the studio, catalog number LLP 1001 and Lenny Lewis as producer.",
+      "source_url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "quote": "Studios Bell Studios, NY Genre Jazz Labels LLP LLP 1001 Producer Lenny Lewis"
+    },
+    {
+      "claim": "Michael Nastos at AllMusic called it funky with a viable jazz horn sound.",
+      "source_url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "quote": "More funky. With viable jazz horn sound for support. Easy to like"
+    },
+    {
+      "claim": "The track list includes Lickin' Stick, credited to Alfred Ellis, Bobby Byrd and James Brown.",
+      "source_url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "quote": "Lickin' Stick\" ( Alfred Ellis , Bobby Byrd , James Brown ) – 3:12"
+    },
+    {
+      "claim": "The horn section is three flugelhorns: Jimmy Owens, Joe Newman and Marvin Stamm.",
+      "source_url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "quote": "Jimmy Owens , Joe Newman , Marvin Stamm – flugelhorn"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Soul",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3139556",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only Wikipedia fetched (cites AllMusic review by Michael G. Nastos, not fetched). jazzmusicarchives is blocked and has no Wayback copy. Wikipedia personnel lists George Mraz on bass; Discogs credits give Victor Sproles. Track list includes covers of Funky Judge, Mayibuye (Miriam Makeba), Consola Coa (Baden Powell), Walking Backward Down the Road (Bacharach/David) and Hard to Handle (Otis Redding). One web search used.",
+  "reject_reason": null,
+  "pass": 1
+}

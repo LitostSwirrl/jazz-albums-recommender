@@ -1,0 +1,35 @@
+{
+  "master_id": 301458,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "PS Audio: Brazil, Tamba Trio (1975, RCA Victor); members sang and played simultaneously.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

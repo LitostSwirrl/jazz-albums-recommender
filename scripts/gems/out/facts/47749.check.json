@@ -1,0 +1,35 @@
+{
+  "master_id": 47749,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text supports the claim as worded."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Discogs credits (shortlist data) list David T. Walker (Guitar) and Augie Johnson (Arranged By, Backing Vocals)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Japanese Wikipedia: jazz singer, Gravy (1984 Victor, recorded in L.A.); English Wikipedia: Victor Entertainment, 21 June 1984. Neither Wikipedia page names Invitation; the Discogs shortlist data lists Invitation. Discogs credits: Agawa Lead Vocals plus seven backing vocalists; Walker guitar; Augie Johnson arranger and backing vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

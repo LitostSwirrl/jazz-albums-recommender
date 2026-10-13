@@ -1,0 +1,40 @@
+{
+  "master_id": 335164,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Mr Bongo Bandcamp: released 1973 on Top Tape Records; Straussmania is his interpretation of Also Sprach Zarathustra, inspired by Deodato's global hit of the same year."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "Cold Cut page says only that Salinas' own Baiao sits alongside versions of Donovan's Atlantis and Bridge over Troubled Waters, with breakbeat-driven passages. It does not say the title track is the breakbeat version, nor that Baiao is the only original. The Mr Bongo Bandcamp page does mention 'the only original' and the breakbeat Atlantis, so the content is supported elsewhere but not by the cited page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Mr Bongo Bandcamp: Brazilian maestro, released 1973 on Top Tape Records, replica of original Brazilian Top Tape version. Vocal: pages never say whether the album has vocals; inferred from credits.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

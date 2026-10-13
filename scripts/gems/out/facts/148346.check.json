@@ -1,0 +1,40 @@
+{
+  "master_id": 148346,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page text is 'in many a year' rather than 'in years'; same meaning."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Penguin text: 'Sanders sounds almost flabby ... mechanical, electronic sound' and 'weakness of the front line sinks in'; 'weak' is a loose paraphrase of 'flabby'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded in New York City and Greenpoint, Brooklyn; released 1996 by Verve; vocal credits for Sanders, Suso, Henderson, Worrell, Dieng, Drake plus four backing vocalists.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

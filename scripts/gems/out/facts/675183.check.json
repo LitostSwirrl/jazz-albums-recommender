@@ -1,0 +1,40 @@
+{
+  "master_id": 675183,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Tower Records Japan: Alfa-era album, 1980 per Wikipedia (Alfa Records); Japanese-language page on Japanese artist; she wrote lyrics and music for all but one track, multitracked chorus.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

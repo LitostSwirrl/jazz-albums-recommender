@@ -1,0 +1,40 @@
+{
+  "master_id": 63782,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Vinyl Exchange: label Contour (cat 2870 437), described as a U.S. re-issue; no original year or country stated (Discogs batch: UK, 1975). Recorded in Munich. Page does not address vocals.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

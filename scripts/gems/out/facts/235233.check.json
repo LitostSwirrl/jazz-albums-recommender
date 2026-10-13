@@ -1,0 +1,40 @@
+{
+  "master_id": 235233,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "musicians named among those on the flip side"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "page supports claim; quote present"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Sister Ray: originally on French label Barclay, 1979 LP; chanted vocals on Jubile and Caraiba per page; no balance stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

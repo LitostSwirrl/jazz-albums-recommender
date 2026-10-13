@@ -2,36 +2,55 @@
   "master_id": 163860,
   "artist": "Hiroshi Fukumura With Sadao Watanabe",
   "title": "Hunt Up Wind",
-  "status": "unsourced",
-  "reject_reason": null,
+  "status": "ok",
   "origin_country": "Japan",
   "original_year": 1978,
   "original_label": "Flying Disk (Victor)",
-  "vocal_balance": "unknown",
-  "vocal_basis": "No fetched written source describes the music; Discogs credits list instrumentalists only (alto sax, flute, trombone, piano, bass, guitar, drums, percussion).",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Discogs release 1862991 credits list only instrumentalists (alto sax, flute, trombone, bass, guitar, drums, percussion, keyboards) and no vocalist; no written source states it is all-instrumental.",
   "is_original_album": true,
   "facts": [
     {
-      "claim": "Wikipedia's discography lists Hunt Up Wind with Sadao Watanabe as a 1978 release on Flying Disk.",
-      "source_url": "https://en.wikipedia.org/wiki/Hiroshi_Fukumura",
-      "quote": "Hunt Up Wind with Sadao Watanabe (Flying Disk, 1978)"
+      "claim": "Hunt Up Wind is a 1978 album by trombonist Hiroshi Fukumura with his mentor, saxophonist Sadao Watanabe.",
+      "source_url": "https://thefindmag.com/?p=30471",
+      "quote": "an album with his mentor Sadao Watanabe in 1978 called Hunt Up Wind"
     },
     {
-      "claim": "Trombonist Hiroshi Fukumura played with Sadao Watanabe for much of the 1970s, apart from a period of study in the United States.",
+      "claim": "A slow-groove Fukumura composition from side B has been sampled several times, most famously by Buckwild on O.C.'s album Jewelz.",
+      "source_url": "https://thefindmag.com/?p=30471",
+      "quote": "The track was most famously flipped by Buckwild for O.C.’s sophomore release Jewelz"
+    },
+    {
+      "claim": "Fukumura came up through the Yamaha jazz school Watanabe helped set up, studying there while a law student.",
+      "source_url": "https://thefindmag.com/?p=30471",
+      "quote": "trombonist Hiroshi Fukumura , who attended the school while he was also a law student"
+    },
+    {
+      "claim": "A blogger found the closing-side track White Clouds mellow and Rhodes-driven, not the jazz-funk the title track suggested.",
+      "source_url": "https://www.musicismysanctuary.com/?p=40213",
+      "quote": "I was expecting a jazz-funk affair like the title track seemed to indicate but was blown away by the peaceful smoothness of White Clouds"
+    },
+    {
+      "claim": "English Wikipedia lists Hunt Up Wind with Sadao Watanabe on Flying Disk in 1978.",
       "source_url": "https://en.wikipedia.org/wiki/Hiroshi_Fukumura",
-      "quote": "Fukumura played with Sadao Watanabe for much of the 1970s"
+      "quote": "Hunt Up Wind with Sadao Watanabe (Flying Disk, 1978)"
     }
   ],
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Hiroshi_Fukumura",
-      "type": "wikipedia"
+      "url": "https://thefindmag.com/?p=30471",
+      "type": "press"
     },
     {
-      "url": "https://www.discogs.com/release/1862991",
-      "type": "discogs"
+      "url": "https://www.musicismysanctuary.com/?p=40213",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hiroshi_Fukumura",
+      "type": "wikipedia"
     }
   ],
-  "notes": "Unsourced: only a discography line in Wikipedia. Attempts: one web search (the shared search budget ran out after that), Wikipedia articles for Fukumura, Sadao Watanabe and Masayoshi Takanaka (no album text), Juno and Turntable Lab store searches (no listing), Bandcamp album search (no result). Discogs credits show a New York rhythm section (Harvey Mason, Chuck Rainey, Cornell Dupree, Don Grusin, Paulinho Da Costa) but that rests on Discogs only.",
+  "notes": "The Find Mag post is titled for White Clouds but its text only says 'the second track from the B-side' without naming it. Session personnel (Harvey Mason, Chuck Rainey, Cornell Dupree, Paulinho Da Costa, Don Grusin) come only from Discogs credits; no fetched written source corroborates them.",
+  "reject_reason": null,
   "pass": 1
 }

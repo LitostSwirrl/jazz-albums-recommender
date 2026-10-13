@@ -1,0 +1,45 @@
+{
+  "master_id": 131966,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Origin: copy says 'somewhere between Brussels, Paris'; Wikipedia says the creators are French producers; no page states the album's country. Year: 'spring of 1971', 'first released in 1971'. Label: copy names Dandelion only for the single; Biram not on any page. Vocal balance: copy describes chants and choruses, a children's choir performing the vocals and judo cries throughout; qualitative, no track count. Rough Trade and Sdban pages carry the same reissue copy.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}
