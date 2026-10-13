@@ -48,10 +48,26 @@ session defines them), shared parts were realigned to its contracts:
 
 ## Part A log (2026-10-13)
 - What: lead format + merge; Bandcamp Daily column scraper; reddit gem-thread filter; sideman trails; affinity math extracted from build_recommendations into affinity_parts and reused by order_picks; era assignment.
-- Live results: Bandcamp Daily 80 articles, 1047 album leads, 0 skipped (2017-2026; 2018 and 2019 thin, 10 and 11 leads, likely older slugs outside the matcher; not widened without a verified slug). Reddit: 1 gem thread, 118 album leads. Sideman: owned albums by top-100 artists = 420; live run waiting.
+- Live results: Bandcamp Daily 80 articles, 1047 album leads, 0 skipped (2017-2026; 2018 and 2019 thin, 10 and 11 leads, likely older slugs outside the matcher; not widened without a verified slug). Reddit: 1 gem thread, 118 album leads. Sideman: owned albums by top-100 artists = 420; valid numbers in run 3 below.
 - Why: review fixes beyond the plan text: Bandcamp pagination ends on HTTP 404 (live at page 5) and malformed or None player entries skip only the bad player; sideman appearances dedupe on Discogs release id (7 edition pairs such as Kind Of Blue + Legacy Edition would otherwise fake the two-owned-albums threshold); empty normalized titles (CJK) are unresolved rather than matched to the first search hit.
 - Why: sideman live run deferred until the Fatback harvest exits; both share one Discogs token and 60 requests/minute.
 - Next: Part B (site parameter for harvest/score, jazz harvest, jazz calibration), after the Fatback session commits its Phase 2.
+
+## Sideman run 1 (2026-10-13, invalid)
+- What: started 00:46 after Fatback harvest pid 14804 exited; a second Fatback harvest (pid 39157) started 00:48 on the same Discogs token. 406 of 429 API calls returned HTTP 429. Owned 420, unresolved 414, players 3, leads 0, failed paging 3. leads.json rewritten with 1163 merged leads (bandcamp 1047, reddit 118, sideman 0).
+- Why invalid: the shared request helper retries a 429 once; a failed album lookup counts as unresolved, the same as a genuine miss. Failed responses are not cached, so a rerun refetches only the failures.
+- Next: rerun sideman + leads after pid 39157 exits (queued in background); log run 2 counts here and treat them as the sideman numbers.
+
+## Sideman run 2 (2026-10-13, invalid)
+- What: started 01:04:29; Fatback `scripts.gems.score` (same Discogs token) started the same minute. 395 of 423 API calls returned HTTP 429. Owned 420, unresolved 404, players 7, leads 8, failed paging 6. leads.json now 1169 merged (bandcamp 1047, reddit 118, sideman 8; evidence sideman 7).
+- Why invalid: the wait condition checked only for the Fatback harvest, not score.
+- Next: run 3 waits until no `scripts.gems.*` / `scripts.recs.*` job is running for two consecutive checks.
+
+## Sideman run 3 (2026-10-13, valid)
+- What: queued run 3 died in a power outage before starting; rerun at 10:57 with Discogs quota at 60/60 and no Fatback Discogs job running (only `scripts.gems.spotify`, which calls Spotify). 0 HTTP 429. 1238 API calls, 191 cache hits.
+- Counts: owned 420, unresolved 160, players on >= 2 owned albums 150, sideman leads 2112, failed paging 0.
+- Merged: leads.json 3108 (bandcamp 1047, reddit 118, sideman 2112 before cross-source dedupe); evidence by source bandcamp_daily 1046, sideman 1960, reddit_gem 118.
+- Next: Part B, gated on the Fatback `scripts/gems/score.py` commit on main.
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
