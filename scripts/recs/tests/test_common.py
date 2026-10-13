@@ -94,6 +94,26 @@ def test_http_stats_429_retry_counts_as_one_api_call(monkeypatch, tmp_path):
 
     assert common.http_stats["api_calls"] == 1
     assert common.http_stats["cache_hits"] == 0
+    assert common.http_stats["http_429"] == 1
+
+
+def test_http_stats_counts_every_429_response(monkeypatch, tmp_path):
+    class FakeResp:
+        status_code = 429
+        text = "{}"
+        headers = {"Retry-After": "0"}
+
+        def raise_for_status(self):
+            raise common.requests.HTTPError("429")
+
+    monkeypatch.setattr(common, "CACHE", tmp_path)
+    monkeypatch.setattr(common.requests, "get", lambda *a, **k: FakeResp())
+    common.http_stats.clear()
+
+    with pytest.raises(common.requests.HTTPError):
+        common.cached_get_json("b", "https://x/three", min_interval=0)
+
+    assert common.http_stats["http_429"] == 2
 
 
 def test_cached_get_json_params_in_key(monkeypatch, tmp_path):

@@ -183,11 +183,13 @@ def cached_get_json(
 
     # Handle 429 with Retry-After
     if response.status_code == 429:
+        http_stats["http_429"] += 1
         retry_after = int(response.headers.get("Retry-After", 1))
         if retry_after > MAX_RETRY_AFTER:
             raise RateLimitBan(bucket, retry_after)
         time.sleep(retry_after)
         response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
+        http_stats["http_429"] += response.status_code == 429
 
     # Raise on error. Print scheme+host+path only, never the query string:
     # api keys ride in query params on some buckets and fetch_reddit builds

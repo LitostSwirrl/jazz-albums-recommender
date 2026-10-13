@@ -4,18 +4,22 @@ Sources: master search per funk-family style sorted by owner count (owner and
 want counts come with each result), and full catalog sweeps of reissue labels
 whose releases are traced back to their master album.
 
-Produces scripts/gems/cache/candidates.json.
-Run: python3 -m scripts.gems.harvest
+Produces candidates.json in the site's cache folder (scripts/gems/cache for
+funk, scripts/gems/cache/jazz for jazz).
+Run: python3 -m scripts.gems.harvest [--site funk|jazz]
 """
 
+import argparse
 import os
 import re
 import time
 from collections import Counter
-from pathlib import Path
 
 import requests
 
+from scripts.gems.sites import FUNK_LABELS as LABELS  # noqa: F401
+from scripts.gems.sites import FUNK_STYLES as STYLES  # noqa: F401
+from scripts.gems.sites import SITES
 from scripts.recs import common
 from scripts.recs.fetch_discogs import clean_discogs_name
 
@@ -27,42 +31,12 @@ RETRY_STATUSES = {429, 500, 502, 503, 504}
 MAX_PAGES = 100
 YEARS = range(1955, 2026)
 
-STYLES = [
-    "Funk",
-    "Afrobeat",
-    "Soul-Jazz",
-    "Jazz-Funk",
-    "Boogaloo",
-    "Samba Soul",
-    "Bayou Funk",
-    "P.Funk",
-]
-
-LABELS = [
-    "Numero Group",
-    "Now-Again Records",
-    "Analog Africa",
-    "Soundway",
-    "Strut",
-    "Jazzman",
-    "Tramp Records",
-    "Mr Bongo",
-    "BBE",
-    "Be With Records",
-    "Luv N' Haight",
-    "Soul Jazz Records",
-    "Far Out Recordings",
-    "Light In The Attic",
-    "Habibi Funk",
-    "Vampi Soul",
-]
-
 NON_ALBUM_TITLE = re.compile(
     r"\b(greatest hits|best of|the very best|anthology|collection|retrospective|essential|selected works|singles)\b",
     re.I,
 )
 
-OUT = Path(__file__).resolve().parent / "cache" / "candidates.json"
+OUT = SITES["funk"].cache / "candidates.json"
 
 
 def _headers() -> dict:
@@ -215,26 +189,86 @@ def resolve_master(artist: str, title: str, source: str) -> dict | None:
     return None
 
 
+def passes_genre(entry: dict, genre: str | None) -> bool:
+    return genre is None or genre in (entry.get("genres") or [])
+
+
+def union_evidence(existing: dict, evidence: list[dict]) -> None:
+    merged = existing.setdefault("evidence", [])
+    seen = {(ev["source"], ev["url"]) for ev in merged}
+    for ev in evidence:
+        if (ev["source"], ev["url"]) not in seen:
+            seen.add((ev["source"], ev["url"]))
+            merged.append(ev)
+
+
 def merge(pool: dict[int, dict], entries: list[dict]) -> None:
     for e in entries:
         existing = pool.get(e["master_id"])
         if existing:
             existing["sources"] = sorted(set(existing["sources"]) | set(e["sources"]))
+            if e.get("evidence"):
+                union_evidence(existing, e["evidence"])
             continue
         pool[e["master_id"]] = e
 
 
-def main() -> None:
+def harvest_leads(
+    leads: list[dict],
+    genre: str | None,
+    pool: dict[int, dict],
+    by_key: dict[str, dict],
+    stats: Counter,
+) -> list[dict]:
+    unresolved: list[dict] = []
+    for lead in leads:
+        source = f"lead:{lead['evidence'][0]['source']}"
+        key = common.norm_key(lead["artist"], lead["title"])
+        if key in by_key:
+            known = by_key[key]
+            known["sources"] = sorted(set(known["sources"]) | {source})
+            union_evidence(known, lead["evidence"])
+            stats["leads_known"] += 1
+            continue
+        try:
+            entry = resolve_master(lead["artist"], lead["title"], source)
+        except requests.RequestException:
+            stats["lead_errors"] += 1
+            continue
+        if not entry:
+            stats["leads_unresolved"] += 1
+            unresolved.append({"artist": lead["artist"], "title": lead["title"]})
+            continue
+        if entry["have"] < OWNER_FLOOR:
+            stats["leads_below_floor"] += 1
+            continue
+        if not passes_genre(entry, genre):
+            stats["leads_not_genre"] += 1
+            continue
+        entry["evidence"] = list(lead["evidence"])
+        merge(pool, [entry])
+        by_key[key] = pool[entry["master_id"]]
+        stats["leads_resolved"] += 1
+    return unresolved
+
+
+def main(site_id: str = "funk") -> None:
+    site = SITES[site_id]
     common.load_env()
     stats: Counter = Counter()
     pool: dict[int, dict] = {}
 
-    for style in STYLES:
-        merge(pool, harvest_style(style, stats))
+    for style in site.styles:
+        found = harvest_style(style, stats)
+        for e in found:
+            if passes_genre(e, site.genre):
+                merge(pool, [e])
+            else:
+                stats["not_genre"] += 1
 
     by_key = {common.norm_key(e["artist"], e["title"]): e for e in pool.values()}
     unresolved: list[dict] = []
-    for name in LABELS:
+    for name in site.labels:
         try:
             match = find_label(name)
         except requests.RequestException as exc:
@@ -270,6 +304,9 @@ def main() -> None:
             if entry["have"] < OWNER_FLOOR:
                 stats["label_below_floor"] += 1
                 continue
+            if not passes_genre(entry, site.genre):
+                stats["not_genre"] += 1
+                continue
             merge(pool, [entry])
             by_key[key] = pool[entry["master_id"]]
             added += 1
@@ -277,15 +314,27 @@ def main() -> None:
             f"label {name} -> Discogs #{label_id} '{matched}': {len(albums)} album titles, {added} new candidates"
         )
 
+    if site.leads and site.leads.exists():
+        leads = common.load_json(site.leads)
+        leads_unresolved = harvest_leads(leads, site.genre, pool, by_key, stats)
+        common.save_json(site.cache / "leads_unresolved.json", leads_unresolved)
+        print(
+            f"leads: {len(leads)} read,",
+            {k: v for k, v in sorted(stats.items()) if k.startswith("lead")},
+        )
+
     candidates = sorted(pool.values(), key=lambda e: -e["have"])
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    common.save_json(OUT, candidates)
-    common.save_json(OUT.parent / "label_unresolved.json", unresolved)
+    out = site.cache / "candidates.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    common.save_json(out, candidates)
+    common.save_json(site.cache / "label_unresolved.json", unresolved)
     by_source = Counter(s.split(":")[0] for e in candidates for s in e["sources"])
-    print(f"\n{len(candidates)} candidates -> {OUT}")
+    print(f"\n{len(candidates)} candidates -> {out}")
     print("by source type:", dict(by_source))
     print("stats:", dict(stats), "| http:", dict(common.http_stats))
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)

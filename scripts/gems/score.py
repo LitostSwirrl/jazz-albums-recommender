@@ -1,40 +1,27 @@
 """Fatback gems stage 2: calibrate the owner cutoff on the anchors, then score
 candidates inside the owner band with the main release's Discogs rating.
 
-Consumes scripts/gems/cache/candidates.json and src/sites/funk/data/albums.json.
-Produces scripts/gems/cache/anchors.json and scripts/gems/cache/scored.json.
-Run: python3 -m scripts.gems.score [--rate N]
+Consumes the site's candidates.json and its albums.json catalog.
+Produces anchors.json and scored.json in the site's cache folder.
+Run: python3 -m scripts.gems.score [--site funk|jazz] [--rate N] [--modern-from YEAR]
 """
 
 import argparse
 import statistics
 from collections import Counter
-from pathlib import Path
 
 import requests
 
 from scripts.gems.harvest import API, OWNER_FLOOR, SEARCH, _get
+from scripts.gems.sites import FUNK_FAMILY, SITES  # noqa: F401
 from scripts.recs import common
 from scripts.recs.fetch_discogs import clean_discogs_name
 
-CACHE = Path(__file__).resolve().parent / "cache"
-CATALOG = common.ROOT / "src" / "sites" / "funk" / "data" / "albums.json"
 START_CUTOFF = 6000
 MAX_ANCHOR_SHARE = 0.10
 MIN_RATING = 4.2
 MIN_VOTES = 15
 ANCHOR_MASTER_OVERRIDES = {"live-at-the-apollo": 65036}
-FUNK_FAMILY = {
-    "Funk",
-    "Jazz-Funk",
-    "Soul-Jazz",
-    "Afrobeat",
-    "Boogaloo",
-    "Samba Soul",
-    "Bayou Funk",
-    "P.Funk",
-    "Boogie",
-}
 
 
 def compact(s: str) -> str:
@@ -129,7 +116,7 @@ def calibrate(catalog: list[dict]) -> tuple[list[dict], int]:
     return anchors, cutoff
 
 
-def rate(entry: dict, stats: Counter) -> None:
+def rate_entry(entry: dict, stats: Counter) -> None:
     try:
         master = _get(f"{API}/masters/{entry['master_id']}")
         release = _get(f"{API}/releases/{master['main_release']}")
@@ -154,27 +141,17 @@ def rate(entry: dict, stats: Counter) -> None:
         print(f"  rated {stats['rated']}")
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--rate", type=int, default=1000, help="candidates per ranking to rate"
-    )
-    parser.add_argument(
-        "--modern-from",
-        type=int,
-        default=1995,
-        help="also rate every funk-family band candidate from this year on",
-    )
-    args = parser.parse_args()
+def main(site_id: str = "funk", rate: int = 1000, modern_from: int = 1995) -> None:
+    site = SITES[site_id]
     common.load_env()
 
-    catalog = common.load_json(CATALOG)
+    catalog = common.load_json(site.catalog)
     anchors, cutoff = calibrate(catalog)
-    common.save_json(CACHE / "anchors.json", {"cutoff": cutoff, "anchors": anchors})
+    common.save_json(site.cache / "anchors.json", {"cutoff": cutoff, "anchors": anchors})
 
     anchor_masters = {a["master_id"] for a in anchors if a["master_id"]}
     anchor_keys = {common.norm_key(a["artist"], a["title"]) for a in catalog}
-    candidates = common.load_json(CACHE / "candidates.json")
+    candidates = common.load_json(site.cache / "candidates.json")
     band = [
         c
         for c in candidates
@@ -182,25 +159,26 @@ def main() -> None:
         and c["master_id"] not in anchor_masters
         and common.norm_key(c["artist"], c["title"]) not in anchor_keys
     ]
-    by_want = sorted(band, key=lambda c: -c["want"])[: args.rate]
-    by_ratio = sorted(band, key=lambda c: -(c["want"] / max(c["have"], 1)))[: args.rate]
+    by_want = sorted(band, key=lambda c: -c["want"])[:rate]
+    by_ratio = sorted(band, key=lambda c: -(c["want"] / max(c["have"], 1)))[:rate]
     modern = [
         c
         for c in band
-        if (c["year"] or 0) >= args.modern_from and FUNK_FAMILY & set(c["styles"])
+        if (c["year"] or 0) >= modern_from and site.family & set(c["styles"])
     ]
-    to_rate = {c["master_id"]: c for c in by_want + by_ratio + modern}
+    with_evidence = [c for c in band if c.get("evidence")]
+    to_rate = {c["master_id"]: c for c in by_want + by_ratio + modern + with_evidence}
     print(
-        f"\n{len(candidates)} candidates, {len(band)} in owner band [{OWNER_FLOOR}, {cutoff}), rating {len(to_rate)} (incl. {len(modern)} from {args.modern_from} on)"
+        f"\n{len(candidates)} candidates, {len(band)} in owner band [{OWNER_FLOOR}, {cutoff}), rating {len(to_rate)} (incl. {len(modern)} from {modern_from} on)"
     )
 
     stats: Counter = Counter()
     for entry in to_rate.values():
-        rate(entry, stats)
+        rate_entry(entry, stats)
 
     scored = sorted(to_rate.values(), key=lambda c: -(c.get("rating") or 0))
     common.save_json(
-        CACHE / "scored.json",
+        site.cache / "scored.json",
         {"cutoff": cutoff, "band_size": len(band), "candidates": scored},
     )
     passing = [c for c in scored if c.get("passes_rating")]
@@ -219,4 +197,16 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    parser.add_argument(
+        "--rate", type=int, default=1000, help="candidates per ranking to rate"
+    )
+    parser.add_argument(
+        "--modern-from",
+        type=int,
+        default=1995,
+        help="also rate every band candidate in the site's style family from this year on",
+    )
+    args = parser.parse_args()
+    main(args.site, args.rate, args.modern_from)
