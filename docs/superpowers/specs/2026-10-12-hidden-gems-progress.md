@@ -44,7 +44,8 @@ session defines them), shared parts were realigned to its contracts:
 - [x] Implementation plan: `docs/superpowers/plans/2026-10-12-smack-cats-gems.md`
 - [x] Revision 2 + plan reviewed by Joseph (2026-10-12, subagent-driven execution)
 - [x] Part A (jazz-only lead sources, taste ordering, era assignment): commits 9d09a31..804539c on feat/jazz-gems, each task reviewed
-- [ ] Part B: gated on Fatback Phase 2 commit
+- [x] Part B1-B2: site parameter (8e3f19f), jazz harvest (label fix 12f37d5)
+- [ ] Part B3: jazz cutoff calibration stopped at the yield check; waiting on Joseph's decision
 
 ## Part A log (2026-10-13)
 - What: lead format + merge; Bandcamp Daily column scraper; reddit gem-thread filter; sideman trails; affinity math extracted from build_recommendations into affinity_parts and reused by order_picks; era assignment.
@@ -68,6 +69,24 @@ session defines them), shared parts were realigned to its contracts:
 - Counts: owned 420, unresolved 160, players on >= 2 owned albums 150, sideman leads 2112, failed paging 0.
 - Merged: leads.json 3108 (bandcamp 1047, reddit 118, sideman 2112 before cross-source dedupe); evidence by source bandcamp_daily 1046, sideman 1960, reddit_gem 118.
 - Next: Part B, gated on the Fatback `scripts/gems/score.py` commit on main.
+
+## Part B log (2026-10-13)
+- What (B1): rebased feat/jazz-gems onto feat/fatback-gems (Fatback has not merged to main); scripts/gems/sites.py and --site for harvest and score (8e3f19f). Funk regression on a scratch cache: 0 API calls, all four outputs byte-equal to Fatback's. Fatback's files had changed since the plan (hashes 2866ac8, 2aa47b9): its exact label names kept ("Habibi Funk", "Vampi Soul"); its funk-family style set became a per-site field; score also rates every candidate carrying lead evidence; harvest counts every HTTP 429.
+- Why: the 45b1c99 change to the shared request helper only stops on Retry-After over 300 s (Spotify's multi-hour bans). A Discogs 429 is still retried once, so the sideman 429 problem is not fixed in code; avoiding concurrent Discogs jobs is what prevents it.
+- What (B2): jazz harvest run 1 11:40-17:10, run 2 after the label fix until 18:01. All 13 styles returned results (Hard Bop 1212, Post Bop 1289, Modal 591, Free Jazz 1019, Avant-garde Jazz 464, Soul-Jazz 1920, Cool Jazz 724, Bop 3043, Fusion 1984, Contemporary Jazz 1906, Latin Jazz 842, Free Improvisation 412, Big Band 972). Labels: "Enja" matched a 102-release side entity and "Riverside" matched "Riverside (2)" (8 titles); corrected to "Enja Records" (#32614) and "Riverside Records" (#34094) in 12f37d5. "Tribe" matched "Tribe (3)" (#100848), the Detroit label (Ranelin, Harrison, Belgrave). Result: 10,928 candidates; by source style 16,074, label 3,097, lead 737; 0 HTTP 429.
+- Leads (3,108): already in the pool 629, newly resolved 108, under 500 owners 703, not genre Jazz 11, unresolved 1,657. Unresolved, from cached searches: Bandcamp releases with no Discogs master 662; sideman singles and compilations 580 (correctly excluded); masters without an Album/LP format tag (CD-only, DVD) 172; leader-name mismatch 161 (e.g. "Art Blakey" vs "Art Blakey & The Jazz Messengers"); other no results 80. The shared exact-name match is unchanged because loosening it would change funk output.
+- What (B3): calibration run 1 hit a DNS outage (77 failed searches) and was rerun. Clean run: canon resolved 796/1000; owners min 3, p5 66, p10 122, p20 259, p25 368, median 1,376, max 308,420. Cutoff fixed at 122, 79 canon albums under it (9.9%). Owner band [500, 122) is empty: 0 rated, 0 passing.
+- Why stopped: 30.5% of the resolved canon has fewer than 500 owners (16.1% of pre-1990 canon), so the 10%-of-canon rule and the 500-owner floor cannot both hold for jazz. 54 of the 79 albums under the cutoff are from 1990 or later; others are CD-era compilation titles in albums.json (Art Tatum "Swings" 2002, Benny Goodman "The King Swings" 1993). Fatback for comparison: cutoff 2,020, band 5,152, 2,051 rated, 1,513 passing.
+
+| Cutoff | Canon under it | Band (500 to cutoff) |
+|---|---|---|
+| 122 | 9.9% | 0 |
+| 1,000 | 44.2% | 4,605 |
+| 1,500 | 51.9% | 6,509 |
+| 2,000 | 55.9% | 7,548 |
+| 3,000 | 61.3% | 8,649 |
+
+- Next: Joseph decides the jazz cutoff rule; then rerun score (the rating calls are new: about 2 per rated candidate).
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
