@@ -6,9 +6,10 @@ adds edition-word, compilation and year checks. Every rejection is recorded
 with its reason and the top Spotify results.
 
 Consumes scripts/gems/cache/scored.json. Produces scripts/gems/cache/spotify.json.
-Run: python3 -m scripts.gems.spotify
+Run: python3 -m scripts.gems.spotify [--list round2.json]
 """
 
+import argparse
 import re
 from collections import Counter
 from pathlib import Path
@@ -57,7 +58,7 @@ def search(query: str) -> list[dict]:
                 "https://api.spotify.com/v1/search",
                 params=params,
                 headers={"Authorization": f"Bearer {_token['value']}"},
-                min_interval=0.5,
+                min_interval=2.0,
             )
             return data.get("albums", {}).get("items", [])
         except requests.HTTPError as exc:
@@ -137,9 +138,15 @@ def match(candidate: dict) -> tuple[dict | None, str, list[dict]]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--list", help="only check albums in this file under out/")
+    args = parser.parse_args()
     common.load_env()
     scored = common.load_json(CACHE / "scored.json")["candidates"]
     passing = [c for c in scored if c.get("passes_rating")]
+    if args.list:
+        wanted = {c["master_id"] for c in common.load_json(CACHE.parent / "out" / args.list)}
+        passing = [c for c in passing if c["master_id"] in wanted]
     matches: dict[str, dict] = {}
     rejected: list[dict] = []
     reasons: Counter = Counter()

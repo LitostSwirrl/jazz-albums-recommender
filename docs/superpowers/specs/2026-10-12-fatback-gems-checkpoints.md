@@ -8,7 +8,7 @@
 
 - **Phase 0 -- Research and plan**: done (2026-10-12), plan approved
 - **Phase 1 -- Harvest and score**: done (2026-10-13), cutoff 2,020 owners, 1,105 pass rating
-- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending (blocked until ~23:29 2026-10-13; scheduled job probes at 23:40)
+- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending: banned again 2026-10-14 01:44 for ~24 h; restricted rerun (`--list round2.json`, 2 s pacing) from 01:50 CST 2026-10-15
 - **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
 - **Phase 4 -- Final pick, anchors, writing**: next (after the Spotify rerun)
 - **Phase 5 -- Covers and tracklists**: not started
@@ -135,3 +135,5 @@ When done: log the phase in progress.md (what/why/next), update checkpoints stat
 ```
 
 **Correction to the Phase 4 prompt above** (2026-10-13): goal 4 says anchor credits are in `scripts/gems/cache/anchors.json`. They are not: that file maps each anchor's catalog id to its Discogs `master_id` only. The session must fetch the anchors' main-release credits through the cached helper in `scripts/recs/common.py` (DISCOGS_TOKEN, 1.5 s pacing as in `harvest.py`). Pick credits are in `round2.json`. The clipboard copy carries this fix.
+
+**Second correction to the Phase 4 prompt** (2026-10-14 01:55): the 23:40 job crashed, and the manual run at 01:38 got a new ~24 h ban. In the prompt's Status and goal 1, read: the Spotify account is banned until about 01:38 CST 2026-10-15. Run only `python3 -u -m scripts.gems.spotify --list round2.json` (2 s pacing, at most ~233 new searches), never the unrestricted check, and only after 01:40 CST 2026-10-15. A background job may already have run it at 01:50 that day; check spotify.log first. The clipboard copy carries both corrections.
