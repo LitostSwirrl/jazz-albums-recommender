@@ -16,6 +16,16 @@ import requests
 # no exit. requests.Timeout is a RequestException, so it lands in the
 # skip-and-count handlers the fetchers already have.
 TIMEOUT = (10, 30)
+# Spotify answers sustained bursts with a multi-hour Retry-After (44,639 s seen
+# 2026-10-13); sleeping through that looks like a silent hang.
+MAX_RETRY_AFTER = 300
+
+
+class RateLimitBan(RuntimeError):
+    def __init__(self, bucket: str, retry_after: int):
+        super().__init__(f"{bucket}: rate-limited for {retry_after} s, stopping")
+        self.retry_after = retry_after
+
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 CACHE = ROOT / "scripts" / "recs" / "cache"
@@ -174,6 +184,8 @@ def cached_get_json(
     # Handle 429 with Retry-After
     if response.status_code == 429:
         retry_after = int(response.headers.get("Retry-After", 1))
+        if retry_after > MAX_RETRY_AFTER:
+            raise RateLimitBan(bucket, retry_after)
         time.sleep(retry_after)
         response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
 

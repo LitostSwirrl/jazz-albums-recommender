@@ -49,3 +49,7 @@ __pycache__/
 # Cover-resolver cache (regenerable)
 scripts/cache/
 scripts/rec_covers_failures.json
+
+# Fatback gems pipeline cache (regenerable)
+scripts/gems/cache/
+scripts/gems/out/batches/
