@@ -1,0 +1,57 @@
+{
+  "master_id": 746208,
+  "artist": "Orlando Julius With The Heliocentrics",
+  "title": "Jaiyede Afro",
+  "status": "ok",
+  "origin_country": "United Kingdom",
+  "original_year": 2014,
+  "original_label": "Strut",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Afropop review says Julius 'sings every song'; one track (In the Middle) is a James Brown/Fred Wesley instrumental cover.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Strut invited the Nigerian saxophonist Orlando Julius to work with the London band the Heliocentrics after reissuing his 1966 album Super Afro Soul.",
+      "source_url": "https://en.wikipedia.org/wiki/Jaiyede_Afro",
+      "quote": "Strut Records then invited him to team up with the Heliocentrics."
+    },
+    {
+      "claim": "The album was recorded at the Heliocentrics' own studio in North London.",
+      "source_url": "https://en.wikipedia.org/wiki/Jaiyede_Afro",
+      "quote": "Jaiyede Afro was recorded at the Heliocentrics' studio in North London."
+    },
+    {
+      "claim": "Afropop describes the sound as deliberately retro, with hard-hitting arrangements and rough analog production in the manner of old African recordings.",
+      "source_url": "https://afropop.org/articles/jaiyede-afro",
+      "quote": "has an intentionally retro sound"
+    },
+    {
+      "claim": "Several songs, including the title track, are based on traditional songs Julius learned at school or heard his mother sing with women's groups.",
+      "source_url": "https://afropop.org/articles/jaiyede-afro",
+      "quote": "are based on traditional songs which OJ learned in school or heard his mother sing with women's groups"
+    },
+    {
+      "claim": "Some tracks are Julius compositions from the 1970s and 1980s that had never been released.",
+      "source_url": "https://afropop.org/articles/jaiyede-afro",
+      "quote": "Other tracks are tunes that OJ composed in the '70s and '80s but never released"
+    },
+    {
+      "claim": "The album includes a faithful cover of the James Brown / Fred Wesley instrumental 'In the Middle'.",
+      "source_url": "https://afropop.org/articles/jaiyede-afro",
+      "quote": "the version of the James Brown/Fred Wesley instrumental \"In the Middle,\""
+    }
+  ],
+  "notes": "Collaboration studio album by Nigerian saxophonist Orlando Julius and London band the Heliocentrics; recorded in North London, so origin_country is the UK.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaiyede_Afro",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://afropop.org/articles/jaiyede-afro",
+      "type": "press"
+    }
+  ]
+}

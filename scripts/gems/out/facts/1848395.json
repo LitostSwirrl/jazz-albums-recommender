@@ -1,0 +1,41 @@
+{
+  "master_id": 1848395,
+  "artist": "Arşivplak",
+  "title": "Moog Edits",
+  "status": "reject",
+  "reject_reason": "Edits album: re-edits of existing Turkish recordings by other artists, not an original album.",
+  "origin_country": "United Kingdom",
+  "original_year": 2016,
+  "original_label": "Arsivplak",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Not assessed; release is an edits album built on existing recordings.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "HHV Mag says Arşivplak is an edit project that reworks existing Turkish folk, funk, disco, pop and rock songs.",
+      "source_url": "https://hhv-mag.com/feature/arsivplak-the-past-re-presented/",
+      "quote": "also puts out edits and reinterpretations of Turkish folk, funk, disco, pop and rock songs"
+    },
+    {
+      "claim": "HHV Mag dates Moog Edits to 2016.",
+      "source_url": "https://hhv-mag.com/feature/arsivplak-the-past-re-presented/",
+      "quote": "In 2016, Arsivplak released Moog Edits"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hhv-mag.com/feature/arsivplak-the-past-re-presented/",
+      "type": "press"
+    },
+    {
+      "url": "https://arsivplak.bandcamp.com",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://www.discogs.com/release/8301304",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Discogs credits are only 'Edited By, Remastered By' plus lacquer cut. Bandcamp lists the LP as Moog Edits (Turkish Disco Folk), sold out. Origin country is where Bandcamp places the label (London); the source material is Turkish.",
+  "pass": 1
+}

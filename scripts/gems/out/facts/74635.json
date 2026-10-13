@@ -1,0 +1,36 @@
+{
+  "master_id": 74635,
+  "artist": "Ultra Naté",
+  "title": "Situation:Critical",
+  "status": "reject",
+  "reject_reason": "Not funk-family music: Wikipedia lists the genres as electronica, garage house and dance-pop, and the artist calls it a dance record with ballads and mid-tempo grooves; it is a vocal house/dance-pop album.",
+  "origin_country": "United States",
+  "original_year": 1998,
+  "original_label": "Strictly Rhythm",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Wikipedia describes a singer-led dance-pop album with songs written by Naté and co-writers, including hit vocal singles 'Free' and 'Found a Cure'.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Ultra Naté's third album, released on Strictly Rhythm in 1998.",
+      "source_url": "https://en.wikipedia.org/wiki/Situation:_Critical",
+      "quote": "Situation: Critical is Ultra Naté 's third album, released on Strictly Rhythm in 1998."
+    },
+    {
+      "claim": "The lead single 'Free' became her most successful work in mainstream pop on both sides of the Atlantic.",
+      "source_url": "https://en.wikipedia.org/wiki/Situation:_Critical",
+      "quote": "The album and especially its lead single, \" Free \", has become her most successful work of music in the mainstream pop world"
+    },
+    {
+      "claim": "Naté said the album has dance elements but is broader, with ballads and mid-tempo grooves.",
+      "source_url": "https://en.wikipedia.org/wiki/Situation:_Critical",
+      "quote": "It has dance elements but it's much broader than just that. There are ballads, mid-tempo grooves."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Situation:_Critical", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1777195", "type": "discogs"}
+  ],
+  "notes": "Rejected on style fit only. The album is an original studio album and has a written source.",
+  "pass": 1
+}

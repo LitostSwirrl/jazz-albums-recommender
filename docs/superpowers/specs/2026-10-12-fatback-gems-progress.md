@@ -4,7 +4,7 @@ End goal and plan: `2026-10-12-fatback-gems-design.md`.
 
 ## Status
 
-Phase 1 done 2026-10-13. Phase 2 in progress (Spotify check running).
+Phase 1 done 2026-10-13. Phase 2 waiting on the Spotify rerun (Spotify blocked until ~23:29 2026-10-13). Phase 3 first pass done; top-up round, retries and second pass next.
 
 ## Decisions
 
@@ -60,3 +60,18 @@ Phase 1 done 2026-10-13. Phase 2 in progress (Spotify check running).
 3. A second, independent Sonnet worker: given that the quotes are present, does each quote support its claim as worded; are origin, year, label and vocal balance confirmed; are the sources about this exact record.
 
 **Pilot (batch 01, 25 albums, all African by the quota order).** 25 ok. Quote check: 117 facts, 114 verbatim, 3 near, 0 missing, 39 pages all reachable. One fact claimed more than its quote (Vis-A-Vis: a claim about horns and synths backed by a quote naming only the singer); the worker rules now say the claim cannot exceed the quote. Vocal balance in the pilot: mixed 11, mostly vocal 10, unknown 3, mostly instrumental 1. Watch item: the instrumental-lean ruling (≥ ~64% instrumental among final picks) may be hard to meet with the African and Latin quotas; check the pool-wide balance once all batches are in.
+
+**First pass, all 14 batches (2026-10-13).** 335 of 340 facts files written; 5 from batch 09 never got one (search budget). Status: ok 285, unsourced 30, reject 20. Quote check over all files: 1,542 facts, 1,538 verbatim, 3 near, 1 Discogs; 487 pages, none unreachable, none missing. Second pass done for batch 01 only: 21 pass, 4 fix, 0 fail; the five failed facts each claimed one step past their page (a joint-review score, an undated year, an unnamed role). Rule for writing: use only facts that pass both checks.
+
+- Rejects (20) follow the rules: archival assemblies (Split Decision Band, Universal Togetherness Band, James Mason, Patrick Cowley, The J.B.'s *More Mess*, Grant Green *Funk in France*), wrong record (Lee Morgan 2021 box), edits record (Arşivplak), and records Discogs tags as funk that are not (Dr. John *Afterglow*, Mark Murphy, Ultra Naté, Ornatos Violeta, Natacha Atlas, Zoo, Kelela, Amaarae, Peter Cat x2, Théodora, Piccioni *Camille 2000*).
+- Search budget: Claude Code capped WebSearch at about 200 calls per session, shared by all agents; it ran out mid-way, so later albums were sourced by direct fetch. Most of the 30 unsourced never got the required three searches. They and the 5 missing need a rerun in a fresh session.
+- Weak funk fit flagged in `notes` (kept `ok`, since the status rule does not cover genre): several Brazilian bossa/MPB records from the Latin quota (Orlandivo, Osmar Milito, Jards Macalé, Tapajós/Dos Santos, Rubinho & Mauro Assumpção), Japanese city pop (Tatsuro Yamashita, Kimiko Kasai, Yasuko Agawa), Manço, Mkwaju, R. D. Burman, Swing Out Sister. Phase 4 weighs these flags.
+
+**Instrumental shortfall.** Among the 285 ok: instrumental 29, mostly instrumental 46, mixed 70, mostly vocal 72, unknown 68. That is 26%, against the ruling of at least ~64% instrumental or instrumental-led (how the existing catalog was measured: worker-verified tags, 2026-08 pilot). The quotas pulled in Afrobeat, highlife and Brazilian records, which are mostly sung. Cheap signals tested against the 217 labelled albums:
+- Release-level Discogs credits with no vocal role: 58% instrumental (vs 16% with one).
+- Track-level vocal credits: worse (45%); Discogs credits are too sparse.
+- Discogs files it as jazz or library music (genre Jazz, or style Library Music, Soundtrack, Fusion, Jazz-Funk, Soul-Jazz) **and** no vocal credit: **77% instrumental** (53/69). Every other group: 3–35%.
+
+Fix: `scripts/gems/topup.py` picks 150 more from the 357 unverified eligible albums with that profile, by weighted rating, honoring the two-per-artist cap across both lists: `out/shortlist_topup.json`. All North America (79), Europe (59) and other (12); 1970s 88, 1980s 7, 2000s 9, 2010s 18, 2020s 28; weighted 4.41–4.68. Expected ~115 instrumental. Global reach comes from the quota albums already verified; Phase 4 balances the two. `batches.py` now takes `--list <file under out/>`.
+
+**Spotify credentials.** Joseph created a second Spotify app; its first search got 429 with Retry-After 42,942 s, the original countdown minus elapsed time. The block is per developer account or IP, not per app. `.env` left unchanged; the new secret was not stored.

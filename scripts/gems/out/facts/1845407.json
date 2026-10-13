@@ -1,0 +1,52 @@
+{
+  "master_id": 1845407,
+  "artist": "Gene Dunlap",
+  "title": "Party In Me",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1981,
+  "original_label": "Capitol Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits for this release list only production and engineering staff; no fetched page describes the album's vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Party In Me is one of three solo albums Dunlap recorded for Capitol Records, alongside It's Just the Way I Feel and Tired of Being a Nice Guy.",
+      "source_url": "https://genedunlapmusic.com/bio",
+      "quote": "At Capitol, Dunlap recorded three solo albums: It’s Just the Way I Feel, Party In Me and Tired of Being a Nice Guy."
+    },
+    {
+      "claim": "The Capitol deal let Dunlap write and produce much of his own material.",
+      "source_url": "https://genedunlapmusic.com/bio",
+      "quote": "Which enabled him to write and produce much of his own material."
+    },
+    {
+      "claim": "Dunlap joined guitarist Earl Klugh as a drummer.",
+      "source_url": "https://en.wikipedia.org/wiki/Gene_Dunlap",
+      "quote": "He joined the guitarist Earl Klugh as a drummer."
+    },
+    {
+      "claim": "He also performed with vibraphonist Roy Ayers and guitarist Grant Green.",
+      "source_url": "https://en.wikipedia.org/wiki/Gene_Dunlap",
+      "quote": "he also performed with Roy Ayers, who played the vibraphone , and guitarist Grant Green"
+    },
+    {
+      "claim": "His own site describes his music as a combination of late-night groove, contemporary jazz and smooth R&B.",
+      "source_url": "https://genedunlapmusic.com/bio",
+      "quote": "combination of late night groove, contemporary jazz and smooth R&B"
+    }
+  ],
+  "notes": "Sources are the artist's official bio and Wikipedia's artist article, not album-specific reviews. Wikipedia's discography table is ambiguous on the exact Party in Me release year; 1981 comes from the Discogs-provided data.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gene_Dunlap",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://genedunlapmusic.com/bio",
+      "type": "other"
+    }
+  ]
+}

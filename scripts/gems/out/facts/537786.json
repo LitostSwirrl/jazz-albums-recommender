@@ -1,0 +1,51 @@
+{
+  "master_id": 537786,
+  "artist": "Basabasa Experience",
+  "title": "Together We Win",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Nigeria",
+  "original_year": 1979,
+  "original_label": "Take Your Choice Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Discogs credits list vocals for three band members (bass, lead guitar, rhythm guitar) and the Bandcamp tracklist includes a separate 'African Soul Power instrumental' version, implying the other tracks carry vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was first released in Nigeria in 1979. The Ghanaian band, whose Bandcamp reissue is titled Homowo, made it with South African producer Themba Matebese.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "First released in Nigeria in 1979"
+    },
+    {
+      "claim": "Matebese brought disco touches and synthesizers to the band's sound, giving it a production feel ahead of its time.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "adding disco elements, synthesizers and the production aesthetics of the next decade."
+    },
+    {
+      "claim": "The recording sessions ran from December 1978 to January 1979 at Decca Studios in Lagos.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "Recorded December 1978 to January 1979 at Decca Studios, Lagos"
+    },
+    {
+      "claim": "The band began as one of the house bands at Accra's Napoleon club in the early 1970s.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "one of the house bands in Accra's legendary club the Napoleon in the early '70s"
+    },
+    {
+      "claim": "Fela Kuti helped the band record two albums in Nigeria before they became Basa Basa Experience.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "With the assistance of Fela Kuti they recorded two albums in Nigeria"
+    },
+    {
+      "claim": "Amsterdam label Vintage Voudou reissued the LP in February 2018 as its first release, calling it one of Ghana's most sought-after records.",
+      "source_url": "https://basabasa.bandcamp.com/album/homowo",
+      "quote": "One of Ghana's most sought-after LPs emerges from obscurity as a high quality reissue"
+    }
+  ],
+  "sources": [
+    {"url": "https://basabasa.bandcamp.com/album/homowo", "type": "bandcamp"},
+    {"url": "https://www.discogs.com/release/4417713", "type": "discogs"}
+  ],
+  "notes": "Discogs gives the original title as Together We Win; Bandcamp also lists it as Together We Win. Reissue title is Homowo (2018). The Bandcamp page says the band is Ghanaian but the album was first released in Nigeria; origin_country set to Nigeria per the task rule (where it was first released). Band nationality is Ghana.",
+  "pass": 1
+}

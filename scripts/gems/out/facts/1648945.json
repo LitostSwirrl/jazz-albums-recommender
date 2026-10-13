@@ -1,0 +1,50 @@
+{
+  "master_id": 1648945,
+  "artist": "The J.B.'s",
+  "title": "More Mess On My Thing",
+  "status": "reject",
+  "reject_reason": "Not an original album: a three-track archival set (a 1969 demo plus two unreleased pieces) first issued by Now-Again in 2019 as a Record Store Day item.",
+  "origin_country": "United States",
+  "original_year": 2019,
+  "original_label": "Now-Again Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Sources describe unreleased instrumentals and a medley; no statement on vocals for the whole set.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "Okayplayer calls it a three-track set built from a 1969 demo cut at King Studios, an unreleased instrumental and a 22-minute medley.",
+      "source_url": "https://www.okayplayer.com/the-jbs-mythical-demo-for-james-brown-released-for-the-first-time-ever/580129",
+      "quote": "the mythical three-track set compiles \"Mess on My Thing\" -- a raw, once-thought lost, demo recorded by the group"
+    },
+    {
+      "claim": "The demo was recorded for James Brown in 1969 and is said to have won the group the name The J.B.'s.",
+      "source_url": "https://forcedexposure.com/Artists/J.B.S.THE.html",
+      "quote": "the demo Bootsy Collins and his band recorded for James Brown in 1969 that won them the title 'The J.B.'s'"
+    },
+    {
+      "claim": "The set includes an unreleased instrumental titled The Wedge.",
+      "source_url": "https://forcedexposure.com/Artists/J.B.S.THE.html",
+      "quote": "the unreleased instrumental 'The Wedge.'"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.okayplayer.com/the-jbs-mythical-demo-for-james-brown-released-for-the-first-time-ever/580129",
+      "type": "press"
+    },
+    {
+      "url": "https://forcedexposure.com/Artists/J.B.S.THE.html",
+      "type": "shop"
+    },
+    {
+      "url": "https://nostalgiaking.com/?p=11548",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/14456592",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Archival compilation of demo and unreleased material mixed in 2019 (Mario Caldato); not a record the artist released in its day.",
+  "pass": 1
+}

@@ -1,0 +1,65 @@
+{
+  "master_id": 134462,
+  "artist": "Network",
+  "title": "I Need You",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1984,
+  "original_label": "Rams Horn Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Rough Trade's text says the trio hired vocalists Johnny Kemp, Keny Washington and Kevin Allen; the tracklist is songs such as 'Cover Girl' and 'Pump It Up', but no source gives a per-track split.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Netwerk was one of New York's best funk R&B studio projects, created by three prolific New York session musicians.",
+      "source_url": "https://www.banquetrecords.com/netwerk/i-need-you/PASTDUECD015",
+      "quote": "Netwerk was one of New York's best funk R&B studio projects, created by three prolific New York session musicians"
+    },
+    {
+      "claim": "I Need You, their only album, was recorded for Salsoul Records in 1984 but not released by the label because of its financial problems.",
+      "source_url": "https://www.banquetrecords.com/netwerk/i-need-you/PASTDUECD015",
+      "quote": "The group's only album, I Need You, was recorded for Salsoul Records in 1984, but was never released due to the label's mounting financial issues."
+    },
+    {
+      "claim": "Dutch licensee Rams Horn Records pressed around 200 copies under a misspelling of the band's name, using recycled Salsoul artwork.",
+      "source_url": "https://www.banquetrecords.com/netwerk/i-need-you/PASTDUECD015",
+      "quote": "Licensee Rams Horn Records in the Netherlands pressed around 200 copies, under a misspelling of the band's name and using a recycled Salsoul artwork"
+    },
+    {
+      "claim": "The three had played sessions for Mtume, Gary Bartz, Cameo, Slave and others.",
+      "source_url": "https://shop.roughtrade.com/products/i-need-you",
+      "quote": "playing for Mtume, Gary Bartz, The Brooklyn, Bronx & Queens Band, Cameo, Cindy Lauper, Slave and many others"
+    },
+    {
+      "claim": "They hired vocalists Johnny Kemp, Keny Washington and Kevin Allen.",
+      "source_url": "https://shop.roughtrade.com/products/i-need-you",
+      "quote": "signed with Salsoul and hired vocalists Johnny Kemp, Keny Washington, Kevin Allen"
+    },
+    {
+      "claim": "Past Due Records issued an official reissue on double LP or CD with 8 unreleased songs.",
+      "source_url": "https://www.gridface.com/netwerk-i-need-you/",
+      "quote": "Both include 8 unreleased songs and the story of the band written by Jacob Arnold."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.banquetrecords.com/netwerk/i-need-you/PASTDUECD015",
+      "type": "shop"
+    },
+    {
+      "url": "https://shop.roughtrade.com/products/i-need-you",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.gridface.com/netwerk-i-need-you/",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/1758314",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Complete album recorded as one album in 1984 but not issued by Salsoul; first pressing was the Dutch Rams Horn LP (about 200 copies; Gridface says 200), so is_original_album is true as an archival-type release. The 2021 Past Due reissue adds 8 previously unreleased songs, so its tracklist differs from the original LP. Sources spell the band Netwerk, the misspelling on the Dutch pressing.",
+  "reject_reason": null,
+  "pass": 1
+}

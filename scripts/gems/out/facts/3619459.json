@@ -1,0 +1,33 @@
+{
+  "master_id": 3619459,
+  "artist": "Peter Cat Recording Co.",
+  "title": "Beta",
+  "status": "reject",
+  "reject_reason": "Delhi-based indie rock band; Pollstar describes the sound as indie pop, rock, bossa nova, jazz and psychedelic, with no funk-family framing in any source. Not funk-family music.",
+  "origin_country": "India",
+  "original_year": 2024,
+  "original_label": "Muddy Water Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Wild City describes guitar-backed songwriting with a frontman singer.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Beta was released on 9 August 2024 on Muddy Water; the band is based in Delhi.",
+      "source_url": "https://news.pollstar.com/?p=958450",
+      "quote": "Based out of Delhi, Peter Cat Recording Co. was founded in 2009."
+    },
+    {
+      "claim": "Pollstar describes the band's sound as an indie rock pastiche drawing on indie pop, rock, bossa nova, jazz and psychedelia.",
+      "source_url": "https://news.pollstar.com/?p=958450",
+      "quote": "incorporating indie pop, rock, bossa nova, jazz, psychedelic, and more"
+    }
+  ],
+  "notes": "Rejected for genre. Bandcamp page https://pcrc.bandcamp.com/album/beta confirms release date August 9, 2024 and a 13-track list.",
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://news.pollstar.com/?p=958450",
+      "type": "other"
+    }
+  ]
+}

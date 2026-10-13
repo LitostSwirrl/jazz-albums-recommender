@@ -1,0 +1,45 @@
+{
+  "master_id": 537786,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: reinventing themselves as Basa Basa Experience."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Bandcamp: first released in Nigeria in 1979 (band is Ghanaian). Label Take Your Choice Records not named on the page. Credits list vocals for several members and the tracklist has an African Soul Power instrumental, consistent with mixed.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

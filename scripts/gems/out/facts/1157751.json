@@ -1,0 +1,42 @@
+{
+  "master_id": 1157751,
+  "artist": "Ahehehinnou Vincent",
+  "title": "Ahehehinnou Vincent Vol. 1",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Benin",
+  "original_year": 1978,
+  "original_label": "Hasbunalau Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Bandcamp Daily describes soulful vocals, a female singer and a spoken-word style vocal alongside percussion and brass; no track-level breakdown found.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Vincent, a Beninese singer, met Ignace de Souza of the band Black Santiago, who agreed to arrange his songs, gather musicians and book Decca Studios in Lagos.",
+      "source_url": "https://oye-records.com/releases/vincent-ahehehinnou-best-woman",
+      "quote": "agreed to arrange Vincent's songs, assemble musicians, and book a session at the legendary Decca Studios in Lagos."
+    },
+    {
+      "claim": "A nine-piece band picked by de Souza learned the songs and recorded them in about a week.",
+      "source_url": "https://oye-records.com/releases/vincent-ahehehinnou-best-woman",
+      "quote": "The nine-piece band, handpicked by de Souza, learned the songs and set them to tape in the span of only a week."
+    },
+    {
+      "claim": "Bandcamp Daily hears funk, soulful vocals and brisk Afrobeat rhythms.",
+      "source_url": "https://daily.bandcamp.com/2017/05/26/vincent-ahehehinnou-best-woman-review/",
+      "quote": "a funky mix of infectious guitar licks, soulful vocals, and brisk Afrobeat rhythms"
+    },
+    {
+      "claim": "Vocals shift between a harmony with a female singer and a pleading, spoken-word delivery.",
+      "source_url": "https://daily.bandcamp.com/2017/05/26/vincent-ahehehinnou-best-woman-review/",
+      "quote": "shuffles between a tuneful harmony with a female singer and a more pleading, spoken-word style vocal"
+    }
+  ],
+  "sources": [
+    {"url": "https://oye-records.com/releases/vincent-ahehehinnou-best-woman", "type": "shop"},
+    {"url": "https://daily.bandcamp.com/2017/05/26/vincent-ahehehinnou-best-woman-review/", "type": "press"},
+    {"url": "https://www.discogs.com/release/6791363", "type": "discogs"}
+  ],
+  "notes": "Discogs entry (Hasbunalau, 1978, Decca Studios Lagos) matches the album Analog Africa reissued in 2017 as Best Woman; the matching rests on Hasbunalau/1978/Decca Lagos from search snippets, and I did not fetch a page stating the original title. Origin caveat: the singer is Beninese and recorded in Lagos; Discogs pressing country is Nigeria. A Putumayo bio dates his debut Nigeria album to 1982 (search snippet, not fetched), which conflicts with 1978. Quotes extracted via WebFetch summarizer.",
+  "pass": 1
+}

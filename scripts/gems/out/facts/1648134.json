@@ -1,0 +1,56 @@
+{
+  "master_id": 1648134,
+  "artist": "Muriel Grossmann",
+  "title": "Reverence",
+  "status": "ok",
+  "origin_country": "Spain",
+  "original_year": 2019,
+  "original_label": "RR Gems",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Discogs credits list only instrumentalists (saxophones, organ, guitar, bass, drums) and the Bandcamp liner notes describe eight compositions with no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Grossmann was born in Paris, grew up in Austria and moved to Ibiza in 2004, where she began recording.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/reverence",
+      "quote": "who was born in Paris and grew up in Austria, moved to Ibiza in 2004"
+    },
+    {
+      "claim": "The liner notes describe eight compositions that turn to African music and explore the essence of polyrhythm.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/reverence",
+      "quote": "offering eight compositions, exploring the essence of polyrhythm in a personal and committed way"
+    },
+    {
+      "claim": "Grossmann explains that the group grew from a quartet into a quintet with the addition of Hammond organist Llorenc Barcelo from Mallorca after the sessions that led to Reverence.",
+      "source_url": "https://www.musicexport.at/what-i-knew-was-i-want-to-go-to-the-sun-muriel-grossmann/",
+      "quote": "Since Reverence we grew into a quintet because I invited a hammond organ player who lives in Mallorca"
+    },
+    {
+      "claim": "The album followed Golden Rule, which UK Vibe voted best record of 2018.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "was voted best record of 2018 by UK VIBE"
+    },
+    {
+      "claim": "The 2019 record is catalogued as a limited double vinyl on RR Gems, number RRGEMS07.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/reverence",
+      "quote": "Catalogue number: RRGEMS07, RR Gems Records"
+    }
+  ],
+  "notes": "Fact 3 attributes the quintet change to Grossmann's own interview (musicexport.at, June 2021); mojibake on that page means only plain-ASCII passages were quoted. Fact 4 comes from the Union liner notes, which call Reverence the follow-up to Golden Rule. AllMusic (403) gives Dreamland Records Studios, Ibiza as the recording location; not fetched, so recording place not claimed.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://murielgrossmann.bandcamp.com/album/reverence",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://murielgrossmann.bandcamp.com/album/union",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://www.musicexport.at/what-i-knew-was-i-want-to-go-to-the-sun-muriel-grossmann/",
+      "type": "other"
+    }
+  ]
+}

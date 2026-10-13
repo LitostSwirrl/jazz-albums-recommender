@@ -1,0 +1,55 @@
+{
+  "master_id": 440128,
+  "artist": "Les Baxter",
+  "title": "Hell's Belles",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1969,
+  "original_label": "Sidewalk",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list only Les Baxter and lyricist Lenny Adelson; none of the fetched pages says whether any cue has vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The music is the score to the 1969 American biker film Hell's Belles (also released as The Girl in the Leather Suit), directed by Maury Dexter and distributed by American International Pictures.",
+      "source_url": "https://en.wikipedia.org/wiki/Hell%27s_Belles_(film)",
+      "quote": "Hell's Belles (also known as The Girl in the Leather Suit [ 1 ] ) is a 1969 American biker film directed by Maury Dexter"
+    },
+    {
+      "claim": "A biker-movie soundtrack compilation review singles out Baxter's 'Chain Fight' from Hell's Belles as funky and sleazy, with sample-friendly bass and drums.",
+      "source_url": "https://spectrumculture.com/?p=110638",
+      "quote": "Les Baxter’s “Chain Fight” from Hell’s Belles (1969) is funky and sleazy but also bigger and more sweeping than the earlier tracks"
+    },
+    {
+      "claim": "The same review says the track has bass and drums that are well suited to sampling and classic exploitation-movie orchestration.",
+      "source_url": "https://spectrumculture.com/?p=110638",
+      "quote": "with eminently sample-able bass and drums and classic exploitation movie orchestration"
+    },
+    {
+      "claim": "Soundtrack Collector's listing gives the LP a total running time of 23 minutes 46 seconds.",
+      "source_url": "https://www.soundtrackcollector.com/title/21582/Hell%27s+Belles",
+      "quote": "Total Duration: 00:23:46"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hell%27s_Belles_(film)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://spectrumculture.com/?p=110638",
+      "type": "press"
+    },
+    {
+      "url": "https://www.soundtrackcollector.com/title/21582/Hell%27s+Belles",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/4001894",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Film score LP released as a record, so counted as an original album. Label and year follow Discogs (Sidewalk, 1969); Soundtrack Collector lists the LP as Capitol ST 6316 and dates the title 1970, so label and year are not fully settled. No source describes the album as a whole; the Spectrum Culture piece is a review of a various-artists biker compilation (Maniacs On Wheels), used only for its remark on this one cue. Only a thin written record found; web search budget ran out before more could be sought.",
+  "pass": 1
+}

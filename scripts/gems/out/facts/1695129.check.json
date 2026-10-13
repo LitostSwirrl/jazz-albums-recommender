@@ -1,0 +1,30 @@
+{
+  "master_id": 1695129,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote is only the label name; surrounding sentence gives 1982, Spades Record and producer West Nkosi of Mahlathini and the Mahotella Queens."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Oye: Athlone School for the Blind in Bellville near Cape Town; originally released on Spades Record in 1982. Gospel and Sotho soul mentioned but no vocal breakdown.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

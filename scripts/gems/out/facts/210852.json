@@ -1,0 +1,33 @@
+{
+  "master_id": 210852,
+  "artist": "Orkiestra PR I TV W Łodzi / Henryk Debich",
+  "title": "String Beat",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "Poland",
+  "original_year": 1975,
+  "original_label": "Polskie Nagrania Muza",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No fetched source describes the album.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Polish Wikipedia says the Łódź Polish Radio and Television entertainment orchestra was active 1950 to 1991 and recorded 50 records and music for over 20 films.",
+      "source_url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
+      "quote": "orkiestra działająca w latach 1950–1991 przy Polskim Radiu Łódź . Występowała w Polsce i za granicą, nagrała 50 płyt i muzykę do ponad 20 filmów"
+    },
+    {
+      "claim": "Henryk Debich was the orchestra's artistic director, conductor and composer of hundreds of its pieces from 1952 to 1991.",
+      "source_url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
+      "quote": "Od 1952 do 1991 kierownikiem artystycznym Orkiestry, jej dyrygentem oraz kompozytorem setek wykonywanych przez nią utworów, był Henryk Debich"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pl.wikipedia.org/wiki/Orkiestra_Polskiego_Radia_i_Telewizji_w_%C5%81odzi",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "The web search tool was unavailable (session search budget exhausted) so fewer than three search queries could be run; direct fetches were tried instead: pl.wikipedia Henryk Debich, pl.wikipedia orchestra page, en.wikipedia Henryk Debich (404). Neither Polish page mentions String Beat. The two facts describe the orchestra, not this album. Year, label and country come from the provided Discogs data only.",
+  "pass": 1
+}

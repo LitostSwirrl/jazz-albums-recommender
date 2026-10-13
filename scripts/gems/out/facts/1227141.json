@@ -1,0 +1,32 @@
+{
+  "master_id": 1227141,
+  "artist": "Alessandro Alessandroni",
+  "title": "Ritmo Dell'Industria N°2",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Italy",
+  "original_year": 1969,
+  "original_label": "Grand Prix",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list only Alessandroni (music by, directed by); no fetched page describes the record's content.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Italian Wikipedia lists Ritmo dell'industria n°2 among Alessandroni's studio albums, dated 1970.",
+      "source_url": "https://it.wikipedia.org/wiki/Alessandro_Alessandroni",
+      "quote": "1970 - Ritmo dell'industria n°2"
+    },
+    {
+      "claim": "Alessandroni composed more than 40 film scores and countless library music tracks.",
+      "source_url": "https://en.wikipedia.org/wiki/Alessandro_Alessandroni",
+      "quote": "composed more than 40 film scores and countless library music tracks"
+    }
+  ],
+  "sources": [
+    {"url": "https://it.wikipedia.org/wiki/Alessandro_Alessandroni", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Alessandro_Alessandroni", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/5497614", "type": "discogs"}
+  ],
+  "notes": "Thin record: nothing fetched describes this album's music. It appears to be an Italian library-music (stock music) LP; the library label was not confirmed. Year conflict: Italian Wikipedia says 1970, the Discogs master says 1969 (recorded here as 1969). Web search budget ran out before a shop or review copy could be found; worth a retry.",
+  "pass": 1
+}

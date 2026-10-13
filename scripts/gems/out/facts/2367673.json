@@ -1,0 +1,57 @@
+{
+  "master_id": 2367673,
+  "artist": "Muriel Grossmann",
+  "title": "Union",
+  "status": "ok",
+  "origin_country": "Spain",
+  "original_year": 2021,
+  "original_label": "RR Gems",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Bandcamp liner notes describe a live instrumental set (sax, guitar, Hammond organ, drums); Discogs credits list no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Union is a live set from a two-day recording session in Mallorca's Caja Del Ruido studio, using a real Hammond B3.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "she managed to book a two-day recording session in Mallorca studio Caja Del Ruido with an actual Hammond B3"
+    },
+    {
+      "claim": "The session took place on a Balearic Islands tour in early autumn 2019, while Reverence was still being recorded, after capturing the concert itself proved impossible.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "The task of capturing a live performance at the concert proved to be impossible"
+    },
+    {
+      "claim": "Bassist Gina Schwarz could not arrive in time, so organist Llorenc Barcelo played the bass lines on the Hammond.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "Gina Schwarz - the bass player - could not make it so early though"
+    },
+    {
+      "claim": "The set includes 'Traneing In' from Golden Rule, described as a soprano saxophone workout dedicated to John Coltrane.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "a soprano saxophone workout dedicated to none other than John Coltrane"
+    },
+    {
+      "claim": "'Sundown' from the then-unreleased Reverence was being road-tested at the session.",
+      "source_url": "https://murielgrossmann.bandcamp.com/album/union",
+      "quote": "which was at that time only being road tested"
+    },
+    {
+      "claim": "In June 2021 Grossmann said Union was due out that month.",
+      "source_url": "https://www.musicexport.at/what-i-knew-was-i-want-to-go-to-the-sun-muriel-grossmann/",
+      "quote": "and now Union, to be released in June"
+    }
+  ],
+  "notes": "Live session recorded autumn 2019 (Mallorca) and released 2021 as a complete album per liner notes by Dmitri Kalinin; counted as an original album (archival release of a complete session recorded as one album). Release year 2021 per musicexport.at interview dated June 2021 and Discogs-provided data.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://murielgrossmann.bandcamp.com/album/union",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://www.musicexport.at/what-i-knew-was-i-want-to-go-to-the-sun-muriel-grossmann/",
+      "type": "other"
+    }
+  ]
+}

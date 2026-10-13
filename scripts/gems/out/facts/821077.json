@@ -1,0 +1,41 @@
+{
+  "master_id": 821077,
+  "artist": "Hotline",
+  "title": "You Are Mine",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Nigeria",
+  "original_year": 1986,
+  "original_label": "Blackspot",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs lists only 'Hotline' as arranger and producer, with no vocalist credits; the Soundway notes fetched do not describe vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Soundway dates the original release to 1986.",
+      "source_url": "https://soundwayrecords.bandcamp.com/album/you-are-mine",
+      "quote": "originally released in 1986"
+    },
+    {
+      "claim": "It is the only known recorded album by the band.",
+      "source_url": "https://soundwayrecords.bandcamp.com/album/you-are-mine",
+      "quote": "is the only known recorded album by Hotline"
+    },
+    {
+      "claim": "Soundway calls it a very rare Nigerian disco record.",
+      "source_url": "https://soundwayrecords.bandcamp.com/album/you-are-mine",
+      "quote": "This very rare Nigerian disco classic LP"
+    },
+    {
+      "claim": "The album includes 'Fella's Doing It In Lagos', the track that gave Soundway's 2016 compilation Doing It In Lagos its name.",
+      "source_url": "https://soundwayrecords.bandcamp.com/album/you-are-mine",
+      "quote": "features the track 'Fella's Doing It In Lagos'"
+    }
+  ],
+  "sources": [
+    {"url": "https://soundwayrecords.bandcamp.com/album/you-are-mine", "type": "bandcamp"},
+    {"url": "https://www.discogs.com/release/1690670", "type": "discogs"}
+  ],
+  "notes": "Date conflict: a search snippet from another listing (not fetched) gives 1983 as the original year; Soundway says 1986 and Discogs agrees. Label Blackspot is from Discogs. The statement that the track inspired the compilation's name comes from a search snippet; the Wikipedia page for the compilation lists the track only in a table. Soundway reissue was digital April 2017, vinyl July 2017 per search snippet. Quotes extracted via WebFetch summarizer.",
+  "pass": 1
+}

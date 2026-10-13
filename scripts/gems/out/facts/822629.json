@@ -1,0 +1,38 @@
+{
+  "master_id": 822629,
+  "artist": "Dr. John",
+  "title": "Afterglow",
+  "status": "reject",
+  "reject_reason": "Not funk-family: Wikipedia lists the genre as big band and describes a set of 1940s and 1950s jazz and blues covers backed by a 20-piece string section (Discogs tags it Bayou Funk).",
+  "origin_country": "United States",
+  "original_year": 1995,
+  "original_label": "Blue Thumb",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Wikipedia credits Dr. John with piano and vocals; reviews quoted on the page praise his voice and singing.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Most tracks are covers of 1940s and 1950s jazz and blues songs.",
+      "source_url": "https://en.wikipedia.org/wiki/Afterglow_(Dr._John_album)",
+      "quote": "The majority of the tracks are covers of jazz and blues songs from the 1940s and 1950s"
+    },
+    {
+      "claim": "Tommy LiPuma produced, with arrangements by John Clayton and Alan Broadbent.",
+      "source_url": "https://en.wikipedia.org/wiki/Afterglow_(Dr._John_album)",
+      "quote": "The album was produced by Tommy LiPuma , with arrangements by John Clayton and Alan Broadbent ."
+    },
+    {
+      "claim": "Dr. John used a 20-piece string section behind his 19-member band, with Ray Brown leading the rhythm section.",
+      "source_url": "https://en.wikipedia.org/wiki/Afterglow_(Dr._John_album)",
+      "quote": "Dr. John used a 20-piece string section to back his 19-member band; Ray Brown led the rhythm section."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Afterglow_(Dr._John_album)",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Studio album, so is_original_album is true; rejected on genre.",
+  "pass": 1
+}

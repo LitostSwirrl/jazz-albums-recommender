@@ -1,0 +1,51 @@
+{
+  "master_id": 1201818,
+  "artist": "Split Decision Band",
+  "title": "Split Decision Band",
+  "status": "reject",
+  "reject_reason": "Assembled in 2017 by Now-Again from a 1979 single (Network Records N-1005) plus unreleased sessions recorded 1979-1984 at unknown studio or home; not recorded as one album.",
+  "origin_country": "United States",
+  "original_year": 2017,
+  "original_label": "Now-Again Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits (https://www.discogs.com/release/10313832) list lead and other vocals; no fetched source states vocal proportion.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "The 45 'Watching Out' b/w 'Dazed' was recorded at Triad Studios in Des Moines around 1979.",
+      "source_url": "https://www.nowagainrecords.com/split-decision-band-split-decision-band/",
+      "quote": "Watching Out b/w Dazed 45 RPM single recorded at Triad Studios, Des Moines, IA, circa 1979, by Tommy Tucker"
+    },
+    {
+      "claim": "The remaining tracks are unreleased sessions recorded between 1979 and 1984 at an unknown studio or a member's house.",
+      "source_url": "https://www.nowagainrecords.com/split-decision-band-split-decision-band/",
+      "quote": "Unreleased sessions recorded at unknown studio or Gordon Flipping's house, Des Moines, IA, between 1979-1984"
+    },
+    {
+      "claim": "All selections other than the two 45 sides were previously unreleased.",
+      "source_url": "https://www.nowagainrecords.com/split-decision-band-split-decision-band/",
+      "quote": "Other selections previously unreleased"
+    },
+    {
+      "claim": "Now-Again presents it as a never-before-released album.",
+      "source_url": "https://twistedsoulmusic.org/2017/06/11/the-rewind-no-56-split-decision-band-split-decision-band/",
+      "quote": "Now-Again issues this never-before-released album of devastatingly good disco and boogie"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nowagainrecords.com/split-decision-band-split-decision-band/",
+      "type": "label"
+    },
+    {
+      "url": "https://twistedsoulmusic.org/2017/06/11/the-rewind-no-56-split-decision-band-split-decision-band/",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/10313832",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Borderline case flagged for review: Now-Again calls it an album, but its own credits show two sides from a 1979 single plus unreleased sessions recorded across 1979-1984 at unknown locations, so it was assembled in 2017 rather than recorded as one album.",
+  "pass": 1
+}

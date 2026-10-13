@@ -1,0 +1,46 @@
+{
+  "master_id": 343017,
+  "artist": "Jacques Loussier Et Son Orchestre",
+  "title": "Tu Seras Terriblement Gentille",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "France",
+  "original_year": 1968,
+  "original_label": "Decca",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list only Loussier as composer and two photographers; no fetched page describes the music or any vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The music is for the French film Tu seras terriblement gentille, directed by Dirk Sanders and released in 1968.",
+      "source_url": "https://fr.wikipedia.org/wiki/Tu_seras_terriblement_gentille",
+      "quote": "Tu seras terriblement gentille est un film français réalisé par Dirk Sanders et sorti en 1968"
+    },
+    {
+      "claim": "Wikipedia credits the film's music to Jacques Loussier.",
+      "source_url": "https://fr.wikipedia.org/wiki/Tu_seras_terriblement_gentille",
+      "quote": "Musique : Jacques Loussier"
+    },
+    {
+      "claim": "French Wikipedia's Jacques Loussier page lists the 1968 film Tu seras terriblement gentille by Dirk Sanders among his film scores.",
+      "source_url": "https://fr.wikipedia.org/wiki/Jacques_Loussier",
+      "quote": "1968 : Tu seras terriblement gentille de Dirk Sanders"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Tu_seras_terriblement_gentille",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Jacques_Loussier",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2922455",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Thin record: sources describe the film, not the soundtrack LP, and nothing fetched says how the music sounds. Discogs credits photography to Dirk Sanders, the film's director. Film score LP counted as an original album since it was released as a record, but no fetched page confirms the LP's own release details. Bandcamp and Dusty Groove searches returned bot walls and the web search budget ran out, so no shop or review copy was found; worth a retry.",
+  "pass": 1
+}

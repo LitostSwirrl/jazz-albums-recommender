@@ -1,0 +1,61 @@
+{
+  "master_id": 1094986,
+  "artist": "Azymuth",
+  "title": "Fênix",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Brazil",
+  "original_year": 2016,
+  "original_label": "Far Out Recordings",
+  "vocal_balance": "unknown",
+  "vocal_basis": "The fetched pages describe composition, improvisation and a talkbox touch but say nothing explicit about lead vocals or an instrumental programme.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was Azymuth's first record in five years, following the death of keyboardist Jose Roberto Bertrami.",
+      "source_url": "https://www.musicismysanctuary.com/?p=53361",
+      "quote": "the first record out 5 years after the passing of demi-god Jose Roberto Bertrami"
+    },
+    {
+      "claim": "New keyboardist Kiko Continentino had worked with Milton Nascimento, Gilberto Gil and Djavan.",
+      "source_url": "https://www.musicismysanctuary.com/?p=53361",
+      "quote": "new keyboardist Kiko Continentino who has worked with Milton Nascimento , Gilberto Gil and Djavan"
+    },
+    {
+      "claim": "A reviewer hears the band recreating the lush sound of its 1970s records.",
+      "source_url": "https://www.musicismysanctuary.com/?p=53361",
+      "quote": "Azymuth recreating the incredibly lush sound that made their ’70s output so outstanding"
+    },
+    {
+      "claim": "The title track includes some subtle talkbox.",
+      "source_url": "https://www.musicismysanctuary.com/?p=53361",
+      "quote": "There is even some subtle talkbox sprinkled in for good measure."
+    },
+    {
+      "claim": "The label notes name Brazilian percussionist Robertinho Silva as a guest.",
+      "source_url": "https://blog.highresaudio.com/album/view/dp4zws/azymuth-fenix-de-tarde",
+      "quote": "The album also features Brazilian percussion legend Robertinho Silva"
+    },
+    {
+      "claim": "Far Out describes the ten tracks as running from a disco-carnival title track to a deep-space samba.",
+      "source_url": "https://blog.highresaudio.com/album/view/dp4zws/azymuth-fenix-de-tarde",
+      "quote": "From the disco-carnival title track to sunny jazz-funk head-nodder \"Orange Clouds\", through to the deep-space samba \"Corumbá\""
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.musicismysanctuary.com/?p=53361",
+      "type": "press"
+    },
+    {
+      "url": "https://blog.highresaudio.com/album/view/dp4zws/azymuth-fenix-de-tarde",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.discogs.com/release/9473722",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Azymuth is a Rio de Janeiro band; Far Out is a UK label, so original_label is the first release label.",
+  "pass": 1
+}

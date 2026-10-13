@@ -1,0 +1,43 @@
+{
+  "master_id": 174419,
+  "artist": "Breakestra",
+  "title": "Hit The Floor",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2005,
+  "original_label": "Ubiquity Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Wikipedia says Tackett sings with front man Mix Master Wolf; no track-level vocal breakdown found.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Breakestra is a ten-piece funk orchestra from Los Angeles formed by Miles Tackett in 1996.",
+      "source_url": "https://en.wikipedia.org/wiki/Breakestra",
+      "quote": "is a ten-piece funk \"orchestra\" from Los Angeles , California , [ 1 ] formed by Miles Tackett in 1996."
+    },
+    {
+      "claim": "Hit the Floor (2005, Ubiquity) is described as all-original recordings fusing elements of hip hop, funk and soul.",
+      "source_url": "https://en.wikipedia.org/wiki/Breakestra",
+      "quote": "Breakestra put out Hit the Floor in 2005 on Ubiquity Records , which included all-original recordings fusing elements of hip hop , funk , and soul ."
+    },
+    {
+      "claim": "Tackett sings alongside the other front man, Mix Master Wolf.",
+      "source_url": "https://en.wikipedia.org/wiki/Breakestra",
+      "quote": "He also sings along with the other front man Mix Master Wolf."
+    },
+    {
+      "claim": "The band's live and recorded style is strongly influenced by late 1960s and early 1970s funk and soul-jazz and the samples drawn from them by hip hop.",
+      "source_url": "https://en.wikipedia.org/wiki/Breakestra",
+      "quote": "much influenced by late 1960s and early 1970s funk & soul-jazz music and the respective samples that were used in late 1980s/early 1990s hip hop"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Breakestra",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Only the Wikipedia band page was fetched; web search budget ran out before more sources could be searched. Status ok on two quoted facts from one non-Discogs page.",
+  "pass": 1
+}

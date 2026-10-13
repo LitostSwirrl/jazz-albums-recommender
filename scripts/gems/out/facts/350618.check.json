@@ -1,0 +1,40 @@
+{
+  "master_id": 350618,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Quote check was near; wording matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Sound Shelter gives Nov 26 2015; Vinyl Factory lists Anything You Sow in the individual-reissue batch."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Vinyl Factory: 1985 final full-length; Turntable Lab: Wilfilms Records 1985, rare Nigerian records. No vocal information.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

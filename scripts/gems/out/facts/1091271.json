@@ -1,0 +1,47 @@
+{
+  "master_id": 1091271,
+  "artist": "Oby Onyioha",
+  "title": "I Want To Feel Your Love",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Nigeria",
+  "original_year": 1981,
+  "original_label": "Time Communication Limited",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs credits list Oby Onyioha as lead vocalist with six backing vocalists; no instrumental billing found.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was her debut album, released in 1981, and launched her career in Nigeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Oby_Onyioha",
+      "quote": "Onyioha first burst onto the Nigerian music scene in 1981 with the release of her first album"
+    },
+    {
+      "claim": "Lemmy Jackson wrote and produced the album for Time Communication Limited.",
+      "source_url": "https://en.wikipedia.org/wiki/Oby_Onyioha",
+      "quote": "The album was written and produced by Lemmy Jackson for Time Communication Limited."
+    },
+    {
+      "claim": "Onyioha was the first act signed to the Time Communication label.",
+      "source_url": "https://en.wikipedia.org/wiki/Oby_Onyioha",
+      "quote": "She was the first artist to sign to Time Communication Limited."
+    },
+    {
+      "claim": "The album was a big commercial success in Nigeria through the 1980s and 1990s.",
+      "source_url": "https://en.wikipedia.org/wiki/Oby_Onyioha",
+      "quote": "The album was a huge success and took the Nigerian music scene by storm in the 1980s and 1990s"
+    },
+    {
+      "claim": "Music In Africa describes her sound as disco combined with local sounds, influential on Nigerian pop and boogie in the 1980s.",
+      "source_url": "https://musicinafrica.net/node/385251",
+      "quote": "innovative fusion of disco rhythms with local sounds"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Oby_Onyioha", "type": "wikipedia"},
+    {"url": "https://musicinafrica.net/node/385251", "type": "press"},
+    {"url": "https://www.discogs.com/release/1493221", "type": "discogs"}
+  ],
+  "notes": "Quotes were extracted via WebFetch summarizer and not independently re-checked against raw page text. Label given as Time Communication Limited by Wikipedia; Discogs lists 'Time'.",
+  "pass": 1
+}

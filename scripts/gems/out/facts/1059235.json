@@ -1,0 +1,46 @@
+{
+  "master_id": 1059235,
+  "artist": "Weldon Irvine",
+  "title": "The Sisters",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1998,
+  "original_label": "Saucerman Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No fetched page describes the vocals or instrumentation; Discogs credits list only engineer, mastering and three featured guests (Don Blackman, Marcus Miller, Toni Smith).",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia's Weldon Irvine discography lists The Sisters as a 1998 album on Saucerman.",
+      "source_url": "https://en.wikipedia.org/wiki/Weldon_Irvine",
+      "quote": "1998: The Sisters (Saucerman)"
+    },
+    {
+      "claim": "Bandcamp gives a release date of 27 October 2022 for the album's digital and vinyl edition.",
+      "source_url": "https://weldonirvine.bandcamp.com/album/the-sisters",
+      "quote": "released October 27, 2022"
+    },
+    {
+      "claim": "The Bandcamp vinyl edition is limited to 200 units.",
+      "source_url": "https://weldonirvine.bandcamp.com/album/the-sisters",
+      "quote": "Limited to 200 units."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weldon_Irvine",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://weldonirvine.bandcamp.com/album/the-sisters",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://www.discogs.com/release/787568",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Thin record: no review, liner notes or description of the music was found; the Bandcamp page carries no album notes. The 2022 Bandcamp release is by Nature Sounds, so it is a later edition of the 1998 album; the original 1998 Saucerman date comes from the Wikipedia discography line only. Web search budget ran out before more could be sought; worth a retry. Discogs master fetch returned 403.",
+  "pass": 1
+}

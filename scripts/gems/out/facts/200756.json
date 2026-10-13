@@ -1,0 +1,47 @@
+{
+  "master_id": 200756,
+  "artist": "Gene Harris And His Three Sounds",
+  "title": "Elegant Soul",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1968,
+  "original_label": "Blue Note",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Wikipedia and Discogs list only a trio, orchestra and percussion; a MusicWeb review says the record has 'orchestral and vocal backing' behind the trio, so voices appear as backing, not lead.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album pairs the Three Sounds trio with an orchestra arranged by Monk Higgins and came out on Blue Note in 1968.",
+      "source_url": "https://en.wikipedia.org/wiki/Elegant_Soul",
+      "quote": "featuring performances with an orchestra arranged by Monk Higgins recorded in 1968 and released on the Blue Note label"
+    },
+    {
+      "claim": "It was recorded at RPM Studios in Los Angeles over two days in September 1968.",
+      "source_url": "https://en.wikipedia.org/wiki/Elegant_Soul",
+      "quote": "Recorded at RPM Studios, Los Angeles, California on September 19"
+    },
+    {
+      "claim": "Besides Gene Harris on piano and organ, Wikipedia lists Andrew Simpkins on bass and two drummers, Carl Burnett and Paul Humphrey.",
+      "source_url": "https://en.wikipedia.org/wiki/Elegant_Soul",
+      "quote": "Gene Harris - piano , organ Andrew Simpkins - bass Carl Burnett, Paul Humphrey - drums"
+    },
+    {
+      "claim": "AllMusic's Thom Jurek, quoted on Wikipedia, says a casual listen could write the album off as lightweight pop but that it rewards close listening to its production and arrangements.",
+      "source_url": "https://en.wikipedia.org/wiki/Elegant_Soul",
+      "quote": "This album warrants close listening to discern all that's happening in its production and arrangements."
+    },
+    {
+      "claim": "A MusicWeb International reviewer found the record over-produced by Higgins, with orchestral and vocal backing getting in the way of the trio.",
+      "source_url": "https://musicweb-international.com/jazz/2008/Harris_5099952238628.htm",
+      "quote": "this album is over-produced by arranger Monk Higgins, with all kinds of orchestral and vocal backing hindering the effectiveness of the trio's music"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Elegant_Soul", "type": "wikipedia"},
+    {"url": "https://musicweb-international.com/jazz/2008/Harris_5099952238628.htm", "type": "press"},
+    {"url": "https://www.discogs.com/release/2019814", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox lists genre as jazz-funk. Reviews are mixed: the AllMusic and MusicWeb opinions point opposite ways.",
+  "pass": 1
+}

@@ -1,0 +1,48 @@
+{
+  "master_id": 572928,
+  "artist": "João Donato",
+  "title": "Lugar Comum",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Brazil",
+  "original_year": 1975,
+  "original_label": "Philips",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Slipcue review calls it jazz-fusion and does not say whether the tracks are sung or instrumental.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Gilberto Gil co-wrote most of the songs with Donato and plays throughout the album.",
+      "source_url": "https://www.slipcue.com/music/brazil/donato.html",
+      "quote": "An eye-opening collaboration with MPB star Gilberto Gil , who co-wrote most of these songs with Donato, and plays throughout the album."
+    },
+    {
+      "claim": "The reviewer hears a brisk, playful jazz-fusion record.",
+      "source_url": "https://www.slipcue.com/music/brazil/donato.html",
+      "quote": "It's a brisk, playful jazz-fusion lovefest, with gliding, glitzy riffs and a sense of silliness"
+    },
+    {
+      "claim": "For listeners drawn to the funkier end of 1970s fusion the reviewer calls it a stone-cold classic.",
+      "source_url": "https://www.slipcue.com/music/brazil/donato.html",
+      "quote": "if the funkier end of '70s fusion captures your imagination, then this disc can be considered a stone-cold classic"
+    },
+    {
+      "claim": "The reviewer calls it a landmark of Brazilian MPB that is rarely mentioned in discussions of Gil's career.",
+      "source_url": "https://www.slipcue.com/music/brazil/donato.html",
+      "quote": "this is a landmark album for Brazilian MPB, and it's strange that it is so rarely mentioned in relation to Gil's career"
+    },
+    {
+      "claim": "Slipcue lists the album as a 1975 Philips LP.",
+      "source_url": "https://www.slipcue.com/music/brazil/donato.html",
+      "quote": "Joao Donato \"Lugar Comun\" (Philips, 1975) (LP)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.slipcue.com/music/brazil/donato.html",
+      "type": "other"
+    }
+  ],
+  "notes": "Only Slipcue (an independent review site) was fetchable; AllMusic 403. Music is jazz-fusion rather than core funk. Search summary mentioned Gil on harmony vocals; not verified in a fetched page.",
+  "pass": 1
+}

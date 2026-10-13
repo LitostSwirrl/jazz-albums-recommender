@@ -1,0 +1,56 @@
+{
+  "master_id": 456958,
+  "artist": "Osman İşmen Orkestrası",
+  "title": "Diskomatik Kâtibim",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Turkey",
+  "original_year": 1978,
+  "original_label": "Beta Müzik",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Biyografiler.com calls it Osman İşmen Orkestrası's first instrumental studio album (ilk enstrümantal stüdyo albümü); Discogs credits list only instrumentalists and arrangers, no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was İşmen's first studio album, issued in 1978 with his Osman İşmen Orchestra on Beta Müzik.",
+      "source_url": "https://en.wikipedia.org/wiki/Osman_%C4%B0%C5%9Fmen",
+      "quote": "he published his first studio album Diskomatik Kâtibim in 1978 under the label Beta Müzik."
+    },
+    {
+      "claim": "The album received a Music Oscar from Hey magazine in the year it was published.",
+      "source_url": "https://en.wikipedia.org/wiki/Osman_%C4%B0%C5%9Fmen",
+      "quote": "The album received a Music Oscar award from Hey magazine in the year it was published."
+    },
+    {
+      "claim": "Turkish biography text calls it the orchestra's first instrumental studio album.",
+      "source_url": "https://www.biyografiler.com/kimdir/osman-ismen",
+      "quote": "ilk enstrümantal stüdyo albümü Diskomatik Kâtibim yayımlandı"
+    },
+    {
+      "claim": "Tracks from Diskomatik Kâtibim and the follow-up Disco Madımak were used in Turkish comedy films of the period.",
+      "source_url": "https://www.biyografiler.com/kimdir/osman-ismen",
+      "quote": "Diskomatik Kâtibim ve Disco Madımak adlı albümlerindeki yer alan parçalar, dönemin Türk komedi filmlerinde kullanıldı"
+    },
+    {
+      "claim": "İşmen's orchestra performed disco, funk and soul music for a number of years.",
+      "source_url": "https://en.wikipedia.org/wiki/Osman_%C4%B0%C5%9Fmen",
+      "quote": "Together with his orchestra, Osman İşmen performed disco , funk and soul music for a number of years."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Osman_%C4%B0%C5%9Fmen",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.biyografiler.com/kimdir/osman-ismen",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/1514147",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia and biyografiler.com disagree slightly on the prize wording; only the Hey magazine Music Oscar is recorded. Discogs styles include Folk and Ottoman Classical; the title reworks the song 'Kâtibim'.",
+  "pass": 1
+}

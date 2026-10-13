@@ -1,0 +1,52 @@
+{
+  "master_id": 1424470,
+  "artist": "Circles Around The Sun",
+  "title": "Let It Wander",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2018,
+  "original_label": "Rhino Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "The band's own site describes Circles Around The Sun as an instrumental supergroup and a contemporary instrumental rock band; Discogs credits list no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The band's site calls it a Los Angeles-based instrumental supergroup, a contemporary instrumental rock band formed in 2015.",
+      "source_url": "https://circlesaroundthesun.com/about",
+      "quote": "Los Angeles-based instrumental supergroup Circles Around The Sun is a contemporary instrumental rock band, initially formed in 2015"
+    },
+    {
+      "claim": "The band formed when Justin Kreutzmann, son of Grateful Dead drummer Bill, invited Neal Casal to compose intermission music for the Dead's Fare Thee Well concerts.",
+      "source_url": "https://circlesaroundthesun.com/about",
+      "quote": "when Justin Kreutzmann, son of Grateful Dead drummer Bill, invited founder Neal Casal to compose the intermission music"
+    },
+    {
+      "claim": "The band's site presents Let It Wander (2018) as the follow-up project to its first compositions.",
+      "source_url": "https://circlesaroundthesun.com/about",
+      "quote": "they continued on with a follow-up project, Let It Wander , in 2018"
+    },
+    {
+      "claim": "The band describes the record as less influenced by the Dead and more free-form, drawing on the roots of jazz-funk, soul and fusion.",
+      "source_url": "https://circlesaroundthesun.com/about",
+      "quote": "This record was less influenced by the Dead and more free-form, delivering on the roots influence of jazz-funk, soul, and fusion."
+    },
+    {
+      "claim": "Wikipedia's Neal Casal article says the band recorded five hours of music in 2015 as pre-show and set-break music for the Dead's Fare Thee Well concerts, later released as Interludes for the Dead.",
+      "source_url": "https://en.wikipedia.org/wiki/Neal_Casal",
+      "quote": "recorded five hours of music as Circles Around the Sun that was played as the pre-show and set break music at The Grateful Dead 's Fare Thee Well concerts"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://circlesaroundthesun.com/about",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Neal_Casal",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Band's own About page is the main source (self-description). Original label 'Rhino Records' is from provided Discogs data; neither fetched page names the label.",
+  "pass": 1
+}

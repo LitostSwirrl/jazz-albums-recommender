@@ -1,0 +1,40 @@
+{
+  "master_id": 1090550,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says entertainment mogul; claim paraphrases as media businessman. Session players called in by him: supported by the surrounding sentence."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Shop copy: Nigerian act, originally released 1984, only ever released in Nigeria. Label name (Ben Bruce Records) not on page; only says Ben Murray Bruce owned the label. Vocals not described (tracklist has one instrumental).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,32 @@
+{
+  "master_id": 250079,
+  "artist": "Buster Williams",
+  "title": "Crystal Reflections",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": null,
+  "original_year": null,
+  "original_label": null,
+  "vocal_balance": "unknown",
+  "vocal_basis": "",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Williams made his debut as leader in 1975 with Pinnacle for Muse and led several more sessions for the label.",
+      "source_url": "https://en.wikipedia.org/wiki/Buster_Williams",
+      "quote": "Buster Williams made his recording debut as leader in 1975 with the album Pinnacle for Muse Records"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Buster_Williams",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2060125",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia's Buster Williams page lists 'Crystal Reflections (Muse, 1976)' in the discography with no prose about the album. Not confirmed: vocal balance (Discogs credits a voice part by Suzanne Klewan), origin details.",
+  "pass": 1
+}

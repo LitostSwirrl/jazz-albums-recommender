@@ -1,0 +1,52 @@
+{
+  "master_id": 1172427,
+  "artist": "Bennie Maupin",
+  "title": "Slow Traffic To The Right",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1977,
+  "original_label": "Mercury",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Wikipedia's personnel list names only background vocals (Maupin); it does not say whether any track has a lead vocal.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Bennie Maupin's second album as leader, released in 1977 on Mercury.",
+      "source_url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "quote": "Slow Traffic to the Right is the second album by jazz woodwind player Bennie Maupin , released in 1977."
+    },
+    {
+      "claim": "Maupin plays a wide range of reeds plus Oberheim polyphonic synthesizer on the record.",
+      "source_url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "quote": "Bennie Maupin - soprano saxophone, tenor saxophone, saxello, piccolo, flute, alto flute, bass clarinet, Oberheim Polyphonic Synthesizer , background vocals"
+    },
+    {
+      "claim": "Patrice Rushen plays acoustic piano, Rhodes piano and clavinet; Eddie Henderson plays trumpet and flugelhorn.",
+      "source_url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "quote": "Patrice Rushen - acoustic piano, Rhodes piano, clavinet"
+    },
+    {
+      "claim": "Producer Pat Gleeson also plays Oberheim and E-mu polyphonic synthesizers, and Onaje Allan Gumbs plays piano on one track.",
+      "source_url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "quote": "Pat Gleeson - Oberheim and E-Mu Polyphonic synthesizer"
+    },
+    {
+      "claim": "The sessions are dated 1976 to 1977 at Different Fur in San Francisco.",
+      "source_url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "quote": "Recorded 1976–1977 Studios Different Fur San Francisco"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Slow_Traffic_to_the_Right",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1051596",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only Wikipedia (a stub article) was readable; AllMusic returned 403. Maupin is a Detroit-born reed player based in California in this period (not stated in fetched page; origin_country set from the San Francisco studio and Mercury US release).",
+  "pass": 1
+}

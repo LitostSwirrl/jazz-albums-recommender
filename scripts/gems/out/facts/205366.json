@@ -1,0 +1,37 @@
+{
+  "master_id": 205366,
+  "artist": "Mark Murphy",
+  "title": "Midnight Mood",
+  "status": "reject",
+  "reject_reason": "Not funk-family music: a vocal jazz album of standards and ballads with big-band musicians; Wikipedia lists the genre as vocal jazz and the MPS notes describe Ellington, bebop-to-blues and Sinatra-style ballad singing, with no funk, soul-jazz groove or instrumental content.",
+  "origin_country": "Germany",
+  "original_year": 1968,
+  "original_label": "SABA",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Mark Murphy is the lead vocalist on a vocal jazz album; MPS notes describe a dialogue between voice and eight musicians and an unaccompanied vocal opener.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded in Cologne in December 1967 and released by SABA/MPS in Germany in 1968, produced by Gigi Campi.",
+      "source_url": "https://en.wikipedia.org/wiki/Midnight_Mood",
+      "quote": "It was recorded when Murphy was 35 years old and released by the SABA / MPS Records label in Germany in 1968."
+    },
+    {
+      "claim": "Members of the Kenny Clarke-Francy Boland Big Band formed Murphy's backing group.",
+      "source_url": "https://en.wikipedia.org/wiki/Midnight_Mood",
+      "quote": "Members of the Kenny Clarke-Francy Boland Big Band formed Murphy's backing group for this recording."
+    },
+    {
+      "claim": "MPS describes the record as a sophisticated dialogue between the voice and eight Clarke-Boland musicians, opening with an unaccompanied Ellington tune.",
+      "source_url": "https://www.mps-music.com/releases/midnight-mood/",
+      "quote": "Midnight Mood is characterized by the sophisticated dialogue between voice and eight musicians from the Kenny Clarke-Francy Boland-Big band"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Midnight_Mood", "type": "wikipedia"},
+    {"url": "https://www.mps-music.com/releases/midnight-mood/", "type": "label"},
+    {"url": "https://www.discogs.com/release/2203605", "type": "discogs"}
+  ],
+  "notes": "Murphy was an American singer living in London at the time; the album was made in Cologne. Rejected on style fit only, the album itself is original and well sourced.",
+  "pass": 1
+}

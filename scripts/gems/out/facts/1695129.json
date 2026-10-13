@@ -1,0 +1,36 @@
+{
+  "master_id": 1695129,
+  "artist": "Marumo",
+  "title": "Modiehi",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "South Africa",
+  "original_year": 1982,
+  "original_label": "Spades Record",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs credits list vocals for four of the six credited members (Mbuthuma, Falatsi, Sibiya); the shop copy describes Sotho soul and gospel, which are vocal forms. No track-level breakdown found.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The band was made up of musicians from the Athlone School for the Blind in Bellville, near Cape Town.",
+      "source_url": "https://oye-records.com/releases/marumo-modiehi",
+      "quote": "Marumo were made up of a group of musicians from the Athlone School for the blind in Bellville, close to Cape Town."
+    },
+    {
+      "claim": "The record spans Sotho soul, mbaqanga, disco-funk, gospel and spacey synth slow jams.",
+      "source_url": "https://oye-records.com/releases/marumo-modiehi",
+      "quote": "It covers a wide number of genres from Sotho soul, Mbaqanga, disco-funk, gospel & spacey-synth slow jams."
+    },
+    {
+      "claim": "It first came out in 1982 on Spades Record, recorded by West Nkosi, a former member of Mahlathini and the Mahotella Queens (paraphrase of shop copy).",
+      "source_url": "https://oye-records.com/releases/marumo-modiehi",
+      "quote": "Spades Record"
+    }
+  ],
+  "sources": [
+    {"url": "https://oye-records.com/releases/marumo-modiehi", "type": "shop"},
+    {"url": "https://www.discogs.com/release/3996679", "type": "discogs"}
+  ],
+  "notes": "Only one non-Discogs page fetched (Oye Records reissue copy; the Mr Bongo reissue is MRBLP219 per search results). Third fact's quote is very short because the WebFetch summarizer paraphrased the source sentence; consider dropping that fact in review. Group members named in search results (not fetched): John Mothopeng, Munich Sibiya, Simon Falatsi, Marks Mbuthuma, formerly of Batsumi, All Rounders and The Orations.",
+  "pass": 1
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 381080,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Review dated 24 Oct 2011; compares with MonoMono records."
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "PopMatters 6/10 is one rating for a joint review of three Soundway reissues (Give the Beggar a Chance, Dawn of Awareness, Wake Up Your Mind), not a score for this album alone."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Origin country not stated: Oye says Haastrup recorded in London in 1978 and had set up MonoMono in Nigeria; PopMatters calls him Nigerian. 1978 confirmed by both pages. Afrodesia spelling on Oye. Vocals mentioned (sweet vocals, horn section on Free My People) but no breakdown.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,56 @@
+{
+  "master_id": 702686,
+  "artist": "Zalatnay Sarolta",
+  "title": "Hadd Mondjam El",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Hungary",
+  "original_year": 1973,
+  "original_label": "Pepita",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Zalatnay is a singer and Discogs credits (https://www.discogs.com/release/1082737) list her vocals plus three backing vocalists; Soul Sides describes her 'rough n' tumble voice' on the album's tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia notes that the 1973 album Hadd mondjam el drew attention from international rock critics.",
+      "source_url": "https://en.wikipedia.org/wiki/Sarolta_Zalatnay",
+      "quote": "Her 1973 album Hadd mondjam el (Let Me Tell You) received attention from international rock critics"
+    },
+    {
+      "claim": "Wikipedia describes her as evolving from teen pop to rock music.",
+      "source_url": "https://en.wikipedia.org/wiki/Sarolta_Zalatnay",
+      "quote": "evolved from teen pop to rock music"
+    },
+    {
+      "claim": "A 2004 Soul Sides post calls the album in demand for its large number of drum breaks.",
+      "source_url": "https://soul-sides.com/?p=177",
+      "quote": "a hot-in-demand album given that it has a ridiculous amount of great drum breaks"
+    },
+    {
+      "claim": "The post says she recorded many albums for the Pepita label in the 1970s.",
+      "source_url": "https://soul-sides.com/?p=177",
+      "quote": "recorded a slew of albums for the Pepita imprint in the 1970s"
+    },
+    {
+      "claim": "The track 'Egyszer' from the album is described with chicken-scratch guitar and chattering breaks.",
+      "source_url": "https://soul-sides.com/?p=177",
+      "quote": "The swinging Egyszer, with its chicken scratch guitar and chattering breaks, comes off of Hadd Mondjam El"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sarolta_Zalatnay",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://soul-sides.com/?p=177",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/1082737",
+      "type": "discogs"
+    }
+  ],
+  "notes": "BBJ.hu article on the Svart Records 50th anniversary reissue and Finders Keepers/Forced Exposure compilation notes exist but BBJ returned 403 to the fetcher and Forced Exposure/The Attic describe the 2007 compilation, not this album, so they are not used. Soul Sides credits Skorpio as her backing band generally, not specifically on this LP.",
+  "pass": 1
+}

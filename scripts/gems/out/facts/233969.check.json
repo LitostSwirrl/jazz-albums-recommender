@@ -1,0 +1,35 @@
+{
+  "master_id": 233969,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Cultures of Soul: Nigerian group, 1976 first album. Label EMI not named. Prince Bola principal vocalist; no breakdown.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

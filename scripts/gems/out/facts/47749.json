@@ -1,0 +1,51 @@
+{
+ "master_id": 47749,
+ "artist": "Yasuko Agawa (阿川泰子)",
+ "title": "Gravy",
+ "status": "ok",
+ "origin_country": "Japan",
+ "original_year": 1984,
+ "original_label": "Invitation (Victor)",
+ "vocal_balance": "mostly vocal",
+ "vocal_basis": "Discogs credits list Agawa as lead vocalist with seven backing vocalists",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Japanese Wikipedia lists Gravy, a 1984 Victor album, as recorded in Los Angeles.",
+   "source_url": "https://ja.wikipedia.org/wiki/阿川泰子",
+   "quote": "グレイビー - Gravy （1984年 ビクター）（L.A.録音）"
+  },
+  {
+   "claim": "Agawa is a Japanese jazz singer and former actress.",
+   "source_url": "https://ja.wikipedia.org/wiki/阿川泰子",
+   "quote": "阿川 泰子 （ 、 1951年 10月16日 [ 1 ] [ 2 ] - ） は、日本の ジャズ シンガー 、元 女優 。"
+  },
+  {
+   "claim": "English Wikipedia says her music has lasting popularity among DJs and has appeared on several city pop compilations.",
+   "source_url": "https://en.wikipedia.org/wiki/Yasuko_Agawa",
+   "quote": "her music has attained enduring popularity among DJs and appeared in several city pop compilations"
+  },
+  {
+   "claim": "The credits include guitarist David T. Walker and arranger and backing vocalist Augie Johnson.",
+   "source_url": "https://www.discogs.com/release/1244571",
+   "quote": "David T. Walker (Guitar)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://ja.wikipedia.org/wiki/阿川泰子",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Yasuko_Agawa",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1244571",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Thin sourcing: no review or label page found before the web search budget ran out. Discogs credits (Augie Johnson arrangement, David T. Walker, Bobby Lyle, Miki Howard backing vocals) point to an LA session cast. Agawa is described as a jazz singer by both Wikipedias; the funk and boogie styles come from Discogs.",
+ "pass": 1,
+ "reject_reason": null
+}

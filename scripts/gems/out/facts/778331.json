@@ -1,0 +1,56 @@
+{
+  "master_id": 778331,
+  "artist": "Starcrost",
+  "title": "Starcrost",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1975,
+  "original_label": "Fable Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list vocals for three members (Spector, Farrow, Deaton) alongside horns, keys and percussion; the shop text does not say how much of the album is sung.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Fable was a small independent label started in Austin, Texas, in the early 1970s by trombonist Michael Mordecai.",
+      "source_url": "https://oye-records.com/releases/starcrost-starcrost",
+      "quote": "Fable is a small independent record label started in Austin, Texas in the early 1970s by a young trombone player named Michael Mordecai."
+    },
+    {
+      "claim": "In autumn 1975 Mordecai debuted three albums on Fable by Austin bands: 47 Times its Own Weight, Steam Heat and Starcrost.",
+      "source_url": "https://oye-records.com/releases/starcrost-starcrost",
+      "quote": "In autumn 1975 he debuted a trio of albums on Fable by Austin bands 47 Times its Own Weight, Steam Heat and Starcrost."
+    },
+    {
+      "claim": "Only 1000 copies of each were pressed, and each carried a different emphasis on soul, funk or jazz.",
+      "source_url": "https://oye-records.com/releases/starcrost-starcrost",
+      "quote": "With only 1000 of each pressed, and each carrying a different emphasis on soul, funk or jazz"
+    },
+    {
+      "claim": "Jazzman says it spoke with members of all three bands for its reissue booklet.",
+      "source_url": "https://oye-records.com/releases/starcrost-starcrost",
+      "quote": "We also speak with members of all 3 bands, and they share with us interesting stories and cool anecdotes"
+    },
+    {
+      "claim": "Jazzman issued it as Number 30 in its Holy Grail Series.",
+      "source_url": "https://jazzmanrecords.co.uk/starcrost-starcrost-cd",
+      "quote": "Number 30 in the Jazzman Holy Grail Series."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://oye-records.com/releases/starcrost-starcrost",
+      "type": "shop"
+    },
+    {
+      "url": "https://jazzmanrecords.co.uk/starcrost-starcrost-cd",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.discogs.com/release/2341367",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Discogs year is 1976; the shop text dates the Fable debut trio to autumn 1975, so original_year is 1975. The shop text does not describe the sound; Jazzman tags it Funky Jazz, Jazz Fusion, Soul Funk.",
+  "pass": 1
+}

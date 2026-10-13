@@ -1,0 +1,52 @@
+{
+  "master_id": 272412,
+  "artist": "The Lloyd McNeill Quartet",
+  "title": "Asha",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1969,
+  "original_label": "ASHA Recording Co. Inc.",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Discogs credits list only flute/piccolo, piano, bass and percussion; no vocalist is credited and Wikipedia describes McNeill as a jazz flutist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia's discography lists Asha as McNeill's 1969 album, with Gene Rush, Steve Novosel, Eric Gravatt and Paul Hawkins.",
+      "source_url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "quote": "1969: Asha (with Gene Rush, Steve Novosel, Eric Gravatt , Paul Hawkins)"
+    },
+    {
+      "claim": "Asha and Washington Suite were reissued by the London-based company Soul Jazz.",
+      "source_url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "quote": "Mr. McNeill's albums \"Asha\" and \"Washington Suite\" have recently been reissued by the London-based company, \"Soul Jazz.\""
+    },
+    {
+      "claim": "McNeill studied music theory and flute technique with the jazz musician Eric Dolphy.",
+      "source_url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "quote": "music theory and flute technique with the jazz musician Eric Dolphy"
+    },
+    {
+      "claim": "McNeill was the first recipient of Howard University's MFA degree, in 1963.",
+      "source_url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "quote": "he moved on to be the first recipient of Howard University 's MFA degree (1963)"
+    },
+    {
+      "claim": "Wikipedia says McNeill is generally recognized as a jazz flutist of eminent ability.",
+      "source_url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "quote": "generally recognized as a jazz flutist of eminent ability, alongside James Newton"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lloyd_McNeill",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2817481",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Thin sourcing: only Wikipedia (artist article) mentions the album; Soul Jazz, Bandcamp and shop pages could not be fetched at guessed URLs, and the web search budget ran out. Spiritual jazz / post bop rather than funk; funk-family fit is weak.",
+  "pass": 1
+}

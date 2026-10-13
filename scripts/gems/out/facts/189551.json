@@ -1,0 +1,37 @@
+{
+  "master_id": 189551,
+  "artist": "Michael Naura",
+  "title": "Vanessa",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "Germany",
+  "original_year": null,
+  "original_label": "ECM",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No fetched source describes the music or vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "German Wikipedia's Naura discography lists Vanessa on ECM, with Naura's quintet including bassoonist Klaus Thunemann alongside Wolfgang Schlüter, Eberhard Weber and Joe Nay.",
+      "source_url": "https://de.wikipedia.org/wiki/Michael_Naura/Diskografie",
+      "quote": "Vanessa ECM 1972 1974 Michael Naura Quintet , mit Klaus Thunemann , Wolfgang Schlüter, Eberhard Weber, Joe Nay"
+    },
+    {
+      "claim": "German Wikipedia's article on Naura lists Vanessa among his albums under the year 1974, with the same core trio as the earlier Call and Rainbow Runner plus Klaus Thunemann.",
+      "source_url": "https://de.wikipedia.org/wiki/Michael_Naura",
+      "quote": "Vanessa (wie oben, außerdem Klaus Thunemann ), 1974"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Michael_Naura/Diskografie",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Michael_Naura",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Web search budget ran out after one query for this album; only German Wikipedia discography pages could be fetched (AllMusic 403, ECM catalogue page empty without JavaScript, no English Wikipedia page). Years conflict: Discogs 1975; de.wikipedia main article 1974; de.wikipedia discography table row reads 'ECM 1972 1974' (release and recording columns unclear). No source describing the sound or confirming funk content found. original_year left null.",
+  "pass": 1
+}

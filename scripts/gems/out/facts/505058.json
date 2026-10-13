@@ -1,0 +1,48 @@
+{
+  "master_id": 505058,
+  "artist": "Orlandivo",
+  "title": "Orlandivo",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Brazil",
+  "original_year": 1977,
+  "original_label": "Copacabana",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Source describes composer, singer and percussionist Orlann Divo and a bossa/samba album; it does not say how much of the album is sung.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The self-titled album was released in 1977 on Copacabana (spelled 'Copacobana' in the source).",
+      "source_url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "quote": "In 1977 he released this self-titled work on Copacobana records."
+    },
+    {
+      "claim": "The shop describes the album as staying mainly in bossa nova territory even though Brazilian disco and rare groove/funk were taking over by the late 1970s.",
+      "source_url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "quote": "The album mainly remains in the Bossa Nova realm"
+    },
+    {
+      "claim": "The album got little notice on release and was revived about 20 years later by record diggers.",
+      "source_url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "quote": "Unfortunately the album gained little notice, but was revived 20 years later by diggers around the world."
+    },
+    {
+      "claim": "Joao Donato and Azymuth drummer Ivan Conti contributed to the tracks.",
+      "source_url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "quote": "other artists such as João Donato and Azymuth's drummer Ivan Conti also deliver a solid contribution to the tracks"
+    },
+    {
+      "claim": "Orlandivo began as a percussionist in Ed Lincoln's band after moving to Rio de Janeiro.",
+      "source_url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "quote": "Composer, singer and percussionist Orlann Divo moved to Rio de Janeiro in 1946 where he started out as a promising percussionist in the band of Ed Lincoln."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://oye-records.com/releases/orlandivo-orlandivo-2",
+      "type": "shop"
+    }
+  ],
+  "notes": "Source frames this as bossa nova / downtempo samba, not funk; relevance to a funk site is questionable. Release year 1977 per OYE (Kindred Spirits reissue text); last.fm lists 1976 per a search summary, not fetched.",
+  "pass": 1
+}

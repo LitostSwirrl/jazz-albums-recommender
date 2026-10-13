@@ -1,0 +1,41 @@
+{
+  "master_id": 1682627,
+  "artist": "Ofege",
+  "title": "How Do You Feel",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Nigeria",
+  "original_year": 1978,
+  "original_label": "Polydor (Phonogram Nigeria)",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Discogs credits list vocals for four band members (Alade, Meme, Ukachi, Ann) alongside instrumental guests; no source gives a per-track breakdown.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album came out in 1978 on Polydor Nigeria.",
+      "source_url": "https://shop.roughtrade.com/products/how-do-you-feel",
+      "quote": "released in 1978 on Polydor Nigeria"
+    },
+    {
+      "claim": "Guests include Kofi Ayivor (of Eddy Grant's band) on congas and Robert Bailey (of Osibisa) on keyboards.",
+      "source_url": "https://shop.roughtrade.com/products/how-do-you-feel",
+      "quote": "Kofi Ayivor (Eddy Grant) on congas, Robert Bailey (Osibisa) on keyboards"
+    },
+    {
+      "claim": "Rough Trade says the band keeps its usual sound while taking in other music of the time, including disco and reggae.",
+      "source_url": "https://shop.roughtrade.com/products/how-do-you-feel",
+      "quote": "you can also hear the band absorbing some of the other things that were happening at the time"
+    },
+    {
+      "claim": "The listing calls it a snapshot of the African soul scene of that period.",
+      "source_url": "https://shop.roughtrade.com/products/how-do-you-feel",
+      "quote": "a faithful snapshot of what was actually happening in the African soul music scene at that specific period in time"
+    }
+  ],
+  "sources": [
+    {"url": "https://shop.roughtrade.com/products/how-do-you-feel", "type": "shop"},
+    {"url": "https://www.discogs.com/release/2186160", "type": "discogs"}
+  ],
+  "notes": "Only one non-Discogs page fetched (Rough Trade reissue listing). Search results indicated it is the band's fourth and last LP and an Afrobeat/disco crossover, but I did not fetch those pages (Going Underground link 404, Guardian Nigeria obituary not fetched). Quotes extracted via WebFetch summarizer.",
+  "pass": 1
+}

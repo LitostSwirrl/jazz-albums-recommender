@@ -1,0 +1,43 @@
+{
+  "master_id": 479603,
+  "artist": "The Pyramids",
+  "title": "King Of Kings",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1974,
+  "original_label": "Pyramid Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list a collective 'The Pyramids (Vocals)' alongside saxophones, talking drum, balafon, bass, cello and percussion; no fetched page describes how much of the record is vocal.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "King Of Kings (1974) was a self-release with a very limited run, sold only at concerts out of the trunks of the band's cars.",
+      "source_url": "https://en.wikipedia.org/wiki/Idris_Ackamoor",
+      "quote": "had very limited runs, being sold only at concerts out of the trunks of their cars"
+    },
+    {
+      "claim": "The Pyramids were founded in the early 1970s at Antioch College in Ohio as part of Cecil Taylor's Black Music Ensemble.",
+      "source_url": "https://en.wikipedia.org/wiki/Idris_Ackamoor",
+      "quote": "in the early 1970s at Antioch College in Ohio as part of Cecil Taylor 's Black Music Ensemble"
+    },
+    {
+      "claim": "The band toured Africa in the 1970s, adding musicians and new instruments, before settling in San Francisco.",
+      "source_url": "https://en.wikipedia.org/wiki/Idris_Ackamoor",
+      "quote": "The band toured Africa in the 1970s, adding musicians and new instruments"
+    },
+    {
+      "claim": "The group split in 1977 and founder Idris Ackamoor (born Bruce Baker) has reformed it several times since.",
+      "source_url": "https://en.wikipedia.org/wiki/Idris_Ackamoor",
+      "quote": "The band split up in 1977, but Ackamoor has reformed the Pyramids several times."
+    }
+  ],
+  "notes": "Only Wikipedia (Idris Ackamoor article) was fetchable; it names King Of Kings (1974) among three early self-releases. Search budget was exhausted, so no reissue-label or review page was found. The Discogs-provided personnel list shows Bruce Baker = Idris Ackamoor.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Idris_Ackamoor",
+      "type": "wikipedia"
+    }
+  ]
+}

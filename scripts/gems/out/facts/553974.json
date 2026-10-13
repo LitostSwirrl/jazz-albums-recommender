@@ -1,0 +1,37 @@
+{
+  "master_id": 553974,
+  "artist": "Jorge Dalto",
+  "title": "Chevere",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": null,
+  "original_year": null,
+  "original_label": null,
+  "vocal_balance": "unknown",
+  "vocal_basis": "",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia's discography line for Chevere lists Adela Dalto on vocals, Bernard Purdie on drums and Ronnie Foster on keyboards.",
+      "source_url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
+      "quote": "Chevere , with Adela Dalto (vocals), Bernard Purdie (drums), Ronnie Foster (keyboards)"
+    },
+    {
+      "claim": "Dalto was the musical director and keyboardist, with Ronnie Foster, for George Benson.",
+      "source_url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
+      "quote": "the former musical director and keyboardist (together with Ronnie Foster"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jorge_Dalto",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1897696",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia has no prose about the Chevere album itself, only a personnel line in the artist's discography, so it was not counted as a source about this exact album. Origin: Dalto is described as a pianist from Argentina; the album itself was a US (United Artists) release.",
+  "pass": 1
+}

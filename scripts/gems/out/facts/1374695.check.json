@@ -1,0 +1,40 @@
+{
+  "master_id": 1374695,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page also says sold steadily but not as hoped."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Derek blog: 1979 debut released by Phonodisk, recorded at Phonodisk Studio in Ijebu-Igbo, Ogun, Nigeria. Vocals mentioned on two tracks only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

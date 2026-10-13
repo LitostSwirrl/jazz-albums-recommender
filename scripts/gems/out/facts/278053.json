@@ -1,0 +1,32 @@
+{
+  "master_id": 278053,
+  "artist": "Sun Ra Quartet  Featuring John Gilmore",
+  "title": "New Steps",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": null,
+  "original_year": null,
+  "original_label": null,
+  "vocal_balance": "unknown",
+  "vocal_basis": "",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Horo Records was an Italian jazz label run by Aldo Sinesio, and its catalogue lists this title in the HDP series.",
+      "source_url": "https://en.wikipedia.org/wiki/Horo_Records",
+      "quote": "Horo Records was an Italian jazz record label, operated by Aldo Sinesio."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Horo_Records",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1274231",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Searched: WebSearch budget ran out partway through the batch (shared session limit), so no web searches were possible for this album. Only direct fetches of Wikipedia pages and a few guessed label or Bandcamp URLs were tried. Wikipedia's Horo Records page only lists 'HDP 25-26 Sun Ra Quartet featuring John Gilmore New Steps' with no prose on the album; the-temple.net, sunra.com and AllMusic gave nothing usable or returned 403. Discogs styles are Free Jazz and Soul-Jazz, so funk-family fit is also doubtful. Not confirmed: origin country, original year, vocal balance.",
+  "pass": 1
+}

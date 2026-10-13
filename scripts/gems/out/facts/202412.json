@@ -1,0 +1,47 @@
+{
+  "master_id": 202412,
+  "artist": "Nathan Davis Quintet Featuring Carmell Jones",
+  "title": "The Hip Walk",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Germany",
+  "original_year": 1965,
+  "original_label": "SABA",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Discogs credits list a saxophone/flute, trumpet, piano, bass and drums quintet with no vocalist; the MPS notes describe solos and a ballad feature for tenor saxophone.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "MPS describes it as one of Davis's best albums, recorded in 1965 while he lived in Europe.",
+      "source_url": "https://mps-music.com/?p=5048",
+      "quote": "Considered one of Nathan Davis ’ best albums, and long a collector’s item, The Hip Walk was recorded in 1965"
+    },
+    {
+      "claim": "Trumpeter Carmell Jones, a school friend of Davis from Kansas City, joins the quintet; Jones had played on Horace Silver's 1965 Song for My Father.",
+      "source_url": "https://mps-music.com/?p=5048",
+      "quote": "Nathan’s Kansas City school mate, trumpeter Carmell Jones comes along for the ride."
+    },
+    {
+      "claim": "The rhythm section is Francy Boland, Kenny Clarke and Jimmy Woode, described as the backbone of one of the great big bands of the time.",
+      "source_url": "https://mps-music.com/?p=5048",
+      "quote": "Nathan’s rhythm section represents the underpinning of one of the greatest big bands of the time, Kenny Clarke and Francy Boland"
+    },
+    {
+      "claim": "The title track is described as striding along with outstanding solos over dense, dark chords, and 'While Children Sleep' shows Davis as a balladeer.",
+      "source_url": "https://mps-music.com/?p=5048",
+      "quote": "The Hip Walk struts along with outstanding solos over dense, dark chords."
+    },
+    {
+      "claim": "A discography site gives the session as 1 September 1965 at SABA Tonstudio in Villingen, Germany, produced by Joachim Ernst Berendt.",
+      "source_url": "https://andrecondouant.de/inhalt/carm/carmell3.html",
+      "quote": "recorded: September 1, 1965 at SABA Tonstudio in Villingen/Germany"
+    }
+  ],
+  "sources": [
+    {"url": "https://mps-music.com/?p=5048", "type": "label"},
+    {"url": "https://andrecondouant.de/inhalt/carm/carmell3.html", "type": "other"},
+    {"url": "https://www.discogs.com/release/804437", "type": "discogs"}
+  ],
+  "notes": "MPS is the reissue label (2023 reissue announcement); the original issue was SABA 15063 ST. Hard bop more than funk; Discogs tags Soul-Jazz, Modal, Hard Bop.",
+  "pass": 1
+}

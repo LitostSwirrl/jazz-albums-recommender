@@ -1,0 +1,46 @@
+{
+  "master_id": 339274,
+  "artist": "Zoo",
+  "title": "Zoo",
+  "status": "reject",
+  "reject_reason": "Not funk-family music: French Wikipedia classes Zoo as a progressive rock group (a nine-piece with horns and violins and a deep, raspy lead singer); funk appears only as a Discogs style tag, and nothing fetched describes funk or groove content.",
+  "origin_country": "France",
+  "original_year": 1969,
+  "original_label": "Riviera",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "French Wikipedia says singer Joël Daydé's deep, raspy voice characterizes the first album's tracks, and Discogs credits him as vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Zoo was a French progressive rock group from Paris, active from 1969 to 1972.",
+      "source_url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)",
+      "quote": "Zoo est un groupe de rock progressif français , originaire de Paris ."
+    },
+    {
+      "claim": "The nine musicians built a repertoire coloured by multi-instrumentalists and set on a very jazzy rhythmic base.",
+      "source_url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)",
+      "quote": "solidement assis sur une base rythmique très jazzy"
+    },
+    {
+      "claim": "The group went into the studio on 16 April 1969 and finished the first eight tracks in two days.",
+      "source_url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)",
+      "quote": "Après deux jours, l'enregistrement des huit premiers morceaux est terminé."
+    },
+    {
+      "claim": "Barclay held the recording back until after the commercial success of Chicago Transit Authority and Blood, Sweat and Tears.",
+      "source_url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)",
+      "quote": "Barclay ne sortira cet enregistrement qu'après le succès commercial des albums de Chicago Transit Authority et de Blood, Sweat and Tears."
+    },
+    {
+      "claim": "The deep, raspy voice of singer Joël Daydé characterizes these tracks.",
+      "source_url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)",
+      "quote": "Le chant profond et rauque de Joël Daydé caractérise ces titres."
+    }
+  ],
+  "sources": [
+    {"url": "https://fr.wikipedia.org/wiki/Zoo_(groupe)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2902925", "type": "discogs"}
+  ],
+  "notes": "Rejected on style fit only. The album is an original studio album and has a written source. French Wikipedia lists the 1969 LP simply as 'Zoo' and names Barclay, not Riviera, as the company that released the first recording; label follows the Discogs release.",
+  "pass": 1
+}

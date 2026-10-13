@@ -1,0 +1,55 @@
+{
+ "master_id": 373157,
+ "artist": "Paul Jackson",
+ "title": "Black Octopus",
+ "status": "ok",
+ "origin_country": "United States",
+ "original_year": 1978,
+ "original_label": "Eastworld (Toshiba EMI)",
+ "vocal_balance": "unknown",
+ "vocal_basis": "Discogs credits list Paul Jackson on vocals and two backing vocalists, but no fetched source gives track-level detail",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "It was Paul Jackson's first solo album, released in 1978, and featured his Headhunters bandmates Herbie Hancock and Bennie Maupin.",
+   "source_url": "https://en.wikipedia.org/wiki/Paul_Jackson_(bassist)",
+   "quote": "He went on to release his first solo album, Black Octopus , in 1978. It featured his bandmates Hancock and Maupin."
+  },
+  {
+   "claim": "Jackson lived in Japan from 1985 until his death.",
+   "source_url": "https://en.wikipedia.org/wiki/Paul_Jackson_(bassist)",
+   "quote": "Jackson resided in Japan from 1985 until his death."
+  },
+  {
+   "claim": "Whirlwind Recordings lists Black Octopus among his critically-acclaimed solo albums, with a 1979 Toshiba EMI release and a 2010 Backdoor reissue.",
+   "source_url": "https://www.whirlwindrecordings.com/paul-jackson/",
+   "quote": "Black Octopus (1979 Toshiba EMI/Platform) (Re-released 2010 Backdoor)"
+  },
+  {
+   "claim": "NPR says Jackson's bass playing in Hancock's Headhunters helped secure the first million-selling jazz album.",
+   "source_url": "https://www.npr.org/2021/03/19/978930638/paul-jackson-headhunters-bassist-who-played-with-herbie-hancock-dies-at-73",
+   "quote": "Herbie Hancock 's Headhunters helped secure the first million-selling jazz album"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paul_Jackson_(bassist)",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.whirlwindrecordings.com/paul-jackson/",
+   "type": "label"
+  },
+  {
+   "url": "https://www.npr.org/2021/03/19/978930638/paul-jackson-headhunters-bassist-who-played-with-herbie-hancock-dies-at-73",
+   "type": "press"
+  },
+  {
+   "url": "https://www.discogs.com/master/373157",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Artist is American (Oakland); first release was on Eastworld / Toshiba EMI in Japan (Soundphile Series direct-disk). Discogs credits list Hancock, Maupin, Alphonse Mouzon, Webster Lewis and Ray Obiedo, plus Japanese assistant engineers and cutting engineers, so where it was recorded is not established by a fetched source. Year conflict: Wikipedia 1978, Whirlwind 1979; Discogs master 1978.",
+ "pass": 1,
+ "reject_reason": null
+}

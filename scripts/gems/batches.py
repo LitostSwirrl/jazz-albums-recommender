@@ -2,9 +2,9 @@
 pre-filled with what Discogs already gave us, skipping albums that already
 have a facts file.
 
-Consumes scripts/gems/out/shortlist.json (or --provisional).
+Consumes scripts/gems/out/shortlist.json (or another list via --list).
 Produces scripts/gems/out/batches/batch_NN.json.
-Run: python3 -m scripts.gems.batches [--provisional] [--size 25]
+Run: python3 -m scripts.gems.batches [--list shortlist_topup.json] [--size 25]
 """
 
 import argparse
@@ -37,12 +37,11 @@ def brief(c: dict) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--provisional", action="store_true")
+    parser.add_argument("--list", default="shortlist.json", help="file under out/")
     parser.add_argument("--size", type=int, default=25)
     args = parser.parse_args()
 
-    name = "shortlist_provisional.json" if args.provisional else "shortlist.json"
-    shortlist = common.load_json(OUT / name)
+    shortlist = common.load_json(OUT / args.list)
     facts = OUT / "facts"
     todo = [c for c in shortlist if not (facts / f"{c['master_id']}.json").exists()]
     batches = OUT / "batches"

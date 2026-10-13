@@ -1,0 +1,56 @@
+{
+  "master_id": 1734401,
+  "artist": "Céu",
+  "title": "Apká!",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Brazil",
+  "original_year": 2019,
+  "original_label": "Slap",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Songlines describes Céu's vocals framed by minimal electronics with a vocal-backing surround; Shepherd Express describes how she sings. Both treat it as a song album.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was co-produced in Sao Paulo with drummer Pupillo and keyboardist Herve Salters, both in the core band.",
+      "source_url": "https://songlines.co.uk/review/apka",
+      "quote": "co-produced in São Paulo with drummer Pupillo and keyboard player Hervé Salters, who both play in the core band"
+    },
+    {
+      "claim": "Seu Jorge and Marc Ribot guest, and Caetano Veloso and Dinho Almeida each wrote a commissioned song.",
+      "source_url": "https://songlines.co.uk/review/apka",
+      "quote": "Seu Jorge and NYC guitarist Marc Ribot make guest appearances, but their presence is subtle."
+    },
+    {
+      "claim": "Songlines picks 'Fênix do Amor' as the funkiest cut, with a compulsive guitar figure and snicking hi-hat.",
+      "source_url": "https://songlines.co.uk/review/apka",
+      "quote": "The strongest exception is ‘Fênix do Amor’, with its compulsive funk guitar figure and incessantly snicking hi-hat sound"
+    },
+    {
+      "claim": "Shepherd Express calls it neither bossa nova nor samba but still Brazilian, with Céu singing in a low-key sensual tone.",
+      "source_url": "https://shepherdexpress.com/music/album-reviews/apka-by",
+      "quote": "APKA! is neither bossa nova nor samba and yet, it’s definitely Brazilian."
+    },
+    {
+      "claim": "The same Franco-Brazilian crew from her previous album Tropix accompanies her.",
+      "source_url": "https://shepherdexpress.com/music/album-reviews/apka-by",
+      "quote": "Céu is accompanied by the same Franco-Brazilian crew hard on her previous album, Tropix ."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://songlines.co.uk/review/apka",
+      "type": "press"
+    },
+    {
+      "url": "https://shepherdexpress.com/music/album-reviews/apka-by",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/14387694",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Original year 2019 and label Slap are from the Discogs data (Brazil); Songlines and Shepherd Express review the 2020 international release (Six Degrees Records). Musically closer to MPB/electronic than funk; recommend editorial check before including on a funk site.",
+  "pass": 1
+}

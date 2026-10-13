@@ -1,0 +1,47 @@
+{
+  "master_id": 131713,
+  "artist": "High Fashion",
+  "title": "Feelin' Lucky",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1982,
+  "original_label": "Capitol Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Soul Express review discusses lead vocals by Alyson Williams, Meli'sa Morgan and Eric McClinton across the songs; Discogs credits (https://www.discogs.com/release/112244) list lead vocal conductor and backing vocalists.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Soul Express describes the album as dance-floor material from producers Jacques Fred Petrus and Mauro Malavasi.",
+      "source_url": "https://www.soulexpress.net/highfashion.htm",
+      "quote": "More quality dance floor material from Jaques Fred Petrus and Mauro Malavasi"
+    },
+    {
+      "claim": "The review notes early recorded performances by Alyson Williams and Meli'sa Morgan.",
+      "source_url": "https://www.soulexpress.net/highfashion.htm",
+      "quote": "early performances from young superstars in waiting Alyson Williams and the delicious, delicious Meli'sa Morgan"
+    },
+    {
+      "claim": "Soul Express credits Eric McClinton, formerly of Eric & The Vikings, with helping the two women shine.",
+      "source_url": "https://www.soulexpress.net/highfashion.htm",
+      "quote": "Helping them shine resplendently is Eric McClinton from one-time Motown outfit Eric & The Vikings"
+    },
+    {
+      "claim": "The reviewer hears the Shalamar and Solar sound in the melody of 'Hold On'.",
+      "source_url": "https://www.soulexpress.net/highfashion.htm",
+      "quote": "The melody of Hold On owes more to Shalamar and the Solar sound than anything else"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.soulexpress.net/highfashion.htm",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/112244",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Review is of the 2004 CD reissue of the 1982 Capitol album (header reads 'UK Capitol 1982 / 2004'). AllMusic page returned 403 to the fetcher. Origin country taken from Discogs US Capitol pressing; no fetched source states where the group was based.",
+  "pass": 1
+}

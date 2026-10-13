@@ -1,0 +1,40 @@
+{
+  "master_id": 377451,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote check was near; wording on Songlines page matches."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Songlines: Kumasi band, rare 1977 album. Songlines names the original label \"Probisco\" (Discogs: Brobisco House Of Music; likely a spelling variant, not confirmed). Lead singer Isaac Superstar Yeboah on title track; no per-track vocal breakdown.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

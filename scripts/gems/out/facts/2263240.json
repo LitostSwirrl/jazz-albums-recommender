@@ -1,0 +1,52 @@
+{
+  "master_id": 2263240,
+  "artist": "Lee Morgan",
+  "title": "The Complete Live At The Lighthouse (Hermosa Beach, California)",
+  "status": "reject",
+  "reject_reason": "Not an original album: 2021 Blue Note box set (8-CD/12-LP) of the complete three-night engagement, issued for the 50th anniversary of the 1971 album Live at the Lighthouse, which is the original release.",
+  "origin_country": "United States",
+  "original_year": 1971,
+  "original_label": "Blue Note",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Wikipedia lists the personnel as a trumpet, reeds, piano, electric bass and drums quintet with no vocalist.",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "The original Live at the Lighthouse is a live album released on Blue Note in 1971, recorded at the Lighthouse in Hermosa Beach, California in July 1970.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "quote": "recorded at The Lighthouse in Hermosa Beach , California in July 1970."
+    },
+    {
+      "claim": "The quintet was Morgan, Bennie Maupin, Harold Mabern, Jymie Merritt and Mickey Roker.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "quote": "The album features a quintet of Morgan, Bennie Maupin , Harold Mabern , Jymie Merritt , and Mickey Roker"
+    },
+    {
+      "claim": "In 2021 Blue Note released a box set of the complete recordings of the three-night stint for the original album's fiftieth anniversary.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "quote": "In 2021, Blue Note released an 8-CD/12-LP box set featuring the complete recordings of Morgan's three-night stint"
+    },
+    {
+      "claim": "It was Morgan's only live recording released in his lifetime.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "quote": "This would be the final album and only live recording released by Morgan during his lifetime"
+    },
+    {
+      "claim": "AllMusic's Scott Yanow gave the album 4.5 stars.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "quote": "awarded the album 4.5 stars"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Live_at_the_Lighthouse_(Lee_Morgan_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/master/2263240",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Facts describe the 1971 original; the Discogs master here is the 2021 complete-engagement box. Consider checking whether the original Live at the Lighthouse (1971) master is already a candidate. Lee Morgan's Lighthouse set is a live studio-quality jazz-funk date.",
+  "pass": 1
+}

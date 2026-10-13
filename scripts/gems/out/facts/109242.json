@@ -1,0 +1,56 @@
+{
+  "master_id": 109242,
+  "artist": "Barney Willen",
+  "title": "Moshi",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "France",
+  "original_year": 1972,
+  "original_label": "Saravah",
+  "vocal_balance": "unknown",
+  "vocal_basis": "The fetched pages call the record a synthesis of jazz and African music; none says whether it has vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "In 1969 Wilen left Europe for Africa with a group of travelers, aiming for Zanzibar; the two-year trip inspired the album.",
+      "source_url": "https://en.wikipedia.org/wiki/Barney_Wilen",
+      "quote": "It would serve as the inspiration for Wilen's 1972 album Moshi , combining elements of jazz with traditional African music."
+    },
+    {
+      "claim": "His partner Caroline de Bendern was among the travelers.",
+      "source_url": "https://en.wikipedia.org/wiki/Barney_Wilen",
+      "quote": "In 1969, Wilen left Europe for Africa with a group of travelers including Caroline de Bendern , his partner at the time"
+    },
+    {
+      "claim": "Moshi was a commercial failure, after which Wilen withdrew from recording for the rest of the 1970s.",
+      "source_url": "https://en.wikipedia.org/wiki/Barney_Wilen",
+      "quote": "As Moshi was a commercial failure, Wilen withdrew from recording for the remainder of the 1970s"
+    },
+    {
+      "claim": "French Wikipedia says he went to Africa with musicians and a film crew and brought back the record Moshi (1972).",
+      "source_url": "https://fr.wikipedia.org/wiki/Barney_Wilen",
+      "quote": "il part en Afrique avec Caroline de Bendern , des musiciens et une équipe de tournage ; il en rapporte un disque, Moshi (1972)"
+    },
+    {
+      "claim": "Saravah's Pierre Barouh later called it a superb album that went unnoticed.",
+      "source_url": "https://fr.wikipedia.org/wiki/Barney_Wilen",
+      "quote": "album superbe passé inaperçu"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Barney_Wilen",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Barney_Wilen",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/900612",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Discogs artist spelling 'Barney Willen' is a typo for Barney Wilen. Saravah is Pierre Barouh's Paris label. Only Wikipedia (English and French) read; no dedicated album article or label notes found.",
+  "pass": 1
+}

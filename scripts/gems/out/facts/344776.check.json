@@ -1,0 +1,40 @@
+{
+  "master_id": 344776,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "The Quietus: Ghanaian highlife, recorded in 1976 (release year not stated separately). Label Ofo Bros not named. Frimpong sings lead (controlled ache vocal).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

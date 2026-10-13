@@ -1,0 +1,47 @@
+{
+  "master_id": 997060,
+  "artist": "Tihomir Pop Asanovic",
+  "title": "Majko Zemljo",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Yugoslavia",
+  "original_year": 1974,
+  "original_label": "Jugoton",
+  "vocal_balance": "mixed",
+  "vocal_basis": "Wikipedia says five guest singers (Lisac, Zgur, Marolt, Topic, Boncina) sang on the album and the Discogs credits list an ensemble and conductor; no source says how many tracks are sung.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Asanovic recorded Majko Zemljo as a solo album in 1974.",
+      "source_url": "https://en.wikipedia.org/wiki/Tihomir_Pop_Asanovi%C4%87",
+      "quote": "In 1974 he recorded his solo album Majko Zemljo"
+    },
+    {
+      "claim": "Instrumentalists included Dragi Jelic on guitar, Mario Mavrin on bass and Ratko Divjak on drums.",
+      "source_url": "https://en.wikipedia.org/wiki/Tihomir_Pop_Asanovi%C4%87",
+      "quote": "The members who have played the instruments were Dragi Jelić (guitar), Mario Mavrin (bass), Ratko Divjak (drums)"
+    },
+    {
+      "claim": "Songs were co-written by Asanovic, Janez Boncina, Dado Topic and Miljenko Prohaska.",
+      "source_url": "https://en.wikipedia.org/wiki/Tihomir_Pop_Asanovi%C4%87",
+      "quote": "Along with Asanović the authors of the songs were Janez Bončina, Dado Topić and Miljenko Prohaska"
+    },
+    {
+      "claim": "The album reportedly sold around 200,000 to 250,000 copies.",
+      "source_url": "https://en.wikipedia.org/wiki/Tihomir_Pop_Asanovi%C4%87",
+      "quote": "Around 200,000 - 250,000 copies of this album were sold."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tihomir_Pop_Asanovi%C4%87",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1027068",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Croatian artist and Zagreb-based label Jugoton, so origin is Yugoslavia. The sales figure is Wikipedia's, citing a source not fetched here.",
+  "pass": 1
+}

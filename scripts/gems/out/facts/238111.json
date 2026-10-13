@@ -1,0 +1,51 @@
+{
+  "master_id": 238111,
+  "artist": "Kassav'",
+  "title": "Lagué Moin",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "France",
+  "original_year": 1980,
+  "original_label": "FM Productions",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Discogs credits list a lead vocalist (Freddy Marshall) and chorus singers alongside brass and rhythm players; French Wikipedia refers to the song 'Soleil' with chorus. Track-level split not stated.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Lagué mwen was the band's second album, in 1980, on which Jocelyne Béroard sings backing vocals on the song 'Soleil'.",
+      "source_url": "https://fr.wikipedia.org/wiki/Kassav'",
+      "quote": "Lors de la sortie de leur second album en 1980 , Lagué mwen , on peut entendre Jocelyne Béroard en chœur sur le titre Soleil"
+    },
+    {
+      "claim": "French Wikipedia calls the band's first album, Love and Ka dance (end of 1979), an experimental album.",
+      "source_url": "https://fr.wikipedia.org/wiki/Kassav'",
+      "quote": "Le groupe sort en fin d'année 1979 son premier album Love and Ka dance qui est un album expérimental"
+    },
+    {
+      "claim": "Between 1979 and 1983 the group is described as rather experimental, with many singers joining and leaving.",
+      "source_url": "https://fr.wikipedia.org/wiki/Kassav'",
+      "quote": "Entre 1979 et 1983 le groupe est plutôt expérimental et de nombreux chanteurs intègrent puis quittent le groupe."
+    },
+    {
+      "claim": "English Wikipedia says French record labels initially dismissed Kassav's early work as 'too ethnic'.",
+      "source_url": "https://en.wikipedia.org/wiki/Kassav'",
+      "quote": "Despite initial resistance from French record labels, which disparaged their early works as excessively \"too ethnic,\""
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Kassav'",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kassav'",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2215874",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Band is from Guadeloupe; album recorded and pressed in France (FM Productions, Paris studio staff in the credits). Wikipedia spells the title Lagué mwen, Discogs Lagué Moin. Only encyclopedia sources found; no review of the LP itself.",
+  "pass": 1
+}

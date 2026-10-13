@@ -1,0 +1,40 @@
+{
+  "master_id": 402535,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Last.fm text: Taylor had the idea in 1974 to assemble Ghana top musicians for the funkiest American-style sounds, on his new label Emporium. Page was blocked to plain fetch; checked via WebFetch."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Checked via WebFetch: funky and varied, warmth and togetherness, hard grinding funk."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Passage concerns the Afro Kelenkye Band led by Jagger Botchway and the unreleased later sessions."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Last.fm: Accra musicians, Ghanaian groove, Emporium label. Only year on the page is 1974 (when the idea began); release year not stated. No vocal information.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

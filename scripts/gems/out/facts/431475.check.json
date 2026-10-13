@@ -1,0 +1,35 @@
+{
+  "master_id": 431475,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Post dated 2016-04-17, \"out now via Mr Bongo\"."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Twisted Soul: Ghanaian sound; vocals among the listed elements. Original year 1978 and Philips label not on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

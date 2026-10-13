@@ -1,0 +1,48 @@
+{
+  "master_id": 169931,
+  "artist": "Cortex",
+  "title": "Vol. 2",
+  "status": "ok",
+  "origin_country": "France",
+  "original_year": 1977,
+  "original_label": "Disques Espérance",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Forced Exposure calls it all instrumental apart from a few chants on 'Poxa'.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Vol. 2 is the second and rarest album by the French jazz-funk group Cortex, originally released in 1977.",
+      "source_url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "quote": "Vol. 2 is the second and rarest album recorded by the legendary Cortex"
+    },
+    {
+      "claim": "The record was reissued by Follow Me Records in 2002 and by Trad Vibe Records under license from bandleader Alain Mion.",
+      "source_url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "quote": "reissued by Trad Vibe Records under official license from band leader Alain Mion"
+    },
+    {
+      "claim": "Unlike the debut it is instrumental apart from a few chants on 'Poxa'.",
+      "source_url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "quote": "it's all instrumental (save for a few chants on \"Poxa\")"
+    },
+    {
+      "claim": "The shop describes a funky, Blaxploitation-flavored groove with tight drumming, hard riffing and spacey keyboards.",
+      "source_url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "quote": "with plenty of tight drumming, hard riffing, and spacey keyboards"
+    },
+    {
+      "claim": "Keyboards include Fender Rhodes, mini Korg, Hammond and clavinet.",
+      "source_url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "quote": "Lots of work on Fender Rhodes, mini Korg, Hammond, and clavinet"
+    }
+  ],
+  "notes": "Only the Forced Exposure retailer page (copying Trad Vibe notes) was fetchable; progarchives and jazzmusicarchives returned 403. Original label per Discogs-provided data (Disques Espérance).",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://forcedexposure.com/Catalog/TV.005CD.html",
+      "type": "shop"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 282082,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Quote check was near; wording on Afrocritik page matches."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Strut: originally released in 1975; Strut series honours Essiebons, which it lists Ambolley among. Bold vocal stabs mentioned; no breakdown.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

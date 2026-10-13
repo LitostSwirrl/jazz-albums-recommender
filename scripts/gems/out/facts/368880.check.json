@@ -1,0 +1,45 @@
+{
+  "master_id": 368880,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "OkayAfrica says \"considered by many to be the first psych-rock band to emerge from the continent\"; claim is a weaker statement."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "confirmed"
+  },
+  "field_details": "Fleamarketfunk: Originally released by EMI in 1973, Nigerian band; could be all instrumental less wailing vocals on a few tracks.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

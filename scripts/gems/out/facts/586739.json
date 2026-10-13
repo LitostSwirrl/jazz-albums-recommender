@@ -1,0 +1,46 @@
+{
+  "master_id": 586739,
+  "artist": "Africa",
+  "title": "Music From \"Lil Brown\"",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1968,
+  "original_label": "Ode Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "The NTS write-up describes sung covers of 'Light My Fire' and a 'Louie Louie' / 'Ode to Billie Joe' medley, but says the opener 'Paint It Black' is stretched out with mostly wordless vocals; Discogs lists the group as 'Band' without separating vocalists.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Music From 'Lil Brown' was the group's only release, a 1968 LP, and the musicians had played together as the doo-wop group The Valiants since 1955.",
+      "source_url": "https://nts.live/artists/41233-africa",
+      "quote": "the group’s musicians had been playing together (in various forms) as doo-wop group The Valiants since 1955"
+    },
+    {
+      "claim": "Lou Adler produced the album, yet it stayed little heard and hard to find.",
+      "source_url": "https://nts.live/artists/41233-africa",
+      "quote": "Adler produced Music from ‘Lil Brown,’ but sadly, despite his fame the album has stayed relatively unheard and hard to come by."
+    },
+    {
+      "claim": "The title and artwork nod to The Band's Music from Big Pink, whose country-soul style influenced the group's sound.",
+      "source_url": "https://nts.live/artists/41233-africa",
+      "quote": "The title and artwork of the record are clear nods to the Band’s Music from Big Pink"
+    },
+    {
+      "claim": "The album has seven songs, nearly half of them covers, arranged acoustically.",
+      "source_url": "https://nts.live/artists/41233-africa",
+      "quote": "a succinct seven songs — nearly half of which are covers"
+    },
+    {
+      "claim": "The opener 'Paint It Black' is stretched out with mostly wordless vocals and reverb-drenched conga percussion.",
+      "source_url": "https://nts.live/artists/41233-africa",
+      "quote": "Album opener “Paint It Black” is stretched out with mostly wordless vocals and reverb-drenched conga percussion."
+    }
+  ],
+  "sources": [
+    {"url": "https://nts.live/artists/41233-africa", "type": "press"},
+    {"url": "https://www.discogs.com/release/1388508", "type": "discogs"}
+  ],
+  "notes": "Only one non-Discogs written source with real detail was found (NTS artist write-up by Max Kritzer); two other pages (secondhandsongs forum, jazzmusicarchives) gave nothing usable or blocked fetches. Sound is closer to psychedelic folk-rock with percussion than to funk; Discogs tags it Funk, Psychedelic.",
+  "pass": 1
+}

@@ -1,0 +1,56 @@
+{
+  "master_id": 54581,
+  "artist": "The Sugarman 3",
+  "title": "Soul Donkey",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2000,
+  "original_label": "Desco Records",
+  "vocal_balance": "instrumental",
+  "vocal_basis": "Wikipedia says the album focuses 'more on funk/jazz instrumentals', and Discogs credits list only organ, guitar, drums, saxophone and flute with no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Soul Donkey is the band's second album and leans more toward funk and jazz instrumentals than the debut.",
+      "source_url": "https://en.wikipedia.org/wiki/Soul_Donkey",
+      "quote": "It differs somewhat from the band's previous album by focusing more on funk/jazz instrumentals."
+    },
+    {
+      "claim": "Daptone Records re-released the album in 2006.",
+      "source_url": "https://en.wikipedia.org/wiki/Soul_Donkey",
+      "quote": "It was re-released in 2006 by Daptone Records."
+    },
+    {
+      "claim": "The Plain Dealer called the album laid-back yet percolating.",
+      "source_url": "https://en.wikipedia.org/wiki/Soul_Donkey",
+      "quote": "The Plain Dealer deemed the album \"laid-back yet percolating.\""
+    },
+    {
+      "claim": "Daptone's biography describes the band's early trio as inspired by 1960s vintage jazz-funk and quickly a club favorite.",
+      "source_url": "https://www.daptonerecords.com/artists/the-sugarman-3",
+      "quote": "inspired by the vintage jazz-funk sounds of the ’60s — quickly emerged as a club favorite"
+    },
+    {
+      "claim": "A single, 'Cherry Pickin'', preceded the release of Soul Donkey, the band's second album.",
+      "source_url": "https://www.daptonerecords.com/artists/the-sugarman-3",
+      "quote": "A single, “Cherry Pickin’,” preceded the release of the combo’s second album, Soul Donkey."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soul_Donkey",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.daptonerecords.com/artists/the-sugarman-3",
+      "type": "label"
+    },
+    {
+      "url": "https://www.discogs.com/release/1036338",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Release year conflict: Wikipedia's infobox says 2000, the Discogs master says 1999; 2000 recorded from Wikipedia. Wikipedia carries a 'needs more citations' banner. Daptone's biography is a Rovi/AllMusic text by Jason Ankeny. Daptone later became the label home of the band; the 2006 Daptone release is a reissue.",
+  "pass": 1
+}

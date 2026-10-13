@@ -1,0 +1,40 @@
+{
+  "master_id": 709577,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Lady Eke Ete vocals at 13-minute mark of a 14-minute track."
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "Page supports \"first time officially reissued\" but not \"2019\"; the page is a 2017 announcement (datePublished 2017-10-24 in page metadata)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Kalita: Ghanaian disco, first solo record on Atumpan Records 1980/1, recorded and manufactured in the USA, released only in Africa. Vocal share not stated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

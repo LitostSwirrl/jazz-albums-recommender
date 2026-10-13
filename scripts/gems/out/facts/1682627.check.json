@@ -1,0 +1,35 @@
+{
+  "master_id": 1682627,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Rough Trade: Nigerian group, released in 1978 on Polydor Nigeria, fourth and final album. No per-track vocal information (names World Peace and Frustration only).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

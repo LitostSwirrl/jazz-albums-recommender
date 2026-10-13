@@ -1,0 +1,42 @@
+{
+  "master_id": 2210998,
+  "artist": "John Carroll Kirby",
+  "title": "Septet",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2021,
+  "original_label": "Stones Throw Records",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Discogs credits list only instrumentalists (keys, bass, drums, mallets, percussion, woodwinds) and no vocalist.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Kirby announced Septet in April 2021 as his second studio album for Stones Throw Records.",
+      "source_url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby",
+      "quote": "In April 2021, Kirby announced his second studio album for Stones Throw Records, Septet ."
+    },
+    {
+      "claim": "Septet is described as an electronic jazz album made with a live seven-piece band and released on June 2, 2021.",
+      "source_url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby",
+      "quote": "An electronic jazz album, Septet was made with a live seven-piece band and was released on June 2, 2021."
+    },
+    {
+      "claim": "The video for the first single, 'Rainmaker', features musicians from Kirby's ensemble.",
+      "source_url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby",
+      "quote": "The music video for the album's first single, Rainmaker , features musicians from Kirby's ensemble"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/19025830",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Only one non-Discogs source was reachable (Wikipedia, which carries a citations-needed banner); no review text of the album itself.",
+  "pass": 1
+}

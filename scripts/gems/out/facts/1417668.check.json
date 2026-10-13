@@ -1,0 +1,40 @@
+{
+  "master_id": 1417668,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page spells Gasper Lawal."
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Page calls Carol Kenyon a surprising collaborator who later sang on Heaven 17 Temptation and did lead and backing vocals on 80s pop albums; it does not say she is a backing vocalist on this album."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page calls Self Destruction a sultry disco stepper that bounces in a funky disco staccato; nothing says slow, and \"leaps over the grooves\" suggests the opposite."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Page: \"The Nigerian artist N'Draman Blintch\"; three records released in 1980. Label name Cosmic Sounds is the album title on the page; no label named. Closing track described as a soulful lament; no vocal breakdown.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

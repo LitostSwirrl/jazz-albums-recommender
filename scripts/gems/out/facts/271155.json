@@ -1,0 +1,56 @@
+{
+  "master_id": 271155,
+  "artist": "Banda Black Rio",
+  "title": "Saci Pererê",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Brazil",
+  "original_year": 1980,
+  "original_label": "RCA Victor",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Reissue-shop and WOMEX notes describe Banda Black Rio's style as instrumental soul music; no page gives a track-by-track account of Saci Perere.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The shop's notes say Saci Perere was originally released in 1980.",
+      "source_url": "https://3345.nl/products/banda-black-rio-saci-perer-yellow-vinyl",
+      "quote": "The album “Saci Pererê” was originally released in 1980."
+    },
+    {
+      "claim": "Cristovao Bastos and Claudio Stevenson did the arrangements.",
+      "source_url": "https://3345.nl/products/banda-black-rio-saci-perer-yellow-vinyl",
+      "quote": "Arrangements are from Cristovão Bastos and Claudio Stevenson."
+    },
+    {
+      "claim": "The band is described as having developed a particular style of instrumental soul music fusing elements from several genres.",
+      "source_url": "https://3345.nl/products/banda-black-rio-saci-perer-yellow-vinyl",
+      "quote": "Banda Black Rio developed a particular style of instrumental soul music fusing together elements from a number of genres."
+    },
+    {
+      "claim": "WOMEX says the band developed an instrumental soul music that was very well received internationally.",
+      "source_url": "https://www.womex.com/virtual/saba/banda_black_rio",
+      "quote": "Banda Black Rio developed an instrumental soul music that was very well received internationally"
+    },
+    {
+      "claim": "Sounds and Colours lists Gafieira Universal (1978) and Saci Perere (1980) among the band's first three albums.",
+      "source_url": "https://soundsandcolours.com/articles/brazil/banda-black-rio-music-and-social-revolution-2652/",
+      "quote": "“Gafieira Universal”, in 1978; and “Saci Perere”, in 1980."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://3345.nl/products/banda-black-rio-saci-perer-yellow-vinyl",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.womex.com/virtual/saba/banda_black_rio",
+      "type": "press"
+    },
+    {
+      "url": "https://soundsandcolours.com/articles/brazil/banda-black-rio-music-and-social-revolution-2652/",
+      "type": "press"
+    }
+  ],
+  "notes": "Original label RCA Victor from the provided Discogs data. Vocal balance rests on the band-level 'instrumental soul' description. Sources are thin on this specific album; WOMEX page has mojibake characters, quote chosen from clean ASCII text.",
+  "pass": 1
+}

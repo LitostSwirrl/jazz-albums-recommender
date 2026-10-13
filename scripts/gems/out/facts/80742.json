@@ -1,0 +1,56 @@
+{
+  "master_id": 80742,
+  "artist": "Alan Parker / John Cameron",
+  "title": "Afro Rock",
+  "status": "ok",
+  "origin_country": "United Kingdom",
+  "original_year": 1973,
+  "original_label": "KPM Music",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list only composers; none of the fetched pages describes the album's content or vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Afro Rock is listed as KPM 1130 (1973), a joint record by John Cameron with Alan Parker.",
+      "source_url": "https://en.wikipedia.org/wiki/John_Cameron_(musician)",
+      "quote": "Afro Rock , KPM 1130 (1973) (with Alan Parker )"
+    },
+    {
+      "claim": "KPM is a company that creates and provides library music.",
+      "source_url": "https://en.wikipedia.org/wiki/KPM_Music",
+      "quote": "KPM Music (originally known as KPM Musichouse ) is a company that creates and provides library music"
+    },
+    {
+      "claim": "KPM music was written for use as signature tunes or incidental music in film and television.",
+      "source_url": "https://en.wikipedia.org/wiki/KPM_Music",
+      "quote": "was intended for use as signature tunes or incidental music in film and television"
+    },
+    {
+      "claim": "Guitarist Alan Parker has recorded a number of albums for the De Wolfe Music and KPM Music libraries.",
+      "source_url": "https://en.wikipedia.org/wiki/Alan_Parker_(composer)",
+      "quote": "recorded a number of albums for the De Wolfe Music [ 9 ] and KPM Music [ 10 ] libraries"
+    },
+    {
+      "claim": "John Cameron's instrumental version of Led Zeppelin's 'Whole Lotta Love' became a hit for his group CCS.",
+      "source_url": "https://en.wikipedia.org/wiki/John_Cameron_(musician)",
+      "quote": "instrumental version of Led Zeppelin 's \" Whole Lotta Love \", became a hit for his group CCS"
+    }
+  ],
+  "notes": "Library-music LP (KPM 1000 series), pressed for broadcast use, treated as an original album. Wikipedia pages give only discography context; no review or liner text was found (search budget exhausted before a dedicated source could be searched). Vocal content unverified.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alan_Parker_(composer)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Cameron_(musician)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/KPM_Music",
+      "type": "wikipedia"
+    }
+  ]
+}

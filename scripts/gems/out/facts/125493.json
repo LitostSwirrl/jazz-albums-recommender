@@ -1,0 +1,53 @@
+{
+  "master_id": 125493,
+  "artist": "Charles Earland",
+  "title": "Leaving This Planet",
+  "status": "ok",
+  "origin_country": "United States",
+  "original_year": 1974,
+  "original_label": "Prestige",
+  "vocal_balance": "mostly instrumental",
+  "vocal_basis": "Wikipedia's personnel list credits Rudy Copeland with vocals on track 1 only; no other vocalist is listed across the ten tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The double album was recorded over three days in December 1973 at Fantasy Studios in Berkeley, California, and released on Prestige in 1974.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "Recorded December 11, 12 & 13, 1973 Fantasy Studios , Berkeley, California"
+    },
+    {
+      "claim": "AllMusic's Alex Henderson calls it a departure from Earland's earthy soul-jazz and perhaps his most ambitious, and surprising, album.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "perhaps Charles Earland's most ambitious album"
+    },
+    {
+      "claim": "Responding to the fusion revolution, Earland adds keyboards and synthesizers to his usual Hammond B-3 organ.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "Earland plays keyboards and various synthesizers in addition to his usual Hammond B-3 organ"
+    },
+    {
+      "claim": "Freddie Hubbard (trumpet, flugelhorn), Eddie Henderson (trumpet) and Joe Henderson (tenor saxophone) play on it, with Patrick Gleeson on ARP and Moog synthesizers.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "Joe Henderson – tenor saxophone Patrick Gleeson – ARP and Moog synthesizers"
+    },
+    {
+      "claim": "The only credited vocal is by Rudy Copeland on the title track.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "Rudy Copeland – vocals (on track 1)"
+    },
+    {
+      "claim": "The set includes a reading of Freddie Hubbard's 'Red Clay' and Joe Henderson's 'No Me Esqueca'.",
+      "source_url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "quote": "\"Red Clay\" (Freddie Hubbard)"
+    }
+  ],
+  "notes": "Wikipedia is the only non-Discogs written source fetched; it quotes AllMusic's review. Wikipedia chronology box lists the album as 1973/1974 depending on field; infobox says Released 1974, recorded December 1973. Wikipedia credits Earland with producing.",
+  "reject_reason": null,
+  "pass": 1,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leaving_This_Planet",
+      "type": "wikipedia"
+    }
+  ]
+}

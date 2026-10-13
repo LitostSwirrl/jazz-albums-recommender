@@ -1,0 +1,42 @@
+{
+  "master_id": 117432,
+  "artist": "Natacha Atlas",
+  "title": "Halim",
+  "status": "reject",
+  "reject_reason": "Not funk-family music: Wikipedia lists the genres as electronic and world music, and AllMusic (as quoted) describes Arabic singing over traditional and modern musical traditions; no funk content is described.",
+  "origin_country": "United Kingdom",
+  "original_year": 1997,
+  "original_label": "Nation Records",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Wikipedia lists Natacha Atlas as lead vocalist with backing vocals; AllMusic (as quoted) calls it excellent Arabic singing combined with a wide variety of musical traditions.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is the second solo album by the Belgian world-music singer Natacha Atlas.",
+      "source_url": "https://en.wikipedia.org/wiki/Halim_(album)",
+      "quote": "is the second solo album by the Belgian world music singer Natacha Atlas"
+    },
+    {
+      "claim": "It was produced mainly by Transglobal Underground and John Reynolds.",
+      "source_url": "https://en.wikipedia.org/wiki/Halim_(album)",
+      "quote": "The album was primarily produced by Transglobal Underground and John Reynolds ."
+    },
+    {
+      "claim": "The album is dedicated to Egyptian singer Abdel Halim Hafez.",
+      "source_url": "https://en.wikipedia.org/wiki/Halim_(album)",
+      "quote": "The album is dedicated to Egyptian singer Abdel Halim Hafez"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Halim_(album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1114036",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Rejected on style fit only. The album is an original studio album and has a written source. Origin country is the UK because the album was released by a London label, though the singer is Belgian-born and the Discogs sessions were partly at Sono Cairo Studios.",
+  "pass": 1
+}

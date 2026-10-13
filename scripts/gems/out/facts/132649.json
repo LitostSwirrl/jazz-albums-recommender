@@ -1,0 +1,52 @@
+{
+  "master_id": 132649,
+  "artist": "El Combo Xingú",
+  "title": "Xingú",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Chile",
+  "original_year": 1972,
+  "original_label": "IRT",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Spanish Wikipedia lists Fernando Fiori as vocalist for 1972-1973 and says the band played covers of English-language rock musicians; no breakdown of vocal and instrumental tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The band formed in Santiago in 1971 from students and graduates of the National Conservatory of Music, led by Sergio Arellano.",
+      "source_url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "quote": "conformada por estudiantes y egresados del Conservatorio Nacional de Música , así como por exintegrantes de la banda Beat Combo"
+    },
+    {
+      "claim": "It lasted until 1973 and left two official albums.",
+      "source_url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "quote": "tuvo una corta vida, disolviéndose en 1973 pero dejando dos álbumes oficiales como legado"
+    },
+    {
+      "claim": "It is described as one of the first Chilean groups to venture into funk.",
+      "source_url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "quote": "Esta banda es una de las primeras agrupaciones chilenas en incursionar en el funk"
+    },
+    {
+      "claim": "Though tied to Nueva Cancion Chilena, the band played versions of English-speaking rock musicians.",
+      "source_url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "quote": "la banda se caracterizó por interpretar versiones de músicos de rock de habla inglesa"
+    },
+    {
+      "claim": "The lineup had piano/organ, percussion, double bass, guitar, trumpet and tenor sax, with a vocalist (Fernando Fiori) and drummer (Luis Ortiz) from 1972.",
+      "source_url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "quote": "Fernando Fiori: voz (1972-1973) Luis Ortiz: batería (1972-1973, de Los Ángeles Negros )"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://es.wikipedia.org/wiki/Combo_Xing%C3%BA",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3696302",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Spanish Wikipedia on the band; the page gives the discography as Combo Xingu (1971) and Xingu (1972) and labels DICAP and IRT. It does not describe the 1972 album track by track. Original label IRT is from the Discogs data.",
+  "pass": 1
+}

@@ -1,0 +1,30 @@
+{
+  "master_id": 635251,
+  "artist": "Benedek",
+  "title": "Test Pressing",
+  "status": "unsourced",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2013,
+  "original_label": "Peoples Potential Unlimited",
+  "vocal_balance": "unknown",
+  "vocal_basis": "No written source describes the vocals.",
+  "is_original_album": true,
+  "facts": [],
+  "sources": [
+    {
+      "url": "https://benedek.bandcamp.com/album/untitled-ppu-test-pressing",
+      "type": "bandcamp"
+    },
+    {
+      "url": "https://xlr8r.com/?p=25851",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/5204059",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Fetched: Bandcamp album page 'Untitled (PPU Test Pressing)' (released December 1, 2013, tags funk, boogie, downtempo, house, Los Angeles; no album notes, 9 tracks) and an XLR8R 2017 news item that calls Benedek an LA-born producer with a full-length debut on Peoples Potential Unlimited but does not name this album, so no quotable fact about this exact album. Searches: 'Benedek Test Pressing Peoples Potential Unlimited 2013 album' plus direct fetches of Bandcamp, Wikipedia and the PPU site (timed out). Shared WebSearch budget ran out before three queries and a review search could be run; a retry with a search budget could find Resident Advisor, Dusty Groove or Boomkat notes.",
+  "pass": 1
+}

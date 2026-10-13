@@ -1,0 +1,35 @@
+{
+  "master_id": 821077,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Bandcamp page says \"our recent Doing It In Lagos compilation\"; it gives no 2016 date."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered",
+    "vocal_balance": "not covered"
+  },
+  "field_details": "Soundway Bandcamp: Nigerian disco classic LP originally released in 1986. Label Blackspot not named. No vocal information.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

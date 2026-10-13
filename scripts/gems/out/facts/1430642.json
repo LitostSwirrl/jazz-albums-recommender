@@ -1,0 +1,56 @@
+{
+  "master_id": 1430642,
+  "artist": "José James",
+  "title": "Lean On Me",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 2018,
+  "original_label": "Blue Note",
+  "vocal_balance": "mostly vocal",
+  "vocal_basis": "Blue Note describes it as a tribute album of 12 Bill Withers songs sung by James with guest vocalist Lalah Hathaway.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Blue Note's announcement says Don Was produced it at Capitol's Studio B.",
+      "source_url": "https://www.bluenote.com/?p=2402",
+      "quote": "Lean On Me was produced by Blue Note president Don Was and recorded in Capitol's legendary Studio B"
+    },
+    {
+      "claim": "The core band is Palladino, Bowers, Williams and Smith.",
+      "source_url": "https://www.bluenote.com/?p=2402",
+      "quote": "Pino Palladino (bass), Kris Bowers (keys), Brad Allen Williams (guitar), and Nate Smith (drums)"
+    },
+    {
+      "claim": "It began as a touring project in late 2017 with an album as the goal.",
+      "source_url": "https://www.bluenote.com/?p=2402",
+      "quote": "Lean on Me was born in late 2017 as a touring project but an album was always the goal"
+    },
+    {
+      "claim": "James says he chose a straight band approach over hip-hop beats or long bebop solos.",
+      "source_url": "https://www.bluenote.com/?p=2402",
+      "quote": "I didn't want to put hip-hop beats under his music or deconstruct it with 10-minute bebop solos"
+    },
+    {
+      "claim": "uDiscover describes it as a covers album released on 28 September 2018 paying tribute to Bill Withers.",
+      "source_url": "https://www.udiscovermusic.com/stories/lean-on-me-jose-james-album-interview",
+      "quote": "his latest covers album Lean On Me, released on 28 September 2018, found him paying tribute to one of his greatest musical influences, Bill Withers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bluenote.com/?p=2402",
+      "type": "label"
+    },
+    {
+      "url": "https://www.udiscovermusic.com/stories/lean-on-me-jose-james-album-interview",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/12591208",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Covers album, but a studio album released as a record, so is_original_album is true. Soul/R&B tribute, funk-family fit is loose.",
+  "pass": 1
+}

@@ -1,0 +1,55 @@
+{
+  "master_id": 302948,
+  "artist": "Wojciech Karolak",
+  "title": "Easy!",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Poland",
+  "original_year": 1975,
+  "original_label": "Polskie Nagrania Muza",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Discogs credits list the Novi Singers and three other vocalists alongside horns, organ and electric piano, but no fetched source says how many tracks are sung.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "After returning to Poland in 1973 Karolak co-founded Mainstream with Jan Ptaszyn Wroblewski and recorded Easy!.",
+      "source_url": "https://www.deezer.com/mx/artist/10482",
+      "quote": "After returning to Poland in 1973, he co-founded Mainstream with Jan “Ptaszyn” Wróblewski and recorded Easy! (1974)."
+    },
+    {
+      "claim": "Polish Wikipedia's discography lists the album as Easy! on Polskie Nagrania Muza, catalogue SX 1069, dated 1975.",
+      "source_url": "https://pl.wikipedia.org/wiki/Wojciech_Karolak",
+      "quote": "Easy! (1975, Polskie Nagrania Muza – SX 1069)"
+    },
+    {
+      "claim": "Karolak bought his Hammond B-3 organ in 1973.",
+      "source_url": "https://en.wikipedia.org/wiki/Wojciech_Karolak",
+      "quote": "which he eventually bought in 1973"
+    },
+    {
+      "claim": "He took up the Fender Rhodes electric piano in 1970 after hearing Chick Corea.",
+      "source_url": "https://en.wikipedia.org/wiki/Wojciech_Karolak",
+      "quote": "after hearing Chick Corea , took up the Fender Rhodes electric piano in 1970"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.deezer.com/mx/artist/10482",
+      "type": "other"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Wojciech_Karolak",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wojciech_Karolak",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/614100",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Sources are artist-level biographies and a discography listing; none reviews or describes Easy! itself. Date conflict: Deezer says recorded 1974, Polish Wikipedia and explore.band list the LP as 1975, Discogs year used. A search summary of a jazzmusicarchives page (blocked to the fetcher) said recorded Warsaw January 1974 with Wroblewski conducting; not confirmed on a fetched page. Search budget ran out before more sources could be sought, so treat as thinly sourced.",
+  "pass": 1
+}

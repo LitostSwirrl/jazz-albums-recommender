@@ -1,0 +1,56 @@
+{
+  "master_id": 327822,
+  "artist": "The Judy Roberts Band",
+  "title": "The Judy Roberts Band",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1979,
+  "original_label": "Madonna Records",
+  "vocal_balance": "mixed",
+  "vocal_basis": "MusicWeb describes echo-chamber vocals on the opener and wordless vocals on 'Dandelion' alongside keyboard-led tracks; Discogs credits (https://www.discogs.com/release/2090833) list Roberts on vocals.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Judy Roberts's first album was published by Inner City in 1979, per Wikipedia.",
+      "source_url": "https://en.wikipedia.org/wiki/Judy_Roberts",
+      "quote": "Her eponymous first album was published by Inner City in 1979"
+    },
+    {
+      "claim": "MusicWeb calls it a funky record from Roberts and her Wisconsin-based band.",
+      "source_url": "https://www.musicweb-international.com/jazz/2017/Judy%20Roberts%20Band.htm",
+      "quote": "this is certainly a slice of the funky cake from Judy Roberts and her Wisconsin-based band"
+    },
+    {
+      "claim": "The eight tracks run 37 minutes, are heavy on keyboard effects and sit at the R&B-meets-funk end of the spectrum.",
+      "source_url": "https://www.musicweb-international.com/jazz/2017/Judy%20Roberts%20Band.htm",
+      "quote": "This eight-track album, lasting 37-minutes, is laden with keyboard effects and occupies the RnB meets funk end of the spectrum"
+    },
+    {
+      "claim": "The review calls the album's 'You Light Up My Life' cover disco-styled.",
+      "source_url": "https://www.musicweb-international.com/jazz/2017/Judy%20Roberts%20Band.htm",
+      "quote": "You Light Up My Life is modish disco fodder"
+    },
+    {
+      "claim": "Roberts is described as a vocalist and keyboardist who uses the Hohner Clavinet, ARP Omni and Fender Rhodes.",
+      "source_url": "https://www.musicweb-international.com/jazz/2017/Judy%20Roberts%20Band.htm",
+      "quote": "Roberts, vocalist and purveyor of many a keyboard implement including the Hohner Clavinet, the ARP Omni as well as the more ubiquitous Fender Rhodes"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.musicweb-international.com/jazz/2017/Judy%20Roberts%20Band.htm",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Judy_Roberts",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2090833",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Label unclear: Discogs release lists Madonna Records (private press, 1979) while Wikipedia and MusicWeb give Inner City IC 1078 (MusicWeb says copyright 1980). original_label kept as Discogs-first Madonna Records; Inner City may be the first commercial release. Review is 2017 and lukewarm.",
+  "pass": 1
+}

@@ -1,0 +1,47 @@
+{
+  "master_id": 317981,
+  "artist": "Willie Hutch",
+  "title": "Soul Portrait",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1969,
+  "original_label": "RCA Victor",
+  "vocal_balance": "unknown",
+  "vocal_basis": "Wikipedia lists Hutch as singer-songwriter but no fetched source gives track-level vocal information for this album; Discogs credits list arranger, conductor and writer only.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Hutch signed with RCA Records in 1969 and put out two albums there before Motown's Hal Davis asked him to write lyrics to 'I'll Be There'.",
+      "source_url": "https://en.wikipedia.org/wiki/Willie_Hutch",
+      "quote": "In 1969, he signed with RCA Records and put out two albums before he was asked by Motown producer Hal Davis to write lyrics to"
+    },
+    {
+      "claim": "Wikipedia's discography lists Soul Portrait as a 1969 studio album on RCA, followed by Season for Love in 1970.",
+      "source_url": "https://en.wikipedia.org/wiki/Willie_Hutch",
+      "quote": "1969 Soul Portrait — — RCA 1970 Season for Love"
+    },
+    {
+      "claim": "The 1969 single 'Do What You Wanna Do' is listed as coming from Soul Portrait.",
+      "source_url": "https://en.wikipedia.org/wiki/Willie_Hutch",
+      "quote": "1969 \"Do What You Wanna Do\" ― — ― ― Soul Portrait"
+    },
+    {
+      "claim": "Hutch was writing, producing and arranging songs for The 5th Dimension.",
+      "source_url": "https://en.wikipedia.org/wiki/Willie_Hutch",
+      "quote": "Hutch was soon writing, producing, and arranging songs for the group."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Willie_Hutch",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1491888",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Thin sourcing: only Wikipedia (artist article, discography table) covers the album; no review or label notes found, and web search budget ran out before further queries. Wikipedia says Hutch 'put out two albums' at RCA (Soul Portrait and Season for Love). Arranger/conductor credits include James Anthony Carmichael per Discogs.",
+  "pass": 1
+}

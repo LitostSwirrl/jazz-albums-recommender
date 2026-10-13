@@ -1,0 +1,47 @@
+{
+  "master_id": 220633,
+  "artist": "Alfredo De La Fé",
+  "title": "Alfredo",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "United States",
+  "original_year": 1979,
+  "original_label": "Criollo Records",
+  "vocal_balance": "unknown",
+  "vocal_basis": "The Discogs credits list lead vocalists (Hector Alomar, Rafael Barrio) and vocals by Alfredo De La Fe and others, but the fetched Wikipedia page says nothing on the balance of vocal and instrumental tracks.",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia says the 1979 album Alfredo was a Grammy nominee for Best Latin album.",
+      "source_url": "https://en.wikipedia.org/wiki/Alfredo_de_la_F%C3%A9",
+      "quote": "released in 1979 was a Grammy nominee for \"Best Latin album\""
+    },
+    {
+      "claim": "His song Hot to Trot reached the US top 50.",
+      "source_url": "https://en.wikipedia.org/wiki/Alfredo_de_la_F%C3%A9",
+      "quote": "His song, \"Hot to Trot\", appeared in the top 50 in the US."
+    },
+    {
+      "claim": "De La Fé is a Cuban-born, New York-based violinist who was the first solo violinist to perform with a salsa orchestra.",
+      "source_url": "https://en.wikipedia.org/wiki/Alfredo_de_la_F%C3%A9",
+      "quote": "The first solo violinist to perform with a Salsa orchestra"
+    },
+    {
+      "claim": "Before the solo album he played in Eddie Palmieri's orchestra, joined Santana in San Francisco in 1976 and then Típica 73 in 1977.",
+      "source_url": "https://en.wikipedia.org/wiki/Alfredo_de_la_F%C3%A9",
+      "quote": "Returning to New York, De La Fé joined Típica 73 in 1977."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfredo_de_la_F%C3%A9",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1195350",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia contradicts itself on whether Alfredo was his debut or second solo album (intro says second, Career section says debut); the discography lists it first in 1979. Only Wikipedia read; no label or review text found. Original label taken from the Discogs data supplied (Criollo Records).",
+  "pass": 1
+}
