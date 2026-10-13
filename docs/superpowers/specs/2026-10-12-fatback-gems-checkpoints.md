@@ -8,8 +8,8 @@
 
 - **Phase 0 -- Research and plan**: done (2026-10-12), plan approved
 - **Phase 1 -- Harvest and score**: done (2026-10-13), cutoff 2,020 owners, 1,105 pass rating
-- **Phase 2 -- Spotify check and shortlist**: not started
-- **Phase 3 -- Per-album verification**: not started
+- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending (blocked until ~23:29 2026-10-13)
+- **Phase 3 -- Per-album verification**: first pass done on 340 (ok 285, unsourced 30, reject 20); round 2 (top-up 150 + 35 retries) and second pass next
 - **Phase 4 -- Final pick, anchors, writing**: not started
 - **Phase 5 -- Covers and tracklists**: not started
 - **Phase 6 -- Site changes, verification, deploy**: not started
@@ -76,4 +76,32 @@ Goal:
 Conventions: cross-cutting contracts in the checkpoints file. A parallel jazz-gems session shares DISCOGS_TOKEN; Spotify is not shared.
 
 When done: log the phase in progress.md (what/why/next), update checkpoints status, write the Phase 3 resume prompt, pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
+```
+
+---
+
+## Phase 3 (round 2) Resume Prompt
+
+(2026-10-13 11:46, generated after the Phase 3 first pass)
+
+```
+Continue Phase 3 (round 2) of Fatback Hidden Gems: finish the Spotify check, verify the instrumental top-up and retries, run the second pass.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems)
+
+Status: plan approved 2026-10-12 (approval covers deploy). Phase 1 done. Phase 2: provisional shortlist scripts/gems/out/shortlist_provisional.json (340, region/decade quotas) and instrumental top-up scripts/gems/out/shortlist_topup.json (150, jazz/library + no vocal credit). Spotify check NOT done: Spotify blocked the developer account until about 23:29 CST 2026-10-13 (429, Retry-After 44,639 s; a second app is blocked too). Phase 3 first pass: 335 facts files in scripts/gems/out/facts/ (ok 285, unsourced 30, reject 20); raw-page quote check scripts/gems/out/quote_check.json (1,538/1,542 verbatim); second pass done only for batch 01. Instrumental share among ok is 26% (target at least ~64% instrumental or instrumental-led); the top-up exists to close that. Full detail: docs/superpowers/specs/2026-10-12-fatback-gems-progress.md (read the Phase 2 and Phase 3 logs). Checkpoints: docs/superpowers/specs/2026-10-12-fatback-gems-checkpoints.md.
+
+Before starting:
+1. Read CLAUDE.md, progress.md Phase 2 and Phase 3 logs, scripts/gems/prompts/verify.md and check.md, scripts/gems/batches.py, scripts/gems/quotes.py.
+2. WebSearch cap: about 200 calls per session, shared with all subagents (docs: https://code.claude.com/docs/en/tools-reference#session-search-limit). Round 2 has ~185 albums, so launch verification in two waves and watch for budget exhaustion; albums that run out get no file or "unsourced", and a later rerun picks them up.
+
+Goal, in order:
+1. Spotify. A job from the previous session may run it at 23:40; first check `pgrep -fl scripts.gems.spotify` and scripts/gems/cache/spotify.log so you never run two at once. If scripts/gems/cache/spotify.json does not exist yet and the time is past 23:30 CST 2026-10-13, probe one search; on HTTP 200 run `python3 -u -m scripts.gems.spotify < /dev/null > scripts/gems/cache/spotify.log 2>&1` in the background (0.5 s pacing; the helper raises RateLimitBan instead of sleeping on long Retry-After). If still blocked, continue with steps 2-4 and come back to it. Spot-check loose matches and a sample of rejections.
+2. Round 2 first pass. Record the 30 unsourced master ids in progress.md, delete those facts files, write scripts/gems/out/round2.json = shortlist_provisional.json + shortlist_topup.json (dedupe by master_id), run `python3 -m scripts.gems.batches --list round2.json` (it skips albums with a facts file, so expect ~185 albums). Fan out Sonnet workers (Agent tool, subagent_type general-purpose, model sonnet, background), one per batch, each told: follow scripts/gems/prompts/verify.md, batch file path, WRITE files and do not plan, touch only scripts/gems/out/facts/. Then `python3 -m scripts.gems.quotes`.
+3. Second pass for every ok album without a .check.json (batches 02-14 of round 1 plus round 2): Sonnet workers following scripts/gems/prompts/check.md, about 25 master ids each. This pass needs page fetches, not WebSearch.
+4. Report: status counts; vocal balance among ok; among ok AND Spotify-matched (if Spotify done): count by region (use origin_country), decade, and instrumental share. State whether a final 150 with at least ~64% instrumental-or-led and a real global spread is reachable, counting "unknown" vocal as not instrumental.
+
+Conventions: cross-cutting contracts in the checkpoints file. Facts used in published text must pass both the quote check and the second pass. Weak funk-fit flags in notes are for Phase 4 to weigh, not to delete now.
+
+When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 4 resume prompt (final pick of ~150, anchors, writing), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
 ```
