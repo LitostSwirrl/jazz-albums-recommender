@@ -93,6 +93,18 @@ session defines them), shared parts were realigned to its contracts:
 - Why: 1,352 is well over the 300 floor, so Part C has room for the Spotify, ownership and per-artist filters. The two masters with no year need the year from their main release in Part C, or they are dropped.
 - Next: Part C (Spotify TW check, shortlist, verification, writing). Gate met: feat/fatback-gems c2575ec (Phase 6) is already the base of feat/jazz-gems.
 
+## Part C log (2026-10-14)
+- What (gate): Fatback's committed pipeline runs shortlist, then verification, then the Spotify check on the verified pool only (73b1bae), because Spotify bans the whole developer account for 12-24 hours after a few hundred fast searches. The plan had Spotify first. The account is banned until about 01:32 CST 2026-10-15, so jazz follows the committed order.
+- What (C1): `--site` on every shared stage jazz runs (Spotify, batches, quote check, usable facts, anchor links, anchor notes, Discogs covers and tracklists), outputs under `scripts/gems/out/jazz/` (2bb00ab). Funk regression with the network blocked: every output byte-equal to Fatback's files, 0 API calls.
+- What (C2): `scripts/gems/jazz/shortlist.py` (acffcd2): 1,352 eligible, 400 shortlisted in taste order from 301 artists, at most 3 each, 0 singles, EPs, compilations or non-Jazz masters. The ownership filter drops nothing: the 68 owned albums in the candidate pool all have more than 1,000 owners (Kind Of Blue 308,420), so the owner band already excludes them.
+- What (C3): 16 batches of 25, one Sonnet worker each, rules in `scripts/gems/prompts/verify_jazz.md`. First pass: ok 374, unsourced 15, reject 11. The 15 unsourced were cases where the shared web-search allowance ran out mid-run; a retry once search returned made all 15 ok. Rejects: compilations or later assemblies (Coltrane "Living Space", Mingus "Shadows", Dolphy "Vintage Dolphy", Barney Kessel "Blue Soul", a two-session Sonny Clark LP) and records outside jazz (Latin Playboys, Shining, Ryusenkei, Haruko, Junko Ohashi, Stelvio Cipriani's "Tentacles" score).
+- Quote check against the raw page text: 1,909 facts, 1,725 verbatim, 9 near, 165 Discogs credit lines, 10 on unreachable pages, 0 missing. Second pass over all 389 ok albums: pass 348, fix 40, fail 1 (Esther Marrow, source page unreachable). Most fixes are a release year that the cited page gives differently (often the recording year was used) or a claim that says more than its quote.
+- Fit and thin screen (Fatback's rule): 45 excluded, 43 because no fact that passed both checks describes the music (only dates, labels and personnel), 2 because the facts place them outside jazz (Quincy Jones "In Cold Blood", Nancy Wilson "Life, Love And Harmony").
+- Anchor links: 347 of 400 shortlisted albums share a credited player with at least one of 726 canon albums (Discogs credits, 0 HTTP 429).
+- Pool for Spotify: 340 albums meet every pick condition except the Spotify link (1950s 19, 1960s 47, 1970s 85, 1980s 27, 1990s 31, 2000s 37, 2010s 40, 2020s 54).
+- Why: verification and the screens cost no Spotify searches, so they ran during the ban; the Spotify check then covers only the 340.
+- Next: Spotify check at 01:40 CST 2026-10-15 (background job, 2 s pacing, probe first), then the pick, album texts, anchor notes, pack writing, covers and the spot-check.
+
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
 - Parts C-D gates met: Fatback Phase 6 committed on feat/fatback-gems c2575ec (not merged to main).
