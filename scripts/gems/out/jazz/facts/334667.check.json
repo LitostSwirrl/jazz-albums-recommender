@@ -1,0 +1,39 @@
+{
+  "master_id": 334667,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Art Taylor on drums is on the page, not in the short quote."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: Savoy MG 12124, 1957, Van Gelder Studio, Hackensack NJ.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

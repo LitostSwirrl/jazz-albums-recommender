@@ -1,0 +1,18 @@
+{
+  "master_id": 186888,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Razdaz page: all tracks recorded and mixed by Lars Nilsson 10th-17th December 2005 at Nilento Studios AB."},
+    {"index": 1, "result": "pass", "detail": "Razdaz page: Cohen on through-composed, classical music-like nature with open sections for solos."},
+    {"index": 2, "result": "pass", "detail": "Razdaz page: trio Cohen, Barsh, Guiliana; Amos Hoffman on oud on several tracks."},
+    {"index": 3, "result": "pass", "detail": "Razdaz page attributes the 'superbly controlled record' quote to DownBeat."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Razdaz Recordz RD4603, release 26/05/2006; Wikipedia gives 23 May 2006 and lists Sunnyside Records. Neither page states a country; US is not supported (Cohen is Israeli, recorded in Sweden).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

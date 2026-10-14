@@ -1,0 +1,49 @@
+{
+  "master_id": 345728,
+  "artist": "Bob James",
+  "title": "Playin' Hooky",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1997,
+  "original_label": "Warner Bros. Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Playin' Hooky is a Bob James studio album from 1997.",
+      "source_url": "https://sessiondays.com/2017/11/16/1997-bob-james-playin-hooky/",
+      "quote": "is an album released in 1997 by Bob James"
+    },
+    {
+      "claim": "The review text describes James duetting with younger names on various tunes, including classical guitarist Fareed Haque and trumpeter Rick Braun.",
+      "source_url": "https://xiapi.quotsoft.net/album/bi/bip3db1de",
+      "quote": "on Playin' Hooky, James duets on various tunes with some of the new kids on the charts, from classical guitarist Fareed Haque to trumpeter Rick Braun"
+    },
+    {
+      "claim": "The review text says producer Paul Brown, described as the soul-oriented producer who helped put Boney James on the map, was used on the album.",
+      "source_url": "https://xiapi.quotsoft.net/album/bi/bip3db1de",
+      "quote": "using the expertise of Paul Brown, (the soul-oriented producer who helped put Boney on the map)"
+    },
+    {
+      "claim": "Discogs credits Michael Colina as producer.",
+      "source_url": "https://www.discogs.com/release/804603",
+      "quote": "Michael Colina (Producer)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://xiapi.quotsoft.net/album/bi/bip3db1de",
+      "type": "other"
+    },
+    {
+      "url": "https://sessiondays.com/2017/11/16/1997-bob-james-playin-hooky/",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/804603",
+      "type": "discogs"
+    }
+  ],
+  "notes": "The review text is signed 'by Jonathan Widran' on a Xiami music-archive mirror page (xiapi.quotsoft.net), not on the original publication; AllMusic and All About Jazz pages could not be fetched or carried no text. All About Jazz lists the album as 1998 while Sessiondays and the mirror give 1997 (release date 14 Feb 1997 per the mirror). Thin sourcing: treat as lightly sourced.",
+  "pass": 1
+}

@@ -1,0 +1,24 @@
+{
+  "master_id": 1118266,
+  "artist": "Oscar Peterson",
+  "title": "The More I See You",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "CA",
+  "original_year": 1995,
+  "original_label": "Telarc",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Recorded January 15-16, 1995 for Telarc.", "source_url": "https://en.wikipedia.org/wiki/The_More_I_See_You_(Oscar_Peterson_album)", "quote": "Recorded January 15–16, 1995"},
+    {"claim": "The all-star date pairs Peterson with Benny Carter, Clark Terry, Ray Brown, Lorne Lofsky and Lewis Nash.", "source_url": "https://en.wikipedia.org/wiki/The_More_I_See_You_(Oscar_Peterson_album)", "quote": "Oscar Peterson – piano Benny Carter – alto saxophone Clark Terry – flugelhorn Ray Brown – double bass Lorne Lofsky – guitar Lewis Nash – drums"},
+    {"claim": "The review text (Scott Yanow, AllMusic, reproduced on a mirror site) says that after the spring 1993 stroke two years of therapy brought Peterson back to near-prime form on this CD.", "source_url": "https://xiapi.quotsoft.net/album/cz/czSs2ab6e/", "quote": "two years of intense therapy resulted in the masterful pianist returning to what sounds, on this Telarc CD, like near-prime form"},
+    {"claim": "The same review says Peterson plays seven standards and two blues, and that Benny Carter at 87 sounds like he is 47.", "source_url": "https://xiapi.quotsoft.net/album/cz/czSs2ab6e/", "quote": "Altoist Benny Carter at 87 sounds like he is 47"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/The_More_I_See_You_(Oscar_Peterson_album)", "type": "wikipedia"},
+    {"url": "https://xiapi.quotsoft.net/album/cz/czSs2ab6e/", "type": "other"},
+    {"url": "https://www.discogs.com/release/6976078", "type": "discogs"}
+  ],
+  "notes": "AllMusic and Telarc pages blocked or not found; the Yanow text is read from a third-party mirror (xiapi.quotsoft.net) that reproduces AllMusic's review, so treat those two facts as lower confidence. Wikipedia says 'first album recorded since his stroke' but Wikipedia also lists Side by Side (1994) before it, so that claim is not used. Peterson is Canadian.",
+  "pass": 1
+}

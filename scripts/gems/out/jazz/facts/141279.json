@@ -1,0 +1,45 @@
+{
+  "master_id": 141279,
+  "artist": "Bobby Hutcherson",
+  "title": "Live At Montreux",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1974,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded at the Montreux Jazz Festival in 1973 and first released on Blue Note in Japan and Europe only.",
+      "source_url": "https://en.wikipedia.org/wiki/Bobby_Hutcherson_Live_at_Montreux",
+      "quote": "recorded at the Montreux Jazz Festival in 1973 and released on the Blue Note label in Japan and Europe only."
+    },
+    {
+      "claim": "AllMusic's Michael G. Nastos (4 stars, quoted on Wikipedia) says Hutcherson and Woody Shaw have ample room for solos.",
+      "source_url": "https://en.wikipedia.org/wiki/Bobby_Hutcherson_Live_at_Montreux",
+      "quote": "Hutch and Shaw have ample room for solos"
+    },
+    {
+      "claim": "The same review calls it a perfect prelude to the Shaw and Hutcherson reunion dates ten years later (Night Music and Master of the Art).",
+      "source_url": "https://en.wikipedia.org/wiki/Bobby_Hutcherson_Live_at_Montreux",
+      "quote": "This excellent performance provides a perfect prelude to those equally potent sessions"
+    },
+    {
+      "claim": "The band was Woody Shaw, Bobby Hutcherson, pianist Hotep Cecil Bernard, bassist Ray Drummond and drummer Larry Hancock, recorded on 5 July 1973 in Montreux.",
+      "source_url": "https://musicweb-international.com/jazz/Hutcherson/Rec_BH_LiveatMontreux.htm",
+      "quote": "Woody Shaw (tp); Bobby Hutcherson (vib); Hotep Cecil Bernard (p); Ray Drummond (b); Larry Hancock (d)"
+    },
+    {
+      "claim": "The LP was released in Japan and Europe only in 1974; the CD followed in 1994 and adds the track 'Farallone'.",
+      "source_url": "https://musicweb-international.com/jazz/Hutcherson/Rec_BH_LiveatMontreux.htm",
+      "quote": "The LP was released in Japan and Europe only in 1974."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Bobby_Hutcherson_Live_at_Montreux", "type": "wikipedia"},
+    {"url": "https://musicweb-international.com/jazz/Hutcherson/Rec_BH_LiveatMontreux.htm", "type": "other"},
+    {"url": "https://www.discogs.com/release/1059364", "type": "discogs"}
+  ],
+  "notes": "Live recording at the Montreux Music and Convention Centre, 5 July 1973; producer George Butler; Blue Note BN-LA249 (the supplied Discogs release is the US pressing titled 'Cookin' With Blue Note At Montreux'). The pianist is spelled Barnard on Discogs and Bernard on MusicWeb. A Jazz Music Archives review (5/5) turned up in search but was not fetched.",
+  "pass": 1
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 2387101,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Amazon listing editorial review: Steve Davis, Music, RCA Victor LSP-4423 (1970), 'a scarce jazz-funk-fusion LP which is quite dificult to come by'."},
+    {"index": 1, "result": "pass", "detail": "Same blurb: It's All Because She's Gone was sampled by Gang Starr for The Planet."},
+    {"index": 2, "result": "pass", "detail": "Same blurb: the track LaLune Blanche has quite a following, 'we've been told'."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia Stephen Allen Davis selected discography: Music (1970), as Steve Davis. The page gives no label or genre for the album, so identity with the RCA Victor LP rests on matching title, year and artist name."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Amazon: RCA Victor LSP-4423 (1970). Wikipedia: Davis is an American singer-songwriter born in Nashville. Country rests on artist nationality only.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

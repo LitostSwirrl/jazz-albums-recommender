@@ -1,0 +1,45 @@
+{
+  "master_id": 818811,
+  "artist": "Charles Lloyd",
+  "title": "Lift Every Voice",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2002,
+  "original_label": "ECM Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The double album was recorded in January and February 2002 at Oceanway and Cello Studios in Los Angeles.",
+      "source_url": "https://ecmreviews.com/2013/06/14/lift-every-voice/",
+      "quote": "Recorded January and February 2002 at Oceanway and Cello Studios, Los Angeles"
+    },
+    {
+      "claim": "Lloyd was due to play New York's Blue Note on the night of 11 September 2001, and the postponement prompted the project.",
+      "source_url": "https://ecmreviews.com/2013/06/14/lift-every-voice/",
+      "quote": "On the night of September 11, 2001, Charles Lloyd was scheduled to appear at New York’s Blue Note jazz club."
+    },
+    {
+      "claim": "The ECM Reviews writer finds it more spiritual than political, a message conveyed without words.",
+      "source_url": "https://ecmreviews.com/2013/06/14/lift-every-voice/",
+      "quote": "is more spiritual than political, opting for a message born in words yet conveyed without them"
+    },
+    {
+      "claim": "ECM's page describes two groups, a quintet with Geri Allen, Abercrombie and Marc Johnson and a quartet with Allen and Larry Grenadier.",
+      "source_url": "https://ecmrecords.com/product/lift-every-voice-charles-lloyd/",
+      "quote": "Two groups - one a quintet with Geri Allen, Abercrombie and Marc Johnson and the other a quartet with Allen and Larry Grenadier"
+    },
+    {
+      "claim": "ECM lists the original release date as 22 October 2002.",
+      "source_url": "https://ecmrecords.com/product/lift-every-voice-charles-lloyd/",
+      "quote": "Original Release Date 22.10.2002"
+    }
+  ],
+  "sources": [
+    {"url": "https://ecmreviews.com/2013/06/14/lift-every-voice/", "type": "press"},
+    {"url": "https://ecmrecords.com/product/lift-every-voice-charles-lloyd/", "type": "label"},
+    {"url": "https://www.discogs.com/release/2353185", "type": "discogs"}
+  ],
+  "notes": "ECM 1832/33, two CDs, produced by Charles Lloyd and Dorothy Darr with Manfred Eicher as executive producer. The ECM page's quote is from a review reproduced there without a named reviewer in the fetched text.",
+  "pass": 1
+}

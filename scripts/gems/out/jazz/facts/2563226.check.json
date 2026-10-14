@@ -1,0 +1,20 @@
+{
+  "master_id": 2563226,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: on 29 October 2021 Cross released his sophomore studio album Intra-I; discography table gives Label: New Soil Records."},
+    {"index": 1, "result": "pass", "detail": "DownBeat: duo formation with drummer/percussionist Emre Ramazanoglu and a wide-ranging slate of featured artists; tuba is Cross's instrument per the same review."},
+    {"index": 2, "result": "pass", "detail": "DownBeat: punching well above its weight in size of sound, due to Ramazanoglu and Cross's heavy use of effects on their instruments."},
+    {"index": 3, "result": "pass", "detail": "DownBeat: a proper mashup of a variety of sounds, from jazz to dubstep to afrobeats."},
+    {"index": 4, "result": "pass", "detail": "Loud And Quiet: combines the resonating bass of his instrument with Caribbean melodies, hip-hop beats and powerful rap."},
+    {"index": 5, "result": "pass", "detail": "Clash: Features from Remi Graves and Consensus stand out."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: British tuba player; Intra-I released 29 October 2021 on New Soil. The shortlist year 2022 is not what the page says.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

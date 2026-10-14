@@ -1,0 +1,17 @@
+{
+  "master_id": 385532,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: Evans recorded Vol. 1 and Vol. 2 at the same session on January 10, 1963."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: originally released as part of The Complete Riverside Recordings in 1984."},
+    {"index": 2, "result": "pass", "detail": "Shortlist Discogs credits: Orrin Keepnews, Producer, Liner Notes; Bill Evans, Piano only. Wikipedia lists it as a solo piano album."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country US: recorded in New York City (nationality not stated). 1989 on Milestone (M-9170) per Wikipedia.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

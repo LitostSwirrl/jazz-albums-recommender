@@ -1,0 +1,39 @@
+{
+  "master_id": 4068466,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page states 'never released before'; year 2021 comes from the Soundohm page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Personnel as listed (Noel/Noël spelling)."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm Notes call the release 'Excerpts from the full performance'; three titles are named as claimed."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Dutch Vinyl: Transversales Disques, France. Soundohm: Year 2021, TRS21LP, performance dated March 23, 1974 in Paris.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

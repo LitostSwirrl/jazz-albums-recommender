@@ -1,0 +1,19 @@
+{
+  "master_id": 1034780,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded January 7-8, 1997, Sear Sound, New York City."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia personnel is Garrett, Kirkland, Reeves, Watts; Kirkland and Watts are both described as Branford Marsalis quartet members."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: eighth studio album, released 1997 by Warner Bros. Records; 1998 Grammy nomination for Best Jazz Instrumental Performance."},
+    {"index": 3, "result": "pass", "detail": "Billboard review by Paul Verna quoted on Wikipedia."},
+    {"index": 4, "result": "pass", "detail": "Washington Post review by Geoffrey Himes quoted on Wikipedia."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American saxophonist, recorded in New York City, released May 1997 on Warner Bros. Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

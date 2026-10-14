@@ -1,0 +1,54 @@
+{
+ "master_id": 149686,
+ "artist": "Sahib Shihab",
+ "title": "Summer Dawn",
+ "status": "ok",
+ "origin_country": "DE",
+ "original_year": 1964,
+ "original_label": "Argo",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Shihab recorded it for Argo; Wikipedia's lead dates the recording to 1964.",
+   "source_url": "https://en.wikipedia.org/wiki/Summer_Dawn",
+   "quote": "recorded in 1964 for the Argo label."
+  },
+  {
+   "claim": "Gigi Campi produced; it was recorded in Cologne, West Germany.",
+   "source_url": "https://en.wikipedia.org/wiki/Summer_Dawn",
+   "quote": "Cologne, West Germany"
+  },
+  {
+   "claim": "Shihab played alto saxophone, baritone saxophone and flute.",
+   "source_url": "https://www.discogs.com/release/997029",
+   "quote": "Sahib Shihab (Alto Saxophone, Baritone Saxophone, Flute)"
+  },
+  {
+   "claim": "Kenny Clarke on drums and Francy Boland on piano, the pairing that led the Clarke/Boland Big Band that Shihab belonged to.",
+   "source_url": "https://www.discogs.com/release/997029",
+   "quote": "Kenny Clarke (Drums)"
+  },
+  {
+   "claim": "Shihab joined the Kenny Clarke/Francy Boland Big Band in 1961 and stayed for its 12 years.",
+   "source_url": "https://en.wikipedia.org/wiki/Sahib_Shihab",
+   "quote": "In 1961, he joined the Kenny Clarke/Francy Boland Big Band and remained a member of the band for the 12 years it existed."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Summer_Dawn",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sahib_Shihab",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/997029",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Recording date conflict: Wikipedia infobox says May 8-9, 1963; its lead says 1964 (Discogs year 1964). Do not state a recording year without checking. Leader American, session in Cologne, label Argo (Chess, US). origin_country DE is where it was recorded; first issue on US Argo.",
+ "reject_reason": null,
+ "pass": 1
+}

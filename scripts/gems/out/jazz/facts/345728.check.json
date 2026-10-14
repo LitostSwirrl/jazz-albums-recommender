@@ -1,0 +1,18 @@
+{
+  "master_id": 345728,
+  "facts": [
+    {"index": 0, "result": "fail", "detail": "Sessiondays says only 'an album released in 1997 by Bob James'; 'studio album' is not on the page."},
+    {"index": 1, "result": "pass", "detail": "Mirror page text matches: duets with Fareed Haque to Rick Braun."},
+    {"index": 2, "result": "pass", "detail": "Mirror page: Paul Brown, 'the soul-oriented producer who helped put Boney on the map'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: Michael Colina, Producer."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year 1997 (mirror gives Feb 14, 1997). Label Warner Bros. (mirror) and Warner Bros. Records Inc. copyright (Sessiondays). No country stated. Review text sits on a Xiami mirror, not the original publication.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

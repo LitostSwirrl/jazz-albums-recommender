@@ -1,0 +1,39 @@
+{
+  "master_id": 251575,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credits: Joachim Ernst Berendt, Producer, Liner Notes."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1979 album recorded in Stuttgart and released on the German MPS label; page text fetched does not state Harper's nationality or a US origin.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

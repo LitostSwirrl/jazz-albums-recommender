@@ -1,0 +1,19 @@
+{
+  "master_id": 1103780,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded January 2016, released by ECM in October that year."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: Driftwood was a trio with Grenadier and Blade; Akinmusire and Mehldau were added for Rising Grace."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Muthspiel wrote all tracks except Wolfgang's Waltz by Mehldau."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes Guardian critic John Fordham with the Wheeler, Towner, Metheny sentence."},
+    {"index": 4, "result": "pass", "detail": "Muthspiel Wikipedia page: 'is an Austrian jazz guitarist and record label owner'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Muthspiel is Austrian per Wikipedia (album recorded in south-eastern France); 2016 and ECM 2515 on the Rising Grace page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

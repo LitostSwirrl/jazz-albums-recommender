@@ -1,0 +1,45 @@
+{
+ "master_id": 473971,
+ "artist": "Prince Lasha",
+ "title": "Inside Story",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1981,
+ "original_label": "Enja Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album was recorded in 1965 but not released until 1981, on Enja.",
+   "source_url": "https://en.wikipedia.org/wiki/Inside_Story_%28Prince_Lasha_album%29",
+   "quote": "recorded in 1965 but not released on the Enja label until 1981"
+  },
+  {
+   "claim": "Wikipedia gives the recording location as CBS Studio in New York City.",
+   "source_url": "https://en.wikipedia.org/wiki/Inside_Story_%28Prince_Lasha_album%29",
+   "quote": "Recorded 1965 Studios CBS Studio, New York City"
+  },
+  {
+   "claim": "AllMusic's Scott Yanow, as quoted on Wikipedia, called it an obscure set with Lasha in prime form, with inside/outside music and some free moments.",
+   "source_url": "https://en.wikipedia.org/wiki/Inside_Story_%28Prince_Lasha_album%29",
+   "quote": "this obscure set features flutist Prince Lasha in prime form"
+  },
+  {
+   "claim": "Herbie Hancock plays piano, with Cecil McBee on bass and Jimmy Lovelace on drums (Discogs credits).",
+   "source_url": "https://www.discogs.com/release/3603303",
+   "quote": "Herbie Hancock (Piano)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Inside_Story_%28Prince_Lasha_album%29",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/3603303",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Archival release: recorded 1965 in New York, first issued 1981 by Enja (a Munich label); leader US-based, so origin_country given as US. Wikipedia is the only non-Discogs source fetched; web search budget ran out.",
+ "pass": 1
+}

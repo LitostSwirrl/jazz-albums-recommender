@@ -1,0 +1,39 @@
+{
+  "master_id": 4016206,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bluenote.com confirms Zev Feldman, Bob Blumenthal liner notes, interviews with Roger Humphries, Randy Brecker, Alvin Queen and others."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Universal Music Canada page attributes the line to The New York Times and continues 'features personnel similar to that of his classic records of the era like The Cape Verdean Blues'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Blue Note announcement and UMG Canada release: Blue Note, October 24, 2025. Country inferred from Seattle recording and Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

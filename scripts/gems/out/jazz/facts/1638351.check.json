@@ -1,0 +1,18 @@
+{
+  "master_id": 1638351,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM page: recorded April 2012 at Auditorio RSI, Lugano."},
+    {"index": 1, "result": "pass", "detail": "ECM page: recorded in Lugano by Manfred Eicher; revisits classic Bley compositions."},
+    {"index": 2, "result": "pass", "detail": "ECM page: first new Carla Bley album to appear on ECM itself (previous on ECM-distributed WATT)."},
+    {"index": 3, "result": "pass", "detail": "Track list shows the three suites."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM 2287, released 09.09.2013. Recorded in Lugano, Switzerland; label is ECM (Munich). The page does not state that the leader is US-based, and the shortlist lists the release country as Germany, so US is unsupported by the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

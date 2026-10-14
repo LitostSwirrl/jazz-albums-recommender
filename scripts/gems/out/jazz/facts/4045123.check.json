@@ -1,0 +1,34 @@
+{
+  "master_id": 4045123,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM page: ECM 2860, 21.11.2025, recorded August 2024 at NRS Studios, Catskill, New York. Country inferred from recording location.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

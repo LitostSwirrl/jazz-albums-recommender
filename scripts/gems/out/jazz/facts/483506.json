@@ -1,0 +1,24 @@
+{
+  "master_id": 483506,
+  "artist": "Raul De Souza",
+  "title": "Colors",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1975,
+  "original_label": "Milestone",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Colors is listed as de Souza's 1975 album on Milestone.", "source_url": "https://en.wikipedia.org/wiki/Raul_de_Souza", "quote": "Colors (Milestone, 1975)"},
+    {"claim": "Colors, his earlier Milestone album, is available on CD in the Original Jazz Classics series from Fantasy Records.", "source_url": "https://en.wikipedia.org/wiki/Raul_de_Souza", "quote": "Colors, his earlier album for Milestone, is available on CD as part of the Original Jazz Classics series from Fantasy Records."},
+    {"claim": "Cannonball Adderley appears as guest soloist.", "source_url": "https://www.discogs.com/release/1253074", "quote": "Cannonball Adderley (Guest, Soloist)"},
+    {"claim": "Airto Moreira is credited as producer.", "source_url": "https://www.discogs.com/release/1253074", "quote": "Airto Moreira (Producer)"},
+    {"claim": "J.J. Johnson arranged and conducted the horns.", "source_url": "https://www.discogs.com/release/1253074", "quote": "J.J. Johnson (Arranged By [Horns], Conductor [Horns])"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Raul_de_Souza", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1253074", "type": "discogs"}
+  ],
+  "notes": "Only an artist-level Wikipedia page was available; web search budget was exhausted. De Souza was a Brazilian-born trombonist; origin_country is US because the album was first issued on the US label Milestone (Fantasy) with a US lineup; his place of residence in 1975 was not verified. Facts are thin; a second pass with an album-specific source is advisable.",
+  "pass": 1
+}

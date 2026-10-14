@@ -1,0 +1,39 @@
+{
+  "master_id": 211141,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Albumism: 'Recorded in 2000 at The Jazz Cafe in Camden, London'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Albumism header: 'Mr. Bongo (2001)'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Exclaim: 'recorded at London's Jazz Cafe in both 1998 and late 2000'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Exclaim: 'sharing classics such as \"Lazarus Man\" and \"Dancing Girl\" alongside new gems'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Albumism: 'a man happy to share the limelight with his band and basking in the warmth of the crowd's adoration.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Albumism: Mr. Bongo (2001). Recorded in London; Exclaim calls Callier Chicago-based, so UK is a judgment on the release; neither page states Mr Bongo's country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,26 @@
+{
+  "master_id": 446562,
+  "artist": "Elvin Jones",
+  "title": "And Then Again",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1965,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Studio album by drummer Elvin Jones, recorded in 1965 for Atlantic.", "source_url": "https://en.wikipedia.org/wiki/And_Then_Again", "quote": "And Then Again is a jazz album by drummer Elvin Jones recorded in 1965 and released on the Atlantic label."},
+    {"claim": "Jones leads a sextet with his brothers Thad on cornet and Hank on piano, plus trombonist J.J. Johnson, baritone saxophonist Charles Davis and bassist Art Davis.", "source_url": "https://en.wikipedia.org/wiki/And_Then_Again", "quote": "It features Jones in a sextet with his brothers Thad Jones on cornet and Hank Jones on piano"},
+    {"claim": "Don Friedman (piano) and Paul Chambers (bass) replace Hank Jones and Art Davis on three tracks, and Frank Wess is added on saxophone and flute.", "source_url": "https://en.wikipedia.org/wiki/And_Then_Again", "quote": "Pianist Don Friedman and bassist Paul Chambers replace Hank and Art on three tracks, and saxophonist Frank Wess is added."},
+    {"claim": "A period review (Asbury Park Press, Dec. 1965) credited arranger Melba Liston with six of the seven tracks and called her arrangements a good showcase for the soloists.", "source_url": "https://thejazztome.info/?p=4490", "quote": "she handled six of the seven tracks"},
+    {"claim": "The same review says the title tune is the only completely improvised piece.", "source_url": "https://thejazztome.info/?p=4490", "quote": "The title tune is the only completely improvised piece."},
+    {"claim": "The trombonist is J.J. Johnson, credited on the record under the name Hunt Peters.", "source_url": "https://thejazztome.info/?p=4490", "quote": "J.J. Johnson (as Hunt Peters)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/And_Then_Again", "type": "wikipedia"},
+    {"url": "https://thejazztome.info/?p=4490", "type": "other"},
+    {"url": "https://www.discogs.com/release/3029913", "type": "discogs"}
+  ],
+  "notes": "Recorded February 16 and March 18, 1965, New York City; Atlantic 1443; produced by Nesuhi Ertegun. Discogs credits the trombonist as Hunt Peters; Wikipedia and The Jazz Tome say J.J. Johnson.",
+  "pass": 1
+}

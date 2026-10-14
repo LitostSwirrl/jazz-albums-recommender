@@ -1,0 +1,20 @@
+{
+  "master_id": 254026,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "HighResAudio info text: Second album of Bay Area jazzy funk from the percussionist for the Headhunters band (page is the 2023 Craft remaster listing, Album-Release: 1977)."},
+    {"index": 1, "result": "pass", "detail": "Same text: Produced by Leon Ndugu Chancler, with Rodney Franklin, Ray Obiedo, Hadley Caliman, James Levi and others."},
+    {"index": 2, "result": "pass", "detail": "Same text: groove goes between uptempo slick funk, jazzier fusion tracks and a couple of spacious percussion based numbers."},
+    {"index": 3, "result": "pass", "detail": "Same text: the intro to Magic is ripe for sampling with a tight 70s groove."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: in the 1970s he founded Bill Summers & Summers Heat with a list of members."},
+    {"index": 5, "result": "pass", "detail": "Wikipedia lists Cayenne (Prestige, 1977) as the first of the group's seven albums 1977-1983 (which sits oddly with HighResAudio's 'second album', but that phrase may count a prior Summers release)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "HighResAudio: Album-Release 1977, Bay Area funk; Wikipedia: Cayenne (Prestige, 1977).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

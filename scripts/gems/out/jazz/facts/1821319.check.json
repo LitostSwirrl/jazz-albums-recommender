@@ -1,0 +1,19 @@
+{
+  "master_id": 1821319,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page body: recorded mid-2018 while Miles cared for his dying father (infobox says 2019, internal inconsistency on the page)."},
+    {"index": 1, "result": "pass", "detail": "Page: longtime collaborator Bill Frisell on guitar."},
+    {"index": 2, "result": "pass", "detail": "Page: Thom Jurek, 'polytonal modal music, blues, gospel, post-bop, and pop'."},
+    {"index": 3, "result": "pass", "detail": "Lead: final studio album, two years before his death in March 2022."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia personnel and Discogs credits (shortlist): Jason Moran, Piano."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Blue Note, released October 9, 2020; recorded in Denver and New York; Miles described as American. The page's lead misspells the artist as 'Rob Miles'.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

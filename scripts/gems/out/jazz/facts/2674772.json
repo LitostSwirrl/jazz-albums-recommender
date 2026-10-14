@@ -1,0 +1,24 @@
+{
+  "master_id": 2674772,
+  "artist": "Brad Mehldau",
+  "title": "Jacob's Ladder",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2022,
+  "original_label": "Nonesuch",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "It was recorded between April 2020 and January 2021, mainly at The Bunker Studios in Brooklyn and Power Sound Studios in Amsterdam.", "source_url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "quote": "mainly at The Bunker Studios, Brooklyn, and Power Sound Studios in Amsterdam"},
+    {"claim": "Mark Guiliana, Becca Stevens, Safia McKinney-Askeur and Timothy Hill contributed parts recorded elsewhere.", "source_url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "quote": "with contributions from Mark Guiliana, Becca Stevens, Safia McKinney-Askeur, and Timothy Hill recorded elsewhere"},
+    {"claim": "The record is built on progressive rock, with two three-part suites; Mehldau's name for it is that prog is the musical conduit.", "source_url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "quote": "The musical conduit on the record is prog."},
+    {"claim": "The book of Genesis story of Jacob's dream of a ladder to heaven is the inspiration for the album.", "source_url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "quote": "provides the inspirational thrust for the album"},
+    {"claim": "Of the two suites, one is Cogs in Cogs, based on a piece by Gentle Giant.", "source_url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "quote": "based on Gentle Giant's piece from their The Power and the Glory album"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Brad_Mehldau_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/master/2674772", "type": "discogs"}
+  ],
+  "notes": "Released March 18, 2022 on Nonesuch. Produced by Mehldau and John Davis. Mehldau was living in Amsterdam in this period; origin_country set to US (American leader, Nonesuch, Brooklyn studio), flag if a stricter reading is needed. Discogs release has no credits.",
+  "pass": 1
+}

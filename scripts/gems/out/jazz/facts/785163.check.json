@@ -1,0 +1,39 @@
+{
+  "master_id": 785163,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Blue Note page: live duo at 1990 Montreal International Jazz Festival (July 2 1990), Impulse!, announced Aug 2014 for September 30. Wikipedia: Impulse!, released September 30 2014. Country of release not stated; recorded in Canada.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,50 @@
+{
+  "master_id": 54298,
+  "artist": "Sonny Sharrock",
+  "title": "Guitar",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1986,
+  "original_label": "Enemy Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Sharrock recorded Guitar at RPM Sound Studios in New York City.",
+      "source_url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "quote": "recorded Guitar at RPM Sound Studios in New York City"
+    },
+    {
+      "claim": "It was released by Enemy Records in 1986.",
+      "source_url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "quote": "Guitar was released by Enemy Records"
+    },
+    {
+      "claim": "Robert Christgau ranked it eighth best of 1986.",
+      "source_url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "quote": "The album was named the eighth best of 1986 by rock critic Robert Christgau"
+    },
+    {
+      "claim": "John Fordham called it a terrifying exercise in abstract sounds, fragmented blues, feedback and slide guitar.",
+      "source_url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "quote": "sensational, terrifying exercise in abstract sounds, fragmented blues, feedback and slide-guitar splinterings"
+    },
+    {
+      "claim": "Sharrock was the sole instrumentalist on the album.",
+      "source_url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "quote": "As the sole instrumentalist for the project, Sharrock first recorded his performance"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_(Sonny_Sharrock_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1476090",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Producer credits (Bill Laswell, Sonny Sharrock) are in the Discogs credits. Quotes come from a fetch summary.",
+  "pass": 1
+}

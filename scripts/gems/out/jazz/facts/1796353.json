@@ -1,0 +1,45 @@
+{
+ "master_id": 1796353,
+ "artist": "Tigran Hamasyan",
+ "title": "The Call Within",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "AM",
+ "original_year": 2020,
+ "original_label": "Nonesuch",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Nonesuch's fourth recording from Hamasyan.",
+   "source_url": "https://www.nonesuch.com/albums/the-call-within",
+   "quote": "Nonesuch Records releases its fourth recording from pianist and composer Tigran Hamasyan."
+  },
+  {
+   "claim": "Recorded September 21-25, 2019 at the Evelyn & Mo Ostin Music Centre, UCLA Herb Alpert School of Music.",
+   "source_url": "https://www.nonesuch.com/albums/the-call-within",
+   "quote": "Recorded at Evelyn & Mo Ostin Music Centre at the UCLA Herb Alpert School of Music, September 21–25, 2019"
+  },
+  {
+   "claim": "Arthur Hnatek on drums.",
+   "source_url": "https://www.discogs.com/release/15837643",
+   "quote": "Arthur Hnatek (Drums)"
+  },
+  {
+   "claim": "Tosin Abasi guest on guitar.",
+   "source_url": "https://www.discogs.com/release/15837643",
+   "quote": "Tosin Abasi (Guitar)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.nonesuch.com/albums/the-call-within",
+   "type": "label"
+  },
+  {
+   "url": "https://www.discogs.com/release/15837643",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Nonesuch page read through WebFetch only; direct curl returns Access Denied, so quotes could not be re-checked against raw HTML and may fail the script. Release date August 28, 2020 per same page. Recorded in Los Angeles; Hamasyan Armenia-based, Nonesuch is US.",
+ "pass": 1
+}

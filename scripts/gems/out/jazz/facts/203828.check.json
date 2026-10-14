@@ -1,0 +1,18 @@
+{
+  "master_id": 203828,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: recorded in 1970 (December 14, 1970) and released on Prestige."},
+    {"index": 1, "result": "pass", "detail": "Page: Unterberger, 'a solid album that occasionally catches fire'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): Bernard Purdie, Drums."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits (shortlist): Rusty Bryant, Saxophone [Tenor]; also on Wikipedia."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Prestige PR 7796, 1971 per infobox. The page names no country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

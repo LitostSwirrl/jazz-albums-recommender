@@ -1,0 +1,44 @@
+{
+  "master_id": 253386,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "Forced Exposure returns HTTP 403 (WebFetch and curl). Cafe OTO independently says Incus Recordings, originally released 1974."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "page_unreachable",
+      "detail": "Forced Exposure returns HTTP 403."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Cafe OTO: Incus Recordings, originally released 1974; title track recorded at a house in Catford (south-east London).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

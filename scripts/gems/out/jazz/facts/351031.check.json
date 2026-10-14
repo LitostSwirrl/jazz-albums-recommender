@@ -1,0 +1,20 @@
+{
+  "master_id": 351031,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Sounds of Surprise: in 2011 the estate approved CDs/DVDs for the 40th anniversary; 'Live in Berlin 1975' featured the band's complete and unedited appearance at the Jazztage."},
+    {"index": 1, "result": "pass", "detail": "No Treble (March 8, 2011): estate releasing a comprehensive CD/DVD box set; 40th anniversary of the band's founding."},
+    {"index": 2, "result": "pass", "detail": "MusicWeb personnel list matches exactly."},
+    {"index": 3, "result": "pass", "detail": "No Treble states Johnson joined the year before, replacing Vitous."},
+    {"index": 4, "result": "pass", "detail": "MusicWeb: Berlin concert in 1975, the year before Jaco Pastorius joined."},
+    {"index": 5, "result": "pass", "detail": "MusicWeb lists the same four tracks for both CD and DVD."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year 2011: No Treble article dated March 8, 2011 on the estate release. Label: MusicWeb gives Art of Groove, MIG 80020. No page states the band's or release country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

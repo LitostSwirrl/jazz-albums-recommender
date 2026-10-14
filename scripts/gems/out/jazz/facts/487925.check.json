@@ -1,0 +1,18 @@
+{
+  "master_id": 487925,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia discography line: 'Cerebro magnetico (Warner Brazil, 1980)'."},
+    {"index": 1, "result": "pass", "detail": "Progarchives (Wayback copy) for Cerebro Magnetico: 'Studio Album, released in 1980'."},
+    {"index": 2, "result": "pass", "detail": "Progarchives line-up: 'Jovino Santos Neto / piano and harmonium', 'Alfredo Dias Gomes / drums'; Discogs credits agree."},
+    {"index": 3, "result": "pass", "detail": "lpr.com bio: 'iconic trilogy from the decade includes 1977's Slaves Mass, 1979's Zabumbe-bum-a, and 1980's Cerebro Magnetico'. 'Late-1970s' is the claim's framing; the page says 'from the decade'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia and Progarchives give 1980; Wikipedia gives Warner Brazil. Brazil follows from Warner Brazil.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

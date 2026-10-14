@@ -1,0 +1,44 @@
+{
+  "master_id": 2739860,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp credits: 'released August 4, 2022'; 'Andy Baxter - drums, guitar, bass, percussion, tenor saxophone, synthesizers, clarinet, piano'; 'Produced & mixed by Andrew Lee Baxter'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp about text: 'showcases the brilliant producer and multi-instrumentalist through his most thought-out and compelling songwriting, yet.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp: 'stand-out vocal performances on 2 of the tracks by singer, Aleh.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bandcamp listener Tom Colquhoun: 'Laconic and sun-spackled jazz ...'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Bandcamp credits: 'Deanna Wilhelm - flugel horn, trumpet; Jo Hunter - tenor saxophone'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Bandcamp credits: 'Mastered by Christian Obermayer at Strype Audio'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Bandcamp: released August 4, 2022 (the copyright line says 2021 KingUnderground); label KingUnderground; Robohands described as London, UK based.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

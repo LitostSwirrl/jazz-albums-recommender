@@ -1,0 +1,20 @@
+{
+  "master_id": 259321,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "jazzdisco: Hubbard, Joe Henderson, Bobby Hutcherson, Billy Childs, Larry Klein, Steve Houghton, Keystone Korner, with Fantasy F-9615 Keystone Bop (1982) listed."},
+    {"index": 1, "result": "pass", "detail": "jazzdisco lists Keystone Korner sessions November 27, 28 and 29, 1981 (Friday to Sunday); the page does not use the word 'weekend' but the dates fit, and the Sunday session is Nov 29."},
+    {"index": 2, "result": "pass", "detail": "jazzdisco: Nov 27, 1981 session lists Fantasy F-9615 with One Of Another Kind and 'Round Midnight; Nov 29 also lists F-9615 (The Littlest One Of All, Body And Soul)."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia page is for Keystone Bop: Sunday Night (Prestige CD, 1994 per the text), a different release; the claim is worded about the Sunday-night set and is accurate to that page."},
+    {"index": 4, "result": "fail", "detail": "The Yanow quote reviews the Prestige 1994 CD Keystone Bop: Sunday Night (page says 'released in this form by the Prestige label in 1994'), not the 1982 Fantasy LP Keystone Bop that this record is."},
+    {"index": 5, "result": "pass", "detail": "Discogs credits (shortlist): Ed Michel and Freddie Hubbard, Producer [Produced By]."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "jazzdisco: Fantasy F-9615, Freddie Hubbard - Keystone Bop 1982, recorded at Keystone Korner, San Francisco. Wikipedia's Sunday Night page infobox also says Released 1982 but its text says Prestige 1994.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

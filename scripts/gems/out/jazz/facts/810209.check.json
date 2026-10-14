@@ -1,0 +1,44 @@
+{
+  "master_id": 810209,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded Dec 23 1959 at Van Gelder Studio NJ; New Jazz NJLP 8248 released 1960 (infobox; the artist album list navigation shows 1959).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

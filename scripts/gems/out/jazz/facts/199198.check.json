@@ -1,0 +1,19 @@
+{
+  "master_id": 199198,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: in 1968 Palmieri recorded Latin Bugalu under Atlantic, also released in the United Kingdom."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: charanga band with flute and violins; switched to boogaloo by replacing the flute and violins with three trumpets and two trombones."},
+    {"index": 2, "result": "page_unreachable", "detail": "Amazon returned HTTP 500 on two attempts."},
+    {"index": 3, "result": "page_unreachable", "detail": "Amazon returned HTTP 500. Herbie Mann as producer matches Discogs credits (shortlist)."},
+    {"index": 4, "result": "page_unreachable", "detail": "Amazon returned HTTP 500."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia confirms 1968 and Atlantic. Country not stated (the UK release is mentioned as additional).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

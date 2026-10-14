@@ -1,0 +1,50 @@
+{
+  "master_id": 613093,
+  "artist": "Dave Holland",
+  "title": "Prism",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2013,
+  "original_label": "Dare2 Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Prism was recorded at Sear Sound in New York City.",
+      "source_url": "https://en.wikipedia.org/wiki/Prism_(Dave_Holland_album)",
+      "quote": "Sear Sound"
+    },
+    {
+      "claim": "It was released on Dare2 on 2 September 2013.",
+      "source_url": "https://en.wikipedia.org/wiki/Prism_(Dave_Holland_album)",
+      "quote": "The record was released via the Dare2 label on September 2, 2013."
+    },
+    {
+      "claim": "Craig Taborn plays piano and electric piano.",
+      "source_url": "https://en.wikipedia.org/wiki/Prism_(Dave_Holland_album)",
+      "quote": "Craig Taborn – piano, electric piano"
+    },
+    {
+      "claim": "The Guardian's John Fordham hears a louder, bluesier identity than Holland's other acoustic groups.",
+      "source_url": "https://en.wikipedia.org/wiki/Prism_(Dave_Holland_album)",
+      "quote": "reveal a considerably louder, bluesier identity than his other tight-knit acoustic outfits"
+    },
+    {
+      "claim": "Kevin Eubanks plays guitar on the album.",
+      "source_url": "https://www.discogs.com/release/4926961",
+      "quote": "Kevin Eubanks (Guitar)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prism_(Dave_Holland_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/4926961",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Holland is UK-born and US-based; Dare2 is his own US label (Okeh distribution). Wikipedia quotes come from a fetch summary.",
+  "pass": 1
+}

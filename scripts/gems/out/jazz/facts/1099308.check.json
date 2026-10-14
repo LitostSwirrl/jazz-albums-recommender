@@ -1,0 +1,18 @@
+{
+  "master_id": 1099308,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Jazzkaar page: Enhed (2013) first LP; 'In 2015 Ordet was released with 10 compositions'. 'Second album' is implied by the sequence and confirmed by the PopMatters discography."},
+    {"index": 1, "result": "pass", "detail": "PopMatters: Natten is the fifth album; Enhed (2013), Ordet (2015), Forsvinder (2016), Utopia (2019) precede it."},
+    {"index": 2, "result": "pass", "detail": "Jazzkaar page is a 2018 concert review; the sound description is about the duo live, not specifically Ordet."},
+    {"index": 3, "result": "pass", "detail": "Irie Ites: acoustic double-bass and keys duo from Copenhagen, seemingly rooted in jazz; McCoy plays Wurlitzer and pianos virtuously. The review is of the 2018 Inner Divinity EP and mentions Ordet only in passing."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Denmark/Copenhagen on Jazzkaar and Irie Ites; 2015 on Jazzkaar and PopMatters. Raske Plader appears on Irie Ites only as parent of Livity Music for the 2018 EP, not as the label of Ordet.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

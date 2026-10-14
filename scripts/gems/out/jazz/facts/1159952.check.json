@@ -1,0 +1,20 @@
+{
+  "master_id": 1159952,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Rough Trade page: 'Original soundtrack to a 1979 Japanese movie.'"},
+    {"index": 1, "result": "pass", "detail": "Rough Trade: Hozan Yamamoto invited to compose directly by producer Haruki Kadokawa."},
+    {"index": 2, "result": "pass", "detail": "Rough Trade: Kadokawa also hired keyboard player and producer Yu Imai as assistant producer."},
+    {"index": 3, "result": "pass", "detail": "Rough Trade: original soundtrack to Kosei Saito's 1979 mystery and suspense movie."},
+    {"index": 4, "result": "pass", "detail": "Rough Trade: ranges from lush atmospheric incidental music to disco and funk grooves, experimental nuggets, drum and flute workouts."},
+    {"index": 5, "result": "pass", "detail": "Shortlist credits for main release 5710425 include 榎本るみ, role Vocals."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered"
+  },
+  "field_details": "Rough Trade page is a Mr Bongo reissue listing about a Japanese film and Japanese artists; it gives no original album year or label. It says the soundtrack is for a 1979 film, so the 1978 year in the facts file should be checked against a source.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

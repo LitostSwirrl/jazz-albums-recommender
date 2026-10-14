@@ -1,0 +1,18 @@
+{
+  "master_id": 257256,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded live in Ludwigshafen on 14 October 2005, produced by Coleman and Michaela Deiss, released on Coleman's new Sound Grammar label."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: first new album in almost a decade, since the end of his relationship with Verve in the 1990s."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: at or near the top of virtually every jazz magazine poll at the end of 2006, including Downbeat and JazzTimes."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes David R. Adler of JazzTimes on the interlocking arco-pizzicato dance of bassists Tony Falanga and Greg Cohen."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 12 September 2006, label Sound Grammar. The page says the recording was made live in Ludwigshafen, Germany; it never states Coleman's nationality or the label's country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,44 @@
+{
+  "master_id": 354888,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Fetch output truncates after 'arranged by'; script check is verbatim with the name."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: '11 tracks full of funkiness orchestral \"french\"y style, in a blaxploitation vein'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Sofa Records: Label disques vogue, Year 1974, LDM.30262, pressing country France. Groove Collector: vogue, 1974, France.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

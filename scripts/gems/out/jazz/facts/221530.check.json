@@ -1,0 +1,18 @@
+{
+  "master_id": 221530,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: recorded in NYC, October 1980."},
+    {"index": 1, "result": "pass", "detail": "Page: Yanow, 'everyone wanted to play with McCoy Tyner! The powerful music lives up to its potential'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): Jack DeJohnette, Drums."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits (shortlist): Slide Hampton, Trombone."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Milestone; infobox and Tyner discography give 1981 (shortlist shows a 1982 release). Recorded in New York.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

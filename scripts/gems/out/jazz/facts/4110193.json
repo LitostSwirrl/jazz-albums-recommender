@@ -1,0 +1,44 @@
+{
+  "master_id": 4110193,
+  "artist": "Julian Lage",
+  "title": "Scenes From Above",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2026,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Studio album released by Blue Note on January 23, 2026.",
+      "source_url": "https://en.wikipedia.org/wiki/Scenes_from_Above",
+      "quote": "released by Blue Note Records on January 23, 2026."
+    },
+    {
+      "claim": "It presents Lage in a new quartet with John Medeski, Jorge Roeder and Kenny Wollesen, with Patrick Warren on additional keyboards and percussion.",
+      "source_url": "https://en.wikipedia.org/wiki/Scenes_from_Above",
+      "quote": "It features Lage in a new quartet with keyboardist"
+    },
+    {
+      "claim": "Lage initially wrote the songs in short sprints of about 20 minutes each.",
+      "source_url": "https://en.wikipedia.org/wiki/Scenes_from_Above",
+      "quote": "Lage initially wrote the songs in short sprints of each around 20 minutes."
+    },
+    {
+      "claim": "AllMusic's Thom Jurek, quoted on Wikipedia, says the album lacks the tension of its predecessor but that its collaborative dynamic is the point.",
+      "source_url": "https://en.wikipedia.org/wiki/Scenes_from_Above",
+      "quote": "lacks the tension of its predecessor, but that equally collaborative dynamic is the point"
+    },
+    {
+      "claim": "The Arts Desk's Sebastian Scotney, quoted on Wikipedia, calls it a very classy album.",
+      "source_url": "https://en.wikipedia.org/wiki/Scenes_from_Above",
+      "quote": "It is a very classy album indeed."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Scenes_from_Above", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/36145582", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded at Sear Sound, New York City; produced by Joe Henry (also credited on Discogs); Blue Note 216522 LP / 228648 CD. Wikipedia lists reviews from AllMusic, The Arts Desk (5/5), PopMatters (7/10) and Glide; only the Wikipedia page was fetched.",
+  "pass": 1
+}

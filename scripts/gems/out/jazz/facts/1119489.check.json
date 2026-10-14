@@ -1,0 +1,19 @@
+{
+  "master_id": 1119489,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM page: Recorded April-May 2016, Avatar Studios, New York."},
+    {"index": 1, "result": "pass", "detail": "ECM page: returns with a second album by his quartet featuring Marc Copland, Drew Gress and Joey Baron."},
+    {"index": 2, "result": "pass", "detail": "ECM page: a take on Miles Davis's Nardis done in the spirit of Bill Evans."},
+    {"index": 3, "result": "pass", "detail": "London Jazz News: 'As an album Up And Coming is an understated gem'."},
+    {"index": 4, "result": "fail", "detail": "Page says 'Abercrombie has said: ...' with the elastic-quality sentence and links an interview from 2015; it does not say he told the reviewer."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM page: recorded in New York, original release date 13.01.2017, ECM.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

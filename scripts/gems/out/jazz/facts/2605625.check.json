@@ -1,0 +1,39 @@
+{
+  "master_id": 2605625,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 13 tracks each recorded as a duet."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Audiophile Audition quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Ken Dryden AllMusic, quoted on Wikipedia."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Christian McBride, American bassist; released 8 Nov 2011 on Mack Avenue. Audiophile Audition confirms Mack Avenue.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

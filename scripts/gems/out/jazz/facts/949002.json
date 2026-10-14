@@ -1,0 +1,21 @@
+{
+  "master_id": 949002,
+  "artist": "Haruko (Haruko Kuwana)",
+  "title": "Million Stars",
+  "status": "reject",
+  "reject_reason": "Japanese Wikipedia files Haruko Kuwana under J-POP and describes the album only as her 1978 debut on Philips; no source calls it jazz, and the Discogs styles are City Pop, Disco, Funk and Soul.",
+  "origin_country": "JP",
+  "original_year": 1978,
+  "original_label": "Philips",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Haruko Kuwana debuted in 1978 with the Philips album Million Stars.", "source_url": "https://ja.wikipedia.org/wiki/桑名晴子", "quote": "アルバム『MILLION STARS』でデビュー"},
+    {"claim": "Japanese Wikipedia lists her genre as J-POP.", "source_url": "https://ja.wikipedia.org/wiki/桑名晴子", "quote": "ジャンル J-POP"}
+  ],
+  "sources": [
+    {"url": "https://ja.wikipedia.org/wiki/桑名晴子", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2895572", "type": "discogs"}
+  ],
+  "notes": "Discogs credits show Los Angeles and Honolulu session musicians (Bill Payne, Mackey Feary, Abraham Laboriel) on a Japanese Philips release; city pop / AOR rather than jazz. The ja.wikipedia discography gives April 1978, Philips S-7043, as her first original album. Search budget was exhausted, so no English-language review was looked for.",
+  "pass": 1
+}

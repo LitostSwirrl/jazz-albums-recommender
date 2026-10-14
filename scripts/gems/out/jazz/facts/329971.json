@@ -1,0 +1,50 @@
+{
+  "master_id": 329971,
+  "artist": "Compost",
+  "title": "Life Is Round",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1973,
+  "original_label": "Columbia",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Compost was an American jazz fusion band that released two albums for Columbia.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "was an American jazz fusion band that released two albums for Columbia"
+    },
+    {
+      "claim": "The second album also featured two guitarists, Roland Prince and Ed Finney.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "also featured Roland Prince and Ed Finney on guitar"
+    },
+    {
+      "claim": "After the second album Columbia released the band from its contract.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "After their second album the band was released from the contract with Columbia."
+    },
+    {
+      "claim": "DeJohnette described the band's mix as jazz, rock, soul and free-form, which he said made for good compost music.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "a potpourri of mixes of things: Jazz, rock, some soul and some free-form things"
+    },
+    {
+      "claim": "Both records were later reissued on CD.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "Both records were later rereleased in compact disc format"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1141213",
+      "type": "discogs"
+    }
+  ],
+  "notes": "No dedicated Wikipedia page for the album; facts come from the band page. Band page discography dates it 1973.",
+  "pass": 1
+}

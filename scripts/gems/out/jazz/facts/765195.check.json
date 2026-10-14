@@ -1,0 +1,39 @@
+{
+  "master_id": 765195,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Orrin Keepnews (Producer, Liner Notes) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: recorded March 30, 1969 at the Left Bank Jazz Society, Baltimore; released 1970; Milestone MSP 9027.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

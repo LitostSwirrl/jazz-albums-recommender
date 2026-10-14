@@ -1,0 +1,24 @@
+{
+  "master_id": 315835,
+  "artist": "Joki Freund Sextet",
+  "title": "Yogi Jazz",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "DE",
+  "original_year": 1964,
+  "original_label": "CBS",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "German Wikipedia's discography lists the sextet as Freund on tenor sax, Emil Mangelsdorff on alto sax and flute, Wolfgang Dauner on piano, Eberhard Weber and Karl Theodor Geier on bass and Peter Baumeister on drums.", "source_url": "https://de.wikipedia.org/wiki/Joki_Freund", "quote": "(mit J. Freund, ts; Emil Mangelsdorff , as, fl; Wolfgang Dauner , p; Eberhard Weber , b; Karl Theodor Geier , b; Peter Baumeister , dr)"},
+    {"claim": "German Wikipedia describes drummer Peter Baumeister as equally competent in post bop, for example with Joki Freund.", "source_url": "https://de.wikipedia.org/wiki/Peter_Baumeister", "quote": "gleichermaßen kompetent in Post Bop (z. B. bei Joki Freund)"},
+    {"claim": "German Wikipedia calls Freund a solid instrumentalist but more important as composer and above all arranger, quoting Berendt on his surprising sound combinations.", "source_url": "https://de.wikipedia.org/wiki/Joki_Freund", "quote": "bedeutender aber war er als Komponist und vor allem als Arrangeur"},
+    {"claim": "Freund was a member of the Hessischer Rundfunk jazz ensemble from its founding in 1958.", "source_url": "https://de.wikipedia.org/wiki/Joki_Freund", "quote": "1958 wurde er Mitglied der German All Stars, aus denen im gleichen Jahr das Jazz-Ensemble des Hessischen Rundfunks hervorging"}
+  ],
+  "sources": [
+    {"url": "https://de.wikipedia.org/wiki/Joki_Freund", "type": "wikipedia"},
+    {"url": "https://de.wikipedia.org/wiki/Peter_Baumeister", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1324451", "type": "discogs"}
+  ],
+  "notes": "Thin: no page about the album itself found. Conflict: German Wikipedia's Freund discography lists Yogi Jazz as Atelier Sawano AS 058, 1963, whereas Discogs master gives CBS 1964; and the Baumeister page also says 1963. Used Discogs 1964/CBS; verify before publishing. Web search budget ran out before more sources could be found. Discogs credits Horst Lippmann as producer, Dieter von Goetze as recording engineer.",
+  "pass": 1
+}

@@ -1,0 +1,20 @@
+{
+  "master_id": 3303505,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ecmreviews: Recorded August 2022 at Clubhouse Studio, Rhinebeck, NY; engineer Tyler McDiarmid; release date October 13, 2023."},
+    {"index": 1, "result": "pass", "detail": "Stereophile (read from cached raw page, WebFetch got 403): Archer 'the newest member of Scofield's trio'; Bill Stewart on drums."},
+    {"index": 2, "result": "pass", "detail": "Stereophile: 'Half the 14 tunes are Scofield originals'; Dylan melody, Neil Young's Old Man and the Grateful Dead's Uncle John's Band named as covers."},
+    {"index": 3, "result": "pass", "detail": "Stereophile: liner notes say he was 13 when the Byrds' Mr. Tambourine Man was a hit; in his musical subconscious ever since, 'so have' Old Man and Uncle John's Band."},
+    {"index": 4, "result": "pass", "detail": "Free Jazz Collective (Paul Acquaro): 'The trio format, I believe, is Scofield's calling'; 'the results are fantastic'."},
+    {"index": 5, "result": "pass", "detail": "ecmreviews: Nothing Is Forever dedicated to his son Evan Scofield, who died in 2013 at 26."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in Rhinebeck, NY; release October 13, 2023; ECM 2796/97.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

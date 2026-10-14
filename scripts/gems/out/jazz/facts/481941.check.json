@@ -1,0 +1,19 @@
+{
+  "master_id": 481941,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Plaid Room page: recorded Dec 29, 1978 at the Chateau d'Herouville with Rassinfosse, Brillinger, Markowitz; matches Discogs credits."},
+    {"index": 1, "result": "pass", "detail": "Plaid Room page: 'then mixed at Studios Davout on December 8, 1979'."},
+    {"index": 2, "result": "fail", "detail": "Quote is on the page, but the page is a Plaid Room Records (Cincinnati shop) listing for the Diggers Factory reissue; the claim attributes the wording to 'the reissue label', which the page does not say. Reword as a shop listing."},
+    {"index": 3, "result": "pass", "detail": "Same page: Chateau d'Herouville 'also hosted artists such as David Bowie and Pink Floyd'."},
+    {"index": 4, "result": "pass", "detail": "The 'In' Groove listing: 'Out of print on vinyl since 1980'; page footer 2026."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered"
+  },
+  "field_details": "France follows from recording at Chateau d'Herouville and mixing at Studios Davout. Neither page gives the first-issue year or label: mixed Dec 8, 1979, and Plaid Room says 'not reissued on vinyl since 1980' while The 'In' Groove says 'out of print on vinyl since 1980', so first issue could be 1979 or 1980. All Life is not named on either page (reissue labels are Diggers Factory / Dreyfus Jazz).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

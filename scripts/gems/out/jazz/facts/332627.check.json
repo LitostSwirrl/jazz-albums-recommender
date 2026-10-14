@@ -1,0 +1,18 @@
+{
+  "master_id": 332627,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: 'recorded for the Prestige label in 1972'."},
+    {"index": 1, "result": "pass", "detail": "'The Allmusic site awarded the album 4 stars.'"},
+    {"index": 2, "result": "pass", "detail": "Discogs credit in shortlist: Rusty Bryant, Saxophone [Alto, Tenor]."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: Khalid Moss, Electric Piano, Organ (Wikipedia spells Kenneth Moss)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year: Wikipedia infobox says Released 1972 (recorded July 17, 1972, Van Gelder Studio, Englewood Cliffs NJ, PR 10053); facts file says 1973 (Discogs master). Country: recorded in New Jersey. Label: Prestige.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

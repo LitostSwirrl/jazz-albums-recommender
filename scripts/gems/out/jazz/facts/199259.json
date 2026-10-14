@@ -1,0 +1,23 @@
+{
+  "master_id": 199259,
+  "artist": "Don Cherry",
+  "title": "Live In Ankara",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "unknown",
+  "original_year": 1978,
+  "original_label": "Sonet",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The concert was recorded in November 1969 at the US Embassy in Ankara, Turkey, and issued on LP by Sonet in 1978.", "source_url": "https://en.wikipedia.org/wiki/Live_Ankara", "quote": "It was recorded in November 1969 at the US Embassy in Ankara, Turkey, and was released on LP in 1978 by Sonet Records"},
+    {"claim": "Cherry plays with three Turkish musicians.", "source_url": "https://en.wikipedia.org/wiki/Live_Ankara", "quote": "Cherry is joined by three Turkish musicians"},
+    {"claim": "The program blends Cherry originals with Turkish folk material arranged by trumpeter Maffy Falay.", "source_url": "https://en.wikipedia.org/wiki/Live_Ankara", "quote": "The bulk of the recording consists of a blend of Cherry originals and Turkish folk material arranged by Turkish jazz trumpeter Maffy Falay"},
+    {"claim": "Writer Daniel Spicer, quoted by Wikipedia, describes Cherry's cornet and Irfan Sümer's tenor sax picking out ancient melodies.", "source_url": "https://en.wikipedia.org/wiki/Live_Ankara", "quote": "Cherry's stark, vulnerable cornet and Sümer's throaty tenor sax pick out ancient melodies"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Live_Ankara", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2012543", "type": "discogs"}
+  ],
+  "notes": "Archival release first issued 1978 (Sonet SNTF 669, producer Keith Knox); recorded November 23, 1969 at the US Embassy, Ankara, per Wikipedia infobox (Wikipedia's Don Cherry discography gives 1969-1970). origin_country left unknown: recorded in Turkey, released by Sonet, and no fetched source states where Cherry was based or where the LP first appeared. Wikipedia also cites AllMusic (Steve Huey) and the Penguin Guide. Only Wikipedia as written source.",
+  "pass": 1
+}

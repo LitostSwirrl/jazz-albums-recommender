@@ -1,0 +1,22 @@
+{
+  "master_id": 394215,
+  "artist": "Shining",
+  "title": "Live Blackjazz",
+  "status": "reject",
+  "reject_reason": "Wikipedia lists its genres only as avant-garde, extreme, alternative, industrial and progressive metal; Discogs leads with Black Metal. It is a metal live album, though led by saxophonist Jorgen Munkeby and reviewed at All About Jazz.",
+  "origin_country": "NO",
+  "original_year": 2011,
+  "original_label": "Indie Recordings",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Live album by the Norwegian band Shining, released November 11, 2011 through Universal/Indie Recordings.", "source_url": "https://en.wikipedia.org/wiki/Live_Blackjazz", "quote": "released through Universal/ Indie Recordings on November 11, 2011"},
+    {"claim": "Wikipedia gives its genres as avant-garde metal, extreme metal, alternative metal, industrial metal and progressive metal.", "source_url": "https://en.wikipedia.org/wiki/Live_Blackjazz", "quote": "Genres Avant-garde metal , extreme metal , alternative metal , industrial metal , progressive metal"},
+    {"claim": "All About Jazz's John Kelman said the band's references are more Albert Ayler than Accept.", "source_url": "https://en.wikipedia.org/wiki/Live_Blackjazz", "quote": "more Albert Ayler than Accept"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Live_Blackjazz", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3243763", "type": "discogs"}
+  ],
+  "notes": "Rejected on genre. If the site accepts jazz-adjacent metal, facts above are usable. Live album culling five tracks from Blackjazz plus tracks from Grindstone and In the Kingdom of Kitsch (Wikipedia).",
+  "pass": 1
+}

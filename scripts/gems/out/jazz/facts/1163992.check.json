@@ -1,0 +1,19 @@
+{
+  "master_id": 1163992,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Jazzline essay: 'just five pieces for 100 minutes'; track list has five tracks."},
+    {"index": 1, "result": "pass", "detail": "Essay by Michael Laages: 'Baker's music is crystal clear, powerful, compact and focused.'"},
+    {"index": 2, "result": "pass", "detail": "Essay: Phil Markovitz from New York on piano and Belgian bassist Jean-Louis Rassinfosse accompanied Baker on the tour; credits spell Markowitz."},
+    {"index": 3, "result": "pass", "detail": "Essay: percussionist Charlie Rice was also one of the youngsters; credits list him on drums."},
+    {"index": 4, "result": "pass", "detail": "Essay: 'two true highlights: Black eyes by Wayne Shorter and Broken Wing by Richie Beirach'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Jazzline page: Jazzline N 77038, recorded April 2nd, 1979 at Onkel Po's, Hamburg, Germany, recorded by NDR Hamburg. No release year (2017) on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

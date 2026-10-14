@@ -1,0 +1,49 @@
+{
+  "master_id": 233061,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credits: Mal Waldron, Piano."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Discogs credits: Eckart Rahn, Producer, Liner Notes."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Key Recordings lists \"Swinging Macedonia (Philips 1967)\"; the same page biography dates it 1966."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: \"In 1966, Gojkovic recorded in Cologne his album Swinging Macedonia\" and discography \"Philips (Germany), 1966\". SDBAN dates it 1966. World of Jazz gives 1967 in Key Recordings but 1966 in the biography. Only Discogs and one World of Jazz line support 1967 (recording vs release year unresolved).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

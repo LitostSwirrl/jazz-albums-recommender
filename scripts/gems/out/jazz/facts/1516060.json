@@ -1,0 +1,50 @@
+{
+  "master_id": 1516060,
+  "artist": "Branford Marsalis Quartet",
+  "title": "The Secret Between The Shadow And The Soul",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 2019,
+  "original_label": "Marsalis Music",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is a live album by the Branford Marsalis Quartet, recorded in Australia in May 2018.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Secret_Between_the_Shadow_and_the_Soul",
+      "quote": "recorded in Australia in May 2018"
+    },
+    {
+      "claim": "The album received a Grammy nomination for Best Jazz Instrumental Album.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Secret_Between_the_Shadow_and_the_Soul",
+      "quote": "The album received a Grammy Award nomination for Best Jazz Instrumental Album"
+    },
+    {
+      "claim": "Eric Revis played bass.",
+      "source_url": "https://www.discogs.com/release/13325182",
+      "quote": "Eric Revis (Bass)"
+    },
+    {
+      "claim": "Justin Faulkner played drums.",
+      "source_url": "https://www.discogs.com/release/13325182",
+      "quote": "Justin Faulkner (Drums)"
+    },
+    {
+      "claim": "Joey Calderazzo played piano.",
+      "source_url": "https://www.discogs.com/release/13325182",
+      "quote": "Joey Calderazzo (Piano)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Secret_Between_the_Shadow_and_the_Soul",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/13325182",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Live album issued as a record, so counted as original. Wikipedia article is a stub.",
+  "reject_reason": null,
+  "pass": 1
+}

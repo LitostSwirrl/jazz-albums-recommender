@@ -1,0 +1,19 @@
+{
+  "master_id": 3832518,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Resonance: never-before-released recording captured live at the Blue Morocco jazz club in the Bronx, NY in 1967."},
+    {"index": 1, "result": "pass", "detail": "Resonance: transferred from the original tape reels recorded by engineer Bernard Drayton."},
+    {"index": 2, "result": "pass", "detail": "Audiophile Audition: Drayton engineered the live Monday night recording for WLIB, a local 24 hour jazz station."},
+    {"index": 3, "result": "pass", "detail": "Audiophile Audition: master tapes under wraps for nearly 60 years."},
+    {"index": 4, "result": "pass", "detail": "Audiophile Audition personnel list matches."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in the Bronx, NY; Resonance page lists release date April 18, 2025 (CD HCD-2073), review gives LP HLP-9073 for Record Store Day April 12, 2025. Label Resonance Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,23 @@
+{
+  "master_id": 759147,
+  "artist": "Barney Kessel",
+  "title": "Soaring",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1977,
+  "original_label": "Concord Jazz",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Soaring was recorded in August 1976 for Concord, with Monty Budwig on bass and Jake Hanna on drums.", "source_url": "https://www.allaboutjazz.com/tag-soaring", "quote": "Recorded in August 1976 for Concord, the guitarist was backed by Monty Budwig on bass and Jake Hanna on drums."},
+    {"claim": "An All About Jazz piece calls the record perfect in every way.", "source_url": "https://www.allaboutjazz.com/tag-soaring", "quote": "The entire record is perfect in every way."},
+    {"claim": "All About Jazz lists the album as a 1977 release on the Concord label.", "source_url": "https://www.allaboutjazz.com/tag-soaring", "quote": "Soaring By Barney Kessel Label: Concord Music Group Released: 1977"},
+    {"claim": "Discogs credits Carl E. Jefferson as producer.", "source_url": "https://www.discogs.com/release/6311264", "quote": "Carl E. Jefferson (Producer)"}
+  ],
+  "sources": [
+    {"url": "https://www.allaboutjazz.com/tag-soaring", "type": "press"},
+    {"url": "https://www.discogs.com/release/6311264", "type": "discogs"}
+  ],
+  "notes": "The All About Jazz source is a search/tag results page whose text includes an article snippet (headed 'Recording Perfection: Barney Kessel') plus album-listing rows; the full article was not fetched. Wikipedia has no article for this album (404). AAJ also lists two unrelated albums titled Soaring (Dan Siegel, 1982; another 1973). Recorded August 1976, issued 1977 as Concord CJ-33 per search snippets (not independently fetched).",
+  "pass": 1
+}

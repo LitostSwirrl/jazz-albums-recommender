@@ -1,0 +1,24 @@
+{
+  "master_id": 913722,
+  "artist": "Brad Mehldau",
+  "title": "10 Years Solo Live",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2015,
+  "original_label": "Nonesuch",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "It gathers solo piano tracks from 19 concerts in Europe between 2004 and 2014.", "source_url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "quote": "It contains solo piano tracks from 19 concerts in Europe during the period 2004–2014."},
+    {"claim": "Mehldau sequenced the set himself as a story from beginning to end.", "source_url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "quote": "the order of songs is not arbitrary, and I have tried to tell a story from beginning to end in the way I've sequenced it."},
+    {"claim": "It first came out as a box of eight LPs on October 16, 2015.", "source_url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "quote": "The original release, of a collection of eight LPs, was on October 16, 2015."},
+    {"claim": "The New York Times's Nate Chinen wrote that it holds some of the most impressive pianism Mehldau has put on record.", "source_url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "quote": "contains some of the most impressive pianism Mr. Mehldau has captured on record."},
+    {"claim": "All About Jazz's Nenad Georgievski said it does not feel like a compilation of selected performances.", "source_url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "quote": "doesn't feel like a compilation of selected performances put together"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/10_Years_Solo_Live", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/7646819", "type": "discogs"}
+  ],
+  "notes": "Judgment call on is_original_album: material is selected from 19 European concerts (2004-2014), compiled and sequenced by Mehldau as a single release on Nonesuch (Oct 2015); no source says the tracks were issued earlier. Treated as a live album, not a best-of. Reviewer may overrule.",
+  "pass": 1
+}

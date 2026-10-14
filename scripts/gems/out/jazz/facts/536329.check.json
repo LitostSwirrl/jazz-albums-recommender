@@ -1,0 +1,20 @@
+{
+  "master_id": 536329,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "DeSouteiro blog: Magic Moment 'had been originally intended for release on Lorimar Records, a small company created by German producer Eckhart Rahn'."},
+    {"index": 1, "result": "pass", "detail": "Blog: 'at the time of the album release, Lorimar broke up. Eckhart offered Magic Moment to CBS, Inc. and they accepted to release it'."},
+    {"index": 2, "result": "pass", "detail": "Blog (posted by Arnaldo DeSouteiro): Magic Moment and Carioca 'both failed commercially because they were fusion-oriented projects in a time that Wynton Marsalis' retro power was rising'."},
+    {"index": 3, "result": "pass", "detail": "Blog: 'Magic Moment got a good review on Cash Box'."},
+    {"index": 4, "result": "pass", "detail": "Dicionario Cravo Albin discography: '1982 CBS LP Magic moment'."},
+    {"index": 5, "result": "pass", "detail": "Discogs credits in shortlist: Ivan Conti, Drums; Lincoln Olivetti, Keyboards/Piano/Synthesizer."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "1982 and CBS/Columbia are confirmed. No page says in which country the album first came out: the blog's account (Columbia US executives, Cash Box, Record World) points to the US Columbia issue, the Dicionario lists a 1982 CBS LP in a Brazilian dictionary, and the shortlist country is US (FC 37929). The facts say Brazil.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

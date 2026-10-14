@@ -1,0 +1,44 @@
+{
+  "master_id": 433625,
+  "artist": "Bill Evans",
+  "title": "Unknown Session",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1983,
+  "original_label": "Riverside (Victor Japan)",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The August 1962 Riverside session was shelved and first appeared as the standalone Japanese album Unknown Session in 1983; Milestone later reissued it in the West as Loose Blues.",
+      "source_url": "https://en.wikipedia.org/wiki/Loose_Blues",
+      "quote": "The recordings were released as their own standalone album – Unknown Session – by Riverside in Japan, 1983."
+    },
+    {
+      "claim": "Riverside dropped the project mostly because of its forthcoming bankruptcy and pressure from Verve producer Creed Taylor, who wanted Evans on Verve.",
+      "source_url": "https://en.wikipedia.org/wiki/Loose_Blues",
+      "quote": "the pressures of Verve producer"
+    },
+    {
+      "claim": "Producer Orrin Keepnews could not find the master reels at first; he later found them stored in poorly marked tape boxes.",
+      "source_url": "https://en.wikipedia.org/wiki/Loose_Blues",
+      "quote": "stored in poorly marked tape boxes"
+    },
+    {
+      "claim": "AllMusic's Scott Yanow (quoted on Wikipedia) says none of the sidemen knew the complex numbers and the results were shelved, but the music was better than first thought; he regrets Evans and Sims never recorded together again.",
+      "source_url": "https://en.wikipedia.org/wiki/Loose_Blues",
+      "quote": "none of the sidemen were familiar with the often complex numbers"
+    },
+    {
+      "claim": "Lineup: Bill Evans on piano with Zoot Sims on tenor, Jim Hall on guitar, Ron Carter on bass and Philly Joe Jones on drums.",
+      "source_url": "https://www.discogs.com/release/2496581",
+      "quote": "Zoot Sims (Tenor Saxophone)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Loose_Blues", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2496581", "type": "discogs"}
+  ],
+  "notes": "The Discogs entry 'Unknown Session' is the Japanese Riverside/Victor 1983 issue of the album known in the West as Loose Blues (Wikipedia infobox title 'Loose Bloose'), recorded August 21-22, 1962 at Nola Penthouse Sound Studios, New York City, produced by Orrin Keepnews. Wikipedia also says the recordings were released in 1982 as part of The 'Interplay' Sessions; Wikipedia's infobox gives 1983 for the Milestone album. Archival release of complete sessions, so counted as original; writers should use the title Loose Blues for the Western release.",
+  "pass": 1
+}

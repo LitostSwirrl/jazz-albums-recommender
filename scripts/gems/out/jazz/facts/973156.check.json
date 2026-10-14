@@ -1,0 +1,39 @@
+{
+  "master_id": 973156,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Resonance: 'these studio and live recordings from 1964 and 1965 were made for French radio and never before issued.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Resonance: 'While in France, Young recorded at the ORTF Studios in Paris'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Resonance: 'Musicians featured on these recordings include trumpet legend Woody Shaw'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Resonance: 'Tracks include an over 20-minute version of Zoltan, Beyond All Limits from the classic Unity album'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Franco Manzecchi, Drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Resonance page: 'Resonance Records presents' the release; Young grew up around Newark. Page gives no release year (only '1964 and 1965' recordings).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

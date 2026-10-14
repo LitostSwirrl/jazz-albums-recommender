@@ -1,0 +1,39 @@
+{
+  "master_id": 968013,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Masada (band) page: 'From 1994 the group released ten studio albums on the Japanese DIW label, each titled after a letter of the Hebrew alphabet'; the page's studio-album list includes this title."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page quotes Zorn: 'The idea is to put Ornette Coleman and the Jewish scales together.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: Zorn used Hebrew titles with melodic themes and structures reminiscent of klezmer."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "John Zorn discography page lists 'Yod (1998)' under With Masada."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits for the main release list Zorn alto sax, Dave Douglas trumpet, Greg Cohen bass, Joey Baron drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "original_year: the Masada (band) page, cited in facts 0-2, lists 'Masada: Yod (DIW, 1997)'; the John Zorn discography page lists 'Yod (1998)' and the Discogs master year is 1998. Sources conflict. original_label DIW confirmed by Masada page ('Japanese DIW label'). origin_country: pages call Zorn an American saxophonist and DIW a Japanese label; recording country not stated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 5
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 4044550,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Milan page headline dated April 11, 2025: OUT NOW, full-length soundtracks."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credit matches shortlist: Miles Mosley, Bass."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Milan Records, April 11, 2025 (Sony Music Masterworks imprint). Neither page states a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

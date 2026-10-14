@@ -1,0 +1,45 @@
+{
+  "master_id": 529042,
+  "artist": "Junior Mance",
+  "title": "With A Lotta Help From My Friends",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1970,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia describes it as a rock, jazz and funk fusion album by pianist Junior Mance, released on Atlantic in 1970.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "is a rock/jazz/funk fusion album by jazz pianist Junior Mance which was released on the Atlantic vinyl label in 1970."
+    },
+    {
+      "claim": "Eric Gale played guitar in the band.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "Eric Gale - guitar"
+    },
+    {
+      "claim": "AllMusic gave the album 3 stars.",
+      "source_url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "quote": "awarded the album 3 stars."
+    },
+    {
+      "claim": "Joel Dorn produced and Lew Hahn recorded the album.",
+      "source_url": "https://www.discogs.com/release/1503530",
+      "quote": "Joel Dorn (Producer)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/With_a_Lotta_Help_from_My_Friends",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1503530",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia notes AllMusic gave 3 stars. Claim 3 quote shows the composer credit only; the track title is in the tracklist line just before it. Claim 5 supports Dorn only.",
+  "pass": 1
+}

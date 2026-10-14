@@ -1,0 +1,18 @@
+{
+  "master_id": 233262,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded on June 11, 1964 in a Paris studio for radio broadcast."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: prior to that day Dolphy had not recorded with either Donald Byrd or Nathan Davis."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: features the first recorded appearance of the Dolphy composition Springtime."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes Scott Yanow (AllMusic): Eric Dolphy collectors will have to get this gem."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released 1988 in Europe by West Wind (Japan: DIW as Last Recordings); recorded in a Paris studio; Dolphy is 'American musician'. The page supports US only as the artist's nationality; it states the release and recording were European, so US is not the release or recording country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

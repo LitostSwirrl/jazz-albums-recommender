@@ -1,0 +1,39 @@
+{
+  "master_id": 407689,
+  "artist": "'Big' John Patton",
+  "title": "'The Way I Feel'",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1964,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded in 1964 and released on Blue Note.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Way_I_Feel_(John_Patton_album)",
+      "quote": "recorded in 1964 and released on the Blue Note label"
+    },
+    {
+      "claim": "The AllMusic reviewer finds fine moments and enjoyable work from Green and Patton, though a slight disappointment after its two predecessors.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Way_I_Feel_(John_Patton_album)",
+      "quote": "There are several fine moments on the record, and Green and Patton are typically enjoyable"
+    },
+    {
+      "claim": "Quintet date with guitarist Grant Green, trumpeter Richard Williams and Fred Jackson on tenor and baritone.",
+      "source_url": "https://www.discogs.com/release/3391134",
+      "quote": "Richard Williams (Trumpet)"
+    },
+    {
+      "claim": "Grant Green is the guitarist.",
+      "source_url": "https://www.discogs.com/release/3391134",
+      "quote": "Grant Green (Guitar)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/The_Way_I_Feel_(John_Patton_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3391134", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded June 19, 1964 at Van Gelder Studio, Englewood Cliffs, NJ; Blue Note BST 84174; producer Alfred Lion; followed Blue John (1963) and preceded Oh Baby! (1965). The AllMusic review (Stephen Thomas Erlewine, 3 stars) is quoted only via Wikipedia. Duke Pearson wrote the liner notes (Discogs).",
+  "pass": 1
+}

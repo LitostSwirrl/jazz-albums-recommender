@@ -1,0 +1,20 @@
+{
+ "master_id": 829543,
+ "artist": "Agustin Pereyra Lucena",
+ "title": "Ese Dia Va A Llegar",
+ "status": "unsourced",
+ "reject_reason": null,
+ "origin_country": "AR",
+ "original_year": 1975,
+ "original_label": "Cabal",
+ "is_original_album": true,
+ "facts": [],
+ "sources": [
+  {
+   "url": "https://www.discogs.com/release/5495604",
+   "type": "discogs"
+  }
+ ],
+ "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetch attempts failed: Bandcamp pages (bongojoe/lecl4ir/agustinpereyralucena) are JavaScript-only and return no album text; bongojoe.ch has no release page; no English, French or Spanish Wikipedia article exists. Needs a retry with search available.",
+ "pass": 1
+}

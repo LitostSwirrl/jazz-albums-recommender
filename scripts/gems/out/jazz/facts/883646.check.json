@@ -1,0 +1,39 @@
+{
+  "master_id": 883646,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says only 'at Tonic in September 2003'; New York comes from the History line 'in New York at the Knitting Factory (1993) and at Tonic (2001)'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Marc Ribot (Guitar) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Discography: 50th Birthday Celebration Volume 4 (Tzadik, 2004). Title 50⁴ does not appear on Wikipedia; equivalence rests on the shared lineup, label and year (Discogs lists the same lineup and Tzadik 2004).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

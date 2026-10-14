@@ -1,0 +1,39 @@
+{
+  "master_id": 483506,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Cannonball Adderley (Guest, Soloist) is in the Discogs credits."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Airto Moreira (Producer) is in the Discogs credits."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "J.J. Johnson (Arranged By [Horns], Conductor [Horns]) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Colors (Milestone, 1975); de Souza born in Rio de Janeiro; page does not say where the album was made.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

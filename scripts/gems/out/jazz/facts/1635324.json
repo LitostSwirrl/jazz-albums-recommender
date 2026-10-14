@@ -1,0 +1,39 @@
+{
+  "master_id": 1635324,
+  "artist": "Miles Davis",
+  "title": "The Lost Quintet",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2019,
+  "original_label": "Sleepy Night Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The recording comes from a 1969 radio broadcast from Rotterdam.",
+      "source_url": "https://jazzjournal.co.uk/2019/11/08/miles-davis-the-lost-quintet/",
+      "quote": "This comes from a broadcast from Rotterdam in 1969."
+    },
+    {
+      "claim": "Jazz Journal's reviewer notes the quintet had been with Miles almost a year and that about 20 full concerts by this group were recorded, so 'lost' is a stretch.",
+      "source_url": "https://jazzjournal.co.uk/2019/11/08/miles-davis-the-lost-quintet/",
+      "quote": "it was from one of about 20 full concerts recorded by the quintet"
+    },
+    {
+      "claim": "The reviewer hears the music as noisy and garrulous, with constant bustle and unbroken improvisation.",
+      "source_url": "https://jazzjournal.co.uk/2019/11/08/miles-davis-the-lost-quintet/",
+      "quote": "The result is constant bustle, unbroken improvisations"
+    },
+    {
+      "claim": "Personnel: Miles Davis, Wayne Shorter, Chick Corea, Dave Holland and Jack DeJohnette; Sleepy Night Records SNRCD013.",
+      "source_url": "https://jazzjournal.co.uk/2019/11/08/miles-davis-the-lost-quintet/",
+      "quote": "Davis (t); Wayne Shorter (s); Chick Corea (kyb); Dave Holland (b); Jack DeJohnette (d). Rotterdam, 1969."
+    }
+  ],
+  "sources": [
+    {"url": "https://jazzjournal.co.uk/2019/11/08/miles-davis-the-lost-quintet/", "type": "press"},
+    {"url": "https://www.discogs.com/release/14355915", "type": "discogs"}
+  ],
+  "notes": "Archival live broadcast first issued as a record in 2019 on Sleepy Night Records (SNRCD013); the Jazz Journal review says the quintet's concerts were recorded for sources other than Columbia, so this appears to be a non-Columbia release. Provenance caveat: a WebSearch summary of a Jazzwise page (not fetched, connection reset) places the tracks in a Milan 26 October 1969 show and says they may overlap Sony's 2012 Bootleg Series; other listings give Rotterdam. Writers should say 'a 1969 European broadcast' unless the date is resolved. Origin country US reflects the leader; recording was made in the Netherlands.",
+  "pass": 1
+}

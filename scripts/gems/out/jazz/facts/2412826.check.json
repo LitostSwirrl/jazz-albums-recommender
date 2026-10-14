@@ -1,0 +1,21 @@
+{
+  "master_id": 2412826,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Soundohm: documents a very special concert recorded at the Manchester venue during lockdown."},
+    {"index": 1, "result": "pass", "detail": "Soundohm: On November 25th 2020 Halsall took his band into Halle St Peter's, Manchester."},
+    {"index": 2, "result": "pass", "detail": "Soundohm: concert recording in aid of the charity Mind."},
+    {"index": 3, "result": "pass", "detail": "Soundohm: streamed on January 21st 2021 to a global audience in the thousands; also recorded for posterity."},
+    {"index": 4, "result": "pass", "detail": "Soundohm: studio album Salute to the Sun released November 2020 marked the debut of his new band; 'revisits' is the extractor's gloss, the page presents the live set as the concert of that band."},
+    {"index": 5, "result": "pass", "detail": "Soundohm: first album since 2015's Into Forever."},
+    {"index": 6, "result": "pass", "detail": "Discogs credits (shortlist): Maddie Herbert, Harp."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Soundohm: Label Gondwana Records, GONDLP047, Year: 2021; Manchester recording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

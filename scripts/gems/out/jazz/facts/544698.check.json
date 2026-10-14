@@ -1,0 +1,34 @@
+{
+  "master_id": 544698,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: Munich, 27 Oct 1965."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Personnel matches."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: Al Campbell AllMusic, 4 stars."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Track listing 19:39."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released 1967 on Prestige. Page does not state country (recorded in Munich).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

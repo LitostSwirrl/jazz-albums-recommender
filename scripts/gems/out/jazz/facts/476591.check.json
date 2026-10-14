@@ -1,0 +1,19 @@
+{
+  "master_id": 476591,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'Sweet Thing is the fifth album by jazz saxophonist Boney James, released in 1997.'"},
+    {"index": 1, "result": "pass", "detail": "Encyclopedia.com: former Rufus guitarist Tony Maiden on the title cut, a Chaka Khan original."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia personnel: 'Tony Maiden - guitars (4, 5), vocals (4)'."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia: 'I Still Dream' (track 8) features Al Jarreau; personnel 'Al Jarreau - vocals (8)'."},
+    {"index": 4, "result": "pass", "detail": "Encyclopedia.com states this sentence verbatim."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released May 27, 1997, label Warner Bros., recorded at studios in Burbank, Sherman Oaks, Hollywood, North Hollywood, California.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

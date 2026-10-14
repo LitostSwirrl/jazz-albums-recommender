@@ -1,0 +1,34 @@
+{
+  "master_id": 456922,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted"
+  },
+  "field_details": "Wikipedia: eighth studio album, June 22, 2004, recorded in California and Ithaca NY (no country stated); infobox label Arista. JazzUSA review header reads '(RCA - 2004)' and shortlist labels list Bluebird/BMG/RCA Victor Group, so the sources disagree on the original label and Arista is not corroborated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

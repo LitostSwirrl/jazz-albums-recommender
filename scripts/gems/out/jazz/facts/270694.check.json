@@ -1,0 +1,39 @@
+{
+  "master_id": 270694,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page names My Funny Valentine, Round Midnight, Conception as regular features."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page says Haden and Higgins worked together sporadically from the late 1950s and both were in Ornette Coleman's band."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: released 1989 on the Italian Soul Note label; recorded at CMC Studio in Rome. Page does not say US; recording and label are Italian.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

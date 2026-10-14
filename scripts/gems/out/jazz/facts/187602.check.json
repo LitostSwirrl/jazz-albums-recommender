@@ -1,0 +1,18 @@
+{
+  "master_id": 187602,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: American jazz pianist Ahmad Jamal, recorded in 1976, released on 20th Century."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: producer Ahmad Jamal under the supervision of Paul Gayten; matches Discogs credits."},
+    {"index": 2, "result": "page_unreachable", "detail": "web.archive.org is blocked for the fetch tool. Wikipedia separately gives recording at The Village Recorder, Los Angeles."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits (shortlist): Calvin Keys, Guitar."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American pianist, recorded in Los Angeles, 20th Century, 1976 (Wikipedia). Release country not stated outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

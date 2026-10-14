@@ -1,0 +1,21 @@
+{
+  "master_id": 253401,
+  "artist": "Barney Kessel",
+  "title": "Blue Soul",
+  "status": "reject",
+  "reject_reason": "Compilation: Wikipedia's Black Lion Records catalogue lists BLP 30161 as 'LP, Comp' (1975). Search listings date its tracks to separate sessions (Polydor Studios London Oct-Nov 1968, Gold Star Studios Hollywood Sep 1969) rather than one album session; the London material overlaps the 1968 sessions of Swinging Easy! (Black Lion, 1971).",
+  "origin_country": "UK",
+  "original_year": 1975,
+  "original_label": "Black Lion",
+  "is_original_album": false,
+  "facts": [
+    {"claim": "Black Lion's catalogue lists Blue Soul (BLP 30161, 1975) with the format tag 'Comp', meaning compilation.", "source_url": "https://en.wikipedia.org/wiki/Black_Lion_Records", "quote": "Barney Kessel Blue Soul (LP, Comp) 1975"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Black_Lion_Records", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Barney_Kessel", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1458940", "type": "discogs"}
+  ],
+  "notes": "AllMusic and jazzmusicarchives returned 403 to direct fetch; session dates come from search-result snippets only and are not cited as facts. No review or liner-note source found after four queries.",
+  "pass": 1
+}

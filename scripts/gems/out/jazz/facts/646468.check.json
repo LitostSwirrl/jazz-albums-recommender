@@ -1,0 +1,10 @@
+{"master_id": 646468, "facts": [
+{"index": 0, "result": "pass", "detail": "fi.wikipedia infobox: recorded 9-12 Nov 1965 Helsinki, released 1966, producer Johan Vikstedt."},
+{"index": 1, "result": "pass", "detail": "Personnel list matches."},
+{"index": 2, "result": "pass", "detail": "Finnish sentence on page."},
+{"index": 3, "result": "pass", "detail": "Soundohm listing (2015 Frederiksberg 2LP) opens with that phrase."},
+{"index": 4, "result": "pass", "detail": "Listing says Schwindt had great help conceiving the record from trumpeter Otto Donner."},
+{"index": 5, "result": "pass", "detail": "MVD page: few original copies sell for astronomic prices."}],
+"fields": {"origin_country": "confirmed", "original_year": "confirmed", "original_label": "confirmed"},
+"field_details": "fi.wikipedia: RCA Victor LSP-10070, 1966, Helsinki; MVD says quintet formed in Helsinki, Finland. Soundohm and MVD pages describe reissues and give no original label or year.",
+"same_album": true, "verdict": "pass", "pass": 2}

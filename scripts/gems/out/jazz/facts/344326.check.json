@@ -1,0 +1,18 @@
+{
+  "master_id": 344326,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Recorded in 1957 for Prestige, not released until 1960 by New Jazz as NJ 8231."},
+    {"index": 1, "result": "pass", "detail": "Recorded February 15 (tracks 1, 3-4) and August 30 (tracks 2, 5-6), 1957."},
+    {"index": 2, "result": "pass", "detail": "'features three tracks with McLean in a quartet with pianist Mal Waldron' (the page adds three sextet tracks)."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: Mal Waldron, Piano."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded at Van Gelder Studio, Hackensack NJ; infobox Released August 1960; New Jazz NJ 8231.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 433625,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia infobox and intro say 1983, but its History section also says 'released posthumously in 1982 as part of The Interplay Sessions'; standalone Unknown Session in Japan 1983 is supported."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credits match shortlist: Zoot Sims tenor, Jim Hall guitar, Ron Carter bass, Philly Joe Jones drums, Bill Evans piano."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded Aug 21-22 1962 at Nola Penthouse Sound Studios NYC; standalone Unknown Session by Riverside in Japan, 1983. Page never names a country outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

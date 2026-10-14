@@ -1,0 +1,19 @@
+{
+  "master_id": 1407468,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "MusicWeb: track 2 (KT) has stratospheric trumpet from Roy Hargrove; personnel lists Hargrove on tracks 2, 9."},
+    {"index": 1, "result": "pass", "detail": "MusicWeb: keyboards of Jim Beard (who also produced the album)."},
+    {"index": 2, "result": "pass", "detail": "MusicWeb quotes Stern: 'I composed the tunes thinking about which musicians would work best for each track'."},
+    {"index": 3, "result": "pass", "detail": "MusicWeb: Kim Thompson so impressed Stern that he gave track 2 the title KT in her honour."},
+    {"index": 4, "result": "pass", "detail": "MusicWeb: title track is a hustling mixture of furious jazz-funk and swinging four-in-the-bar."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "MusicWeb page: Heads Up HUCD 3115, filed under 2006 CD reviews; it does not state a release year or country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

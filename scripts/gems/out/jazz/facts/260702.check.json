@@ -1,0 +1,18 @@
+{
+  "master_id": 260702,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: live album recorded 1985 at the 7th Jazz Festival of Munster, West Germany, released in 1986 by Enja Records."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: released in 1986 by Enja Records."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Belgian guitarist Philip Catherine (and Belgian bassist Jean-Louis Rassinfosse)."},
+    {"index": 3, "result": "pass", "detail": "Personnel: Chet Baker - trumpet, vocals on But Not for Me."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 1986, recorded June 1985 in Munster, West Germany, label Enja Records. DE rests on the recording location, since the page does not name the label's city.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

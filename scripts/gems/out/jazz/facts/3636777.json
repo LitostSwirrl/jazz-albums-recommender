@@ -1,0 +1,24 @@
+{
+  "master_id": 3636777,
+  "artist": "Svaneborg Kardyb",
+  "title": "Superkilen",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Denmark",
+  "original_year": 2024,
+  "original_label": "Gondwana Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The Bandcamp notes say the music draws on Danish folk and Scandinavian jazz.", "source_url": "https://svaneborgkardyb.bandcamp.com/album/superkilen", "quote": "Drawing on Danish folk music and Scandinavian jazz influences"},
+    {"claim": "The notes describe its palette as minimal, groove-based, lightly electronic and Nordic in atmosphere.", "source_url": "https://svaneborgkardyb.bandcamp.com/album/superkilen", "quote": "delicate minimalism, catchy grooves, subtle electronica vibes, Nordic atmospheres and organic interplay"},
+    {"claim": "Nikolaj Svaneborg plays Wurlitzer, Juno and piano; Jonas Kardyb plays drums and percussion.", "source_url": "https://svaneborgkardyb.bandcamp.com/album/superkilen", "quote": "Nikolaj Svaneborg – Wurlitzer, Juno, piano and Jonas Kardyb – drums, percussion"},
+    {"claim": "A listener quoted on the page calls the record energetic yet serene.", "source_url": "https://svaneborgkardyb.bandcamp.com/album/superkilen", "quote": "thrumming with energy, somehow serene and buzzing at the same time"},
+    {"claim": "Maria Jagd plays violin.", "source_url": "https://www.discogs.com/release/32028308", "quote": "Maria Jagd (Violin)"}
+  ],
+  "sources": [
+    {"url": "https://svaneborgkardyb.bandcamp.com/album/superkilen", "type": "bandcamp"},
+    {"url": "https://www.discogs.com/release/32028308", "type": "discogs"}
+  ],
+  "notes": "Danish duo; released by the UK label Gondwana Records. Bandcamp page is the artist's own. Quotes come from a fetch summary.",
+  "pass": 1
+}

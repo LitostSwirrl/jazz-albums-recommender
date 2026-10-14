@@ -1,0 +1,44 @@
+{
+  "master_id": 682853,
+  "artist": "Gigi",
+  "title": "Gigi",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2001,
+  "original_label": "Palm Pictures",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Gigi, born in Ethiopia, lived in Kenya for a few years before moving to San Francisco in about 1998.",
+      "source_url": "https://en.wikipedia.org/wiki/Gigi_Shibabaw",
+      "quote": "She lived in Kenya for a few years before moving to San Francisco in about 1998."
+    },
+    {
+      "claim": "The album's contemporary-meets-traditional sound drew international critical praise and controversy in Ethiopia.",
+      "source_url": "https://en.wikipedia.org/wiki/Gigi_Shibabaw",
+      "quote": "The album was a critical success internationally and generated controversy in her home country for such a radical break with Ethiopian popular music."
+    },
+    {
+      "claim": "Wikipedia describes the result as a fusion of contemporary and traditional sounds.",
+      "source_url": "https://en.wikipedia.org/wiki/Gigi_Shibabaw",
+      "quote": "The result was a fusion of contemporary and traditional sounds."
+    },
+    {
+      "claim": "Discogs credits Herbie Hancock on keyboards.",
+      "source_url": "https://www.discogs.com/release/473294",
+      "quote": "Herbie Hancock (Keyboards)"
+    },
+    {
+      "claim": "Discogs credits Pharoah Sanders on saxophone.",
+      "source_url": "https://www.discogs.com/release/473294",
+      "quote": "Pharoah Sanders (Saxophone)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Gigi_Shibabaw", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/473294", "type": "discogs"}
+  ],
+  "notes": "Ethiopian singer Gigi (Ejigayehu Shibabaw), produced by Bill Laswell on Chris Blackwell's Palm Pictures; Wikipedia lists her genres as Ethiopian music, trip hop and world, so this is a world-fusion record with American jazz players (Hancock, Shorter, Sanders, Threadgill per Discogs credits), borderline for a jazz list. Wikipedia names Hancock, Shorter and Sanders as the jazz musicians. origin_country US because she was San Francisco-based; Wikipedia gives no recording location. The Wikipedia article is the only fetchable non-Discogs source; World Music Central (Cloudflare-blocked to scripts) was read via the fetch tool only and is not cited.",
+  "pass": 1
+}

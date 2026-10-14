@@ -1,0 +1,39 @@
+{
+  "master_id": 169933,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Soundohm: 'originally released in 1978 on French Crypto label.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Soundohm notes: 'Recorded at Studio Antibes, April 1978.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wax Poetics: 'There's a definite Stevie Wonder/Lonnie Liston Smith/Roy Ayers vibe running throughout the entire album'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wax Poetics: 'a real revelation and a must for lovers of Rhodes-and-synth-drenched funky grooves.'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Giulio Didio, Trumpet."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Soundohm and Wax Poetics: 1978, Crypto, French label / Frenchmen.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 1404214,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Wikipedia has Marshall joined 1972, Etheridge 1975, Babbington 1973-76; nothing calls them alumni of the original band, which is wrong for the 1966 line-up."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Kelman quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Kelman: Etheridge, Babbington, Marshall worked together on Softs."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released 7 September 2018 on MoonJune. Nationality of the band not stated on the page.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

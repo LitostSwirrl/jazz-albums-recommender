@@ -1,0 +1,39 @@
+{
+  "master_id": 526079,
+  "artist": "Duke Pearson",
+  "title": "Prairie Dog",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1966,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Pearson's second album for Atlantic, recorded in 1966.",
+      "source_url": "https://en.wikipedia.org/wiki/Prairie_Dog_(album)",
+      "quote": "and his second for the Atlantic label, recorded in 1966."
+    },
+    {
+      "claim": "AllMusic's Thom Jurek (quoted on Wikipedia) calls it Pearson in full soul-jazz mode, driven by the blues, with an all-star band.",
+      "source_url": "https://en.wikipedia.org/wiki/Prairie_Dog_(album)",
+      "quote": "this is Pearson in full soul-jazz mode, driven deeply by the blues, with an all-star band"
+    },
+    {
+      "claim": "Recorded in New York City in 1966.",
+      "source_url": "https://en.wikipedia.org/wiki/Prairie_Dog_(album)",
+      "quote": "Recorded in New York City in 1966"
+    },
+    {
+      "claim": "Johnny Coles is on trumpet.",
+      "source_url": "https://www.discogs.com/release/4196457",
+      "quote": "Johnny Coles (Trumpet)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Prairie_Dog_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/4196457", "type": "discogs"}
+  ],
+  "notes": "Wikipedia personnel: Duke Pearson piano/celeste, Johnny Coles trumpet, James Spaulding alto sax/flute, George Coleman and Harold Vick tenor, Gene Bertoncini guitar, Bob Cranshaw bass, Mickey Roker drums; producer Joel Dorn. Only the Wikipedia page was fetched; Penguin Guide rating 4 stars per Wikipedia.",
+  "pass": 1
+}

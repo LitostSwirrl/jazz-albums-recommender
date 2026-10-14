@@ -1,0 +1,29 @@
+{
+  "master_id": 293362,
+  "artist": "John Coltrane",
+  "title": "Living Space",
+  "status": "reject",
+  "reject_reason": "Compilation of 1965 recordings released posthumously in 1998; Wikipedia states almost all tracks had previously been issued on other releases, with only 'Last Blues' unissued.",
+  "origin_country": "US",
+  "original_year": 1998,
+  "original_label": "Impulse!",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "Wikipedia describes Living Space as a posthumous compilation issued by Impulse! in March 1998, drawing on pieces recorded in 1965.",
+      "source_url": "https://en.wikipedia.org/wiki/Living_Space_(album)",
+      "quote": "Living Space is a compilation album by jazz musician John Coltrane"
+    },
+    {
+      "claim": "Almost all of the tracks had already appeared on earlier releases; only one track was previously unissued.",
+      "source_url": "https://en.wikipedia.org/wiki/Living_Space_(album)",
+      "quote": "The only previously unissued track is \"Last Blues\"."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Living_Space_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1733132", "type": "discogs"}
+  ],
+  "notes": "Recorded June 10 and 16, 1965 at Van Gelder Studio, Englewood Cliffs, NJ, per Wikipedia. Rejected as a compilation of previously issued tracks.",
+  "pass": 1
+}

@@ -1,0 +1,54 @@
+{
+  "master_id": 612540,
+  "artist": "The Thing",
+  "title": "Boot!",
+  "status": "ok",
+  "origin_country": "NO",
+  "original_year": 2013,
+  "original_label": "The Thing Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The trio recorded the album from 11 to 13 February 2013 at Grand Sport studio in Oslo.",
+      "source_url": "https://en.wikipedia.org/wiki/Boot!",
+      "quote": "The album was recorded from 11 to 13 February 2013 at Grand Sport studio in Oslo."
+    },
+    {
+      "claim": "It was released in 2013 as the first album on the band's own label.",
+      "source_url": "https://en.wikipedia.org/wiki/Boot!",
+      "quote": "Boot! was released in 2013 as the first album from the band"
+    },
+    {
+      "claim": "Two of the six tracks are jazz standards, three were written by the band and one by bassist Flaten.",
+      "source_url": "https://en.wikipedia.org/wiki/Boot!",
+      "quote": "Two of the six tracks are jazz standards, three were written by the band and one was composed by Flaten."
+    },
+    {
+      "claim": "Free Jazz Blog says the band went back to its trio roots and sounds rawer, more brutal and more deconstructivist than ever.",
+      "source_url": "https://www.freejazzblog.org/2013/12/the-thing-boot-thing-records-trost-2013.html",
+      "quote": "sound rawer, more brutal and deconstructivist than ever before"
+    },
+    {
+      "claim": "The covers are two jazz classics, by John Coltrane (India) and Duke Ellington (Heaven), in a rock disguise.",
+      "source_url": "https://www.freejazzblog.org/2013/12/the-thing-boot-thing-records-trost-2013.html",
+      "quote": "they have chosen two jazz classics by John Coltrane (“India”) and Duke Ellington (“Heaven”) and present them in a new (rock) disguise"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boot!",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.freejazzblog.org/2013/12/the-thing-boot-thing-records-trost-2013.html",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/5092893",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Trio of Swedish saxophonist Mats Gustafsson and Norwegians Ingebrigt Haker Flaten and Paal Nilssen-Love; recorded in Oslo. Discogs pressing country Austria is the Trost vinyl edition.",
+  "reject_reason": null,
+  "pass": 1
+}

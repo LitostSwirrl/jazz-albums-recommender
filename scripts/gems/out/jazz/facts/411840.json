@@ -1,0 +1,39 @@
+{
+  "master_id": 411840,
+  "artist": "Booker Ervin",
+  "title": "Groovin' High",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1966,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Stella by Starlight was recorded on 3 December 1963, in the same session as The Freedom Book.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_High_(Booker_Ervin_album)",
+      "quote": "was recorded on December 3, 1963, during the same session as The Freedom Book"
+    },
+    {
+      "claim": "The title track Groovin' High comes from the 30 June 1964 session that produced The Blues Book.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_High_(Booker_Ervin_album)",
+      "quote": "was recorded on June 30, 1964, during the same session as The Blues Book"
+    },
+    {
+      "claim": "Two further tracks were recorded on 2 October 1964 alongside material that appeared on The Space Book.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_High_(Booker_Ervin_album)",
+      "quote": "were recorded on October 2, 1964, along with tracks that appeared on The Space Book"
+    },
+    {
+      "claim": "AllMusic's Scott Yanow gave it 4.5 stars, calling it not quite classic but a good completer's pick from Ervin at his peak.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_High_(Booker_Ervin_album)",
+      "quote": "Booker Ervin fans will want this CD to round out their collections, for Ervin was at the peak of his powers during this era"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Groovin%27_High_(Booker_Ervin_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/5186736", "type": "discogs"}
+  ],
+  "notes": "Judgment call on is_original_album: this was a Prestige LP (PRLP 7417, April 1966) issued in Ervin's lifetime, but it collects leftover tracks from three 1963-64 sessions with different personnel (the Carmell Jones / Gildo Mahones quintet track is from the June 1964 date), including an alternate take of Number Two from The Space Book. Not posthumous; marked true, flag for the main loop. Only Wikipedia fetched as a non-Discogs source.",
+  "pass": 1
+}

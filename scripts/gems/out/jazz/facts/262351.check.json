@@ -1,0 +1,20 @@
+{
+  "master_id": 262351,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: the 18th album, first double CD and first live album by Frisell on Elektra Nonesuch."},
+    {"index": 1, "result": "pass", "detail": "billfrisell.com: EAST with Tony Scherr (bass, acoustic guitar) and Kenny Wollesen, recorded live at the Village Vanguard, December 9-12, 2003 (page spells the drummer Wolleson)."},
+    {"index": 2, "result": "pass", "detail": "billfrisell.com: WEST with Viktor Krauss and Wollesen, recorded live at Yoshi's Oakland, May 8-11, 2004. Wikipedia's infobox says May 8-11, 2003 for this recording, so the two pages disagree on the West year."},
+    {"index": 3, "result": "pass", "detail": "All About Jazz (John Kelman, August 27, 2005): Frisell's strongest release in years, almost the perfect album."},
+    {"index": 4, "result": "pass", "detail": "Kelman: Yoshi's material with Krauss more elemental and groove-based; the New York disc with Scherr definitively jazz-oriented."},
+    {"index": 5, "result": "pass", "detail": "Kelman: few artists can comfortably combine Gershwin and Mancini with Johnny Cash and Willie Nelson."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Released 2005, Elektra Nonesuch; billfrisell.com: Year Released 2005, Released on Nonesuch Records; recorded in New York and Oakland.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

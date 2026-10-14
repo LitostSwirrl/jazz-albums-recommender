@@ -1,0 +1,49 @@
+{
+  "master_id": 768765,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Blue Note, released August 19 2003, recorded December 4-10 2002, Arif Mardin producer. JazzUSA review: Blue Note, 2003. Country not stated on any page. Blue Note page review is by Judith Schlesinger; JazzUSA review by John Thompson (spells Sarah Vaughn).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,44 @@
+{
+  "master_id": 1156485,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Guardian: 'a quieter solo piano trip to similar sources' (Mockroot's Armenian-inspired sources), 'inspired by the ancient and modern contrasts Hamasyan observed on his return home after more than a decade living in the US'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Guardian: 'His polished classical touch often combines with his affection for the struts and pirouettes of folk dances on this accessible set'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Guardian names Nairian Odyssey with beat-boxing and percussive Indo-scat."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Guardian: 'On the title track he blends spacey vocals and jazzy grooving.'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: 'The album is mostly solo piano, however, there is sparing use of electronics and vocals.'"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Wikipedia: 'Two of the tracks on the album are developments of traditional Armenian melodies'."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released 31 March 2017, label Nonesuch Records. Neither page states Hamasyan's country outright; Guardian says 'return home' after a decade in the US and Armenian heritage, which supports AM only indirectly.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

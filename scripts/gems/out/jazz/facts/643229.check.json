@@ -1,0 +1,34 @@
+{
+  "master_id": 643229,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Zoller discography: Doldinger in Sud Amerika (Philips, 1965)."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Siegfried E. Loch (Producer) and Hans Hermann Köper (Liner Notes) are in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Pages give Philips, 1965 and describe Doldinger as German; they do not say where the album was recorded or issued.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

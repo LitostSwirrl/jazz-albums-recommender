@@ -1,0 +1,20 @@
+{
+  "master_id": 1566075,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Review: includes all 139 minutes the band performed at the Village Gate on November 26, 1961."},
+    {"index": 1, "result": "pass", "detail": "Review: only now, in June 2019, is the album getting its first release; lay forgotten in the vaults."},
+    {"index": 2, "result": "fail", "detail": "Focus one month earlier is supported. The page says the early-1962 Jazz Samba tapes 'had hit written all over them' and earlier projects were 'overtaken by events', but never states that Jazz Samba became a success."},
+    {"index": 3, "result": "pass", "detail": "Second Disc: Getz, Steve Kuhn, John Neves, Roy Haynes; matches Discogs credits."},
+    {"index": 4, "result": "pass", "detail": "Page: Neves hailed from Boston like Kuhn and Haynes; LaFaro killed three days after Newport; Neves took LaFaro's seat under two weeks later."},
+    {"index": 5, "result": "pass", "detail": "Page has the rhythm-section phrase and the lyrical-with-muscularity description."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "First release June 2019 per All About Jazz; label Verve (Second Disc: Verve Records/UMe). Neither page states a release country.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 5
+}

@@ -1,0 +1,49 @@
+{
+  "master_id": 486870,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says the 2nd year since debut, right after the drummer changed to Jimbo."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Akira Jimbo drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ja.wikipedia: released 1980-04-21 by Alfa Records, ALR-6037; recorded in Tokyo. Casiopea page: origin Tokyo, Japan; Thunder Live 1980.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

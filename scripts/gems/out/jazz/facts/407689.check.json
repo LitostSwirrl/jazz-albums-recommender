@@ -1,0 +1,34 @@
+{
+  "master_id": 407689,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Erlewine 3 stars; also says 'a slight disappointment after its two predecessors'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Discogs credits match shortlist: Richard Williams, Trumpet; Fred Jackson, Baritone/Tenor Saxophone; Grant Green, Guitar."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Discogs credit matches shortlist: Grant Green, Guitar."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded June 19, 1964 at Van Gelder Studio, Englewood Cliffs NJ, Blue Note BST 84174; Patton American organist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

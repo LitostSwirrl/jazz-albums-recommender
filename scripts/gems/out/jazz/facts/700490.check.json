@@ -1,0 +1,44 @@
+{
+  "master_id": 700490,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded at Van Gelder Studio, Englewood Cliffs, NJ; Blue Note, 1971. Blue Note page: final Blue Note album, issued 1971. Country not stated outright; US inferred from the NJ session and Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

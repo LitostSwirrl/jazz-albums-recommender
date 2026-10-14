@@ -1,0 +1,39 @@
+{
+  "master_id": 776711,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded Oct 8-10 1985 at Fantasy Studios, Berkeley CA; released 1986 on Landmark (LLP/LCD 1508). Country not stated outright; US inferred from the Berkeley recording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

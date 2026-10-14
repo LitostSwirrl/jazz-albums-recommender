@@ -1,0 +1,44 @@
+{
+  "master_id": 527072,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "jonhassell.com: 'Produced by Ry Cooder'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "jonhassell.com lists 'Water Lily Acoustics 1999'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page personnel: 'Ry Cooder - guitar', 'Joachim Cooder - drums'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page personnel: 'Ronu Majumdar - bansuri'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Album notes: 'After twenty-some years of recordings and performances, this is the first time I've ever played someone else's song.'"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Shortlist credits: Jacky Terrasson, Piano (the page spells it Terrason)."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Water Lily Acoustics 1999 on Hassell's site. No country stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

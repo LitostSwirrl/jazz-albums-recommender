@@ -1,0 +1,18 @@
+{
+  "master_id": 526080,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'the second album by ... Duke Pearson featuring performances originally recorded in 1959 and released on the Blue Note label in 1960'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes Lion's liner notes: session over, lights off, 'Then, Duke started to play the blues, with his hat on, and quickly Gene grabbed his bass and Lex got ready.'"},
+    {"index": 2, "result": "pass", "detail": "Wikipedia quotes AllMusic's Erlewine: 'remains a wonderfully understated, romantic mainstream jazz record'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Duke Pearson piano, Gene Taylor bass, Lex Humphries drums, no other players, so a trio."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1960, Blue Note BST 84035, recorded December 16 and 19, 1959 at Van Gelder Studio, Englewood Cliffs, New Jersey.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

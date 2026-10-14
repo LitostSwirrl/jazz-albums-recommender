@@ -1,0 +1,24 @@
+{
+  "master_id": 191388,
+  "artist": "Eberhard Weber",
+  "title": "Orchestra",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "Germany",
+  "original_year": 1989,
+  "original_label": "ECM Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "ECM lists the recording as made between May and August 1988 at Tonstudio Bauer in Ludwigsburg.", "source_url": "https://www.ecmrecords.com/shop/143038750866/orchestra-eberhard-weber", "quote": "Recorded May-August 1988, Tonstudio Bauer, Ludwigsburg"},
+    {"claim": "ECM gives the release date as 1 February 1989, catalogue ECM 1374.", "source_url": "https://www.ecmrecords.com/shop/143038750866/orchestra-eberhard-weber", "quote": "Release date: 01.02.1989 ECM 1374"},
+    {"claim": "The Penguin Guide says Weber splits the album between solo bass passages and counterpoint with brass.", "source_url": "https://en.wikipedia.org/wiki/Orchestra_(Eberhard_Weber_album)", "quote": "splits the album between bass soliloquies and counterpoint with a chilly brass section"},
+    {"claim": "ECM blogger Tyran Grillo calls it Weber at his purest.", "source_url": "https://en.wikipedia.org/wiki/Orchestra_(Eberhard_Weber_album)", "quote": "Orchestra is Weber at his purest."}
+  ],
+  "sources": [
+    {"url": "https://www.ecmrecords.com/shop/143038750866/orchestra-eberhard-weber", "type": "label"},
+    {"url": "https://en.wikipedia.org/wiki/Orchestra_(Eberhard_Weber_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1907634", "type": "discogs"}
+  ],
+  "notes": "Discogs master year is 1988 (recording year); ECM gives the release date as 1 Feb 1989, so original_year is 1989. Wikipedia text via fetch summary; quotes may need script check.",
+  "pass": 1
+}

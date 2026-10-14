@@ -1,0 +1,27 @@
+{
+  "master_id": 646468,
+  "artist": "Christian Schwindt Quintet",
+  "title": "For Friends And Relatives",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "FI",
+  "original_year": 1966,
+  "original_label": "RCA Victor",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Finnish Wikipedia gives recording as 9-12 November 1965 in Helsinki, release in 1966, producer Johan Vikstedt.", "source_url": "https://fi.wikipedia.org/wiki/For_Friends_and_Relatives", "quote": "Äänitetty 9.–12. marraskuuta 1965, Helsinki Julkaistu 1966 Tuottaja(t) Johan Vikstedt"},
+    {"claim": "Quintet: Tapani Tamminen bass, Heikki Sarmanto piano, Christian Schwindt drums, Otto Donner trumpet, Erik Dannholm alto and tenor saxophone.", "source_url": "https://fi.wikipedia.org/wiki/For_Friends_and_Relatives", "quote": "Tapani Tamminen – basso Heikki Sarmanto – piano Christian Schwindt – rummut Otto Donner – trumpetti Erik Dannholm – altto- ja tenorisaksofoni"},
+    {"claim": "Described as one of the first albums released on vinyl in Finland.", "source_url": "https://fi.wikipedia.org/wiki/For_Friends_and_Relatives", "quote": "Se oli yksi Suomen ensimmäisistä vinyylilevynä julkaistuista albumeista."},
+    {"claim": "Soundohm's text on the 2015 Frederiksberg reissue calls it a landmark work of the 1960s Finnish scene.", "source_url": "https://cdn.soundohm.com/product/for-friends-and-relatives", "quote": "Landmark work from the Finnish scene of the 60s"},
+    {"claim": "The same shop text credits Otto Donner with helping conceive the record, as relayed secondhand.", "source_url": "https://cdn.soundohm.com/product/for-friends-and-relatives", "quote": "he's had some great help on conceiving the record from trumpeter Otto Donner"},
+    {"claim": "MVD's note on the later CD/LP remaster says few original copies surface and they sell for very high prices.", "source_url": "https://customers.mvdb2b.com/s/ChristianSchwindtQuintetForFriendsAndRelatives/CDBE6083", "quote": "the few original copies of the album that popped up sell for astronomic prices"}
+  ],
+  "sources": [
+    {"url": "https://fi.wikipedia.org/wiki/For_Friends_and_Relatives", "type": "wikipedia"},
+    {"url": "https://cdn.soundohm.com/product/for-friends-and-relatives", "type": "shop"},
+    {"url": "https://customers.mvdb2b.com/s/ChristianSchwindtQuintetForFriendsAndRelatives/CDBE6083", "type": "shop"},
+    {"url": "https://www.discogs.com/release/656071", "type": "discogs"}
+  ],
+  "notes": "Sources are Finnish Wikipedia plus reissue shop copy; the Soundohm page describes the 2015 double LP (The Complete Scandia and Discophon Recordings), not the 1966 LP, so only use its wording for the reissue.",
+  "pass": 1
+}

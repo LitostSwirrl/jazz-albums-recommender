@@ -1,0 +1,18 @@
+{
+  "master_id": 522009,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia (re-fetched live): 'recorded on August 4, 1957 and released on Blue Note early the following year'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: 'The quintet features saxophonist Tate Houston'; personnel lists Houston on baritone saxophone and Fuller on trombone."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia quotes AllMusic's Lee Bloom: 'unique in its pairing of trombone with the baritone sax of Tate Houston. The resultant front line sound is thick and rotund.' 'Unusual' paraphrases 'unique'."},
+    {"index": 3, "result": "pass", "detail": "Personnel: 'Rudy Van Gelder - recording engineer, mastering engineer'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "original_year is 1957 in the facts, but Wikipedia says released early 1958 (infobox: early January 1958; chronology lists Bone & Bari (1958)); 1957 is the recording year. Blue Note BLP 1572 and Hackensack, NJ confirmed.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

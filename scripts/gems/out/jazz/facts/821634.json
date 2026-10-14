@@ -1,0 +1,24 @@
+{
+  "master_id": 821634,
+  "artist": "The John Wright Trio",
+  "title": "Nice 'N' Tasty",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1961,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia's Prestige catalogue lists Nice 'n' Tasty as Prestige 7197, a 1961 release, recorded 11/8/60.", "source_url": "https://en.wikipedia.org/wiki/Prestige_Records_discography", "quote": "7197 1961 John Wright Nice 'n' Tasty 11/8/60"},
+    {"claim": "Pianist John Wright began recording for Prestige in 1960 and made five albums for the label between 1960 and 1962.", "source_url": "https://en.wikipedia.org/wiki/John_Wright_(pianist)", "quote": "in 1960 began to record for the Prestige label producing a total of five albums for the label between 1960 and 1962"},
+    {"claim": "Wright was a Chicago jazz pianist who worked the local club scene after returning to the city in 1955.", "source_url": "https://en.wikipedia.org/wiki/John_Wright_(pianist)", "quote": "Upon his return to Chicago in 1955, Wright performed in the local jazz scene in clubs"},
+    {"claim": "J.C. Heard is the drummer on the album.", "source_url": "https://www.discogs.com/release/3351416", "quote": "J.C. Heard (Drums)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Prestige_Records_discography", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/John_Wright_(pianist)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3351416", "type": "discogs"}
+  ],
+  "notes": "Year conflict: Discogs master says 1960; Wikipedia's Prestige discography lists catalogue 7197 under 1961 (the John Wright page gives 1960, which that page defines loosely). Recording date conflict: Prestige discography says 11/8/60, Wikipedia's Van Gelder session list says November 9, 1960. Only Wikipedia as written source; no review text found.",
+  "pass": 1
+}

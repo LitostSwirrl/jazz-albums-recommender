@@ -1,0 +1,39 @@
+{
+  "master_id": 3828279,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Resonance page confirms the label and recordings but states no release year and no country; HCD-2077 is the catalog number.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

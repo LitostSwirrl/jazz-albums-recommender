@@ -1,0 +1,19 @@
+{
+  "master_id": 335101,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Recorded July 2003, released on ECM February 2004 (ECM 1868)."},
+    {"index": 1, "result": "pass", "detail": "Rainbow Studio, Oslo, Norway."},
+    {"index": 2, "result": "pass", "detail": "'The quartet features rhythm section Marcin Wasilewski, Slawomir Kurkiewicz and Michal Miskiewicz.'"},
+    {"index": 3, "result": "pass", "detail": "Tom Hull, Village Voice: variations, 'takes a while to come into focus', 'gemlike clarity of Stanko's trumpet'."},
+    {"index": 4, "result": "pass", "detail": "Guardian 1000 albums list: 'near-perfect jazz album, in which Polish trumpet maestro Stanko, abetted by a dazzling young trio'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Guardian text calls Stanko a Polish trumpet maestro; released February 2004; ECM.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

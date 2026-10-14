@@ -1,0 +1,24 @@
+{
+  "master_id": 664329,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Both discography pages give Magical Mystery, World Pacific, 1968 (catalog 1873 on Bud Shank page). Neither states a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

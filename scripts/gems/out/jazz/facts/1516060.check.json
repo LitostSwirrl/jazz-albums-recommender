@@ -1,0 +1,39 @@
+{
+  "master_id": 1516060,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Discogs credits: Eric Revis, Bass."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Discogs credits: Justin Faulkner, Drums."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credits: Joey Calderazzo, Piano."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: live album recorded at Monash University in Australia, issued March 2019 on Marsalis Music. Quartet nationality not stated on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 225263,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: recorded February 1, 1971 at Tonstudio Bauer, Ludwigsburg."},
+    {"index": 1, "result": "pass", "detail": "Page: Free at Last inspired Eicher's first record and ECM; The Call is first release of the companion imprint JAPO."},
+    {"index": 2, "result": "pass", "detail": "Page: 'equal parts hard bop jam, psychedelic dream, and free jazz meditation'; two long takes averaging 20 minutes each."},
+    {"index": 3, "result": "pass", "detail": "Page: Weber and Braceful spur the title track, Jimmy Jackson on organ."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "JAPO 60001 confirmed. Page gives recording year (1971) only, not the release year; recording location is Ludwigsburg but the page does not state the label's or release country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

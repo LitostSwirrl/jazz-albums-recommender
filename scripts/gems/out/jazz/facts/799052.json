@@ -1,0 +1,45 @@
+{
+ "master_id": 799052,
+ "artist": "Roy Haynes",
+ "title": "Thank You Thank You",
+ "status": "ok",
+ "origin_country": "US",
+ "original_year": 1977,
+ "original_label": "Galaxy",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Haynes recorded it in 1977 and it came out on Galaxy.",
+   "source_url": "https://en.wikipedia.org/wiki/Thank_You_Thank_You",
+   "quote": "recorded in 1977 and released on the Galaxy label."
+  },
+  {
+   "claim": "Recorded July 16, 18 and 20, 1977 at Fantasy Studios, Berkeley.",
+   "source_url": "https://en.wikipedia.org/wiki/Thank_You_Thank_You",
+   "quote": "July 16, 18 & 20, 1977"
+  },
+  {
+   "claim": "AllMusic's Scott Yanow called it somewhat obscure and said the music ranges from poppish to straightahead.",
+   "source_url": "https://en.wikipedia.org/wiki/Thank_You_Thank_You",
+   "quote": "The music ranges from poppish to more straightahead with plenty of diverse moods explored"
+  },
+  {
+   "claim": "Ed Michel produced.",
+   "source_url": "https://www.discogs.com/release/1350637",
+   "quote": "Ed Michel (Producer)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Thank_You_Thank_You",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1350637",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Discogs credits list no musicians; Wikipedia lists Bobby Hutcherson, Stanley Cowell, George Cables, Ron Carter, Cecil McBee, John Klemmer. Only one non-Discogs source.",
+ "reject_reason": null,
+ "pass": 1
+}

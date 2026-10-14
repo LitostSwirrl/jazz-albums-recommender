@@ -1,0 +1,34 @@
+{
+  "master_id": 579314,
+  "artist": "Sonny Clark",
+  "title": "Blues In The Night",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1979,
+  "original_label": "Blue Note (Japan)",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded in December 1958 but shelved until Blue Note issued it in Japan in 1979 as GXF 3051.",
+      "source_url": "https://en.wikipedia.org/wiki/Blues_in_the_Night_(Sonny_Clark_album)",
+      "quote": "It was recorded in December 1958, but shelved until being released in Japan in 1979, as GXF 3051."
+    },
+    {
+      "claim": "A trio date with Paul Chambers on bass and Wes Landers on drums.",
+      "source_url": "https://en.wikipedia.org/wiki/Blues_in_the_Night_(Sonny_Clark_album)",
+      "quote": "featuring performances by Clark, Paul Chambers and drummer Wes Landers"
+    },
+    {
+      "claim": "A 2014 Japanese CD reissue in a limited series added bonus tracks, including the six original pieces from The Art of The Trio.",
+      "source_url": "https://en.wikipedia.org/wiki/Blues_in_the_Night_(Sonny_Clark_album)",
+      "quote": "it was reissued on a 24-bit remastered CD in Japan, as part of a limited series."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Blues_in_the_Night_(Sonny_Clark_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/5278723", "type": "discogs"}
+  ],
+  "notes": "Archival release of a complete 1958 trio session (Van Gelder Studio, Hackensack, NJ; producer Alfred Lion), first issued in Japan in 1979. Wikipedia says all tracks can also be found on the compilation Standards. The Wikipedia infobox recording dates (December 7, 1958 and November 16, 1958) cover the 14-track CD, not just the original LP. Only the Wikipedia page was fetched.",
+  "pass": 1
+}

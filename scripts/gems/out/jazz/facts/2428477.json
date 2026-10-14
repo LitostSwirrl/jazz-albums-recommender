@@ -1,0 +1,20 @@
+{
+ "master_id": 2428477,
+ "artist": "L'Eclair",
+ "title": "Confusions",
+ "status": "unsourced",
+ "reject_reason": null,
+ "origin_country": "CH",
+ "original_year": 2021,
+ "original_label": "Les Disques Bongo Joe",
+ "is_original_album": true,
+ "facts": [],
+ "sources": [
+  {
+   "url": "https://www.discogs.com/release/20956291",
+   "type": "discogs"
+  }
+ ],
+ "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetch attempts failed: Bandcamp pages (bongojoe/lecl4ir/agustinpereyralucena) are JavaScript-only and return no album text; bongojoe.ch has no release page; no English, French or Spanish Wikipedia article exists. Needs a retry with search available.",
+ "pass": 1
+}

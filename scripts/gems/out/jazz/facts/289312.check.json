@@ -1,0 +1,39 @@
+{
+  "master_id": 289312,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Blue Moment quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page places the show at Fairfield Halls, Croydon, January 1970."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page names Wyatt, Ratledge, Hopper, Dean and Lyn Dobson as the fifth member."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Quote on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page says Cuneiform released the show under the title Noisette; no year (\"some years ago\") and no country given.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

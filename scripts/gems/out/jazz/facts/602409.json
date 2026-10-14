@@ -1,0 +1,29 @@
+{
+  "master_id": 602409,
+  "artist": "Sonny Clark",
+  "title": "Sonny Clark Quintet",
+  "status": "reject",
+  "reject_reason": "Not an original album: a 1976 Japanese Blue Note LP (LNJ 70093) assembled posthumously from three tracks of an unreleased late-1957 session plus two outtakes from the early-1958 Cool Struttin' session, two different quintets on two separate dates.",
+  "origin_country": "US",
+  "original_year": 1976,
+  "original_label": "Blue Note (Japan)",
+  "is_original_album": false,
+  "facts": [
+    {
+      "claim": "The LP presents Clark with two different studio quintets: a late-1957 session and a session a few weeks later.",
+      "source_url": "https://en.wikipedia.org/wiki/Sonny_Clark_Quintets",
+      "quote": "featuring performances by Clark with two different studio quintets."
+    },
+    {
+      "claim": "In 1976 Blue Note combined three tracks from the shelved Jordan/Burrell session with two outtakes from the Cool Struttin' session and released the LP in Japan.",
+      "source_url": "https://en.wikipedia.org/wiki/Sonny_Clark_Quintets",
+      "quote": "The resulting LP was released in Japan as Sonny Clark Quintets (LNJ 70093)."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Sonny_Clark_Quintets", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/5462941", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded December 8, 1957 and January 5, 1958 at Van Gelder Studio, Hackensack, NJ. Tracks from the first session were originally slated for BLP 1592 and later appeared as bonus tracks on the My Conception CD.",
+  "pass": 1
+}

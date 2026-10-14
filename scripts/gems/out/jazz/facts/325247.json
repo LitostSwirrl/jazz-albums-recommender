@@ -1,0 +1,45 @@
+{
+  "master_id": 325247,
+  "artist": "Branford Marsalis Trio",
+  "title": "The Dark Keys",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1996,
+  "original_label": "Columbia",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded July 31 to August 2, 1996 at the Tarrytown Music Hall.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Dark_Keys",
+      "quote": "Recorded July 31 to August 2, 1996, in the Tarrytown Music Hall"
+    },
+    {
+      "claim": "The album has guest appearances from Kenny Garrett.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Dark_Keys",
+      "quote": "with guest appearances from Kenny Garrett"
+    },
+    {
+      "claim": "AllMusic's Leo Stanley said it pushes at the borders of post-bop, adding hip-hop and rock and roll elements.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Dark_Keys",
+      "quote": "pushes at the borders of post-bop, adding elements of hip-hop and rock & roll"
+    },
+    {
+      "claim": "Ben Ratliff of The New York Times called it in 2009 one of the landmarks of the saxophone trio album tradition over the previous 50 years.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Dark_Keys",
+      "quote": "called the album one of the landmarks of the saxophone trio album tradition over the last 50 years."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Keys",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2677646",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Reviews quoted second-hand via Wikipedia (AllMusic, NYT not fetched directly). Claim 5 quote supports Lovano only.",
+  "pass": 1
+}

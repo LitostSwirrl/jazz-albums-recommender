@@ -1,0 +1,45 @@
+{
+  "master_id": 392563,
+  "artist": "John Abercrombie",
+  "title": "Open Land",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1999,
+  "original_label": "ECM Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Open Land was recorded in September 1998 and released on ECM in June 1999.",
+      "source_url": "https://en.wikipedia.org/wiki/Open_Land",
+      "quote": "recorded in September 1998 and released on ECM Records in June 1999."
+    },
+    {
+      "claim": "AllMusic's Richard S. Ginell called it an absorbing set of elegantly textured, poly-styled music.",
+      "source_url": "https://en.wikipedia.org/wiki/Open_Land",
+      "quote": "an absorbing set of elegantly textured, poly-styled music laced with his drifting, occasionally jagged yet never overbearing guitar."
+    },
+    {
+      "claim": "The Penguin Guide to Jazz said the record feels like a collaborative project rather than a leader-plus-group.",
+      "source_url": "https://en.wikipedia.org/wiki/Open_Land",
+      "quote": "Like most current ECM sets, this feels very much like a collaborative project rather than a leader-plus-group"
+    },
+    {
+      "claim": "Discogs credits Kenny Wheeler on trumpet and flugelhorn.",
+      "source_url": "https://www.discogs.com/release/4839302",
+      "quote": "Kenny Wheeler (Trumpet, Flugelhorn)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Open_Land",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/4839302",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia infobox: ECM 1683, recorded at Avatar Studios, New York City; producer Manfred Eicher. Sextet: Abercrombie, Kenny Wheeler, Joe Lovano, Mark Feldman, Dan Wall (Hammond organ), Adam Nussbaum. Studio album.",
+  "pass": 1
+}

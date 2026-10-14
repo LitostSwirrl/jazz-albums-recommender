@@ -1,0 +1,34 @@
+{
+  "master_id": 4147366,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page names Chris \"Earl\" Dawkins."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page says \"the third track, Brother Earl, which begins with Tony on flute\"; track 3 confirmed, but the notes give no surname for Tony. Tony Burkill appears elsewhere only as someone the band backed on his 2017 ATA LP, so naming him as the flautist is not supported."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Bandcamp: band based in Leeds, UK; released February 13, 2026; ATA Records.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

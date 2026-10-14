@@ -1,0 +1,20 @@
+{
+  "master_id": 1294467,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: featuring an orchestra arranged and conducted by Gunther Schuller, recorded in 1994 and released on Blue Note."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic's Scott Yanow: 'one of the most exciting jazz releases of 1995'."},
+    {"index": 2, "result": "pass", "detail": "Same quote: 'on the basis of this date alone, Lovano must rank as one of the top tenors of the 1990s'."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia track list includes Crespuscle With Nellie (Thelonious Monk)."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia personnel: Joe Lovano - tenor saxophone, soprano saxophone, bass clarinet, drums, arranger."},
+    {"index": 5, "result": "pass", "detail": "Shortlist credits for main release 2339004 list Gunther Schuller, Co-producer."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American jazz saxophonist, Released 1995, Label Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,19 @@
+{
+  "master_id": 237994,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: second and final album by the American jazz fusion band Arcana; infobox Released October 14, 1997, label Axiom / Island."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: Laswell and Tony Williams composed and co-produced; Laswell invited Pharoah Sanders, Byard Lancaster, Nicky Skopelitis, Buckethead."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Williams died February 23, 1997 while the album was in production; it is his last recorded work."},
+    {"index": 3, "result": "pass", "detail": "Infobox: Recorded Greenpoint Studio, Brooklyn, New York."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia quotes AllMusic (Erlewine): a freewheeling, unpredictable blend of electronic and acoustic sounds."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American band, recorded in Brooklyn, released October 14, 1997 on Axiom / Island.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

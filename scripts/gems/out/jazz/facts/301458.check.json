@@ -1,0 +1,39 @@
+{
+  "master_id": 301458,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "PS Audio page supports two mid-1970s albums with original 1962 line-up and the 1975 RCA album Tamba Trio; the alias 3 Horas de Manha comes from the Record Collector title (Tamba Trio (3 Horas De Manha)), not PS Audio."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says the Ivan Lins song 3 Horas de Manha is from the 1975 RCA album Tamba Trio."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Record Collector wording matches."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Matches."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "PS Audio: 1975 RCA album, Brazilian music pioneers. Record Collector review (2014 reissue, Sony CD) is dated and does not state 1975 or RCA itself.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

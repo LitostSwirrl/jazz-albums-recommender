@@ -1,0 +1,24 @@
+{
+  "master_id": 578924,
+  "artist": "Mel Brown",
+  "title": "The Wizard",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1968,
+  "original_label": "Impulse!",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "His second album, recorded in 1968 for Impulse!.", "source_url": "https://en.wikipedia.org/wiki/The_Wizard_(album)", "quote": "The Wizard is the second album by American blues guitarist Mel Brown recorded in 1968 for the Impulse! label."},
+    {"claim": "Recorded in Los Angeles on 21 March 1968.", "source_url": "https://en.wikipedia.org/wiki/The_Wizard_(album)", "quote": "Recorded in Los Angeles, California on March 21, 1968"},
+    {"claim": "Brown and Terry Evans play guitar, with Clifford Solomon on tenor saxophone.", "source_url": "https://en.wikipedia.org/wiki/The_Wizard_(album)", "quote": "Mel Brown – guitar Terry Evans – guitar Mack Johnston – trumpet Clifford Solomon – tenor saxophone"},
+    {"claim": "Robert Christgau, panning Brown's next album, called him an excellent guitarist and pointed readers to The Wizard instead.", "source_url": "https://www.robertchristgau.com/get_artist.php?id=4609", "quote": "If you get turned on to him, try: \"The Wizard\" instead."}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/The_Wizard_(album)", "type": "wikipedia"},
+    {"url": "https://www.robertchristgau.com/get_artist.php?id=4609", "type": "press"},
+    {"url": "https://www.discogs.com/release/1422201", "type": "discogs"}
+  ],
+  "notes": "Producer Bob Thiele. Wikipedia lists the trumpeter as Mack Johnston (Discogs: Mack Johnson) and files the album under Blues; Discogs styles are soul-jazz and jazz-funk. Christgau's phrase 'Bad album by an excellent guitarist' refers to Blues for We (1969), not this record.",
+  "pass": 1
+}

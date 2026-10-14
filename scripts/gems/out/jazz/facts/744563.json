@@ -1,0 +1,73 @@
+{
+  "master_id": 744563,
+  "artist": "Manu Katché",
+  "title": "Live In Concert",
+  "status": "ok",
+  "origin_country": "FR",
+  "original_year": 2014,
+  "original_label": "ACT",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Katche's first-ever live album.",
+      "source_url": "https://somethingelsereviews.com/?p=126975",
+      "quote": "his first-ever live album Live In Concert"
+    },
+    {
+      "claim": "The ten tracks were all taken from his last three ECM albums.",
+      "source_url": "https://somethingelsereviews.com/?p=126975",
+      "quote": "The ten tracks of Live are all culled from the last three ECM"
+    },
+    {
+      "claim": "ACT's notes describe a Monday night in June at the New Morning, where the concert was being filmed and recorded.",
+      "source_url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "quote": "June. Monday night. Inside the New Morning"
+    },
+    {
+      "claim": "The notes say the concert was being filmed and recorded that night.",
+      "source_url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "quote": "tonight, the concert is being filmed and recorded"
+    },
+    {
+      "claim": "ACT's notes say the quartet had played some 130 concerts the previous year.",
+      "source_url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "quote": "played some 130 concerts last year"
+    },
+    {
+      "claim": "Trumpeter Luca Aquino was standing in for Nils Petter Molvaer.",
+      "source_url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "quote": "now standing in for the excellent Nils Petter Molvaer"
+    },
+    {
+      "claim": "Jim Watson covers the bass parts on his Hammond B3.",
+      "source_url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "quote": "provide all the bass parts with his Hammond B3"
+    },
+    {
+      "claim": "Eclipsed says the quartet sounds like a much larger band.",
+      "source_url": "https://www.eclipsed.de/en/node/3827",
+      "quote": "the volume of the four musicians sounds like a much larger band"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.actmusic.com/en/live-in-concert/ACT-9577",
+      "type": "label"
+    },
+    {
+      "url": "https://somethingelsereviews.com/?p=126975",
+      "type": "press"
+    },
+    {
+      "url": "https://www.eclipsed.de/en/node/3827",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/5984680",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Date conflict: Discogs master gives 2014 (ACT, Germany); Something Else gives a January 13, 2015 release on ACT, which may be a later or US date. Used 2014. Katche is a French drummer and ACT is a German label. Brunborg and Watson carried over from his 2012 self-titled album per Something Else.",
+  "reject_reason": null,
+  "pass": 1
+}

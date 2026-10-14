@@ -1,0 +1,44 @@
+{
+  "master_id": 206762,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "German Wikipedia: recorded 8-11 July 1963 in Frankfurt; first album of the group."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Quote on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "The page is internally inconsistent: body says first Mono-LP release 1963 on Columbia, while the intro/infobox say released 1964 on Columbia. 1963 is supported by an explicit sentence. Label given as Columbia Records (CBS) and \"CBS-Platten\". Recorded in Frankfurt.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

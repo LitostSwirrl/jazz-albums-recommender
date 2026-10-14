@@ -1,0 +1,20 @@
+{
+  "master_id": 460443,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: debut studio album by Dorothy Ashby, released 1957 by Regent."},
+    {"index": 1, "result": "pass", "detail": "Infobox: recorded August 1956, Van Gelder Studio, Hackensack, New Jersey."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia quotes AllMusic: 'Her first, and best, album has Frank Wess on flute'."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes a Dusty Groove reviewer: harp with tight jazzy backing 'is always a winning combination'."},
+    {"index": 4, "result": "pass", "detail": "Dusty Groove text as quoted on Wikipedia names the originals Aeolian Groove, Lamentation and Spicy; Wikipedia track list also credits Ashby."},
+    {"index": 5, "result": "pass", "detail": "Discogs credits in shortlist: Ed Thigpen, Drums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released March 21, 1957, Regent MG-6039, recorded at Van Gelder Studio, Hackensack, New Jersey.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

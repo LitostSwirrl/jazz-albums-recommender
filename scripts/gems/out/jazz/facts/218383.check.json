@@ -1,0 +1,39 @@
+{
+  "master_id": 218383,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Vinyl Factory entry lists the players as claimed; (CTI LP, 1979)."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Bangor Daily News, 8 Oct 1979, quoted on Wikipedia."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Edmonton Journal, 19 Jan 1980, quoted on Wikipedia."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1979, CTI, recorded at Van Gelder Studio NJ, Lateef American.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

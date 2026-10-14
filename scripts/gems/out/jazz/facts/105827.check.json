@@ -1,0 +1,20 @@
+{
+  "master_id": 105827,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Ace Records page: debut album Feel The Heat released in 1977."},
+    {"index": 1, "result": "pass", "detail": "Ace page names Paul Jackson, Mark Soskin, Alphonse Mouzon and horns Roger Glenn, Julian Priester, Hadley Caliman."},
+    {"index": 2, "result": "pass", "detail": "Ace page: 20 year-old Diane Reeves on vocals (spelling differs only)."},
+    {"index": 3, "result": "pass", "detail": "Ace page describes side one as high quality adult soul and side two opening with Brazilian Skies, a UK jazz dance favourite of the 1980s."},
+    {"index": 4, "result": "pass", "detail": "Ace page: album ends with the African-influenced Drum Suite."},
+    {"index": 5, "result": "pass", "detail": "Ace page: 'While the album wasn't a big hit'."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Ace page (WebFetch on retry; first attempt 502) is the BGP CD reissue listing (CDBGPM 217); it states 1977 for the original release but not the original label (Prestige) or country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

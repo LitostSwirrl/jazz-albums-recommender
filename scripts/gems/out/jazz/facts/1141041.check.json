@@ -1,0 +1,34 @@
+{
+  "master_id": 1141041,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia discography: '1997 - Jacques Loussier Plays Vivaldi (Telarc CD 83417)'. Title differs from the Discogs master 'Vivaldi: The Four Seasons'; catalog number not cross-checked against the Discogs release."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'In 1985 ... Loussier revived the trio with percussionist Andre Arpino and bassist Vincent Charbonnier.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Shortlist credits: Vincent Charbonnier, Double Bass; Andre Arpino, Drums, Cymbal."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Shortlist credits: Alyn Shipton, Liner Notes; Jacques Loussier, Piano, Producer, Arranged By."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: French pianist; 1997 Telarc. Pairing of 'Plays Vivaldi' with this Discogs master rests on the 1997 Telarc Vivaldi match, not on a catalog number seen on the Discogs side.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

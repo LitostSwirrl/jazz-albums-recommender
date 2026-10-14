@@ -1,0 +1,18 @@
+{
+  "master_id": 387967,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded in 1963 but not released on the Blue Note label until 1986."},
+    {"index": 1, "result": "pass", "detail": "AllMusic, Steve Huey: Braith's piercing, honking stabs are what really liven up the proceedings."},
+    {"index": 2, "result": "pass", "detail": "Huey: one of Patton's most infectious and enjoyable records."},
+    {"index": 3, "result": "pass", "detail": "Shortlist Discogs credits: Tommy Turrentine, Trumpet."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American organist John Patton; infobox released 1986 on Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

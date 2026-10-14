@@ -1,0 +1,20 @@
+{
+  "master_id": 472603,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Vea page: 'Recorded in Rome on 27 July 1977 and originally released on the legendary Italian jazz label, Horo', double album."},
+    {"index": 1, "result": "pass", "detail": "Page names Cecil Bridgewater trumpet, Billy Harper tenor sax, Reggie Workman bass; matches Discogs credits."},
+    {"index": 2, "result": "pass", "detail": "Page: 'Workman's bass playing is simply jaw-dropping' and 'Roach himself ultimately steals the show' on drums."},
+    {"index": 3, "result": "pass", "detail": "Blog: 'Recorded at Mama Dog Studio July 27, 1977 in Rome', Horo Records HDP 9-10, two pieces (blog spells 'Matyr'; Vea page lists The Martyr and Six Bits Blues)."},
+    {"index": 4, "result": "pass", "detail": "Blog: 'Billy Harper is great on this disc'; advises listening to the dialogue between snare and bass drum."},
+    {"index": 5, "result": "pass", "detail": "Vea page: 'when he wasn't busy touring Europe, Roach could usually be found making history with M'Boom'. 'Leading' is a mild extension."}
+  ],
+  "fields": {
+    "origin_country": "contradicted",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "origin_country is US in the facts, but the pages put the recording in Rome and the original release on the Italian label Horo (shortlist country: Italy). Nothing on the pages places the record in the US. Year 1977 and Horo confirmed.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 344326,
+  "artist": "Jackie McLean",
+  "title": "Makin' The Changes",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1960,
+  "original_label": "New Jazz",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The material was recorded in 1957 for Prestige but only issued in 1960 on the subsidiary New Jazz label as NJ 8231.",
+      "source_url": "https://en.wikipedia.org/wiki/Makin%27_the_Changes",
+      "quote": "It was recorded in 1957 for Prestige, but not released until 1960 by the subsidiary label New Jazz as NJ 8231."
+    },
+    {
+      "claim": "Two sessions make up the record: February 15 (tracks 1, 3 and 4) and August 30 (tracks 2, 5 and 6), 1957.",
+      "source_url": "https://en.wikipedia.org/wiki/Makin%27_the_Changes",
+      "quote": "Recorded on February 15 (#1, 3-4) & August 30 (#2, 5-6), 1957."
+    },
+    {
+      "claim": "Three of the tracks are quartet performances led by McLean, with a pianist.",
+      "source_url": "https://en.wikipedia.org/wiki/Makin%27_the_Changes",
+      "quote": "It features three tracks with McLean in a quartet with pianist"
+    },
+    {
+      "claim": "Discogs credits Mal Waldron on piano.",
+      "source_url": "https://www.discogs.com/release/2937125",
+      "quote": "Mal Waldron (Piano)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Makin%27_the_Changes",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2937125",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia calls it a studio album; it was assembled by the label from two 1957 Prestige sessions with different personnel but issued as a regular New Jazz LP during McLean's lifetime, so marked true. Producer Bob Weinstock; Van Gelder, Hackensack NJ. The infobox places it between Jackie McLean and Co. and A Long Drink of the Blues (both 1957 recordings).",
+  "pass": 1
+}

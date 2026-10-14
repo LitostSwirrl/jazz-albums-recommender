@@ -1,0 +1,18 @@
+{
+  "master_id": 3468865,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Jazz Journal: bootleg copies of some parts circulated; 'this is the first complete and authorised release of the performance' (read from cached raw page, WebFetch got 429)."},
+    {"index": 1, "result": "pass", "detail": "Jazz Journal: Bordeaux gig at the Alhambra Theatre, second stop of the 1969 European tour."},
+    {"index": 2, "result": "pass", "detail": "'recorded by the French radio and television office and has now been remastered from the original tapes'."},
+    {"index": 3, "result": "pass", "detail": "DownBeat (Michael J. West): '97-minute live date from March 1969' on a two-LP vinyl set."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Neither page states a country or an explicit release year (Jazz Journal review dated 25 June 2024); concert 14 March 1969 in Bordeaux. Label: Elemental (Jazz Journal lists Elemental Records).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

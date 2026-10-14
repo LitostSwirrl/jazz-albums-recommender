@@ -1,0 +1,34 @@
+{
+  "master_id": 571787,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "AllMusic review credited to B. Burke on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: recorded Aug 25 1959 at Van Gelder Studio, Englewood Cliffs NJ; Savoy MG 12143; 1959.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,22 @@
+{
+  "master_id": 3127398,
+  "artist": "John Carroll Kirby",
+  "title": "My Garden",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2020,
+  "original_label": "Stones Throw Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "My Garden was Kirby's full-length debut, released on Stones Throw.", "source_url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby", "quote": "he debuted his full-length album, My Garden, on the label."},
+    {"claim": "The album was nominated for Best Jazz Album at the 2021 A2IM Libera Awards.", "source_url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby", "quote": "My Garden was nominated for Best Jazz Album"},
+    {"claim": "Neil Finn plays percussion on it.", "source_url": "https://www.discogs.com/release/15204526", "quote": "Neil Finn (Percussion)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/John_Carroll_Kirby", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/15204526", "type": "discogs"}
+  ],
+  "notes": "Wikipedia says Kirby signed to Stones Throw in 2019. Quotes come from a fetch summary.",
+  "pass": 1
+}

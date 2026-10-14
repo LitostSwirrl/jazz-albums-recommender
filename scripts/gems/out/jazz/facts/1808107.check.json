@@ -1,0 +1,19 @@
+{
+  "master_id": 1808107,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: recorded April 23 and 24, 2020 at Power Sound Studios in Amsterdam."},
+    {"index": 1, "result": "fail", "detail": "Page supports twelve pieces written in April 2020 and Mehldau at home in Amsterdam during the pandemic; it never uses 'lockdown'."},
+    {"index": 2, "result": "pass", "detail": "Page: three compositions by others (tracks 13-15) added to Mehldau's twelve."},
+    {"index": 3, "result": "pass", "detail": "Page: all pieces solo; no piece exceeds four minutes, in contrast with many of his previous more improvisation-based performances."},
+    {"index": 4, "result": "pass", "detail": "Mehldau quote on the page in full."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Nonesuch, first released June 12, 2020 (vinyl/digital), CD/standard vinyl 18 Sep 2020. Page states no release country; Mehldau placed at home in Amsterdam but the page does not call NL the album's origin. Discogs master URL not checkable against credits (shortlist has none).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

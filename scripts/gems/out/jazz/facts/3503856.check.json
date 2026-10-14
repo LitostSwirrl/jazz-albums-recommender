@@ -1,0 +1,39 @@
+{
+  "master_id": 3503856,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page says \"Each of the four tracks ... recorded in one take with no rehearsal\"; the tracklist shows five entries (fifth is a 30:44 full take of Healing Song), so the page itself is inconsistent."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Bandcamp: Leeds, UK; released November 25, 2022; ATA studios / ATA Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

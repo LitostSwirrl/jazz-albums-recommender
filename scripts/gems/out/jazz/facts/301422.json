@@ -1,0 +1,23 @@
+{
+  "master_id": 301422,
+  "artist": "Bobby Matos And The Combo Conquistadores",
+  "title": "My Latin Soul",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1967,
+  "original_label": "Philips",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia says the album My Latin Soul, recorded for Phillips International Records, made Matos's reputation as a bandleader.", "source_url": "https://en.wikipedia.org/wiki/Bobby_Matos", "quote": "which made his reputation as a bandleader"},
+    {"claim": "Matos began playing music by hitting pots and pans in his grandmother's apartment.", "source_url": "https://en.wikipedia.org/wiki/Bobby_Matos", "quote": "He began playing music by hitting pots and pans in his grandmother's apartment."},
+    {"claim": "As a youth he studied with conga masters Patato Valdez and Mongo Santamaria.", "source_url": "https://en.wikipedia.org/wiki/Bobby_Matos", "quote": "he studied with conga drum masters Patato Valdez and Mongo Santamaría"},
+    {"claim": "Symphony Sid wrote the liner notes.", "source_url": "https://www.discogs.com/release/2503367", "quote": "Symphony Sid (Liner Notes)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Bobby_Matos", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2503367", "type": "discogs"}
+  ],
+  "notes": "Only an artist-level Wikipedia page was available (it names the label as Phillips International; Discogs shows Philips, US, 1967, with only Symphony Sid and Joe Cain credited). Wikipedia dates the recording only as 'around this time' in the late 1960s; Matos was born in the Bronx. Facts are thin; search budget was exhausted.",
+  "pass": 1
+}

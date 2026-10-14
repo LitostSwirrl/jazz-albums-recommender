@@ -1,0 +1,19 @@
+{
+  "master_id": 3879451,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Audiophile Audition: recorded entirely in her house during a period of self reflection, ten tracks."},
+    {"index": 1, "result": "pass", "detail": "Audiophile Audition: backing rhythm section of bassist Rashaan Carter and drummer Allan Mednard."},
+    {"index": 2, "result": "pass", "detail": "HHV Mag (fetched with curl after WebFetch timeouts): the music is at times introverted and contemplative."},
+    {"index": 3, "result": "pass", "detail": "HHV Mag: arrangements are sparse, focused on clarity and atmosphere."},
+    {"index": 4, "result": "pass", "detail": "HHV Mag: all tracks penned by the harpist herself, either solo or in collaboration."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "HHV Mag header: Impulse, 2025 (review dated 23.07.2025); Audiophile Audition review dated June 23, 2025 calls it just released. No page states a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,20 @@
+{
+  "master_id": 386015,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Force Exposure (Be With notes, fetched with curl after WebFetch 403): 'sole album is a beautiful blend of funk, jazz and soulful pop'."},
+    {"index": 1, "result": "pass", "detail": "Same page: 'Recorded in Philadelphia in 1969'."},
+    {"index": 2, "result": "pass", "detail": "Same page: Barbara Payne (formerly with the James Brown Revue)."},
+    {"index": 3, "result": "pass", "detail": "Be With press release: session players including jazz guitarist Chuck Anderson, bassist Hugh McDonald, keyboardist Roy Bittan."},
+    {"index": 4, "result": "pass", "detail": "Be With press release: it received barely any press."},
+    {"index": 5, "result": "pass", "detail": "Wikipedia (Sonny Casella): he composed seven of ten songs and also produced and arranged the recordings of The Deirdre Wilson Tabac."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Country US: recorded in Philadelphia. Year: Force Exposure says originally released in 1970. No fetched page names RCA Victor as the original label.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

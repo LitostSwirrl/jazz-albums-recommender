@@ -1,0 +1,23 @@
+{
+  "master_id": 716847,
+  "artist": "Benny Golson Quartet",
+  "title": "Free",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1963,
+  "original_label": "Argo",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The album was recorded in late 1962 and first issued on Argo.", "source_url": "https://en.wikipedia.org/wiki/Free_(Benny_Golson_album)", "quote": "Free is an album by saxophonist Benny Golson recorded in late 1962 and originally released on the Argo label."},
+    {"claim": "Ron Carter was chosen as bassist to give the leader a different approach.", "source_url": "https://en.wikipedia.org/wiki/Free_(Benny_Golson_album)", "quote": "bassist Ron Carter was selected to provide a different approach for the leader"},
+    {"claim": "Down Beat critic Harvey Pekar gave the album five stars in November 1963.", "source_url": "https://en.wikipedia.org/wiki/Free_(Benny_Golson_album)", "quote": "Golson's improvising is outstanding; I doubt that he's ever before played as consistently well on record."},
+    {"claim": "Tommy Flanagan is the pianist.", "source_url": "https://www.discogs.com/release/9200302", "quote": "Tommy Flanagan (Piano)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Free_(Benny_Golson_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/9200302", "type": "discogs"}
+  ],
+  "notes": "Wikipedia gives the recording date as December 26, 1962 at Van Gelder Studio, Englewood Cliffs (infobox). Wikipedia says drummer Art Taylor replaced Philly Joe Jones.",
+  "pass": 1
+}

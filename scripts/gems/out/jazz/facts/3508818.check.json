@@ -1,0 +1,19 @@
+{
+  "master_id": 3508818,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Strut page states recording on August 25, 1986 at Mission Control studios in Westford, Massachusetts."},
+    {"index": 1, "result": "pass", "detail": "Strut page: 'originally spontaneous and never intended for a formal album release'."},
+    {"index": 2, "result": "pass", "detail": "Jazz Journal review (Tom Fletcher, 17 May 2024) describes OVC as a keyboard hooked up to a fractal light projecting visual patterns onstage."},
+    {"index": 3, "result": "pass", "detail": "Jazz Journal discography line lists John Gilmore, Danny Ray Thompson, Marshall Allen."},
+    {"index": 4, "result": "pass", "detail": "Jazz Journal: 'an impressive 22-minute version of Discipline 27-II'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country: recorded in Westford, Massachusetts by the Arkestra; neither page states a release country. Year 2024: Strut post dated May 31, 2024; Jazz Journal review dated 17 May 2024 (Record Store Day), no explicit year stated for the release. Label: Strut (STRUT288LP) per Jazz Journal.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

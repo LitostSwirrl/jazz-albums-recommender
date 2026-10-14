@@ -1,0 +1,20 @@
+{
+  "master_id": 1246591,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: Body Language is the sixth album by jazz saxophonist Boney James, released in 1999."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia studios list: Alpha Studios (Burbank, California) among several."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia studios list includes Silent Partner Studios (Philadelphia, Pennsylvania)."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia: String section (Tracks 2, 6 & 9), Jerry Hey - arrangements and conductor."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia personnel: Rick Braun - flugelhorn (5)."},
+    {"index": 5, "result": "pass", "detail": "Shortlist credits for main release 3173798 list Paulinho Da Costa, Percussion."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released February 23, 1999, Label Warner Bros.; recorded mostly in California studios.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

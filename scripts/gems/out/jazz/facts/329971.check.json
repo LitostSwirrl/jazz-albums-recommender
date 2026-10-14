@@ -1,0 +1,19 @@
+{
+  "master_id": 329971,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: American jazz fusion band that released two albums for Columbia Records."},
+    {"index": 1, "result": "pass", "detail": "Second album 'also featured Roland Prince and Ed Finney on guitar'."},
+    {"index": 2, "result": "pass", "detail": "'After their second album the band was released from the contract with Columbia.'"},
+    {"index": 3, "result": "pass", "detail": "DeJohnette: 'a potpourri of mixes of things: Jazz, rock, some soul and some free-form things', good compost music."},
+    {"index": 4, "result": "pass", "detail": "Both rereleased on CD by Wounded Bird Records."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American band; discography lists Life Is Round under 1973; two albums for Columbia (page names no label on the album row itself).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

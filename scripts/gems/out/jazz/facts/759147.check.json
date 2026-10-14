@@ -1,0 +1,34 @@
+{
+  "master_id": 759147,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "All About Jazz page: recorded August 1976 for Concord; album entry lists Label Concord Music Group, Released 1977. No country stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

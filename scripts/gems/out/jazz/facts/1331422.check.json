@@ -1,0 +1,18 @@
+{
+  "master_id": 1331422,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "DownBeat (Dave Cantor, March 2018): captured live in the WXPN studios at the University of Pennsylvania in either 1974 or 1975."},
+    {"index": 1, "result": "pass", "detail": "DownBeat: Sun Ra performing in a nine-piece Arkestra, sans bassist."},
+    {"index": 2, "result": "pass", "detail": "DownBeat: the closing track I'll Wait For You features a noisy John Gilmore tenor solo."},
+    {"index": 3, "result": "pass", "detail": "Vinyl Factory: part of a series recorded at WXPN-FM between 1974 and 1980; released on vinyl for the first time by Strut and Art Yard."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in Philadelphia (WXPN); DownBeat review published March 2018, Vinyl Factory announced 15 March 2018 release; Strut/Art Yard.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

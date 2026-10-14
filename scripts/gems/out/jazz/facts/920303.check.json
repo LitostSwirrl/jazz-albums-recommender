@@ -1,0 +1,44 @@
+{
+  "master_id": 920303,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Strada: Nippon Columbia (JPN), no year; Victor Kiswell: 'Columbia, Japan, 1975' (fetched via curl because WebFetch hit an SSL error); record-day Suzuki profile: Electro Keyboard Orchestra's same titled album (1975).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

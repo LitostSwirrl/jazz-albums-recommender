@@ -1,0 +1,44 @@
+{
+  "master_id": 615818,
+  "artist": "Miles Davis Quintet",
+  "title": "Live At The 1963 Monterey Jazz Festival",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2007,
+  "original_label": "Monterey Jazz Festival Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "A live album recorded on September 20, 1963 at the Monterey Jazz Festival and first released on July 31, 2007.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival",
+      "quote": "recorded on September 20, 1963 and released July 31, 2007."
+    },
+    {
+      "claim": "Critics place the show in a transitional period when Davis moved from his first great quintet to the second.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival",
+      "quote": "that saw Davis move from his first great quintet to the second one"
+    },
+    {
+      "claim": "Davis was in a lull before this band formed: he had cancelled appearances and found it hard to get bookings.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival",
+      "quote": "having canceled on a number of appearances he had a hard time getting engagements"
+    },
+    {
+      "claim": "Stuart Nicholson in Jazzwise, as quoted on Wikipedia, hears a clear step up in recorded sound over earlier live recordings but little change in repertoire.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival",
+      "quote": "There is certainly a step change in the quality of recorded sound with the Monterey recordings, but little change in the basic repertoire"
+    },
+    {
+      "claim": "George Coleman plays tenor saxophone in the quintet.",
+      "source_url": "https://www.discogs.com/release/3509827",
+      "quote": "George Coleman (Tenor Saxophone)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3509827", "type": "discogs"}
+  ],
+  "notes": "Archival live set (full festival appearance) recorded 20 September 1963, first issued as a record in 2007 on Monterey Jazz Festival Records (MJFR-30310) per Wikipedia. Wikipedia also lists AllMusic and DownBeat (4.5 stars) reviews, not fetched directly.",
+  "pass": 1
+}

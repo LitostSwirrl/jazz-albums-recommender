@@ -1,0 +1,34 @@
+{
+  "master_id": 415942,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Prestige PR 10060, recorded January 16-18 1973 at Fantasy Studios, Berkeley CA, released 1973. Hawes nationality not stated; country inferred from recording location. Discogs credit matches shortlist for Hadley Caliman.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

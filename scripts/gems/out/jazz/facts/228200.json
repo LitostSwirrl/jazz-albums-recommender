@@ -1,0 +1,40 @@
+{
+  "master_id": 228200,
+  "artist": "Ronnie Foster",
+  "title": "Sweet Revival",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1973,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is the second album by organist Ronnie Foster, recorded in 1972 and released on Blue Note.",
+      "source_url": "https://en.wikipedia.org/wiki/Sweet_Revival",
+      "quote": "is the second album by American organist Ronnie Foster recorded in 1972 and released on the Blue Note label."
+    },
+    {
+      "claim": "AllMusic's Stephen Thomas Erlewine gave it four stars and called it one of the most engaging records of groovy, jazzy funk-soul of its era.",
+      "source_url": "https://en.wikipedia.org/wiki/Sweet_Revival",
+      "quote": "Sweet Revival remains one of the most engaging records of groovy, jazzy funk-soul of its era"
+    },
+    {
+      "claim": "Bernard Purdie played drums.",
+      "source_url": "https://en.wikipedia.org/wiki/Sweet_Revival",
+      "quote": "Bernard Purdie - drums"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sweet_Revival",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/747943",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia says recorded 1972; Discogs year 1973 taken as the release year. Review quoted second-hand via Wikipedia. Claim 3 quote supports Purdie only.",
+  "pass": 1
+}

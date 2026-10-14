@@ -1,0 +1,34 @@
+{
+  "master_id": 376028,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Rusch AllMusic review, 4.5 stars, on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: released 1979 on Sandra Music Productions (SMP 2102); recorded Stuttgart, West Germany.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

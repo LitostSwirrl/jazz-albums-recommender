@@ -1,0 +1,18 @@
+{
+  "master_id": 467317,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded on December 1, 1957 but not released on Blue Note until late 1960."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: quintet features Art Farmer and rhythm section Sonny Clark, George Tucker, Louis Hayes."},
+    {"index": 2, "result": "pass", "detail": "Infobox: Van Gelder Studio, Hackensack, NJ."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes AllMusic's Lee Bloom: 'This third solo recording for Fuller on the Blue Note label is stronger than its predecessors, especially in showcasing the trombonist's writing talents'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released December 1960, Blue Note BLP 1583, recorded in Hackensack, NJ.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

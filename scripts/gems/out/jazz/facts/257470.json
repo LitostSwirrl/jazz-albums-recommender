@@ -1,0 +1,49 @@
+{
+  "master_id": 257470,
+  "artist": "Compost",
+  "title": "Take Off Your Body",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1972,
+  "original_label": "Columbia",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded in 1971 and released on Columbia.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(album)",
+      "quote": "was recorded in 1971 and released on Columbia"
+    },
+    {
+      "claim": "The band was a cooperative formed in 1971 that split the proceeds of a Columbia contract negotiated by Jack DeJohnette for four records.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "The band was formed in 1971 as a cooperative, with the members splitting the proceeds of a contract DeJohnette negotiated with Columbia Records to make four records."
+    },
+    {
+      "claim": "DeJohnette said in 2011 that the name fit the band's mix of jazz, rock, soul and free-form music.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "a potpourri of mixes of things: Jazz, rock, some soul and some free-form things"
+    },
+    {
+      "claim": "After recording the first album the group played New York, opening for Yes on February 19, 1972.",
+      "source_url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "quote": "notably as the opening band for Yes on February 19, 1972"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Compost_(album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Compost_(band)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2335182",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia album page says recorded 1971; band page discography lists 1971; Discogs and DeJohnette discographies give 1972 release (Columbia KC 31176). original_year 1972 follows Discogs; release year not confirmed on a fetched non-Discogs page. Album is also titled simply Compost. Dusty Groove page returned 403.",
+  "pass": 1
+}

@@ -1,0 +1,44 @@
+{
+  "master_id": 3980899,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Clash page does not state the year; Piccadilly Records page gives release date 3 October 2025, so the claim holds."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Dystopia, revenge/forgiveness/redemption and sixth studio release confirmed; 'sci-fi' is the writer's paraphrase of the near-future premise."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page says 'free-flowing jazz improvisation'; source is distributor copy (Republic of Music), not strictly a label blurb."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Clash: London-based, own label Sekito Records. Piccadilly Records: Sekito, 3 Oct 2025, SEKITO19V/SEKITO19CD.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 3886831,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Blue Note, June 20, 2025, Redman described as American, recorded at Oktaven Audio, Mount Vernon NY. Country is not stated outright; supported by artist nationality and recording place.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

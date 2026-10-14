@@ -1,0 +1,20 @@
+{
+  "master_id": 1316067,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 2004 album, 22nd overall and 17th on Elektra Nonesuch."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia background paragraph: R&B/funk rhythm and extensive sampling versus previous country, folk and blues albums."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia names the core band as claimed."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia names the horn and string sections as claimed."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: won the Grammy Award for Best Contemporary Jazz Album in 2005."},
+    {"index": 5, "result": "pass", "detail": "Wikipedia: AllMusic review by Sean Westergaard awarded 4.5 stars."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American jazz guitarist, 2004, Elektra Nonesuch (Nonesuch Records).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

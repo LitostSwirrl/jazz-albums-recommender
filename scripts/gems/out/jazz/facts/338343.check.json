@@ -1,0 +1,34 @@
+{
+  "master_id": 338343,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Van Gelder session list puts Latin Soul on December 6, 1960; December 11, 1960 belongs to the next row, Undercurrent (Kenny Drew, Blue Note). The quote spans two rows."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "8321 Latin Jazz Quintet Latin Soul is on the page, but under the heading New Jazz and Status 8200 series; the 8300 series wording is not on the page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Juan Amalbert Leader, Congas."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Bobby Capers alto saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Prestige discography row for 8321 carries no year; Van Gelder list shows New Jazz as label and a 1960 session but no release year, so 1965 is not covered. Country not stated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,17 @@
+{
+  "master_id": 362699,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: album by American jazz flautist Jeremy Steig released on Blue Note in 1971."},
+    {"index": 1, "result": "pass", "detail": "AllMusic, Thom Jurek, quoted: group improvisation at a premium, they move East, West, and even toward Latin."},
+    {"index": 2, "result": "pass", "detail": "Personnel: Sam Brown, guitar (track 3)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia opening sentence supports American, 1971, Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

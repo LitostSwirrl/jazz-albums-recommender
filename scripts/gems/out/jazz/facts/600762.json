@@ -1,0 +1,25 @@
+{
+  "master_id": 600762,
+  "artist": "Red Garland",
+  "title": "Red Garland At The Prelude",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1960,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A live album recorded at the Prelude Club in New York City on October 2, 1959, issued on Prestige as PRLP 7170.", "source_url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "quote": "Recorded The Prelude Club in New York City on October 2, 1959"},
+    {"claim": "It came from the same concert that produced Lil' Darlin' and Red Garland Live!", "source_url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "quote": "The album was recorded at the Prelude Club at the same concert that produced Lil' Darlin' and Red Garland Live!"},
+    {"claim": "AllMusic's Scott Yanow wrote that straight-ahead jazz fans should get it.", "source_url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "quote": "Straight-ahead jazz fans should get this one"},
+    {"claim": "All About Jazz's C. Michael Bailey said the Prelude sides show Garland at top form.", "source_url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "quote": "it is these Prelude sides illustrate Red Garland at top form in his craft"},
+    {"claim": "A much expanded 2-CD version, adding tracks from other albums and four unissued ones, came out in 2006.", "source_url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "quote": "A significantly expanded version of this album was reissued in 2006 as a 2-CD set"},
+    {"claim": "Trio: Garland on piano, Jimmy Rowser on bass, Specs Wright on drums.", "source_url": "https://www.discogs.com/release/4478091", "quote": "Jimmy Rowser (Bass)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Red_Garland_at_the_Prelude", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/4478091", "type": "discogs"}
+  ],
+  "notes": "Date conflict: Wikipedia infobox says released 1971 and 'Prelude' title as PRLP 7170, but its own references include a DownBeat review dated 26 May 1960 (5 stars), and Discogs says 1960; used 1960. Verify before publishing.",
+  "pass": 1
+}

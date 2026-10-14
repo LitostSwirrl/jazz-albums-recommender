@@ -1,0 +1,18 @@
+{
+  "master_id": 257470,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia album page: recorded in 1971 and released on Columbia Records."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia band page: formed in 1971 as a cooperative, splitting the proceeds of a contract DeJohnette negotiated with Columbia to make four records."},
+    {"index": 2, "result": "pass", "detail": "Same page: DeJohnette in a 2011 interview called the band a potpourri of jazz, rock, some soul and some free-form things."},
+    {"index": 3, "result": "pass", "detail": "Same page: after recording Take Off Your Body they played New York, notably opening for Yes on February 19, 1972."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia album infobox: Released 1972, Columbia KC 31176; band described as an American jazz fusion band. Album page is titled Compost (album) and covers Take Off Your Body.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

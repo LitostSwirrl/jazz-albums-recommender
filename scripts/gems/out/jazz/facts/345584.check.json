@@ -1,0 +1,39 @@
+{
+  "master_id": 345584,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: Savoy, 1957."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "MusicWeb says most straight-ahead instrumentation, tenor sax only, compared with Eastern Sounds, Other Sounds, Into Something; claim wording \"conventional\" is a paraphrase."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "MusicWeb quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Matches Discogs credits for Curtis Fuller."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded 5 April 1957 in New York City, Savoy MG 12109.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 325247,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded July 31 to August 2, 1996, Tarrytown Music Hall."},
+    {"index": 1, "result": "pass", "detail": "Lead says guest appearances from Kenny Garrett and Joe Lovano; Garrett plays alto on Judas Iscariot."},
+    {"index": 2, "result": "pass", "detail": "AllMusic (Leo Stanley) wording matches."},
+    {"index": 3, "result": "pass", "detail": "Ben Ratliff NYT review dated July 27, 2009; landmark of the sax trio tradition over the last 50 years."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Country: recorded in Tarrytown, New York; page states no release country. Year: released October 1996. Label: infobox says Sony; Columbia not named on page (Discogs credits list Columbia).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,24 @@
+{
+  "master_id": 888858,
+  "artist": "Dianne Reeves",
+  "title": "Good Night, And Good Luck. (Music From And Inspired By The Motion Picture)",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2005,
+  "original_label": "Concord Jazz",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A small jazz combo starring Dianne Reeves was hired to record the film's soundtrack.", "source_url": "https://en.wikipedia.org/wiki/Good_Night,_and_Good_Luck.", "quote": "A small jazz combo starring jazz singer Dianne Reeves was hired to record the soundtrack to the movie."},
+    {"claim": "The soundtrack came out on September 27, 2005.", "source_url": "https://en.wikipedia.org/wiki/Good_Night,_and_Good_Luck.", "quote": "The soundtrack to Good Night, and Good Luck was released on September 27, 2005."},
+    {"claim": "The album won the 2006 Grammy Award for Best Jazz Vocal Album.", "source_url": "https://en.wikipedia.org/wiki/Good_Night,_and_Good_Luck.", "quote": "it won the Grammy Award in 2006 for Best Jazz Vocal Album"},
+    {"claim": "Reeves appears in the film singing 1950s standards.", "source_url": "https://en.wikipedia.org/wiki/Dianne_Reeves", "quote": "In 2005, she appeared in the film Good Night, and Good Luck singing 1950s standards"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Good_Night,_and_Good_Luck.", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Dianne_Reeves", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/7508497", "type": "discogs"}
+  ],
+  "notes": "Soundtrack album of newly recorded jazz standards sung by Reeves with a small combo (Wikipedia names Peter Martin, Christoph Luty, Jeff Hamilton, Matt Catingub); counted as an original studio album, not a compilation. Wikipedia calls it Reeves's second album of jazz standards. Concord Jazz release.",
+  "pass": 1
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 177613,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: album won the 1996 Grammy for Best Jazz Instrumental Performance (Individual or Group)."},
+    {"index": 1, "result": "pass", "detail": "Page: recorded April 12-14, 1995 at Rudy Van Gelder Studio, Englewood Cliffs, NJ."},
+    {"index": 2, "result": "pass", "detail": "Personnel: Brecker tenor, Sharpe bass, Scott drums, Anastacio percussion."},
+    {"index": 3, "result": "pass", "detail": "Yanow quote about Tyner and Brecker meshing is on the page."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Impulse!, released August 1995, recorded in New Jersey. Release country not stated outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

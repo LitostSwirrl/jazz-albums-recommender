@@ -1,0 +1,18 @@
+{
+  "master_id": 514062,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'the debut album by jazz organist Leon Spencer Jr. recorded for the Prestige label in 1970'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic: 'Spencer's swinging solos on these mostly grooving tunes are quite appealing.'"},
+    {"index": 2, "result": "pass", "detail": "Discogs credits in shortlist: Grover Washington, Jr., Tenor Saxophone."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Bob Porter, Supervised By, Liner Notes [March 1971], Producer."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1971, recorded December 7, 1970 at Van Gelder Studio, Englewood Cliffs, NJ; Prestige PR 10011.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

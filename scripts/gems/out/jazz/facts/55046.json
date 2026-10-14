@@ -1,0 +1,25 @@
+{
+  "master_id": 55046,
+  "artist": "Eero Koivistoinen Music Society",
+  "title": "Wahoo!",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "FI",
+  "original_year": 1973,
+  "original_label": "RCA Victor",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Finnish Wikipedia says the Eero Koivistoinen Music Society released the fusion jazz album Wahoo! in 1973.", "source_url": "https://fi.wikipedia.org/wiki/Eero_Koivistoinen", "quote": "Vuonna 1973 Eero Koivistoinen Music Society julkaisi fuusiojazz-albumin Wahoo!"},
+    {"claim": "It is described as a cult record; it was claimed only 600 copies were originally pressed, and it has been reissued on CD since around 2000.", "source_url": "https://fi.wikipedia.org/wiki/Eero_Koivistoinen", "quote": "Tämä kulttilevyksi mainittu albumi"},
+    {"claim": "The claim that only 600 LPs were originally pressed, and that copies can now cost over 500 dollars, is stated as hearsay.", "source_url": "https://fi.wikipedia.org/wiki/Eero_Koivistoinen", "quote": "On väitetty, että LP:itä olisi alun perin painettu vain 600 kappaletta"},
+    {"claim": "The discography lists it on RCA (YFPL) with a Warner Music Finland CD and LP reissue in 2000.", "source_url": "https://fi.wikipedia.org/wiki/Eero_Koivistoinen", "quote": "(CD & LP: 2000, Warner Music Finland )"},
+    {"claim": "English Wikipedia says Koivistoinen's later solo albums such as Wahoo enjoy a considerable international reputation.", "source_url": "https://en.wikipedia.org/wiki/Eero_Koivistoinen", "quote": "enjoy a considerable international reputation"}
+  ],
+  "sources": [
+    {"url": "https://fi.wikipedia.org/wiki/Eero_Koivistoinen", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Eero_Koivistoinen", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/889006", "type": "discogs"}
+  ],
+  "notes": "Year conflict: Finnish Wikipedia body text says 1973, its discography list and English Wikipedia say 1972; Discogs says 1973. Used 1973. Sources are artist-bio pages, not a page about the album itself. Web search budget ran out before more sources could be found.",
+  "pass": 1
+}

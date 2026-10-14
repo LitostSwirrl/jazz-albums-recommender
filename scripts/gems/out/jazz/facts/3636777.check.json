@@ -1,0 +1,39 @@
+{
+  "master_id": 3636777,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Listener quote by wrenburrow on the page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Maria Jagd (Violin) is in the Discogs credits; not on the Bandcamp page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Bandcamp: Aarhus, Denmark; release October 18, 2024; label Gondwana Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

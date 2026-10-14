@@ -1,0 +1,23 @@
+{
+  "master_id": 293147,
+  "artist": "Oscar Peterson",
+  "title": "Oscar Peterson Plays The Duke Ellington Song Book",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1960,
+  "original_label": "Verve",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A 1960 Verve album of Ellington compositions by pianist Oscar Peterson.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Duke_Ellington_Song_Book", "quote": "Oscar Peterson Plays the Duke Ellington Song Book is a 1960 album by pianist Oscar Peterson of compositions written or performed by Duke Ellington."},
+    {"claim": "It was recorded between 14 July and 9 August 1959 at Universal Studio in Chicago.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Duke_Ellington_Song_Book", "quote": "Recorded July 14 – August 9, 1959 Studio Universal (Chicago)"},
+    {"claim": "Peterson played in a trio with bassist Ray Brown and drummer Ed Thigpen.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Duke_Ellington_Song_Book", "quote": "Oscar Peterson – piano Ray Brown – double bass Ed Thigpen – drums"},
+    {"claim": "Peterson had already recorded many of the pieces for a 1952 Ellington album and had recently performed with Ella Fitzgerald on her Ellington songbook.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Duke_Ellington_Song_Book", "quote": "had recently performed with Ella Fitzgerald on her 1957 album, Ella Fitzgerald Sings the Duke Ellington Song Book"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Duke_Ellington_Song_Book", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2545453", "type": "discogs"}
+  ],
+  "notes": "Wikipedia gives release February 1960, producer Norman Granz; Discogs master year 1959 is the recording year. Peterson was Canadian-born; session and release were in the US (Chicago, Verve).",
+  "pass": 1
+}

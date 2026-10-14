@@ -1,0 +1,20 @@
+{
+  "master_id": 47749,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Fondsound review of Dancing Lovers' Nite: 'the album it came from, 1984's Gravy crowned her as the de facto queen of her homeland's soul-jazz vocal scene'."},
+    {"index": 1, "result": "pass", "detail": "Fondsound: Tetsu Hoshika 'bringing everything he learned since producing her iconic Gravy'; Discogs credits list Tetsu Hoshika as producer."},
+    {"index": 2, "result": "pass", "detail": "Strada Records page for Yasuko Agawa / LA NIGHT: 'The title song composed by Side Effect's Augie Johnson is a Japanese AOR super masterpiece'."},
+    {"index": 3, "result": "pass", "detail": "Maximum Fun episode notes: Banhart on Gravy and LA Night, Augie Johnson's work with Agawa, City Pop, plus a phone talk with Miki Howard about her work on Gravy."},
+    {"index": 4, "result": "pass", "detail": "Episode notes: LA Night 'has quietly become a soulful funky staple for many DJs all over the world. It's been sampled countless times'."},
+    {"index": 5, "result": "pass", "detail": "Discogs credits in shortlist: David T. Walker, Guitar."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Fondsound gives 1984 for Gravy; Wikipedia's Agawa discography (checked separately, not a cited source) gives 21 June 1984, Victor Entertainment. The cited Maximum Fun episode notes say Gravy was released 'in 1987', which conflicts with 1984 (not used in any fact). The Invitation imprint is not stated on any cited page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

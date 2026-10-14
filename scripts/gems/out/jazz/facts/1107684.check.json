@@ -1,0 +1,44 @@
+{
+  "master_id": 1107684,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: LA studios, Make Believe Studios in Omaha, New York hotel; co-producers Searight and DJ Pooh."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Guest list on page includes all named, with Ernest Curly Martin."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: number 1 on Billboard Top Contemporary Jazz Albums."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: Martin a major contributor to To Pimp a Butterfly; album grew out of that work."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page: 59th Grammys, Best R&B Album nomination."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released 1 April 2016 on Sounds of Crenshaw/Ropeadope; recorded in LA, Omaha and New York.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

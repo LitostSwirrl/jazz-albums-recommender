@@ -1,0 +1,19 @@
+{
+  "master_id": 148397,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Saudade page: recorded at United Artists Studios, West Hollywood, March 5, 6 & 12, 1974."},
+    {"index": 1, "result": "pass", "detail": "Moacir_Santos page: Brazilian composer; 1967 moved to Pasadena intending to break into film; discography lists Maestro (1972), Saudade (1974), Carnival of the Spirits (1975) on Blue Note."},
+    {"index": 2, "result": "pass", "detail": "Personnel list has Ritenour guitar, Heard bass, Mason drums."},
+    {"index": 3, "result": "pass", "detail": "sessiondays page about the 1974 Blue Note Saudade carries the sentence."},
+    {"index": 4, "result": "pass", "detail": "Moacir_Santos page: three albums for Blue Note in the 1970s."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: recorded in California, 1974, Blue Note. Release country not stated explicitly; recording in West Hollywood plus Santos's move to California in 1967 supports US.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

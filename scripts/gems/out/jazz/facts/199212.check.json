@@ -1,0 +1,34 @@
+{
+  "master_id": 199212,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia lists Billy Elgart; Discogs credits Bill Elgart."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Reviewer named as E. Chadbourne (AllMusic)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Steven G. Campf (Stage Manager [Concert Produced By]) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in Seattle (Audio Recording Inc. and University of Washington), Limelight Records LS 86060, released 1968. US inferred from Seattle recording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

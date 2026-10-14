@@ -1,0 +1,18 @@
+{
+  "master_id": 509165,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'the second album by jazz organist Leon Spencer recorded for the Prestige label in 1971'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic: 'he holds his own with his contemporaries throughout this recommended soul-jazz release'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits in shortlist: Grover Washington, Jr., Tenor Saxophone, Flute."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Melvin Sparks, Guitar."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1971, recorded July 7, 1971 at Van Gelder Studio, Englewood Cliffs, NJ; Prestige PR 10033.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

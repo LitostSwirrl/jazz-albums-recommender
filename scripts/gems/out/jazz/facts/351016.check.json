@@ -1,0 +1,19 @@
+{
+  "master_id": 351016,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 1960, New Jazz label, Gryce on alto saxophone."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia gives June 7, 1960 at Van Gelder Studio."},
+    {"index": 2, "result": "pass", "detail": "Down Beat, Harvey Pekar, four stars; Gryce's main contributions as composer/arranger, but 'this is primarily a blowing session'. Page date is August 10, 1962 in text, August 16 in the reference list; claim says August 1962."},
+    {"index": 3, "result": "pass", "detail": "AllMusic, Scott Yanow, four stars, 'Interesting and generally fresh straight-ahead jazz.'"},
+    {"index": 4, "result": "pass", "detail": "Discogs credit matches shortlist context and Wikipedia personnel also lists Richard Williams on trumpet."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: album by American saxophonist Gigi Gryce, 1960, New Jazz label (Prestige-associated).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

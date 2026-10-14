@@ -1,0 +1,19 @@
+{
+  "master_id": 158180,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: 1995 studio album by American jazz group Spyro Gyra on GRP Records."},
+    {"index": 1, "result": "pass", "detail": "Page: released March 14, 1995."},
+    {"index": 2, "result": "pass", "detail": "Page: recorded 1994-1995 at BearTracks Studios, Suffern, New York."},
+    {"index": 3, "result": "pass", "detail": "Page: Deniece Williams lead vocals (8)."},
+    {"index": 4, "result": "pass", "detail": "Page: Russell Ferrante keyboards (3)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American group, recorded in New York state, GRP Records, 1995. The page does not name the release country outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

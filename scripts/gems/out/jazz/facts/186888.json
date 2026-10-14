@@ -1,0 +1,39 @@
+{
+  "master_id": 186888,
+  "artist": "Avishai Cohen",
+  "title": "Continuo",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2006,
+  "original_label": "Razdaz Recordz",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The tracks were recorded and mixed in December 2005 at Nilento Studios.",
+      "source_url": "https://www.razdazrecordz.com/catalogue/continuo/",
+      "quote": "All tracks were recorded and mixed by Lars Nilsson 10th – 17th December 2005, at Nilento Studios AB"
+    },
+    {
+      "claim": "Cohen describes much of the new material as through-composed and classical in nature, with open sections for solos.",
+      "source_url": "https://www.razdazrecordz.com/catalogue/continuo/",
+      "quote": "has a through-composed, classical music-like nature to it, as well as open sections for solos"
+    },
+    {
+      "claim": "The trio of Cohen, pianist Sam Barsh and drummer Mark Guiliana was joined on several tracks by Israeli oud player Amos Hoffman.",
+      "source_url": "https://www.razdazrecordz.com/catalogue/continuo/",
+      "quote": "fellow Israeli Amos Hoffman, who contributed his distinctive oud playing to several tracks"
+    },
+    {
+      "claim": "DownBeat called it a superbly controlled record balancing Cohen's bass lines against Barsh's piano.",
+      "source_url": "https://www.razdazrecordz.com/catalogue/continuo/",
+      "quote": "This is a superbly controlled record, balancing the booming ego in Avishai Cohen’s bass lines with the diligent niceties of Sam Barsh’s baroque-infused piano"
+    }
+  ],
+  "sources": [
+    {"url": "https://www.razdazrecordz.com/catalogue/continuo/", "type": "label"},
+    {"url": "https://en.wikipedia.org/wiki/Continuo_(album)", "type": "wikipedia"}
+  ],
+  "notes": "Cohen's own label Razdaz Recordz, catalogue RD4603; release date 26/05/2006 per Razdaz, 23 May 2006 per Wikipedia (which lists Sunnyside Records, the US distributor named in the Discogs data). Cohen is Israeli; origin_country set to US (New York-based trio) without a source stating it. Recorded in Sweden at Nilento Studios. The DownBeat quote is reproduced on the Razdaz page.",
+  "pass": 1
+}

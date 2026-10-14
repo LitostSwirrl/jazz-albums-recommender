@@ -1,0 +1,18 @@
+{
+  "master_id": 203841,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: recorded for Prestige in 1971 (October 4, 1971)."},
+    {"index": 1, "result": "pass", "detail": "Page: Unterberger quote 'More dependable, if rather predictable, early-'70s soul-jazz from Bryant'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): Jimmy Ponder, Guitar."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits (shortlist): Idris Muhammad, Drums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Prestige PR 10037; infobox year 1972, recorded 1971 at Van Gelder Studio, Englewood Cliffs, NJ (navbox years are recording dates).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

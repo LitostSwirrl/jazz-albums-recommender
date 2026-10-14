@@ -1,0 +1,29 @@
+{
+  "master_id": 721746,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded in England (Island Studios, London, March 1970), released on Blue Note 1970. Origin UK matches the recording place. Page spells the harpist Typhena Partridge; Discogs credit is Tryphena Partridge.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

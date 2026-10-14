@@ -1,0 +1,44 @@
+{
+  "master_id": 418123,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "uDiscover: \"His debut album on Vaya, Fuego, is full of Afro-Latin percussion beating under complex jazz and salsa rhythms\"; Malcolm X named as a highlight."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Discogs credits: Justo Almario, Tenor Saxophone, Flute."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "uDiscover: debut album on Vaya. Neither page gives a release year or country (Fania page is a reissue listing).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

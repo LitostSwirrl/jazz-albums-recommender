@@ -1,0 +1,18 @@
+{
+  "master_id": 508826,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Slipcue entry 'Dom Salvador (CBS Records, 1969) (LP)': 'A fascinating transitional album, with pianist Dom Salvador making the move from straight jazz into funkier territory'."},
+    {"index": 1, "result": "pass", "detail": "Same entry: 'With super-funky piano work and snare drums worthy of The Meters'."},
+    {"index": 2, "result": "pass", "detail": "Same entry: 'a tough, funky cover of Asa Branca'."},
+    {"index": 3, "result": "pass", "detail": "Slipcue artist intro: 'Throughout the 1960s ... professionally backed top-name artists such as Elis Regina, Jorge Ben and Edu Lobo'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Slipcue lists the album as CBS Records, 1969, a Brazilian album by Brazilian pianist Dom Salvador.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

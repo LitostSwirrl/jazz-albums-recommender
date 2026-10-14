@@ -1,0 +1,59 @@
+{
+  "master_id": 418123,
+  "artist": "Mongo Santamaria",
+  "title": "Fuego",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 1973,
+  "original_label": "Vaya Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Fania's notes say Santamaria kept recording jazz-oriented records on Fania despite its reputation as a salsa powerhouse.",
+      "source_url": "https://fania.com/record/fuego/",
+      "quote": "With Fania he would continue to record jazz oriented records despite the companies reputation as a Salsa powerhouse."
+    },
+    {
+      "claim": "The same notes call this record one of his least known, but best.",
+      "source_url": "https://fania.com/record/fuego/",
+      "quote": "This recording, one of his least known, but best, embodies that spirit."
+    },
+    {
+      "claim": "Bassist William Allen's opener \"Crazy Lady\" is up-tempo funk.",
+      "source_url": "https://fania.com/record/fuego/",
+      "quote": "exudes up-tempo funk"
+    },
+    {
+      "claim": "Puerto Rican drummer and timbalero Tony Sanchez replaced Steve Berrios, who had taken a break from the band.",
+      "source_url": "https://fania.com/record/fuego/",
+      "quote": "Tony Sanchez steps in for Mongo stalwart Steve Berrios who had taken a break from the band"
+    },
+    {
+      "claim": "uDiscover Music describes the album as full of Afro-Latin percussion under complex jazz and salsa rhythms, with \"Malcolm X\" a highlight.",
+      "source_url": "https://www.udiscovermusic.com/stories/vaya-records-fania-records-feature",
+      "quote": "is full of Afro-Latin percussion beating under complex jazz and salsa rhythms"
+    },
+    {
+      "claim": "Justo Almario played tenor saxophone and flute.",
+      "source_url": "https://www.discogs.com/release/879124",
+      "quote": "Justo Almario (Tenor Saxophone, Flute)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fania.com/record/fuego/",
+      "type": "label"
+    },
+    {
+      "url": "https://www.udiscovermusic.com/stories/vaya-records-fania-records-feature",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/879124",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Santamaria was Cuban-born and New York-based.",
+  "reject_reason": null,
+  "pass": 1
+}

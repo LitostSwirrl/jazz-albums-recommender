@@ -1,0 +1,24 @@
+{
+  "master_id": 187602,
+  "artist": "Ahmad Jamal",
+  "title": "Steppin Out With A Dream",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1976,
+  "original_label": "20th Century Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia says it was recorded in 1976 and released on the 20th Century label.", "source_url": "https://en.wikipedia.org/wiki/Steppin%27_Out_with_a_Dream", "quote": "is an album by American jazz pianist Ahmad Jamal recorded in 1976 and released on the 20th Century label."},
+    {"claim": "Jamal produced the album under the supervision of Paul Gayten.", "source_url": "https://en.wikipedia.org/wiki/Steppin%27_Out_with_a_Dream", "quote": "Producer Ahmad Jamal under the supervision of Paul Gayten"},
+    {"claim": "AllMusic lists the recording location as Village Recorders in Los Angeles.", "source_url": "https://web.archive.org/web/20240524171046/https://www.allmusic.com/album/steppin-out-with-a-dream-mw0000952717", "quote": "Recording Location Village Recorders, Los Angeles, CA"},
+    {"claim": "Discogs credits Calvin Keys on guitar.", "source_url": "https://www.discogs.com/release/1812857", "quote": "Calvin Keys (Guitar)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Steppin%27_Out_with_a_Dream", "type": "wikipedia"},
+    {"url": "https://web.archive.org/web/20240524171046/https://www.allmusic.com/album/steppin-out-with-a-dream-mw0000952717", "type": "allmusic"},
+    {"url": "https://www.discogs.com/release/1812857", "type": "discogs"}
+  ],
+  "notes": "Thin sourcing: no critical review text was found (the Wikipedia article cites a single source and its review table is empty; the AllMusic page, read through the Wayback Machine, shows metadata only). Queries tried: title + 20th Century + Calvin Keys + review; title + Village Recorder; Wikipedia/AllMusic fetches. Wikipedia personnel: Jamal (piano, electric piano), Calvin Keys, John Heard (listed on LP as Hurd), Frank Gant, Selden Newton (percussion). Studio album.",
+  "pass": 1
+}

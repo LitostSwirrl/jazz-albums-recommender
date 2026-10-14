@@ -1,0 +1,20 @@
+{
+  "master_id": 3372688,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: released January 19, 2024 through Nonesuch; recorded with sextet Amaryllis, produced by John Dieterich."},
+    {"index": 1, "result": "pass", "detail": "Infobox studio: Sear Sound, New York City."},
+    {"index": 2, "result": "pass", "detail": "Metacritic 85/100 from six critics."},
+    {"index": 3, "result": "pass", "detail": "Uncut: 'a knottily intricate yet oddly inviting album'."},
+    {"index": 4, "result": "pass", "detail": "The Quietus (Lottie Brazier): 'a great city walking album'."},
+    {"index": 5, "result": "pass", "detail": "Discogs credit in shortlist: Laurie Anderson, Guest, Violin."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American guitarist, recorded in New York City; released January 19, 2024; Nonesuch.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

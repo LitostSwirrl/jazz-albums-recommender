@@ -1,0 +1,20 @@
+{
+  "master_id": 1123858,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Trageser review: Very Very Circus has an unusual instrumentation: two tubas, French horn, guitar, rhythm section."},
+    {"index": 1, "result": "pass", "detail": "Trageser: dozens of themes swirl, can seem cacophonous at first listen, but all instruments complement and support one another."},
+    {"index": 2, "result": "pass", "detail": "Trageser: for this session Threadgill added African percussion and an accordion; African rhythms and vocals bring a more obvious structure."},
+    {"index": 3, "result": "pass", "detail": "Trageser: first appeared March 24, 1995 in the North County Blade-Citizen; heading 'Columbia: 1995'."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia discography line: 1994.03 - Carry the Day - Columbia (1995)."},
+    {"index": 5, "result": "pass", "detail": "Scaruffi: 'reintroduced the French horn and added Chinese stringed pipa, accordion, violin and vocals' (Scaruffi dates the album 1994)."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Columbia 1995 on Trageser and Wikipedia; Scaruffi's 1994 matches the March 1994 recording date. No fetched page states country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

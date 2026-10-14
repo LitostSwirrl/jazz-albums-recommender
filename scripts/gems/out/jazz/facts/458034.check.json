@@ -1,0 +1,19 @@
+{
+  "master_id": 458034,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: debut release from Hiromi Uehara, released 2003, award for foreign jazz album of the year at the 2004 Japan Annual Gold Disc Awards."},
+    {"index": 1, "result": "pass", "detail": "Infobox: recorded 16-18 September 2002, Studios Avatar, New York City; producers Richard Evans, Ahmad Jamal."},
+    {"index": 2, "result": "pass", "detail": "AAJ review: 'Having just turned 24, pianist Hiromi Uehara makes her debut as a leader'."},
+    {"index": 3, "result": "pass", "detail": "AAJ: 'basically a piano trio date, but it's electrified' from the bass chair by Mitch Cohn and Anthony Jackson, who guests on three of the nine cuts."},
+    {"index": 4, "result": "pass", "detail": "AAJ: mixes nuevo samba, funk, odd-time regalia, ragtime into high-energy jazz closest to fusion."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox: released 22 April 2003, recorded in New York City, label Telarc. Origin US follows recording location and label.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

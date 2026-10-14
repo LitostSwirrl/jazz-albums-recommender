@@ -1,0 +1,39 @@
+{
+  "master_id": 477823,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "jazzdisco: 'Ron Carter Quintet With Strings: Kenny Barron, piano; John Tropea, guitar; Ron Carter, bass, piccolo bass; Jack DeJohnette, drums; Ralph MacDonald, percussion', entry ends with Milestone M-9100 Super Strings 1981."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "jazzdisco: 'Aura Recording Studios, NYC, April 14-15, 1981' for this session."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "jazzdisco: 'Wade Marcus, strings arranger; Ron Carter, arranger.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "jazzdisco: 'Milestone M-9100 ... Ron Carter - Super Strings 1981'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Sanford Allen, Concertmaster."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "jazzdisco: session recorded in NYC April 1981, issued Milestone M-9100 in 1981.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

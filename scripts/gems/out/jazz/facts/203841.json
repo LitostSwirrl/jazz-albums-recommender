@@ -1,0 +1,23 @@
+{
+  "master_id": 203841,
+  "artist": "Rusty Bryant",
+  "title": "Wild Fire",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1972,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The album was recorded for Prestige in 1971.", "source_url": "https://en.wikipedia.org/wiki/Wild_Fire_(album)", "quote": "Wild Fire is an album by jazz saxophonist Rusty Bryant recorded for the Prestige label in 1971."},
+    {"claim": "AllMusic's Richie Unterberger calls it dependable but predictable early-1970s soul-jazz.", "source_url": "https://en.wikipedia.org/wiki/Wild_Fire_(album)", "quote": "More dependable, if rather predictable, early-'70s soul-jazz from Bryant"},
+    {"claim": "Jimmy Ponder plays guitar.", "source_url": "https://www.discogs.com/release/737925", "quote": "Jimmy Ponder (Guitar)"},
+    {"claim": "Idris Muhammad plays drums.", "source_url": "https://www.discogs.com/release/737925", "quote": "Idris Muhammad (Drums)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Wild_Fire_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/737925", "type": "discogs"}
+  ],
+  "notes": "Recorded 1971 per Wikipedia; Wikipedia chronology and Discogs give 1972 release. Wikipedia: produced by Bob Porter, engineered by Rudy Van Gelder; tracks include covers of Riders on the Storm and It's Impossible. Only Wikipedia as written source.",
+  "pass": 1
+}

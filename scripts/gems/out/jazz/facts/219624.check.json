@@ -1,0 +1,39 @@
+{
+  "master_id": 219624,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Savoy MG-12182, released 1963, recorded at Medallion Studios, Newark, NJ. Discogs master year (1964) differs, as the facts notes say.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

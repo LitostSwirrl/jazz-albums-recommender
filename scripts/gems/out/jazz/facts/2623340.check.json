@@ -1,0 +1,18 @@
+{
+  "master_id": 2623340,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: solo studio album by American jazz guitarist John Scofield, recorded in August 2021 and released on ECM May 6, 2022."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes Thom Jurek of AllMusic: Scofield has distilled five decades of experience into these 13 songs."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia quotes Andy Robson of Jazzwise: John Scofield has reached this stage, as perfectly exemplified by this solo album."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes Chris Pearson of The Times: He is as fiery as ever, plugged in and using loops to give himself a background groove on some of his gritty originals."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released May 6, 2022, ECM 2727, recorded at Top Story Studio, Katonah, New York; American guitarist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

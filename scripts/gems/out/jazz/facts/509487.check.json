@@ -1,0 +1,20 @@
+{
+  "master_id": 509487,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: released on April 22, 2003 by Corea's label, Stretch Records."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: recording took place at the Blue Note Jazz Club in New York City over the course of three weeks."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Corea reunited with members from nine bands that he played with in the past."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia lists exactly these seven musicians as included."},
+    {"index": 4, "result": "pass", "detail": "Guardian (Fordham): 'An initially reluctant Corea was given ... the opportunity to play in nine separate ensembles with a variety of musical friends'."},
+    {"index": 5, "result": "pass", "detail": "Guardian: 'Each band played the Blue Note for two nights, and the distillation of it all is caught here'; 'this double album, celebrating his 60th birthday'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released April 22, 2003, label Stretch, recorded at the Blue Note, NYC. Guardian review dated 18 July 2003.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

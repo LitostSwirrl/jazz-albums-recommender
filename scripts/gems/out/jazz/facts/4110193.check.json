@@ -1,0 +1,39 @@
+{
+  "master_id": 4110193,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Blue Note, January 23, 2026, recorded at Sear Sound NYC. Lage's nationality not stated; country inferred from recording location.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

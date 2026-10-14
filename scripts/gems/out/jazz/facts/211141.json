@@ -1,0 +1,25 @@
+{
+  "master_id": 211141,
+  "artist": "Terry Callier",
+  "title": "Alive",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "UK",
+  "original_year": 2001,
+  "original_label": "Mr Bongo Recordings",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Albumism says the album was recorded at the Jazz Cafe in Camden, London, in 2000.", "source_url": "https://albumism.com/lists1/50-greatest-live-albums-of-all-time-terry-callier-alive", "quote": "Recorded in 2000 at The Jazz Café in Camden, London, _Alive_ came five years after his triumphant return"},
+    {"claim": "Albumism lists the release as Mr. Bongo, 2001.", "source_url": "https://albumism.com/lists1/50-greatest-live-albums-of-all-time-terry-callier-alive", "quote": "Mr. Bongo (2001)"},
+    {"claim": "Exclaim says it was recorded at the Jazz Cafe across 1998 and late 2000.", "source_url": "https://exclaim.ca/music/article/terry_callier-alive", "quote": "recorded at London's Jazz Café in both 1998 and late 2000"},
+    {"claim": "Exclaim says the set mixes classics like Lazarus Man and Dancing Girl with new songs.", "source_url": "https://exclaim.ca/music/article/terry_callier-alive", "quote": "sharing classics such as \"Lazarus Man\" and \"Dancing Girl\" alongside new gems"},
+    {"claim": "Albumism says Callier shares the spotlight with his band and draws warmth from the audience.", "source_url": "https://albumism.com/lists1/50-greatest-live-albums-of-all-time-terry-callier-alive", "quote": "it reveals a man happy to share the limelight with his band and basking in the warmth of the crowd’s adoration."}
+  ],
+  "sources": [
+    {"url": "https://albumism.com/lists1/50-greatest-live-albums-of-all-time-terry-callier-alive", "type": "press"},
+    {"url": "https://exclaim.ca/music/article/terry_callier-alive", "type": "press"},
+    {"url": "https://www.discogs.com/release/61555", "type": "discogs"}
+  ],
+  "notes": "Live album. Callier is Chicago-born and US-based; the album was recorded in London and first issued by the UK label Mr Bongo, so origin_country is set to UK for the release. Sources disagree on recording date (2000 vs 1998 plus late 2000).",
+  "pass": 1
+}

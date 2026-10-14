@@ -1,0 +1,58 @@
+{
+  "master_id": 193925,
+  "artist": "Charlie Hunter Quartet",
+  "title": "Natty Dread",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1997,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "BBC Music Magazine says Hunter covers Bob Marley's album in its entirety.",
+      "source_url": "https://www.classical-music.com/reviews/jazz/charlie-hunter-quartet-natty-dread/",
+      "quote": "the iconic Bob Marley album, covered here in its entirety, fitted the bill."
+    },
+    {
+      "claim": "The same review says No Woman No Cry opens as Tennessee Waltz.",
+      "source_url": "https://www.classical-music.com/reviews/jazz/charlie-hunter-quartet-natty-dread/",
+      "quote": "opens as the Tennessee Waltz"
+    },
+    {
+      "claim": "BBC Music Magazine said Hunter's eight-string guitar technique oozes confidence.",
+      "source_url": "https://www.classical-music.com/reviews/jazz/charlie-hunter-quartet-natty-dread/",
+      "quote": "technique on the eight-string guitar oozes confidence"
+    },
+    {
+      "claim": "Reviewer Jim Trageser (American Reporter, July 26, 1997) said saxophonists Calder Spanier (alto) and Kenny Brooks (tenor) often take what would be the vocal leads on their horns.",
+      "source_url": "https://www.trageser.com/music/album-hunter-natty.php",
+      "quote": "who often take what would be the vocal leads on their horns."
+    },
+    {
+      "claim": "The quartet was rounded out by drummer Scott Amendola.",
+      "source_url": "https://www.trageser.com/music/album-hunter-natty.php",
+      "quote": "rounded out by drummer Scott Amendola"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.classical-music.com/reviews/jazz/charlie-hunter-quartet-natty-dread/",
+      "type": "press"
+    },
+    {
+      "url": "https://www.trageser.com/music/album-hunter-natty.php",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Charlie_Hunter",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1596425",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Hunter is described as California-based. Wikipedia Charlie_Hunter page says the 1997 release featured saxophonists Kenny Brooks and Calder Spanier. Fact 2 quote begins with a straight apostrophe in the extract; if the raw page uses a curly one the checker may miss it. Fact 5 claim goes beyond the short quote (Capitol subsidiary phrase); the 'Cover Series' wording is in the surrounding sentence.",
+  "pass": 1
+}

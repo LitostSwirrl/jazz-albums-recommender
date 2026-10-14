@@ -1,0 +1,39 @@
+{
+  "master_id": 302733,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page also lists Steve McCall, Ben Montgomery and Douglas Ewart."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discogs credits: Composed By, Arranged By; tenor and soprano saxophones, flute, panpipes."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Recorded in Chicago; 1976 album. Page says it was released on India Navigation and the Japanese Whynot Records without saying which came first, so original label is not established by the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

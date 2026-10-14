@@ -1,0 +1,25 @@
+{
+  "master_id": 256239,
+  "artist": "Os Ipanemas",
+  "title": "Os Ipanemas",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "BR",
+  "original_year": 1964,
+  "original_label": "CBS",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Musicabrasileira.org names the 1964 lineup: Astor Silva trombone, Neco guitar, Sebastiao Marinho bass, Wilson das Neves drums, Rubens Bassini percussion.", "source_url": "https://musicabrasileira.org/the-ipanemas-que-beleza/", "quote": "trombonist Astor Silva (1922-1968), guitarist Daudeth de Azevedo (aka “O Neco”; 1932-2009), bassist Sebastião Marinho, drummer Wilson das Neves and percussionist Rubens Bassini"},
+    {"claim": "The LP dressed samba and bossa in African percussion and vocal arrangements.", "source_url": "https://musicabrasileira.org/the-ipanemas-que-beleza/", "quote": "The basic styles, samba and bossa, were dressed up with African percussion and ditto vocal arrangements."},
+    {"claim": "Far Out Recordings' Joe Davis invited surviving members to record a follow-up, released in 2001 as The Return of the Ipanemas.", "source_url": "https://musicabrasileira.org/the-ipanemas-que-beleza/", "quote": "Joe Davis invited the surviving members to record a follow-up for the album from 1964."},
+    {"claim": "Wikipedia says the band released only one album in the 1960s and it has cult status.", "source_url": "https://en.wikipedia.org/wiki/Wilson_das_Neves", "quote": "They released only one album in the 1960s which has achieved cult status."},
+    {"claim": "Wikipedia gives the album's mix as bossa nova, Brazilian samba, African rhythms and jazz.", "source_url": "https://en.wikipedia.org/wiki/Wilson_das_Neves", "quote": "features a mix of bossa nova , Brazilian samba , African rhythms and jazz"}
+  ],
+  "sources": [
+    {"url": "https://musicabrasileira.org/the-ipanemas-que-beleza/", "type": "press"},
+    {"url": "https://en.wikipedia.org/wiki/Wilson_das_Neves", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2442705", "type": "discogs"}
+  ],
+  "notes": "Sambajazz/bossa leaning; sources call it Afro-Brazilian samba with jazz elements. Apple Music and Forced Exposure reportedly date it 1962 but most sources say 1964. Neither source is a page about the 1964 LP itself; both are a CD review and a musician's biography.",
+  "pass": 1
+}

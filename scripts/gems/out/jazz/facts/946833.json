@@ -1,0 +1,36 @@
+{
+  "master_id": 946833,
+  "artist": "Ryusenkei",
+  "title": "Tokyo Sniper",
+  "status": "reject",
+  "reject_reason": "Sources place this as city pop / J-pop (Tower Records Japan's 2023 reissue announcement files it under city pop (CITY POP, tag シティ・ポップ), and the leader's own interview ties it to the city pop revival); no source describes it as jazz.",
+  "origin_country": "JP",
+  "original_year": 2006,
+  "original_label": "Happiness Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "A 2022 article calls Tokyo Sniper (2006) the previous Ryusenkei album before the 2022 mini-album incomplete.",
+      "source_url": "https://coolestsound.jp/Ryusenkei_incomplete_feat._Yasuyuki_Horigome/2022.09.17/014311",
+      "quote": "It had been 16 years since the previous album as Ryusenkei, \"Tokyo Sniper\" (2006)."
+    },
+    {
+      "claim": "Cunimondo Takiguchi says he made the track Rainbow City Line, on Tokyo Sniper, as a homage to Minako Yoshida's Rainbow Sea Line.",
+      "source_url": "https://ellarecords.jp/en/blogs/whatsinyourcart/cunimondo-takiguchi",
+      "quote": "I created a track called \"Rainbow City Line\" (included on RYUSENKEI's TOKYO SNIPER ) as an homage to Minako Yoshida's \"Rainbow Sea Line.\""
+    }
+,
+    {
+      "claim": "Tower Records Japan's 2023 reissue announcement describes Ryusenkei as a current bearer of city pop.",
+      "source_url": "https://tower.jp/article/feature_item/2023/10/11/0705",
+      "quote": "現行CITY POPの担い手"
+    }
+  ],
+  "sources": [
+    {"url": "https://coolestsound.jp/Ryusenkei_incomplete_feat._Yasuyuki_Horigome/2022.09.17/014311", "type": "press"},
+    {"url": "https://ellarecords.jp/en/blogs/whatsinyourcart/cunimondo-takiguchi", "type": "shop"},
+    {"url": "https://tower.jp/article/feature_item/2023/10/11/0705", "type": "shop"}
+  ],
+  "notes": "Rejected on genre: Cunimondo Takiguchi's project, sources frame it as city pop (Ryusenkei is described as part of the Wamono/City Pop revival by Ella Records). Original 2006 label Happiness Records comes from Discogs data only, not confirmed by a fetched page. Searches run: English and Japanese album-review queries, Happiness Records query; no jazz-press review exists.",
+  "pass": 1
+}

@@ -1,0 +1,34 @@
+{
+  "master_id": 716847,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Argo LP 716, Van Gelder Studio NJ, Down Beat review Nov 7 1963 (Pekar, five stars). Infobox navigation shows 1962 as the recording year; release 1963 stated in text.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

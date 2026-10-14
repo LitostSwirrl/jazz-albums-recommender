@@ -1,0 +1,39 @@
+{
+  "master_id": 404036,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page ties the phrase to Gigi Gryce's three choruses on 'Let's'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page ties 'reaches prime state' to I've Got a Crush on You."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Jazz Tome page: Blue Note BLP 1546, recordings July 14, 1956 and February 3, 1957, reviews dated Aug-Oct 1957. Page does not state a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

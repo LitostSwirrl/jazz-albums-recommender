@@ -1,0 +1,39 @@
+{
+  "master_id": 3295894,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Label page: IARC0072, out November 3, 2023; second self-titled."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Label description quote on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page says Miller cut loose from his Oberlin jazz conservatory training."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Reviewsphere: two tracks Midday and First Light; sessions years before."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Attributed to Phil Freeman, Stereogum, on label page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "International Anthem page: Chicago project, release 3 Nov 2023, International Anthem.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

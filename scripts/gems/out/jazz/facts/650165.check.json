@@ -1,0 +1,39 @@
+{
+  "master_id": 650165,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia infobox: 'Studios Water Music Recorders, Hoboken, NJ.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'The album was released on June 7, 2011 by Telarc Digital.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia personnel: 'Anthony Jackson - bass'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia quotes Fordham (Guardian): 'Voice doesn't feature any vocals, but the theme is her journey towards a voice of her own.'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Ludwig van Beethoven, Written-By, Composed By; Hiromi Uehara also Written-By."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released June 7, 2011, Telarc Digital; recorded in Hoboken, NJ.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

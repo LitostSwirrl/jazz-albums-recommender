@@ -1,0 +1,34 @@
+{
+  "master_id": 411840,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia states it."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia states it."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia states it."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Scott Yanow 4.5 stars; quote on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Prestige, released 1966. Country not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

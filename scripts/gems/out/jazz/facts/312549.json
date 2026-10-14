@@ -1,0 +1,50 @@
+{
+  "master_id": 312549,
+  "artist": "Air",
+  "title": "Air Raid",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1976,
+  "original_label": "Whynot",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Air Raid was recorded in New York City on 15 July 1976.",
+      "source_url": "https://en.wikipedia.org/wiki/Air_Raid_(album)",
+      "quote": "at Basement Studio, New York City on July 15, 1976."
+    },
+    {
+      "claim": "The album was first released on the label Why Not.",
+      "source_url": "https://en.wikipedia.org/wiki/Air_Raid_(album)",
+      "quote": "Why Not"
+    },
+    {
+      "claim": "AllMusic's Thom Jurek says Threadgill's compositional ideas begin to emerge in his solos.",
+      "source_url": "https://en.wikipedia.org/wiki/Air_Raid_(album)",
+      "quote": "compositional notions began to come through in his solos."
+    },
+    {
+      "claim": "Threadgill plays the suona (Chinese musette) among his instruments.",
+      "source_url": "https://www.discogs.com/release/2367354",
+      "quote": "Henry Threadgill (Suona [Chinese Musette])"
+    },
+    {
+      "claim": "Fred Hopkins plays bass.",
+      "source_url": "https://www.discogs.com/release/2367354",
+      "quote": "Fred Hopkins (Bass)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_Raid_(album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2367354",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Trio of Threadgill, Hopkins and McCall, based in the US (recorded in New York) but first issued in Japan on Whynot (Trio Records); US issue on India Navigation came in 1984. Quotes come from a fetch summary.",
+  "pass": 1
+}

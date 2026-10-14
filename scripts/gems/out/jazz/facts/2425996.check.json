@@ -1,0 +1,20 @@
+{
+  "master_id": 2425996,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: two-and-a-half-hour jazz oratorio by Marsalis for the Jazz at Lincoln Center Orchestra, released by Columbia in 1997."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: debuted January 28, 1997 at Woolsey Hall, Yale University."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: commissioned by Lincoln Center, covers the history of slavery and its aftermath in the United States."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia: tells the story of two slaves, Jesse and Leona, on the journey to freedom."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia says it won the 1997 Pulitzer Prize for Music, the first time given for a jazz composition (the Sound Grammar Wikipedia page claims that distinction for Coleman's 2007 win, so the wording is Wikipedia's own, not settled)."},
+    {"index": 5, "result": "pass", "detail": "Personnel: Miles Griffith (Jesse), Cassandra Wilson (Leona), Jon Hendricks (wise man)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released June 17, 1997, Columbia, recorded January 22-25, 1995 at the Grand Hall of the Masonic Grand Lodge; premiere at Yale, commissioned by Lincoln Center.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

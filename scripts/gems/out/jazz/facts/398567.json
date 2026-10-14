@@ -1,0 +1,45 @@
+{
+ "master_id": 398567,
+ "artist": "Niels-Henning Ørsted Pedersen",
+ "title": "Jaywalkin'",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "DK",
+ "original_year": 1975,
+ "original_label": "SteepleChase",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "It is the first album solely credited to the Danish bassist, recorded in 1975 and released on the Danish label SteepleChase.",
+   "source_url": "https://en.wikipedia.org/wiki/Jaywalkin%27",
+   "quote": "is the first album solely credited to Danish bassist"
+  },
+  {
+   "claim": "It was recorded September 10 and 11 and December 10, 1975 at Rosenberg Studio in Copenhagen.",
+   "source_url": "https://en.wikipedia.org/wiki/Jaywalkin%27",
+   "quote": "Recorded September 10 & 11 and December 10, 1975 at Rosenberg Studio in Copenhagen, Denmark"
+  },
+  {
+   "claim": "The quartet is Pedersen on bass with Philip Catherine on guitar, Ole Kock Hansen on electric piano and Billy Higgins on drums.",
+   "source_url": "https://en.wikipedia.org/wiki/Jaywalkin%27",
+   "quote": "Philip Catherine - guitar Ole Kock Hansen - electric piano Billy Higgins - drums"
+  },
+  {
+   "claim": "AllMusic's Ken Dryden, as quoted on Wikipedia, called the album a bit of a mixed bag and noted Pedersen rarely used electric piano on later sessions as a leader.",
+   "source_url": "https://en.wikipedia.org/wiki/Jaywalkin%27",
+   "quote": "a bit of a mixed bag"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jaywalkin%27",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1235015",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Wikipedia is the only non-Discogs source fetched; web search budget ran out. Wikipedia lists SteepleChase SCS 1041.",
+ "pass": 1
+}

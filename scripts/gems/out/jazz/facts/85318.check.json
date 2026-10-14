@@ -1,0 +1,44 @@
+{
+  "master_id": 85318,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Page says \"the jazz-funk gem \"Third Road\" and standout cuts \"Flare-Up\", \"Go West,\" \"Rolli's Tune\" and more\". Third Road is called a gem, not listed among the standouts; blurs line between post-bop and jazz fusion is supported."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Discogs credits in shortlist: Frank Ricotti, Vibraphone, Congas [Conga Drum]."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Soundohm: London, 1970. Beatcaffeine: \"Originally released: 1970 / Philips\", reissue 2023 Decca.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 240538,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: debut album by guitarist Joe Jones, recorded in 1967, released on Prestige."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: sessions on March 15 and December 12, 1967."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): Limerick Knowles Jr., Organ."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits: Ron Carter, Bass (alongside Alexander Witherspoon, so 'on part of the album' is accurate)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 1968, Prestige PR 7557, Van Gelder Studio, Englewood Cliffs, New Jersey.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,45 @@
+{
+  "master_id": 218383,
+  "artist": "Yusef Lateef",
+  "title": "In A Temple Garden",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1979,
+  "original_label": "CTI Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia says it was recorded in 1979 and released on the CTI label.",
+      "source_url": "https://en.wikipedia.org/wiki/In_a_Temple_Garden",
+      "quote": "recorded in 1979 and released on the CTI label"
+    },
+    {
+      "claim": "The Vinyl Factory lists the fusion players on the date: Randy and Michael Brecker, Eric Gale, Jeremy Wall and Steve Gadd.",
+      "source_url": "https://thevinylfactory.com/features/essential-yusef-lateef-10-records/",
+      "quote": "top fusion players Randy and Michael Brecker on trumpet and tenor saxophone, Eric Gale on guitar, Jeremy Wall on keyboards and Steve Gadd on drums"
+    },
+    {
+      "claim": "The Vinyl Factory warns that CTI's lushly produced crossover sound divides listeners.",
+      "source_url": "https://thevinylfactory.com/features/essential-yusef-lateef-10-records/",
+      "quote": "You either love the CTI sound or loathe it, there is no middle ground."
+    },
+    {
+      "claim": "The Bangor Daily News called the music an innovative blend of jazz fusion.",
+      "source_url": "https://en.wikipedia.org/wiki/In_a_Temple_Garden",
+      "quote": "an innovative blend of jazz fusion."
+    },
+    {
+      "claim": "The Edmonton Journal gave it a harshly negative review.",
+      "source_url": "https://en.wikipedia.org/wiki/In_a_Temple_Garden",
+      "quote": "a genuine abomination, with few redeeming moments."
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/In_a_Temple_Garden", "type": "wikipedia"},
+    {"url": "https://thevinylfactory.com/features/essential-yusef-lateef-10-records/", "type": "press"},
+    {"url": "https://www.discogs.com/release/1154599", "type": "discogs"}
+  ],
+  "notes": "CTI 7088, produced by Creed Taylor; Discogs credits Rudy Van Gelder as engineer. Wikipedia shows AllMusic and DownBeat ratings, but the star values did not parse reliably so they are not cited. Press reactions are mixed (3/5 AllMusic per an archived Wikipedia snapshot in a search summary only).",
+  "pass": 1
+}

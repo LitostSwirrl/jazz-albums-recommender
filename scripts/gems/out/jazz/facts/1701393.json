@@ -1,0 +1,24 @@
+{
+  "master_id": 1701393,
+  "artist": "The Mysterious Flying Orchestra",
+  "title": "The Mysterious Flying Orchestra",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1977,
+  "original_label": "RCA Victor",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "SomehowJazz describes it as Coltrane's producer Bob Thiele working with studio session musicians on a jazz funk record, issued by RCA Victor in 1977.", "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/", "quote": "John Coltrane’s legendary producer Bob Thiele on work with great studio session musicians producing a feast of jazz funk."},
+    {"claim": "Bob Thiele is credited as musical director.", "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/", "quote": "Directed By (Musical Director) – Bob Thiele"},
+    {"claim": "Electric pianists listed are Don Grolnick, Lonnie Liston Smith and Pat Rebillot.", "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/", "quote": "Electric Piano – Don Grolnick, Lonnie Liston Smith, Pat Rebillot"},
+    {"claim": "Trumpeters listed are Jon Faddis and Lew Soloff.", "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/", "quote": "Trumpet – Jon Faddis, Lew Soloff"},
+    {"claim": "Arrangers are Horace Ott and Glenn Osser.", "source_url": "https://somehowjazz.com/mysterious-flying-orchestra/", "quote": "Arrangers – Horace Ott, Glenn Osser"}
+  ],
+  "sources": [
+    {"url": "https://somehowjazz.com/mysterious-flying-orchestra/", "type": "press"},
+    {"url": "https://www.discogs.com/release/1899125", "type": "discogs"}
+  ],
+  "notes": "Source is a jazz-funk blog (SomehowJazz) whose personnel list is copied from Discogs; the Discogs credits provided in the batch list only Thiele and Goldberg. East Carolina University catalog record (not fetched) reportedly lists APL1-2137 and Nat Hentoff notes. Studio assemblage with no fixed band; Thiele-produced.",
+  "pass": 1
+}

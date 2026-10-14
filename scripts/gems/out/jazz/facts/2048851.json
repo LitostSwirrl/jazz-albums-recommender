@@ -1,0 +1,26 @@
+{
+  "master_id": 2048851,
+  "artist": "Shai Maestro",
+  "title": "Human",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "IL",
+  "original_year": 2021,
+  "original_label": "ECM",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "It was recorded in February 2020 at Studios La Buissonne in Pernes-les-Fontaines, produced by Manfred Eicher, and released January 29, 2021.", "source_url": "https://ecmreviews.com/2022/01/03/shai-maestro-human-ecm-2688/", "quote": "Recorded February 2020, Studios La Buissonne, Pernes-les-Fontaines"},
+    {"claim": "Israeli pianist Maestro adds US trumpeter Philip Dizack to his regular trio of Jorge Roeder and Ofri Nehemya, on his second ECM release.", "source_url": "https://londonjazznews.com/2021/02/04/shai-maestro-human/", "quote": "For his second release on ECM Israeli pianist Shai Maestro expands his normal trio of bassist Jorge Roeder and drummer Ofri Nehemya with US trumpeter Philip Dizack."},
+    {"claim": "Dizack made his debut for the ECM label here.", "source_url": "https://ecmreviews.com/2022/01/03/shai-maestro-human-ecm-2688/", "quote": "trumpeter Philip Dizack (in his debut for the label)"},
+    {"claim": "Hank and Charlie honors the Hank Jones and Charlie Haden hymns-and-spirituals album Steal Away.", "source_url": "https://londonjazznews.com/2021/02/04/shai-maestro-human/", "quote": "a nod to Hank Jones and Charlie Haden's landmark collaboration on hymns and spirituals, Steal Away"},
+    {"claim": "Duke Ellington's In a Sentimental Mood is the only tune not written by Maestro.", "source_url": "https://ecmreviews.com/2022/01/03/shai-maestro-human-ecm-2688/", "quote": "(the only tune here not written by Maestro)"},
+    {"claim": "London Jazz News's Jon Turney called it a dazzler full of lyric beauties.", "source_url": "https://londonjazznews.com/2021/02/04/shai-maestro-human/", "quote": "This is a dazzler, full of lyric beauties."}
+  ],
+  "sources": [
+    {"url": "https://londonjazznews.com/2021/02/04/shai-maestro-human/", "type": "press"},
+    {"url": "https://ecmreviews.com/2022/01/03/shai-maestro-human-ecm-2688/", "type": "press"},
+    {"url": "https://www.discogs.com/release/18029020", "type": "discogs"}
+  ],
+  "notes": "ECM 2688, ECM Records GmbH (Germany). Leader described as Israeli; where he was based in 2020 not stated on fetched pages, so origin_country IL follows nationality. The ECM Reviews text is a reprint of a January 2022 New York City Jazz Record review.",
+  "pass": 1
+}

@@ -1,0 +1,19 @@
+{
+  "master_id": 193925,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "BBC Music Magazine page: Marley album 'covered here in its entirety'."},
+    {"index": 1, "result": "pass", "detail": "Page: 'No Woman No Cry' opens as the Tennessee Waltz."},
+    {"index": 2, "result": "pass", "detail": "Page: Hunter's technique on the eight-string guitar oozes confidence."},
+    {"index": 3, "result": "pass", "detail": "Trageser review, American Reporter 26 July 1997: Spanier (alto) and Brooks (tenor) often take the vocal leads on their horns."},
+    {"index": 4, "result": "pass", "detail": "Trageser: band rounded out by drummer Scott Amendola; matches Discogs credits."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Trageser page and Wikipedia Charlie_Hunter list Natty Dread as Blue Note, 1997. No page states Hunter's base or the release country (shortlist shows UK for the Discogs master).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

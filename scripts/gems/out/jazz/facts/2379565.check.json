@@ -1,0 +1,18 @@
+{
+  "master_id": 2379565,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded in July 1968 at the summer home of Goran Frees in Kummelnas (infobox July 20, 1968, Nacka, Sweden)."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: recordings presumed lost, located in the vaults of the Center for Swedish Folk Music and Jazz Research."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia names saxophonists Bernt Rosengren and Tommy Koverhult, bassist Torbjorn Hultcrantz, drummer Leif Wennerstrom."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia attributes to Elliot Marlow-Stevens of Jazz Journal: a fascinating glimpse into Cherry's world of musical research and experimentation."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox: Released 2021, label Blank Forms Editions BF-024. The page does not state the label's country or Cherry's nationality; the recording was made in Sweden.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,23 @@
+{
+  "master_id": 1116572,
+  "artist": "Charles Mingus",
+  "title": "Shadows",
+  "status": "reject",
+  "reject_reason": "2015 Doxy Cinematic LP is a partial reconstruction of Mingus's rejected 1959 score for the Cassavetes film Shadows, described by Wikipedia as a compilation album; not an album Mingus released as a record.",
+  "origin_country": "US",
+  "original_year": 2015,
+  "original_label": "Doxy Cinematic",
+  "is_original_album": false,
+  "facts": [
+    {"claim": "Wikipedia calls the 2015 release a partial reconstruction of the 1959 film soundtrack and a compilation album.", "source_url": "https://en.wikipedia.org/wiki/Jazz_Portraits:_Mingus_in_Wonderland", "quote": "A partial reconstruction of the soundtrack was released in 2015 as the compilation album Shadows"},
+    {"claim": "Mingus's music for the Cassavetes film was largely replaced in the final version of the film.", "source_url": "https://en.wikipedia.org/wiki/Jazz_Portraits:_Mingus_in_Wonderland", "quote": "However, Mingus’ music was largely replaced in the final version of the film."},
+    {"claim": "The Doxy Cinematic LP (DOC 125LP, 2015) was marketed as the first vinyl release of the score, a limited edition of 500.", "source_url": "https://www.soundohm.com/product/shadows-2", "quote": "great score for the legendary 1959 directorial debut of John Cassavetes"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Jazz_Portraits:_Mingus_in_Wonderland", "type": "wikipedia"},
+    {"url": "https://www.soundohm.com/product/shadows-2", "type": "shop"},
+    {"url": "https://www.discogs.com/release/7995972", "type": "discogs"}
+  ],
+  "notes": "Discogs entry has no credits. A web search summary suggested the 2015 pressing might be unofficial; not confirmed from a fetched page. Music was written 1959 for the film Shadows.",
+  "pass": 1
+}

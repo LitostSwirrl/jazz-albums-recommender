@@ -1,0 +1,24 @@
+{
+  "master_id": 2387101,
+  "artist": "Steve Davis",
+  "title": "Music",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1970,
+  "original_label": "RCA Victor",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "An Amazon editorial blurb (RCA Victor LSP-4423, 1970) calls it a scarce jazz-funk-fusion LP.", "source_url": "https://www.amazon.com/Music-Steve-Davis/dp/B001EBC5MA", "quote": "This is a scarce jazz-funk-fusion LP which is quite dificult to come by."},
+    {"claim": "The track Its All Because Shes Gone was sampled by Gang Starr for The Planet.", "source_url": "https://www.amazon.com/Music-Steve-Davis/dp/B001EBC5MA", "quote": "was sampled by Gang Starr for \"The Planet.\""},
+    {"claim": "The track La Lune Blanche has a following.", "source_url": "https://www.amazon.com/Music-Steve-Davis/dp/B001EBC5MA", "quote": "The track \"LaLune Blanche\" has quite a following"},
+    {"claim": "Wikipedia lists Music (1970) in the discography of singer-songwriter Stephen Allen Davis, credited as Steve Davis.", "source_url": "https://en.wikipedia.org/wiki/Stephen_Allen_Davis", "quote": "Music (1970), as Steve Davis"}
+  ],
+  "sources": [
+    {"url": "https://www.amazon.com/Music-Steve-Davis/dp/B001EBC5MA", "type": "shop"},
+    {"url": "https://en.wikipedia.org/wiki/Stephen_Allen_Davis", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1624167", "type": "discogs"}
+  ],
+  "notes": "Thin sourcing: one retailer blurb (Amazon listing reproducing record-shop text; also contains a speculative remark about George Clinton credits, not used) plus a Wikipedia discography line. Wikipedia says nothing about the music itself. No personnel for Norm Ray or Karl Himmel confirmed outside Discogs credits. Jazz status is soft: blurb tags it jazz funk fusion psychedelic soul; Discogs adds country.",
+  "pass": 1
+}

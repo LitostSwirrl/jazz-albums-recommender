@@ -1,0 +1,19 @@
+{
+  "master_id": 3598241,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Songlines: trio from Lahore, recorded at Real World Studios in Wiltshire with London jazz players."},
+    {"index": 1, "result": "pass", "detail": "Songlines (Tom Newell): 'Like a reverse Shakti', resultant sound more jazz-orientated, sarangi takes the lead on some numbers."},
+    {"index": 2, "result": "pass", "detail": "Review: 'whatever sounds good' is the band's guiding principle."},
+    {"index": 3, "result": "pass", "detail": "Review lists Ali Riaz Baqar (guitar and composition) in the Pakistani jazz trio."},
+    {"index": 4, "result": "pass", "detail": "Review: sarangi's sympathetic string overtones do not jar with tempered instruments like the piano."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country: Pakistani trio from Lahore. Label: Riaz Records. Year: review is dated November 2024 but no release year is stated on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,24 @@
+{
+  "master_id": 294039,
+  "artist": "Grassella Oliphant",
+  "title": "The Grass Is Greener",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1967,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The jazzdisco.org catalog lists the album as Atlantic LP 1494, 1967.", "source_url": "https://www.jazzdisco.org/grassella-oliphant/catalog/", "quote": "The Grass Is Greener Atlantic LP 1494 1967"},
+    {"claim": "The session was recorded in New York City on March 1, 1965.", "source_url": "https://www.jazzdisco.org/grassella-oliphant/catalog/", "quote": "NYC, March 1, 1965"},
+    {"claim": "Oliphant leads on drums with Clark Terry on trumpet and flugelhorn, Harold Ousley on tenor sax, John Patton on organ, Grant Green on guitar and Major Holley on bass.", "source_url": "https://www.jazzdisco.org/grassella-oliphant/catalog/", "quote": "Clark Terry, trumpet, flugelhorn, pocket trumpet #2-4,6-8; Harold Ousley, tenor sax #2-4,6-8; John Patton, organ; Grant Green, guitar; Major Holley, bass #2,3,6-8; Grassella Oliphant, drums."},
+    {"claim": "Wikipedia notes the album has been sampled by hip hop artists.", "source_url": "https://en.wikipedia.org/wiki/Grassella_Oliphant", "quote": "has been sampled by hip hop artists"}
+  ],
+  "sources": [
+    {"url": "https://www.jazzdisco.org/grassella-oliphant/catalog/", "type": "other"},
+    {"url": "https://en.wikipedia.org/wiki/Grassella_Oliphant", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2597450", "type": "discogs"}
+  ],
+  "notes": "Year conflict: jazzdisco.org gives Atlantic SD 1494 in 1967 (matching Discogs), Wikipedia and the Grateful Dead Family Discography page give 1968. 1967 used. Wikipedia says he released two soul jazz albums as a leader on Atlantic in the 1960s; the other is The Grass Roots (1965). Source for sampling and CD reissue (Collectables, 2005) is Wikipedia's artist article; there is no separate album article.",
+  "pass": 1
+}

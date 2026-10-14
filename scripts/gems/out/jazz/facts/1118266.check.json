@@ -1,0 +1,18 @@
+{
+  "master_id": 1118266,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia infobox: Recorded January 15-16, 1995, label Telarc."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia personnel lists all six players as claimed."},
+    {"index": 2, "result": "pass", "detail": "Mirror page gives the review text 'by Scott Yanow' with the two-years-of-therapy sentence. The page does not itself say AllMusic; the AllMusic attribution comes from Wikipedia's review box."},
+    {"index": 3, "result": "pass", "detail": "Same mirror text: seven standards and two blues; Benny Carter at 87 sounds like he is 47."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1995 on Telarc. Neither page states where it was recorded or Peterson's nationality (Wikipedia text only mentions Canadian-titled albums).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

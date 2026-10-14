@@ -1,0 +1,34 @@
+{
+  "master_id": 775823,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded 1978 at Regent Sound Studios NYC, released 1978 on Wolf (TK subsidiary). Country not stated outright; US inferred from NYC recording.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

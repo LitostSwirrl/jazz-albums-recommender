@@ -1,0 +1,50 @@
+{
+  "master_id": 158180,
+  "artist": "Spyro Gyra",
+  "title": "Love & Other Obsessions",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1995,
+  "original_label": "GRP Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is a 1995 studio album by Spyro Gyra on GRP Records.",
+      "source_url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "quote": "Love and Other Obsessions is a studio album by the American jazz group Spyro Gyra , released in 1995 by GRP Records ."
+    },
+    {
+      "claim": "It was released on 14 March 1995.",
+      "source_url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "quote": "Released March 14, 1995"
+    },
+    {
+      "claim": "It was recorded in 1994-1995 at BearTracks Studios in Suffern, New York.",
+      "source_url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "quote": "Recorded 1994–1995 Studios BearTracks Studios (Suffern, New York)"
+    },
+    {
+      "claim": "Deniece Williams sings lead vocals on track 8.",
+      "source_url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "quote": "Deniece Williams – lead vocals (8)"
+    },
+    {
+      "claim": "Russell Ferrante plays keyboards on track 3.",
+      "source_url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "quote": "Russell Ferrante – keyboards (3)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Love_%26_Other_Obsessions",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1823982",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Studio album. Only Wikipedia could be fetched; AllMusic and Audioholics returned 403. Thin sourcing: usable for credits and dates, not for descriptive prose. The claim that Ferrante is a Yellowjackets member is not on the fetched page and should not be used.",
+  "pass": 1
+}

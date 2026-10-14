@@ -1,0 +1,54 @@
+{
+  "master_id": 268316,
+  "artist": "Steve Kuhn",
+  "title": "The October Suite",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1967,
+  "original_label": "Impulse!",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The suite was recorded on two dates in autumn 1966: 14 October (tracks 1-3) and 1 November (tracks 4-6).",
+      "source_url": "https://en.wikipedia.org/wiki/The_October_Suite",
+      "quote": "Recorded on October 14, 1966 (tracks 1–3) and November 1, 1966 (4–6)."
+    },
+    {
+      "claim": "All six compositions on the album are by Gary McFarland.",
+      "source_url": "https://en.wikipedia.org/wiki/The_October_Suite",
+      "quote": "All compositions by Gary McFarland"
+    },
+    {
+      "claim": "AllMusic's Thom Jurek called it an anomaly in the Impulse catalog of the time because it did not pursue free jazz.",
+      "source_url": "https://en.wikipedia.org/wiki/The_October_Suite",
+      "quote": "it is an anomaly in the Impulse catalog of the time in that it did not pursue the free jazz realms"
+    },
+    {
+      "claim": "Doug Ramsey says the Impulse LP went into hiding almost immediately after release.",
+      "source_url": "https://www.artsjournal.com/rifftides/wp-json/wp/v2/posts/5128",
+      "quote": "Almost immediately, the LP on the Impulse! label went into hiding."
+    },
+    {
+      "claim": "The same post says McFarland composed and arranged the suite for Kuhn and that they recorded it in 1966.",
+      "source_url": "https://www.artsjournal.com/rifftides/wp-json/wp/v2/posts/5128",
+      "quote": "composed and arranged October Suite for the pianist Steve Kuhn. They recorded it in 1966."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_October_Suite",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.artsjournal.com/rifftides/wp-json/wp/v2/posts/5128",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/1122094",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Studio album on Impulse! (A-9136), recorded autumn 1966, issued early 1967 (Billboard 28 Jan 1967 cited by Wikipedia); Discogs year 1967. The Rifftides source is the WordPress JSON endpoint of Doug Ramsey's blog post at ArtsJournal (the readable post page was not fetched).",
+  "pass": 1
+}

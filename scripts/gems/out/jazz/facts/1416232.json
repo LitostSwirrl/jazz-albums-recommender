@@ -1,0 +1,22 @@
+{
+  "master_id": 1416232,
+  "artist": "Junko Ōhashi & Minoya Central Station",
+  "title": "Full House",
+  "status": "reject",
+  "reject_reason": "Wikipedia files Junko Ohashi under funk, R&B, soul, kayokyoku, new music and city pop; no source calls Full House jazz.",
+  "origin_country": "JP",
+  "original_year": 1979,
+  "original_label": "Philips",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Full House was released on June 1, 1979 on Philips Records as an LP and CD.", "source_url": "https://en.wikipedia.org/wiki/Junko_Ohashi", "quote": "Full House Released: June 1, 1979 Label: Philips Records Format: LP, CD"},
+    {"claim": "After an album of the same name did well, she formed the band Junko Ohashi & Minoya Central Station.", "source_url": "https://en.wikipedia.org/wiki/Junko_Ohashi", "quote": "she formed the band Junko Ohashi & Minoya Central Station"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Junko_Ohashi", "type": "wikipedia"},
+    {"url": "https://ja.wikipedia.org/wiki/大橋純子", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/5638605", "type": "discogs"}
+  ],
+  "notes": "Japanese Wikipedia infobox lists genres as funk, R&B, soul, kayokyoku, new music and city pop. Discogs styles are Funk, Disco, Kayokyoku, Fusion, Soul, City Pop, Vocal.",
+  "pass": 1
+}

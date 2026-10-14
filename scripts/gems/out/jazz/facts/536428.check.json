@@ -1,0 +1,39 @@
+{
+  "master_id": 536428,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Leica gallery page says it of the self-titled 2012 album."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same page, album named Till Brönner."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "HighResAudio liner text says he plays almost exclusively flugelhorn."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page ties the line-up to CTI and mentions late 1960s/early 1970s albums in this line-up and Hubbard recording various albums on CTI; phrasing loosely merged but supported."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page shows Album-Release 2012, Label Universal Music / Verve."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "HighResAudio: 2012, Universal Music / Verve; Berlin-based German musician. Label Verve Records consistent.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

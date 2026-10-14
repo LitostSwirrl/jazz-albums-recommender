@@ -1,0 +1,20 @@
+{
+  "master_id": 210306,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: first commercial album following a 26-year hiatus."},
+    {"index": 1, "result": "pass", "detail": "Page: produced by Ravi, who also played saxophone, as did Oran (alto, only on 'The Hymn')."},
+    {"index": 2, "result": "pass", "detail": "Page: recorded at the encouragement of Ravi and Oran."},
+    {"index": 3, "result": "pass", "detail": "Page: five locations, April 28, 2000 to June 12, 2004."},
+    {"index": 4, "result": "pass", "detail": "Page: two John Coltrane compositions (Crescent, Leo) and four traditional interpretations."},
+    {"index": 5, "result": "pass", "detail": "Page: JazzTimes' David R. Adler, 'momentous' and the 'raw magic' quote."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Impulse! Records, released September 28, 2004. The page states no country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

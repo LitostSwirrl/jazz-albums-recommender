@@ -1,0 +1,19 @@
+{
+  "master_id": 375151,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: album by organist Charles Earland recorded in 1972 and 1973, released on Prestige."},
+    {"index": 1, "result": "pass", "detail": "jazzdisco 1973 page: session header 'Van Gelder Studio, Englewood Cliffs, NJ, February 14, 1973'."},
+    {"index": 2, "result": "pass", "detail": "jazzdisco: 'Joe Lee Wilson, vocal; replaces Scharf' placed after 'Girl, You Need A Change Of Mind'; Wikipedia credits Wilson with vocals."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia track list: 'Speedball' (Lee Morgan)."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: AllMusic three stars."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country US: recorded at Van Gelder Studio, Englewood Cliffs, NJ; nationality not stated. Year 1973, Prestige PR 10061 per Wikipedia.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

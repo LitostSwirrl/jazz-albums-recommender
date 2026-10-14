@@ -1,0 +1,45 @@
+{
+  "master_id": 355862,
+  "artist": "Freddie Hubbard",
+  "title": "Live At The Northsea Jazz Festival, The Hague, Holland, 1980",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1981,
+  "original_label": "Pablo Live",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is a live album by Hubbard released on the Pablo label.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_North_Sea_Jazz_Festival,_1980_(Freddie_Hubbard_album)",
+      "quote": "is a live album by jazz musician Freddie Hubbard released on the Pablo label which features performances by Hubbard"
+    },
+    {
+      "claim": "The concert was recorded live at the North Sea Jazz Festival in The Hague on July 12, 1980.",
+      "source_url": "https://en.wikipedia.org/wiki/Live_at_the_North_Sea_Jazz_Festival,_1980_(Freddie_Hubbard_album)",
+      "quote": "Recorded live at the North Sea Jazz Festival, The Hague, Netherlands, on July 12, 1980."
+    },
+    {
+      "claim": "Discogs credits David Schnitter on tenor saxophone.",
+      "source_url": "https://www.discogs.com/release/3104559",
+      "quote": "David Schnitter (Tenor Saxophone)"
+    },
+    {
+      "claim": "Discogs credits Billy Childs on keyboards.",
+      "source_url": "https://www.discogs.com/release/3104559",
+      "quote": "Billy Childs (Keyboards)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Live_at_the_North_Sea_Jazz_Festival,_1980_(Freddie_Hubbard_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3104559",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Release year 1981 comes from the Discogs data given; the Wikipedia article does not state a release year. The Wikipedia article is titled 'Live at the North Sea Jazz Festival, 1980'. Wikipedia track list includes 'First Light', 'One of Another Kind', 'Impressions', 'Red Clay'. Thin sourcing: no review prose fetched.",
+  "pass": 1
+}

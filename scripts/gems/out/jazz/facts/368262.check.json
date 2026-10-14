@@ -1,0 +1,19 @@
+{
+  "master_id": 368262,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: album by Brazilian composer Moacir Santos recorded in 1972 and released on Blue Note."},
+    {"index": 1, "result": "pass", "detail": "AllMusic, Jason Ankeny: avoids bossa nova and samba, reinvents baiao and frevo."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: A&R Studios, Los Angeles, September 29 and October 10 and 18, 1972."},
+    {"index": 3, "result": "pass", "detail": "Personnel lists Joe Pass, guitar."},
+    {"index": 4, "result": "pass", "detail": "All About Jazz, C. Andrew Hovan: probably skirted just below the radar of the average jazz listener."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country US: recorded in Los Angeles for Blue Note (Santos is Brazilian, page does not state a release country). Year 1972 and Blue Note per infobox/opening sentence.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

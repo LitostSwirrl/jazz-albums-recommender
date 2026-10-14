@@ -1,0 +1,24 @@
+{
+  "master_id": 344215,
+  "artist": "Don Wilkerson",
+  "title": "Shoutin'",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1965,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The jazzdisco.org Blue Note catalog gives BLP 4145 as released in 1965, with Wilkerson on tenor, John Patton on organ, Grant Green on guitar and Ben Dixon on drums.", "source_url": "https://www.jazzdisco.org/don-wilkerson/catalog/", "quote": "Shoutin' Blue Note BLP 4145 1965 Don Wilkerson, tenor sax; John Patton, organ; Grant Green, guitar; Ben Dixon, drums."},
+    {"claim": "It was recorded at Van Gelder Studio in Englewood Cliffs, New Jersey on July 29, 1963.", "source_url": "https://www.jazzdisco.org/don-wilkerson/catalog/", "quote": "Van Gelder Studio, Englewood Cliffs, NJ, July 29, 1963"},
+    {"claim": "AllMusic's Stephen Thomas Erlewine wrote that soul-jazz fans would regret that this was Wilkerson's last record.", "source_url": "https://en.wikipedia.org/wiki/Shoutin%27", "quote": "will make most soul-jazz fans regret that this was his last record."},
+    {"claim": "Wikipedia describes it as an album Wilkerson recorded in 1963 and released on Blue Note.", "source_url": "https://en.wikipedia.org/wiki/Shoutin%27", "quote": "recorded in 1963 and released on the Blue Note label."}
+  ],
+  "sources": [
+    {"url": "https://www.jazzdisco.org/don-wilkerson/catalog/", "type": "other"},
+    {"url": "https://en.wikipedia.org/wiki/Shoutin%27", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3376825", "type": "discogs"}
+  ],
+  "notes": "Year conflict: Wikipedia's infobox says released 1963 (the same article's text only says recorded 1963); jazzdisco.org says BLP 4145 and BST 84145 were issued in 1965, matching Discogs. 1965 used. Studio album; per jazzdisco it is part of The Complete Blue Note Sessions (2001).",
+  "pass": 1
+}

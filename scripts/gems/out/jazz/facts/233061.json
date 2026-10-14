@@ -1,0 +1,68 @@
+{
+  "master_id": 233061,
+  "artist": "Dusko Goykovich",
+  "title": "Swinging Macedonia",
+  "status": "ok",
+  "origin_country": "DE",
+  "original_year": 1967,
+  "original_label": "Philips",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Goykovich recorded the album in Cologne.",
+      "source_url": "https://en.wikipedia.org/wiki/Du%C5%A1ko_Gojkovi%C4%87",
+      "quote": "recorded in Cologne his album Swinging Macedonia"
+    },
+    {
+      "claim": "It contained original compositions inspired by the music of the Balkans.",
+      "source_url": "https://en.wikipedia.org/wiki/Du%C5%A1ko_Gojkovi%C4%87",
+      "quote": "The album contained original compositions inspired by the music of the Balkans."
+    },
+    {
+      "claim": "SDBAN Records calls it one of the most important and sought-after works of European folk-inspired jazz.",
+      "source_url": "https://sdbanrecords.com/node/432",
+      "quote": "one of the most important and sought-after works of European folk inspired jazz"
+    },
+    {
+      "claim": "The record is characterised by melancholic melodies and sophisticated rhythms reminiscent of his native land.",
+      "source_url": "https://sdbanrecords.com/node/432",
+      "quote": "characterised by the melancholic melodies and sophisticated rhythms reminiscent of his native land"
+    },
+    {
+      "claim": "Mal Waldron played piano on the record.",
+      "source_url": "https://www.discogs.com/release/3599033",
+      "quote": "Mal Waldron (Piano)"
+    },
+    {
+      "claim": "Eckart Rahn produced the album and wrote the liner notes.",
+      "source_url": "https://www.discogs.com/release/3599033",
+      "quote": "Eckart Rahn (Producer, Liner Notes)"
+    },
+    {
+      "claim": "World of Jazz lists the album as Philips, 1967.",
+      "source_url": "https://worldofjazz.org/dusko-gojkovic/",
+      "quote": "Swinging Macedonia (Philips 1967)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Du%C5%A1ko_Gojkovi%C4%87",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://sdbanrecords.com/node/432",
+      "type": "label"
+    },
+    {
+      "url": "https://worldofjazz.org/dusko-gojkovic/",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/3599033",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Year conflict: Wikipedia and SDBAN date it 1966 (Wikipedia: recorded in Cologne 1966); Discogs master and World of Jazz list Philips 1967. Used 1967 as release year. Goykovich was Yugoslav-born (Serbian) and based in Germany.",
+  "reject_reason": null,
+  "pass": 1
+}

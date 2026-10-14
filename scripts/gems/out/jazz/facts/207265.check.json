@@ -1,0 +1,20 @@
+{
+  "master_id": 207265,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: studio album by George Duke, 1995, Warner Bros. Records (released January 24, 1995)."},
+    {"index": 1, "result": "pass", "detail": "Page: No. 33 Top R&B Albums; No. 3 Top Jazz Albums and Top Contemporary Jazz Albums."},
+    {"index": 2, "result": "pass", "detail": "Page: Duke produced; Emotions, Dianne Reeves, Marvin Winans, James Ingram appear."},
+    {"index": 3, "result": "pass", "detail": "Page: Craig Lytle quote on the set being eclectic and at times audaciously eccentric."},
+    {"index": 4, "result": "pass", "detail": "Page: 13 selections, four instrumentals, several tinted with a sweet R&B coating."},
+    {"index": 5, "result": "page_unreachable", "detail": "SoulTracks returned HTTP 403 twice."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Warner Bros. Records, January 24, 1995; recorded at four California studios. Release country not stated outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,23 @@
+{
+  "master_id": 517607,
+  "artist": "The Jazz Crusaders",
+  "title": "At The Lighthouse",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1962,
+  "original_label": "Pacific Jazz",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia's group article places it after Freedom Sound and Lookin' Ahead as the live album At the Lighthouse (1962), before Tough Talk.", "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Crusaders", "quote": "followed by the live album At the Lighthouse (1962)"},
+    {"claim": "The group recorded five live albums in the 1960s, four of them at the Lighthouse Cafe in Hermosa Beach.", "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Crusaders", "quote": "four of which were recorded at the Lighthouse Café in Hermosa Beach"},
+    {"claim": "Wikipedia describes the group's sound as rooted in hard bop with a slant toward R&B and soul.", "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Crusaders", "quote": "the group's sound was rooted in hard bop , but with a slant towards R&B and soul music"},
+    {"claim": "The credited front line is Wilton Felder on tenor sax and Wayne Henderson on trombone.", "source_url": "https://www.discogs.com/release/3738505", "quote": "Wilton Felder (Tenor Saxophone)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/The_Jazz_Crusaders", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3738505", "type": "discogs"}
+  ],
+  "notes": "No page about the album itself reached: Wikipedia album article URLs returned 404 and the web search budget ran out. Facts come from the group's Wikipedia article. Recording date and personnel beyond Discogs credits not confirmed. Group billed as The Jazz Crusaders; Joe Sample, Stix Hooper, Victor Gaskin per Discogs credits.",
+  "pass": 1
+}

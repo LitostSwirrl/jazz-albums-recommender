@@ -1,0 +1,50 @@
+{
+  "master_id": 650165,
+  "artist": "Hiromi",
+  "title": "Voice",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2011,
+  "original_label": "Telarc",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Voice was recorded at Water Music Recorders in Hoboken, New Jersey.",
+      "source_url": "https://en.wikipedia.org/wiki/Voice_(Hiromi_album)",
+      "quote": "Water Music Recorders, Hoboken, NJ."
+    },
+    {
+      "claim": "It was released on 7 June 2011 by Telarc.",
+      "source_url": "https://en.wikipedia.org/wiki/Voice_(Hiromi_album)",
+      "quote": "The album was released on June 7, 2011 by Telarc Digital."
+    },
+    {
+      "claim": "Anthony Jackson plays bass.",
+      "source_url": "https://en.wikipedia.org/wiki/Voice_(Hiromi_album)",
+      "quote": "Anthony Jackson - bass"
+    },
+    {
+      "claim": "The Guardian's John Fordham notes the album has no vocals; its theme is her search for her own voice.",
+      "source_url": "https://en.wikipedia.org/wiki/Voice_(Hiromi_album)",
+      "quote": "Voice doesn't feature any vocals, but the theme is her journey towards a voice of her own."
+    },
+    {
+      "claim": "The credits include a Beethoven composition alongside Hiromi's own.",
+      "source_url": "https://www.discogs.com/release/4587268",
+      "quote": "Ludwig van Beethoven (Written-By, Composed By)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Voice_(Hiromi_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/4587268",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Released under Hiromi / The Trio Project. Wikipedia quotes come from a fetch summary.",
+  "pass": 1
+}

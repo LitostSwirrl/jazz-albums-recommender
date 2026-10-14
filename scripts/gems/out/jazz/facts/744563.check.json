@@ -1,0 +1,54 @@
+{
+  "master_id": 744563,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 7,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Something Else gives release as January 13, 2015 on ACT; eclipsed says \"Act label, 2014\"; ACT page gives recording at New Morning on 16.06.2014 and no release date. No page states Katche's nationality.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

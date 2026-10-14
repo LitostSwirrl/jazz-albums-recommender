@@ -1,0 +1,17 @@
+{
+  "master_id": 346199,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Infobox: Recorded December 4 and 8, 1994."},
+    {"index": 1, "result": "pass", "detail": "'features organist Joey DeFrancesco and veteran drummer Elvin Jones'."},
+    {"index": 2, "result": "pass", "detail": "'reached number 9 in the Billboard Top Jazz Albums chart 1995'."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Lead: released in 1995 on Verve Records. Page states no country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

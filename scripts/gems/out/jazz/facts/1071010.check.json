@@ -1,0 +1,39 @@
+{
+  "master_id": 1071010,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Masada (band) page: 'From 1994 the group released ten studio albums on the Japanese DIW label, each titled after a letter of the Hebrew alphabet'; the page's studio-album list includes this title."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page quotes Zorn: 'The idea is to put Ornette Coleman and the Jewish scales together.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: Zorn used Hebrew titles with melodic themes and structures reminiscent of klezmer."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "John Zorn discography page lists 'Hei (1995)'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits for the main release list Zorn alto sax, Dave Douglas trumpet, Greg Cohen bass, Joey Baron drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Hei 1995: Masada page lists 'Hei (DIW, 1995)' and the discography page 'Hei (1995)'. DIW confirmed. origin_country: Zorn is American per Masada page but DIW is a Japanese label and recording country is not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

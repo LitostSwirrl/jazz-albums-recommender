@@ -1,0 +1,25 @@
+{
+  "master_id": 133796,
+  "artist": "Cecil Taylor Unit",
+  "title": "Akisakila - Cecil Taylor Unit In Japan",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "JP",
+  "original_year": 1973,
+  "original_label": "Trio Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A live album recorded in Tokyo and first issued on the Japanese Trio label as a double LP.", "source_url": "https://en.wikipedia.org/wiki/Akisakila", "quote": "originally released on the Japanese Trio label as a double LP"},
+    {"claim": "The concert was recorded in Tokyo on May 22, 1973.", "source_url": "https://en.wikipedia.org/wiki/Akisakila", "quote": "Recorded in Tokyo, May 22, 1973"},
+    {"claim": "AllMusic's Thom Jurek called the early 1970s Taylor's most articulate period.", "source_url": "https://en.wikipedia.org/wiki/Akisakila", "quote": "The early '70s was Taylor's most articulate period of his method"},
+    {"claim": "Jimmy Lyons plays alto saxophone.", "source_url": "https://www.discogs.com/release/1202145", "quote": "Jimmy Lyons (2) (Alto Saxophone)"},
+    {"claim": "Andrew Cyrille plays drums.", "source_url": "https://www.discogs.com/release/1202145", "quote": "Andrew Cyrille (Drums)"},
+    {"claim": "Masahiko Yuh served as MC and wrote the liner notes.", "source_url": "https://www.discogs.com/release/1202145", "quote": "Masahiko Yuh (MC, Liner Notes)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Akisakila", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1202145", "type": "discogs"}
+  ],
+  "notes": "Live concert recorded May 22, 1973 at Koseinenkin Dai-Hall, Tokyo (per Wikipedia); released by Trio Records (Japan) the same year. Taylor was US-based; origin_country is JP because the concert and first release were Japanese. Wikipedia describes the album as a performance by Taylor with Jimmy Lyons and Andrew Cyrille, and also quotes DownBeat (Dec 6, 1973, 4 of 5 stars) via a template, not a sentence.",
+  "pass": 1
+}

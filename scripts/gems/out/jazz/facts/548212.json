@@ -1,0 +1,26 @@
+{
+  "master_id": 548212,
+  "artist": "Bill Frisell",
+  "title": "Ghost Town",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2000,
+  "original_label": "Nonesuch",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Frisell plays every instrument himself: guitars, 6-string banjo, bass and loops.", "source_url": "https://www.billfrisell.com/ghost-town", "quote": "Handling all the instruments on Ghost Town (guitars, 6-string banjo, bass, and loops), Bill Frisell merges his head-long dive into roots music with his trademark loops and sonic ingenuity"},
+    {"claim": "Wikipedia calls it the first Frisell album of solo performances, overdubs and loops.", "source_url": "https://en.wikipedia.org/wiki/Ghost_Town_(Bill_Frisell_album)", "quote": "is the first album featuring solo performances, overdubs and loops, by Frisell."},
+    {"claim": "It was produced by Lee Townsend, engineered and mixed by Christian Jones, and mastered by Greg Calbi; the artist's site lists 2000 as the release year.", "source_url": "https://www.billfrisell.com/ghost-town", "quote": "Year Released: 2000"},
+    {"claim": "The repertoire mixes Frisell originals with covers: Carter Family's Wildwood Flower, John McLaughlin's Follow Your Heart, Hank Williams's I'm So Lonesome I Could Cry and Gershwin's My Man's Gone Now.", "source_url": "https://www.billfrisell.com/ghost-town", "quote": "All Compositions by Bill Frisell except Wildwood Flower (Carter Family), Follow Your Heart (John McLaughlin), I'm So Lonesome, I Could Cry (Hank Williams) and My Man's Gone Now (Gershwin)."},
+    {"claim": "A Guitar Player review quoted on the artist's site says Frisell and Townsend let each song's individuality emerge while the record keeps a coherent sound and mood.", "source_url": "https://www.billfrisell.com/ghost-town", "quote": "Frisell and producer Lee Townsend allow each song's individuality to emerge, yet Ghost Town has a coherent sound and mood."},
+    {"claim": "AllMusic's Rick Anderson, quoted on Wikipedia, finds the mood relatively dark but consistently beautiful.", "source_url": "https://en.wikipedia.org/wiki/Ghost_Town_(Bill_Frisell_album)", "quote": "the overall mood here is relatively dark, though consistently beautiful."}
+  ],
+  "sources": [
+    {"url": "https://www.billfrisell.com/ghost-town", "type": "other"},
+    {"url": "https://en.wikipedia.org/wiki/Ghost_Town_(Bill_Frisell_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/6590810", "type": "discogs"}
+  ],
+  "notes": "Wikipedia is internally inconsistent: infobox says released March 7, 2000, text says 1999; artist site and Discogs master say 2000. Wikipedia infobox: recorded at O'Henry Sound, Burbank, California. The billfrisell.com page quotes reviews (CMJ, Guitar Player, others); the quoted reviews are reproduced by the artist's site, not fetched at source. Nonesuch page returned 403.",
+  "pass": 1
+}

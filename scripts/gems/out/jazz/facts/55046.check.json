@@ -1,0 +1,39 @@
+{
+  "master_id": 55046,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Finnish Wikipedia quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Quote on page; reissue 2000 listed in the discography."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Hearsay wording matches."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Discography row on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "English Wikipedia sentence on page; it names Wahoo (1972)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Finnish Wikipedia body says 1973, but its discography row reads \"Wahoo! (1972, RCA YFPL)\" and English Wikipedia lists Wahoo (1972). Label RCA confirmed by the discography row.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

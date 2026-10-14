@@ -1,0 +1,39 @@
+{
+  "master_id": 650179,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia infobox: 'Recorded May 28-31, 2005'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia infobox: 'Studio Blackbird (Berry Hill, Tennessee)'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia personnel: 'Tony Grey - bass'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: NPR called the album 'part classical, part jazz and part simply unclassifiable'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia quotes Matt Cibula (PopMatters): 'This record will be on many people's year-end lists, even if they are not jazz people.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "original_year: the cited Wikipedia page says 'Released January 16, 2006' and 'Recorded May 28-31, 2005'; 2005 is the recording year, not the release year. Label Telarc confirmed. Country US supported only by the Tennessee recording; page does not state it for the label.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 5
+}

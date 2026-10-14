@@ -1,0 +1,19 @@
+{
+  "master_id": 168978,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: score composed and performed by organist Charles Earland; soundtrack album on Prestige in 1974."},
+    {"index": 1, "result": "pass", "detail": "Infobox: recorded November 1973, C.I. Recording, New York City."},
+    {"index": 2, "result": "pass", "detail": "Page: martial arts and blaxploitation film shot on location in Watts and San Francisco; alternate title East Meets Watts."},
+    {"index": 3, "result": "pass", "detail": "AllMusic quote about a band warming up a crowd for a Miles Davis concert appears on the page."},
+    {"index": 4, "result": "pass", "detail": "Discogs credits (shortlist): Cornell Dupree, Guitar."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Prestige PR 10082, 1974, recorded in New York City.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

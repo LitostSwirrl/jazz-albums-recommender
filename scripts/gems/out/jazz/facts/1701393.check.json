@@ -1,0 +1,19 @@
+{
+  "master_id": 1701393,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: Bob Thiele with studio session musicians producing a feast of jazz funk; label Victor RCA, 1977."},
+    {"index": 1, "result": "pass", "detail": "Page credits: Directed By (Musical Director) Bob Thiele; matches Discogs."},
+    {"index": 2, "result": "pass", "detail": "Page lists Don Grolnick, Lonnie Liston Smith, Pat Rebillot on electric piano."},
+    {"index": 3, "result": "pass", "detail": "Page lists Jon Faddis, Lew Soloff on trumpet."},
+    {"index": 4, "result": "pass", "detail": "Page lists Horace Ott, Glenn Osser as arrangers."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page gives 1977 and Victor RCA (Discogs: RCA Victor). Country not stated on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

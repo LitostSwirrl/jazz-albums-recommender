@@ -1,0 +1,39 @@
+{
+  "master_id": 953893,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Shop page lists exactly these musicians and says same group as Hi-Nology a year earlier."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Title piece over 20 minutes, jazz fusion; page compares to Miles Davis then."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Side B opens with Love More Train (hard bop) and closes with Feeling Blue As You Are Feel (peaceful)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia sentence names Into the Heaven (1970), Vibrations (1971), Journey Into My Mind."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Discography: Takt/Columbia, 1970."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Shop tags Columbia, 1970, Japan; Wikipedia Takt/Columbia 1970; Discogs shortlist country Japan, labels Columbia / Takt Jazz Series.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,17 @@
+{
+  "master_id": 228200,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: second album by American organist Ronnie Foster, recorded in 1972, released on Blue Note."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia reports AllMusic review by Stephen Thomas Erlewine, 4 stars, with the quoted line."},
+    {"index": 2, "result": "pass", "detail": "Personnel list: Bernard Purdie - drums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 1973, recorded Dec 14-15 1972 at Generation Sound Studios, New York City, label Blue Note, American organist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

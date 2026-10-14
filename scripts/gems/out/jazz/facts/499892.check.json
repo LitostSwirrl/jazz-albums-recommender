@@ -1,0 +1,18 @@
+{
+  "master_id": 499892,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'an album by the Prestige All Stars nominally led by trumpeter Thad Jones recorded in 1957 and released on the Prestige label'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic's Scott Yanow: 'the music is on a higher level than that of a routine jam session'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits in shortlist: Teddy Charles, Vibraphone [Vibes]."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Elvin Jones, Drums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1957, recorded February 16, 1957 at Van Gelder Studio, Hackensack, New Jersey; Prestige PR 7084.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

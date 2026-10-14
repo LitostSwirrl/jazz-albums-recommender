@@ -1,0 +1,39 @@
+{
+  "master_id": 526080,
+  "artist": "Duke Pearson",
+  "title": "Tender Feelin's",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1960,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded in 1959 and released on Blue Note in 1960; Pearson's second album.",
+      "source_url": "https://en.wikipedia.org/wiki/Tender_Feelin%27s",
+      "quote": "featuring performances originally recorded in 1959 and released on the Blue Note label in 1960"
+    },
+    {
+      "claim": "Alfred Lion's liner note says '3 A.M.' was cut after the session had ended, with Pearson starting a blues with his hat on.",
+      "source_url": "https://en.wikipedia.org/wiki/Tender_Feelin%27s",
+      "quote": "Then, Duke started to play the blues, with his hat on, and quickly Gene grabbed his bass and Lex got ready."
+    },
+    {
+      "claim": "AllMusic's Stephen Thomas Erlewine calls it a wonderfully understated, romantic mainstream jazz record.",
+      "source_url": "https://en.wikipedia.org/wiki/Tender_Feelin%27s",
+      "quote": "remains a wonderfully understated, romantic mainstream jazz record."
+    },
+    {
+      "claim": "Trio date: Gene Taylor on bass, Lex Humphries on drums.",
+      "source_url": "https://www.discogs.com/release/3389164",
+      "quote": "Gene Taylor (Bass)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Tender_Feelin%27s", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3389164", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded December 16 and 19, 1959 at Van Gelder Studio, Englewood Cliffs, NJ; Blue Note BST 84035; producer Alfred Lion; liner notes by Leonard Feather. Only the Wikipedia page was fetched.",
+  "pass": 1
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 529042,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'a rock/jazz/funk fusion album by jazz pianist Junior Mance which was released on the Atlantic vinyl label in 1970'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia personnel: 'Eric Gale - guitar'."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: 'Allmusic awarded the album 3 stars.'"},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Joel Dorn, Producer; Lew Hahn, Recorded By. Both parts supported."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1970, recorded March 16-19, 1970 at Atlantic Studios, New York City; Atlantic SD 1562.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

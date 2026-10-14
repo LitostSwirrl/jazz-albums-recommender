@@ -1,0 +1,18 @@
+{
+  "master_id": 48927,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'the nineteenth album by the American jazz group Spyro Gyra, released in 1996 by GRP Records'."},
+    {"index": 1, "result": "pass", "detail": "Infobox: Released April 23, 1996."},
+    {"index": 2, "result": "pass", "detail": "Infobox: Studios BearTracks Studios (Suffern, New York)."},
+    {"index": 3, "result": "pass", "detail": "Personnel: 'Randy Brecker - trumpet (4)'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American group, GRP Records, April 23, 1996, recorded in Suffern, New York.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,34 @@
+{
+  "master_id": 272973,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "George Coleman (Tenor Saxophone) is in the Discogs credits; not on the Wikipedia page."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1972 Lean on Me (Cadet). No country stated. Page gives no album-level detail (no personnel).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

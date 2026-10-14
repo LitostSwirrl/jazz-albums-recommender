@@ -1,0 +1,40 @@
+{
+  "master_id": 346199,
+  "artist": "John McLaughlin",
+  "title": "After The Rain",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1995,
+  "original_label": "Verve Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album was recorded on 4 and 8 December 1994.",
+      "source_url": "https://en.wikipedia.org/wiki/After_the_Rain_(John_McLaughlin_album)",
+      "quote": "Recorded December 4 and 8, 1994"
+    },
+    {
+      "claim": "It features organist Joey DeFrancesco and drummer Elvin Jones.",
+      "source_url": "https://en.wikipedia.org/wiki/After_the_Rain_(John_McLaughlin_album)",
+      "quote": "It features organist Joey DeFrancesco and veteran drummer Elvin Jones"
+    },
+    {
+      "claim": "It reached number 9 on the Billboard Top Jazz Albums chart in 1995.",
+      "source_url": "https://en.wikipedia.org/wiki/After_the_Rain_(John_McLaughlin_album)",
+      "quote": "The album reached number 9 in the Billboard Top Jazz Albums chart 1995."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/After_the_Rain_(John_McLaughlin_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2926564",
+      "type": "discogs"
+    }
+  ],
+  "notes": "McLaughlin is UK-born but long US-based; Verve is a US label. Wikipedia gives no recording location.",
+  "pass": 1
+}

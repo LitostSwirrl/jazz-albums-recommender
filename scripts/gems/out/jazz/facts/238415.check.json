@@ -1,0 +1,20 @@
+{
+  "master_id": 238415,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia Clarke-Boland Big Band discography lists Music for the Small Hours (Columbia, 1967)."},
+    {"index": 1, "result": "pass", "detail": "3345.nl lists Kenny Clarke, Francy Boland, Sahib Shihab, Jimmy Woode, Joe Harris, and Sadi as the sextet that recorded the album in 1967."},
+    {"index": 2, "result": "pass", "detail": "3345.nl product page for the P-Vine (Japan) LP carries the blurb with Wives & Lovers, Ebony Samba and Tin Tin Deo."},
+    {"index": 3, "result": "pass", "detail": "Soundohm text (Rearward CD listing) says the predominant rhythm is Latin; the page does not label the text 'liner notes' but it reads as reissue notes."},
+    {"index": 4, "result": "pass", "detail": "Same Soundohm text: Jimmy Woode an appealing and sensitive singer, voice reminiscent of the late Nat King Cole."},
+    {"index": 5, "result": "pass", "detail": "Same Soundohm text: Woode contributes five compositions, one co-written with Boland and one with Shihab."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year 1967 and Columbia confirmed by the Wikipedia discography; 3345.nl also says recorded in 1967. Caveat: the Soundohm text says the album 'derives from the 20-track compilation Calypso Blues (Berlin, 1965) by the same sextet', so some material may be 1965 Berlin recordings. No fetched page states the album's release country (Soundohm mentions Cologne only for the 1961 big band session and Berlin for the 1965 compilation).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

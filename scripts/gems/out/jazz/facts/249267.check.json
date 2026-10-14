@@ -1,0 +1,19 @@
+{
+  "master_id": 249267,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: soundtrack album by American jazz pianist Mal Waldron, recorded in 1967 for the film, released on Impulse!."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: the movie was a fictitious retelling of Charlie Parker's last years and a portrait of the jazz scene in 1960s New York."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Recorded in New York City on March 23, 1967."},
+    {"index": 3, "result": "fail", "detail": "Personnel on the page also lists Charles Davis, baritone saxophone, so 'the horn players were Dave Burns and George Coleman' omits a third horn. Burns on trumpet and Coleman on tenor and alto are correct."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia quotes AllMusic's Ken Dryden: Waldron's work on this session will surprise some of his biggest fans."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 1967, Impulse!, recorded in New York City March 23, 1967.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

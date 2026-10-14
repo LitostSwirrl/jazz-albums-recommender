@@ -1,0 +1,18 @@
+{
+  "master_id": 196446,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Page: jazz album by drummer Elvin Jones, recorded 1975, Vanguard (VSD 79362)."},
+    {"index": 1, "result": "pass", "detail": "Personnel: Jones drums; Grossman tenor, soprano, flute; Prince guitar; Williams bass."},
+    {"index": 2, "result": "pass", "detail": "Personnel: Frank Foster on tracks 1-2 and 5; Kenny Barron piano track 1."},
+    {"index": 3, "result": "pass", "detail": "Track list includes 'Naima' (John Coltrane), track 2."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Vanguard, 1975, recorded in New York City.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 526079,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'eighth album by ... Duke Pearson, and his second for the Atlantic label, recorded in 1966'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic's Thom Jurek: 'this is Pearson in full soul-jazz mode, driven deeply by the blues, with an all-star band'."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: 'Recorded in New York City in 1966'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Johnny Coles, Trumpet."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1966, label Atlantic, recorded in New York City.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

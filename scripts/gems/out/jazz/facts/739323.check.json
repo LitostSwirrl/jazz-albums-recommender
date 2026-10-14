@@ -1,0 +1,39 @@
+{
+  "master_id": 739323,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "All About Jazz page (the only cited non-Discogs source) prints 'Year Released: 1997' and '(1997, Elektra Records)'; review dated 1997-11-01. Facts say original_year 1996 (shortlist/Discogs year 1996). Label Elektra confirmed. Country not stated.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

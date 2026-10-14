@@ -1,0 +1,44 @@
+{
+  "master_id": 392609,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: recorded Feb 8, 1957, released June 1957, Prestige."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Ray Draper tuba on three tracks confirmed."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Down Beat, Don Gold, four stars, September 19, 1957 confirmed."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Jazz Tome page quotes 'I see it as a gimmick because the big horn doesn't swing' (Fred Sherman, Miami Herald, 11/10/1957)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Prestige PRLP 7087, recorded Feb 8 1957 at Van Gelder Studio, Hackensack NJ, released June 1957. Country inferred from recording location.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

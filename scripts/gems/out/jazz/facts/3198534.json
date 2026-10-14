@@ -1,0 +1,45 @@
+{
+  "master_id": 3198534,
+  "artist": "John Carroll Kirby",
+  "title": "Blowout",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2023,
+  "original_label": "Stones Throw Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Stones Throw says the album was written during a stay in Puerto Viejo, Costa Rica.",
+      "source_url": "https://stonesthrow.com/store/products/blowout/",
+      "quote": "was written on a recent stay in Puerto Viejo, Costa Rica."
+    },
+    {
+      "claim": "The label says the music was inspired by local people, music and nature.",
+      "source_url": "https://stonesthrow.com/store/products/blowout/",
+      "quote": "inspired by the local people, music and nature"
+    },
+    {
+      "claim": "The label describes the songs as joyful but tinged with melancholy.",
+      "source_url": "https://stonesthrow.com/store/products/blowout/",
+      "quote": "Though its songs are joyful, that joyfulness is tinged with melancholy."
+    },
+    {
+      "claim": "Logan Hone plays flute and saxophone on the album.",
+      "source_url": "https://www.discogs.com/release/27353100",
+      "quote": "Logan Hone (Flute, Saxophone)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://stonesthrow.com/store/products/blowout/",
+      "type": "label"
+    },
+    {
+      "url": "https://www.discogs.com/release/27353100",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Kirby is a Los Angeles keyboardist; Stones Throw is LA-based.",
+  "pass": 1
+}

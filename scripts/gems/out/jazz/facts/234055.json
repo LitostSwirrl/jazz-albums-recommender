@@ -1,0 +1,45 @@
+{
+ "master_id": 234055,
+ "artist": "Ron Carter",
+ "title": "Pick 'Em",
+ "status": "ok",
+ "origin_country": "US",
+ "original_year": 1980,
+ "original_label": "Milestone",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Recorded at Van Gelder Studio in 1978 and released on Milestone in 1980.",
+   "source_url": "https://en.wikipedia.org/wiki/Pick_%27Em",
+   "quote": "which was recorded at Van Gelder Studio in 1978 and released on the Milestone label in 1980"
+  },
+  {
+   "claim": "AllMusic's Alex Henderson called it an enjoyable disc for fans of lavish orchestral jazz.",
+   "source_url": "https://en.wikipedia.org/wiki/Pick_%27Em",
+   "quote": "an enjoyable disc that will appeal to those who have a taste for lavish orchestral jazz"
+  },
+  {
+   "claim": "Strings: four cellists with Carter on piccolo bass, plus Kenny Barron on piano and Ben Riley on drums.",
+   "source_url": "https://www.discogs.com/release/2188183",
+   "quote": "Kenny Barron (Piano)"
+  },
+  {
+   "claim": "Ron Carter produced it himself.",
+   "source_url": "https://www.discogs.com/release/2188183",
+   "quote": "Ron Carter (Producer [Produced By])"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pick_%27Em",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/2188183",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Recording December 1978, release 1980 (Wikipedia). Only one non-Discogs source.",
+ "reject_reason": null,
+ "pass": 1
+}

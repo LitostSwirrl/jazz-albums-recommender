@@ -1,0 +1,19 @@
+{
+  "master_id": 3270745,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "insearchofmedia: Released October 6, 2023; Label Concord Jazz."},
+    {"index": 1, "result": "pass", "detail": "Page: 'following 2020's #KingButch and 2022's Butcher Brown Presents Triple Trey'."},
+    {"index": 2, "result": "pass", "detail": "uDiscover: title is a phrase the band uses for its hard-to-categorize sound."},
+    {"index": 3, "result": "pass", "detail": "uDiscover guest list matches."},
+    {"index": 4, "result": "pass", "detail": "uDiscover attributes 'we play all of our influences. It's not genre specific' to the band members."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "insearchofmedia lists From: US, Oct 6 2023, Concord Jazz; uDiscover says Richmond, VA, Concord Jazz, release October 6.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

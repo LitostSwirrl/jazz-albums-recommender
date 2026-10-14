@@ -1,0 +1,19 @@
+{
+  "master_id": 141279,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded at the Montreux Jazz Festival in 1973 and released on Blue Note in Japan and Europe only."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic's Michael G. Nastos (4 stars): 'Hutch and Shaw have ample room for solos'."},
+    {"index": 2, "result": "pass", "detail": "Same quote: reunion ten years later on Night Music and Master of the Art; 'a perfect prelude to those equally potent sessions'."},
+    {"index": 3, "result": "pass", "detail": "MusicWeb discography: Shaw, Hutcherson, Bernard, Drummond, Hancock; 5 July 1973, Montreux, Switzerland."},
+    {"index": 4, "result": "pass", "detail": "MusicWeb: LP released in Japan and Europe only in 1974, CD in 1994, track 3 Farallone not on the LP."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American vibraphonist, recorded in Montreux; original LP 1974 on Blue Note (BN-LA-249).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

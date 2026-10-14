@@ -1,0 +1,18 @@
+{
+  "master_id": 3387676,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM page: recorded May 2022, Oktaven Audio, Mount Vernon, NY."},
+    {"index": 1, "result": "pass", "detail": "'Compassion, Iyer's eighth release as a leader for ECM'."},
+    {"index": 2, "result": "pass", "detail": "Lyrical homage to Chick Corea via Corea's valedictory interpretation of Stevie Wonder's Overjoyed."},
+    {"index": 3, "result": "pass", "detail": "'Nonaah', 'a whirlwind of a piece by avant-garde sage Roscoe Mitchell, a key mentor for the pianist'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in Mount Vernon, NY (nationality not stated on page); release 2 February 2024; ECM 2760.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

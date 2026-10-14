@@ -1,0 +1,59 @@
+{
+  "master_id": 246991,
+  "artist": "Eddie Palmieri",
+  "title": "Sentido",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 1973,
+  "original_label": "Mango",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Eddie Palmieri's 1973 album Sentido is listed in his discography as a Coco/Mango release.",
+      "source_url": "https://en.wikipedia.org/wiki/Eddie_Palmieri",
+      "quote": "Sentido (Coco/Mango, 1973)"
+    },
+    {
+      "claim": "NPR's Felix Contreras chose the Sentido track Puerto Rico to sum up Palmieri's career.",
+      "source_url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "quote": "the track \"Puerto Rico\" from the 1973 album \"Sentido.\""
+    },
+    {
+      "claim": "The track opens with a Cuban tres standing in for the Puerto Rican cuatro.",
+      "source_url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "quote": "a Cuban tres, which is approximating the Puerto Rican cuatro"
+    },
+    {
+      "claim": "Contreras says the horn harmonies owe more to progressive jazz big bands than to 1960s Latin dance music.",
+      "source_url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "quote": "owing more to progressive jazz big bands than 1960s Latin dance music"
+    },
+    {
+      "claim": "The track features trombone soloists, trumpets and a baritone saxophone.",
+      "source_url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "quote": "there are trombone soloists. In other parts of the song, there are trumpets, even a baritone sax"
+    },
+    {
+      "claim": "Contreras says self-awareness and pride in Puerto Rican culture was booming by 1973.",
+      "source_url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "quote": "by this point, 1973, self-awareness and pride in Puerto Rican culture was booming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.npr.org/transcripts/nx-s1-5495437",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eddie_Palmieri",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/585620",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Source is NPR's transcript of a 2025 Morning Edition appreciation of Palmieri that discusses the album's opening track only; no review of the full album found (AllMusic and Dusty Groove blocked the fetch). Palmieri was born in Spanish Harlem, New York. Label per Discogs: Mango (Wikipedia: Coco/Mango).",
+  "reject_reason": null,
+  "pass": 1
+}

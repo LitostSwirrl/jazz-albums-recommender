@@ -1,0 +1,28 @@
+{
+  "master_id": 768765,
+  "artist": "Dianne Reeves",
+  "title": "A Little Moonlight",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2003,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The album won Reeves her third consecutive Grammy Award for Best Jazz Vocal Album.", "source_url": "https://en.wikipedia.org/wiki/A_Little_Moonlight", "quote": "won Reeves her third consecutive Grammy Award for Best Jazz Vocal Album"},
+    {"claim": "Wikipedia gives the recording dates as December 4-10, 2002, with Arif Mardin as producer.", "source_url": "https://en.wikipedia.org/wiki/A_Little_Moonlight", "quote": "Recorded December 4–10, 2002"},
+    {"claim": "Blue Note's page describes the record as a collection of appealing standards assembled by producer Arif Mardin.", "source_url": "https://www.bluenote.com/?p=3485", "quote": "has assembled another likely hit with A Little Moonlight, a collection of appealing standards"},
+    {"claim": "The same review says every track showcases Reeves's exceptionally rich and lovely voice, supported by her working trio.", "source_url": "https://www.bluenote.com/?p=3485", "quote": "every track showcases her exceptionally rich and lovely instrument"},
+    {"claim": "Pianist Peter Martin takes a fine solo on I'm All Smiles.", "source_url": "https://www.bluenote.com/?p=3485", "quote": "features a fine solo by the excellent pianist Peter Martin"},
+    {"claim": "Nicholas Payton guests on You Go to My Head with a magnificently misty solo.", "source_url": "https://www.bluenote.com/?p=3485", "quote": "taking a magnificently misty solo"},
+    {"claim": "JazzUSA's John Thompson says the album leans toward the Sarah Vaughan sound rather than smooth-jazz finger-poppers.", "source_url": "https://jazzusa.com/?p=1680", "quote": "The listener will not find finger popping songs catering to smooth jazz"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/A_Little_Moonlight", "type": "wikipedia"},
+    {"url": "https://www.bluenote.com/?p=3485", "type": "label"},
+    {"url": "https://jazzusa.com/?p=1680", "type": "press"},
+    {"url": "https://www.discogs.com/release/6399556", "type": "discogs"}
+  ],
+  "notes": "Released August 19, 2003 on Blue Note (Wikipedia). Blue Note page is dated March 7, 2019 on the site; it appears to republish a contemporary review.",
+  "pass": 1
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 3468853,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Jazz Journal quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Discography line on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page names those tributes."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Audio Beat quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Audio Beat: duet with Heath on Indian flute."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Audio Beat: 2024, Elemental Music (5990545), two LPs. Country not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 260702,
+  "artist": "Chet Baker",
+  "title": "Strollin'",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "DE",
+  "original_year": 1986,
+  "original_label": "Enja Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "A live album recorded in 1985 at the 7th Jazz Festival of Münster in West Germany and released by Enja in 1986.",
+      "source_url": "https://en.wikipedia.org/wiki/Strollin%27",
+      "quote": "recorded 1985 at the 7th Jazz Festival of"
+    },
+    {
+      "claim": "Enja Records released it in 1986.",
+      "source_url": "https://en.wikipedia.org/wiki/Strollin%27",
+      "quote": "and released in 1986 by Enja Records"
+    },
+    {
+      "claim": "Baker is joined by the Belgian guitarist Philip Catherine.",
+      "source_url": "https://en.wikipedia.org/wiki/Strollin%27",
+      "quote": "Belgian guitarist Philip Catherine"
+    },
+    {
+      "claim": "Baker plays trumpet throughout and sings on one track, 'But Not for Me'.",
+      "source_url": "https://en.wikipedia.org/wiki/Strollin%27",
+      "quote": "Chet Baker – trumpet, vocals on"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Strollin%27", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2174286", "type": "discogs"}
+  ],
+  "notes": "origin_country DE inferred from Enja (Munich label) and the West German festival recording; the Wikipedia page does not state the label's city. Only Wikipedia found as a written non-Discogs source so far (no reception text on the page).",
+  "pass": 1
+}

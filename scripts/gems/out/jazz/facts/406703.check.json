@@ -1,0 +1,34 @@
+{
+  "master_id": 406703,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia covers both volumes; recorded April 5, 1956, released June (infobox gives June 1956 for Volume 1; no date given for Volume 2)."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Discogs credit matches shortlist: Ed Thigpen, Drums."
+    },
+    {
+      "index": 2,
+      "result": "fail",
+      "detail": "Wikipedia cites the AllMusic review only for Volume 1 (cited URL points to the Volume 1 review); the page does not say it covers Volume 2, so attributing it to this album's set is unsupported."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Alfred Lion producer in Wikipedia infobox and in Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: pair of live albums, Blue Note, April 5 1956 recording. Page names no venue city and no country; Hipp described as German.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

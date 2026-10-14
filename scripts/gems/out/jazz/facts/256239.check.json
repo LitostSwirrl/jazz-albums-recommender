@@ -1,0 +1,19 @@
+{
+  "master_id": 256239,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Musicabrasileira (2010 review of the later CD Que Beleza): in 1964 Astor Silva, Neco, Sebastiao Marinho, Wilson das Neves and Rubens Bassini released an LP as Os Ipanemas; instrument for Neco (guitar) and Marinho (bass) is stated in the quote's role words."},
+    {"index": 1, "result": "pass", "detail": "Same page: samba and bossa dressed up with African percussion and vocal arrangements."},
+    {"index": 2, "result": "pass", "detail": "Same page: Joe Davis invited surviving members to record a follow-up; The Return of... the Ipanemas was released in 2001."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia (Wilson das Neves): They released only one album in the 1960s which has achieved cult status."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: released in 1964, a mix of bossa nova, Brazilian samba, African rhythms and jazz."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Both pages date the LP to 1964 and place the band in Brazil (das Neves is a Brazilian musician from Rio). Neither page mentions CBS. Both pages are about the band's history and a later CD, not a page dedicated to the 1964 LP, but they describe it directly.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

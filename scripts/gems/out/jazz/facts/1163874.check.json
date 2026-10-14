@@ -1,0 +1,18 @@
+{
+  "master_id": 1163874,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: second album by American guitarist and keyboardist Clifford Coulter, recorded in 1971 for Impulse!."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes DownBeat: best at keyboards, nicely on organ; as a vocalist he shows promise."},
+    {"index": 2, "result": "pass", "detail": "jazzdisco.org lists Edison, Turk, Cleveland, Ruff on the May 24, 1971 session whose tracks (Do It Now) are on Impulse! AS-9216."},
+    {"index": 3, "result": "pass", "detail": "jazzdisco.org: Western Recorders, Los Angeles, CA, May 24, 1971."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American artist, Released 1972, Label Impulse!; jazzdisco lists Impulse! AS-9216 dated 1972.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

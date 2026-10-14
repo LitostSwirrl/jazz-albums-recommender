@@ -1,0 +1,19 @@
+{
+  "master_id": 149686,
+  "facts": [
+    {"index": 0, "result": "fail", "detail": "The lead does say 'recorded in 1964 for the Argo label', but the same page's infobox gives the recording as May 8-9, 1963 (release 1964). The fact would state a recording year the page contradicts."},
+    {"index": 1, "result": "pass", "detail": "Page: producer Gigi Campi; recorded in Cologne, West Germany."},
+    {"index": 2, "result": "pass", "detail": "Discogs credit (shortlist): Sahib Shihab, Alto Saxophone, Baritone Saxophone, Flute."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits: Kenny Clarke Drums, Francy Boland Piano; Wikipedia Sahib_Shihab confirms the Clarke/Boland Big Band."},
+    {"index": 4, "result": "pass", "detail": "Sahib_Shihab page: joined in 1961 and remained for the 12 years it existed."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: release 1964, label Argo (LP-742). Page states only the recording location (Cologne, West Germany); first-release country is not stated and shortlist lists the release as US (Chess/Argo), so DE is not supported as release country. Recording year conflict on the page: lead 1964 vs infobox 1963.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 4
+}

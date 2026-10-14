@@ -1,0 +1,22 @@
+{
+  "master_id": 476592,
+  "artist": "Boney James, Rick Braun",
+  "title": "Shake It Up",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2000,
+  "original_label": "Warner Bros.",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Boney James made the album with trumpeter Rick Braun in 2000.", "source_url": "https://en.wikipedia.org/wiki/Boney_James", "quote": "In 2000 he collaborated with trumpeter Rick Braun on an album called Shake it Up"},
+    {"claim": "The duets include a now classic updated version of a Hugh Masekela piece, as Wikipedia puts it.", "source_url": "https://en.wikipedia.org/wiki/Boney_James", "quote": "Their duets include the now classic updated version of Hugh Masakela's"},
+    {"claim": "Boney James plays alto saxophone.", "source_url": "https://www.discogs.com/release/2468075", "quote": "Boney James (Alto Saxophone)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Boney_James", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2468075", "type": "discogs"}
+  ],
+  "notes": "Smooth jazz collaboration album on Warner Bros. (Boney James's label since 1994 per Wikipedia). Fact 3 claim trimmed to what the Discogs credit line supports in the quote. Only Wikipedia as written source; thin.",
+  "pass": 1
+}

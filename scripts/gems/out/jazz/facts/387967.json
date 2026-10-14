@@ -1,0 +1,45 @@
+{
+  "master_id": 387967,
+  "artist": "John Patton",
+  "title": "Blue John",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1986,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Blue John was recorded in 1963 but Blue Note did not issue it until 1986.",
+      "source_url": "https://en.wikipedia.org/wiki/Blue_John_(album)",
+      "quote": "recorded in 1963 but not released on the Blue Note label until 1986."
+    },
+    {
+      "claim": "AllMusic's Steve Huey wrote that George Braith's piercing, honking stabs are what really liven up the proceedings.",
+      "source_url": "https://en.wikipedia.org/wiki/Blue_John_(album)",
+      "quote": "Braith's piercing, honking stabs are what really liven up the proceedings"
+    },
+    {
+      "claim": "Huey calls it one of Patton's most infectious and enjoyable records.",
+      "source_url": "https://en.wikipedia.org/wiki/Blue_John_(album)",
+      "quote": "giving Blue John a crazed sense of fun that makes it one of Patton's most infectious and enjoyable records"
+    },
+    {
+      "claim": "Discogs credits Tommy Turrentine on trumpet.",
+      "source_url": "https://www.discogs.com/release/3391118",
+      "quote": "Tommy Turrentine (Trumpet)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Blue_John_(album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3391118",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia infobox: recorded July 11 and August 1963 at Van Gelder Studio, Englewood Cliffs, NJ (infobox says August 2, track-list note says August 6; sources disagree). Archival release of complete 1963 sessions first issued in 1986 (BST 84143), counts as an original album.",
+  "pass": 1
+}

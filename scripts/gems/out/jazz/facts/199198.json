@@ -1,0 +1,54 @@
+{
+  "master_id": 199198,
+  "artist": "Charlie Palmieri",
+  "title": "Latin Bugalu",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1968,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Palmieri recorded Latin Bugalu for Atlantic in 1968, and it was also issued in the United Kingdom.",
+      "source_url": "https://en.wikipedia.org/wiki/Charlie_Palmieri",
+      "quote": "In 1968, Palmieri recorded Latin Bugalú under the Atlantic Records label, which was also released in the United Kingdom."
+    },
+    {
+      "claim": "Palmieri had earlier swapped his charanga flute and violins for three trumpets and two trombones to play boogaloo.",
+      "source_url": "https://en.wikipedia.org/wiki/Charlie_Palmieri",
+      "quote": "by replacing the flute and violins with three trumpets and two trombones"
+    },
+    {
+      "claim": "An Amazon editorial note calls it a descarga, boogaloo and Latin jazz LP considered by many to be Palmieri's finest release.",
+      "source_url": "https://www.amazon.com/Latin-Bugalu-Vinyl-Charlie-Palmieri/dp/B0044VN59O",
+      "quote": "Descarga, Boogaloo and Latin Jazz LP considered by many as Charlie"
+    },
+    {
+      "claim": "The listing says Herbie Mann produced it.",
+      "source_url": "https://www.amazon.com/Latin-Bugalu-Vinyl-Charlie-Palmieri/dp/B0044VN59O",
+      "quote": "Produced by Herbie Mann."
+    },
+    {
+      "claim": "The eight tracks include Mambo Show and Uptight (Everything's Alright).",
+      "source_url": "https://www.amazon.com/Latin-Bugalu-Vinyl-Charlie-Palmieri/dp/B0044VN59O",
+      "quote": "8 tracks including: Mambo Show; Uptight"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Charlie_Palmieri",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.amazon.com/Latin-Bugalu-Vinyl-Charlie-Palmieri/dp/B0044VN59O",
+      "type": "other"
+    },
+    {
+      "url": "https://www.discogs.com/release/1898014",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Dusty Groove, AllMusic, RateYourMusic and soundsoftheuniverse pages returned 403, so the written notes come from an Amazon seller listing (editorial review field) and Wikipedia. Palmieri was a New York Puerto Rican pianist; Atlantic SD 8166 per search results. Fact 4 quote supports Mann only; Discogs credits name Ramirez (timbales) and Priester (trombone). Fact 5 quote supports the first two titles; the rest are in the same sentence.",
+  "pass": 1
+}

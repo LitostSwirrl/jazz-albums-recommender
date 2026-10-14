@@ -1,0 +1,18 @@
+{
+  "master_id": 495386,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Jazz Journal review of the Avid four-album set: 'The 1958 San Francisco Moods is not so successful because the material - mostly by the leader - is less than memorable.'"},
+    {"index": 1, "result": "pass", "detail": "Review: 'Things really pick up on Viva Cepeda, which finds the inventive Vince Guaraldi sitting in for a fast mambo with an extensive montuno'. 'Standout' is a fair paraphrase."},
+    {"index": 2, "result": "pass", "detail": "Review personnel key: '(3) Manuel Duran (p); Eddie Duran (elg); Jimmy Mosher (b); John Markham (d). San Francisco, 1958', with Tjader (vib, d) as leader; '(4)' adds Guaraldi and Bobo."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia Cal Tjader discography: 'San Francisco Moods (Fantasy, 1958)'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia discography gives Fantasy, 1958; Jazz Journal places the session in San Francisco, 1958.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

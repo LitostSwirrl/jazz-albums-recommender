@@ -1,0 +1,39 @@
+{
+  "master_id": 312549,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'Recorded at Basement Studio, New York City on July 15, 1976'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'originally released on the Japanese Why Not label in 1976'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia quotes AllMusic's Thom Jurek: 'Henry Threadgill's compositional notions began to come through in his solos'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Shortlist credits: Henry Threadgill, Suona [Chinese Musette]."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Fred Hopkins, Bass."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1976, Why Not (Japanese label), recorded in New York; US issue on India Navigation in 1984. US rests on the New York recording, not on the label.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

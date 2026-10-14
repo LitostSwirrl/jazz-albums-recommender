@@ -1,0 +1,17 @@
+{
+  "master_id": 332592,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: recorded in 1965 and released on Atlantic."},
+    {"index": 1, "result": "pass", "detail": "Page: first recording of Freedom Jazz Dance, which would become a jazz standard."},
+    {"index": 2, "result": "pass", "detail": "AllMusic (S. Yanow): 'This is one of Eddie Harris' great records'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year: Wikipedia infobox says Released 1966 (Atlantic SD 1448; recorded August 9 and 30, 1965, NYC); only the recording year is 1965. Facts file uses 1965 from Discogs master. Country: American saxophonist, recorded in New York. Label: Atlantic.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

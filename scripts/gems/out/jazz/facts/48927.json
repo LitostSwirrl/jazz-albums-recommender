@@ -1,0 +1,45 @@
+{
+  "master_id": 48927,
+  "artist": "Spyro Gyra",
+  "title": "Heart Of The Night",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1996,
+  "original_label": "GRP Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Spyro Gyra's nineteenth album, released in 1996 on GRP.",
+      "source_url": "https://en.wikipedia.org/wiki/Heart_of_the_Night",
+      "quote": "Heart of the Night is the nineteenth album by the American jazz group Spyro Gyra , released in 1996 by GRP Records ."
+    },
+    {
+      "claim": "It was released on 23 April 1996.",
+      "source_url": "https://en.wikipedia.org/wiki/Heart_of_the_Night",
+      "quote": "Released April 23, 1996"
+    },
+    {
+      "claim": "The recording location is listed as BearTracks Studios, Suffern, New York.",
+      "source_url": "https://en.wikipedia.org/wiki/Heart_of_the_Night",
+      "quote": "Studios BearTracks Studios (Suffern, New York)"
+    },
+    {
+      "claim": "Randy Brecker plays trumpet on track 4.",
+      "source_url": "https://en.wikipedia.org/wiki/Heart_of_the_Night",
+      "quote": "Randy Brecker – trumpet (4)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heart_of_the_Night",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/638358",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Studio album. Only Wikipedia could be fetched; AllMusic returned 403 and no other independent review text was retrievable. WebSearch snippets (not fetched pages) mention Scott Yanow's AllMusic review. Thin sourcing: usable for credits and dates, not for descriptive prose.",
+  "pass": 1
+}

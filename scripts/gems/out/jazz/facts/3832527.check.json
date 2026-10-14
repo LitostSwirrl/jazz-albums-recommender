@@ -1,0 +1,19 @@
+{
+  "master_id": 3832527,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "UK Jazz News: first performance at the Blue Morocco club in the Bronx in 1967, more exact date hard to come by."},
+    {"index": 1, "result": "pass", "detail": "UK Jazz News names Sonny Red alto, Cedar Walton piano, Denis Charles drums, Paul Chambers bass."},
+    {"index": 2, "result": "pass", "detail": "UK Jazz News: Bernard Drayton originally recorded the performances for WLIB radio in the Bronx."},
+    {"index": 3, "result": "pass", "detail": "Arts Fuse (Michael Ullman): 13-minute versions of Dorham's 'Blue Friday' and 'Blue Bossa'."},
+    {"index": 4, "result": "pass", "detail": "Arts Fuse: everyone gets to stretch out in a way their studio recordings would not allow."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Recorded in the Bronx; 2025 Record Store Day vinyl on Resonance Records (HLP9072) per UK Jazz News; Arts Fuse review dated April 18, 2025.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

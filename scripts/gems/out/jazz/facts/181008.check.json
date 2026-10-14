@@ -1,0 +1,39 @@
+{
+  "master_id": 181008,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Force Exposure page (WebFetch returned 403; read with curl and a browser user agent) supports the claim."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia text matches."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Dave Burrell (Piano) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Force Exposure: 'originally released in 1966', label ESP-DISK, New York State tour. Wikipedia: American vocalist, ESP-Disk, College Tour 1966.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,19 @@
+{
+  "master_id": 3714546,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Shore Fire release: Shorter had just left the Jazz Messengers and joined Miles; Paris dates described as the first European tour of the Second Great Quintet."},
+    {"index": 1, "result": "pass", "detail": "Release: two consecutive Paris concerts on October 1st, 99 minutes total, no repetition of tunes between them."},
+    {"index": 2, "result": "pass", "detail": "Release: 2LP break-out set of just the 1964 recordings available November 8, from Miles in France (Bootleg Series Vol. 8)."},
+    {"index": 3, "result": "pass", "detail": "Louisiana Music Factory returned HTTP 403 to WebFetch; fetched with curl instead: 'pressed on blue/white/red French Flag vinyl, the album contains two separate and distinct concerts ... spread over two LPs'. Listing is for Paris Jazz Festival Salle Pleyel 10/1/1964, label Legacy, 2024."},
+    {"index": 4, "result": "pass", "detail": "Same curl-fetched page lists tags Wayne Shorter, Herbie Hancock, Ron Carter, Tony Williams with the Miles Davis Quintet."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year 2024: 2LP set November 8, 2024; release post dated October 11, 2024. Label: Columbia Records and Legacy Recordings. No page states a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

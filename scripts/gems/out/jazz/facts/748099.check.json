@@ -1,0 +1,34 @@
+{
+  "master_id": 748099,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded June 4,5,6,8 1980 at Village Vanguard NYC; released 1996 on Warner Bros. Records; concurrent LP on Mosaic; six CDs. Country inferred from NYC recording, not stated outright.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

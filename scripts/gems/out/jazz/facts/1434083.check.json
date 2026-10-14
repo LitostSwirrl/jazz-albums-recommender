@@ -1,0 +1,19 @@
+{
+  "master_id": 1434083,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia Where_the_River_Goes states Driftwood 2014 trio with Grenadier and Blade."},
+    {"index": 1, "result": "pass", "detail": "Page: Eric Harland replaced Blade on drums in the quintet."},
+    {"index": 2, "result": "pass", "detail": "Page: recorded February 2018 at same studio as Rising Grace."},
+    {"index": 3, "result": "pass", "detail": "Page: six of eight tracks Muthspiel's; Mehldau contributed Blueshead."},
+    {"index": 4, "result": "pass", "detail": "Wolfgang_Muthspiel first sentence: Austrian jazz guitarist and record label owner."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page gives release 5 Oct 2018 on ECM Records, recorded at Studios La Buissonne, Pernes-les-Fontaines. Austria is the leader's nationality; the pages do not state where he is based or the release country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

@@ -1,0 +1,34 @@
+{
+  "master_id": 473971,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Full AllMusic quote on page: obscure set, Lasha in prime form, inside/outside music has its free moments."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Hancock piano, McBee bass, Lovelace drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: recorded 1965 at CBS Studio, New York City; released 1981 on Enja (ENJA 3073).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

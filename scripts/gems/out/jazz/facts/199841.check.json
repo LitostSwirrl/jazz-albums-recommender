@@ -1,0 +1,44 @@
+{
+  "master_id": 199841,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Track table: tracks 1-4 first issued on Live at the Café Montmartre (1963)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "2000 Dan Warburton interview, Sunny Murray."
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "The Penguin Guide rating is attached to the Nefertiti, the Beautiful One Has Come article (infobox Revenant), not to the 1963 Live at the Café Montmartre LP; the claim presents it as about this record."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Taylor piano, Lyons alto sax, Murray drums all in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Source page is about a related release (Nefertiti, the Beautiful One Has Come; infobox label Revenant) from the same concert. The text only says tracks 1-4 first appeared on Live at the Café Montmartre (1963); recording venue is Copenhagen. No label named for the 1963 LP (Debut appears only in a category tag).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

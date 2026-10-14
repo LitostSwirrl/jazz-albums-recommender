@@ -1,0 +1,39 @@
+{
+  "master_id": 142952,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says recorded in 1970 and released on Deram; \"second album\" comes from the quoted Ankeny review."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia quotes Ankeny; \"following decade\" corresponds to \"would blossom in the decade to come\"."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Review: \"much more focused affair\"; references Coltrane, though on an instrument Coltrane never played (baritone)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Galata Bridge described as an octet piece with Taylor, Phillips, Oxley; album is duet, two quartets, one 12-tet."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: \"English saxophonist\"; 1970, released on Deram. Wikipedia does not state a country of release.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,17 @@
+{
+  "master_id": 466337,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: studio album released in 1996 on Columbia Records."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic's Leo Stanley: 'a typically smooth and swinging date'."},
+    {"index": 2, "result": "pass", "detail": "Same quoted review: Afanasieff's production occasionally too slick and commercial; Washington's instrumental skills cut through the gloss."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released September 1996, Columbia CK 57505; recording studios in California, New York and Pennsylvania.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

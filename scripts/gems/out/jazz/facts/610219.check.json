@@ -1,0 +1,39 @@
+{
+  "master_id": 610219,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Article dated 6 August 2013; release date 4 October."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Studio concoction darker than the Punkt Festival live show, which went to beat-driven terrain; trumpet often drenched in reverb."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Review says 'spare' electronic percussion; claim says sparse."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "All About Jazz: Norwegian trumpeter, Year Released 2013, Record Label EmArcy; Factmag: recorded in von Oswald's Berlin studio.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

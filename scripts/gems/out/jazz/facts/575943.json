@@ -1,0 +1,23 @@
+{
+  "master_id": 575943,
+  "artist": "Oscar Peterson",
+  "title": "Oscar Peterson Plays The George Gershwin Song Book",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1959,
+  "original_label": "Verve",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A 1959 Verve album of Gershwin compositions by pianist Oscar Peterson.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_George_Gershwin_Songbook", "quote": "is a 1959 album by pianist Oscar Peterson of compositions written by George Gershwin"},
+    {"claim": "Recorded between 14 July and 9 August 1959 at Universal Studio in Chicago.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_George_Gershwin_Songbook", "quote": "Recorded July 14 – August 9, 1959 Studio Universal (Chicago)"},
+    {"claim": "The trio was Peterson with Ray Brown on bass and Ed Thigpen on drums.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_George_Gershwin_Songbook", "quote": "Oscar Peterson – piano Ray Brown – double bass Ed Thigpen – drums"},
+    {"claim": "Peterson had already recorded many of the pieces on an earlier 1952 Gershwin album.", "source_url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_George_Gershwin_Songbook", "quote": "Peterson had recorded many of the pieces for his 1952 album"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_George_Gershwin_Songbook", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/4500690", "type": "discogs"}
+  ],
+  "notes": "Discogs master year 1961 is a later issue date; Wikipedia gives 1959 (Verve, producer Norman Granz). Wikipedia notes the page relies on a single source. Not to be confused with the separate 1952 Clef album Oscar Peterson Plays George Gershwin (Barney Kessel on guitar). Peterson was Canadian-born; session and release were in the US.",
+  "pass": 1
+}

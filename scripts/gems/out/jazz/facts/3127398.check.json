@@ -1,0 +1,29 @@
+{
+  "master_id": 3127398,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'he debuted his full-length album, My Garden, on the label.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'My Garden was nominated for Best Jazz Album for the 2021 A2IM Libera Awards.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Shortlist credits: Neil Finn, Percussion."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia discography table: My Garden 2020; Stones Throw; Kirby an American composer based in Los Angeles.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

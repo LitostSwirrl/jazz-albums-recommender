@@ -1,0 +1,55 @@
+{
+ "master_id": 460443,
+ "artist": "Dorothy Ashby",
+ "title": "The Jazz Harpist",
+ "status": "ok",
+ "origin_country": "US",
+ "original_year": 1957,
+ "original_label": "Regent",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Debut studio album by Ashby, released 1957 on Regent.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "quote": "The Jazz Harpist is the debut studio album by American jazz harpist Dorothy Ashby released in 1957 by the Regent label."
+  },
+  {
+   "claim": "Recorded in August 1956 at Van Gelder Studio in Hackensack, New Jersey.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "quote": "August 1956"
+  },
+  {
+   "claim": "AllMusic called it her first and best album, with Frank Wess on flute.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "quote": "Her first, and best, album has Frank Wess on flute"
+  },
+  {
+   "claim": "A Dusty Groove writer praised the harp-with-tight-jazz-backing mix as a winning combination.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "quote": "her mix of harp playing with tight jazzy backing is always a winning combination."
+  },
+  {
+   "claim": "Ashby wrote the originals Aeolian Groove, Lamentation and Spicy, per Dusty Groove's note quoted on Wikipedia.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "quote": "Dorothy shows her writing skills well with the originals"
+  },
+  {
+   "claim": "Ed Thigpen plays drums.",
+   "source_url": "https://www.discogs.com/release/3149139",
+   "quote": "Ed Thigpen (Drums)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Jazz_Harpist",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/3149139",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Dusty Groove and AllMusic text only seen as quoted on Wikipedia.",
+ "reject_reason": null,
+ "pass": 1
+}

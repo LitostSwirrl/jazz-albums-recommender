@@ -1,0 +1,34 @@
+{
+  "master_id": 315835,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "German Wikipedia discography personnel line matches."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Peter Baumeister article quote on page, about the drummer."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page; Berendt praised his surprising sound combinations."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page says he joined the German All Stars in 1958, which became the HR jazz ensemble that year."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "contradicted"
+  },
+  "field_details": "German Wikipedia Joki Freund discography lists Yogi Jazz as \"Atelier Sawano AS 058; 1963\", not CBS 1964. No CBS mention on that page.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

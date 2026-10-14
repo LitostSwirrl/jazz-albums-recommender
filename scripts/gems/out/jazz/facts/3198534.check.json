@@ -1,0 +1,34 @@
+{
+  "master_id": 3198534,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Stones Throw: 'was written on a recent stay in Puerto Viejo, Costa Rica.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Stones Throw: 'inspired by the local people, music and nature'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Stones Throw: 'Though its songs are joyful, that joyfulness is tinged with melancholy.'"
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Shortlist credits: Logan Hone, Flute, Saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Stones Throw store page (STH2480-1) names the label but gives no release year or country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

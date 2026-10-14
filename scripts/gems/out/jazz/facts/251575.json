@@ -1,0 +1,50 @@
+{
+  "master_id": 251575,
+  "artist": "Billy Harper",
+  "title": "Trying To Make Heaven My Home",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 1979,
+  "original_label": "MPS Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded on March 3 and 4, 1979 at Tonstudio Zuckerfabrik in Stuttgart.",
+      "source_url": "https://en.wikipedia.org/wiki/Trying_to_Make_Heaven_My_Home",
+      "quote": "recorded on March 3 and 4, 1979, at Tonstudio Zuckerfabrik in Stuttgart"
+    },
+    {
+      "claim": "It was released on the German label MPS.",
+      "source_url": "https://en.wikipedia.org/wiki/Trying_to_Make_Heaven_My_Home",
+      "quote": "released on the German MPS label"
+    },
+    {
+      "claim": "The quintet was Billy Harper on tenor saxophone with Everett Hollins on trumpet, Armen Donelian on piano, Wayne Dockery on bass and Malcolm Pinson on drums.",
+      "source_url": "https://en.wikipedia.org/wiki/Trying_to_Make_Heaven_My_Home",
+      "quote": "Armen Donelian - piano Wayne Dockery - bass Malcolm Pinson - drums"
+    },
+    {
+      "claim": "AllMusic's Michael G. Nastos described it as a quintet recording by an incendiary tenor saxophonist and an extended, hard-blowing session.",
+      "source_url": "https://en.wikipedia.org/wiki/Trying_to_Make_Heaven_My_Home",
+      "quote": "A quintet recording for this incendiary tenor saxophonist. An extended, hard-blowing session"
+    },
+    {
+      "claim": "Joachim Ernst Berendt produced the session and wrote the liner notes.",
+      "source_url": "https://www.discogs.com/release/2032343",
+      "quote": "Joachim Ernst Berendt (Producer, Liner Notes)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Trying_to_Make_Heaven_My_Home",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2032343",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Harper was a US saxophonist; the album was recorded and issued in West Germany by MPS. Wikipedia quotes the AllMusic review (Nastos); the AllMusic page itself was not fetched.",
+  "reject_reason": null,
+  "pass": 1
+}

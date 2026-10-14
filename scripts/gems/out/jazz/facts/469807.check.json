@@ -1,0 +1,39 @@
+{
+  "master_id": 469807,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia states it."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Infobox: 1983, Palo Alto, Herb Wong."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Personnel and track range match."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Yanow quote on page."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Track list includes How Deep Is the Ocean? (Berlin)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded Menlo Park CA; released 1983 on Palo Alto.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

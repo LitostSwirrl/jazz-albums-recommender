@@ -1,0 +1,18 @@
+{
+  "master_id": 334395,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: after the Deutsches Museum concert Dolphy, Tyner and Workman visited a local club and jammed with drummer Lewis."},
+    {"index": 1, "result": "pass", "detail": "'extended improvisations on jazz standards, but the recording is of mediocre quality'."},
+    {"index": 2, "result": "pass", "detail": "Reissue list includes 'Quartet 1961 (Musidisc, 1981)'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: McCoy Tyner, Piano."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country: page says recorded in Munich, first issued by the Italian label Jazz Connoisseur; Dolphy's nationality not stated. Year: first issue 'late 1970s' (infobox; page short description says 1970), no exact year; facts file correctly leaves null. Label: Jazz Connoisseur JC 107.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

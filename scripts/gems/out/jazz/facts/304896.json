@@ -1,0 +1,39 @@
+{
+  "master_id": 304896,
+  "artist": "Max Roach",
+  "title": "Chattahoochee Red",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1981,
+  "original_label": "Columbia",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Critic Steve Smith calls the 1981 LP rare and worth tracking down.",
+      "source_url": "https://www.nightafternight.com/night_after_night/2013/08/audio-max-roach-the-dreamits-time.html",
+      "quote": "The album is rare now, evidently, and is worth tracking down"
+    },
+    {
+      "claim": "He rates the quartet of Odean Pope, Cecil Bridgewater and Calvin Hill as one of Roach's best and underappreciated.",
+      "source_url": "https://www.nightafternight.com/night_after_night/2013/08/audio-max-roach-the-dreamits-time.html",
+      "quote": "the band involved – Odean Pope, Cecil Bridgewater and Calvin Hill – was one of Roach's best, and remains underappreciated."
+    },
+    {
+      "claim": "'The Dream/It's Time' from the LP is singled out for its decorum, gravity and conviction.",
+      "source_url": "https://www.nightafternight.com/night_after_night/2013/08/audio-max-roach-the-dreamits-time.html",
+      "quote": "Not many musicians could pull this off with such decorum, gravity and conviction."
+    },
+    {
+      "claim": "Odean Pope is credited on tenor saxophone.",
+      "source_url": "https://www.discogs.com/release/2673306",
+      "quote": "Odean Pope (Tenor Saxophone)"
+    }
+  ],
+  "sources": [
+    {"url": "https://www.nightafternight.com/night_after_night/2013/08/audio-max-roach-the-dreamits-time.html", "type": "press"},
+    {"url": "https://www.discogs.com/release/2673306", "type": "discogs"}
+  ],
+  "notes": "Thin sourcing: only a short critic's blog post (Steve Smith, Night After Night, 2013). No Wikipedia article for the album; Dusty Groove and Jazz Music Archives pages did not return text; no AllMusic text fetched. A forum post (organissimo.org) gives the recording as NYC, early March 1980 (Columbia FC 37376) but is not used as a fact source. Treat as a lightly sourced candidate; writers should not claim more than the quotes.",
+  "pass": 1
+}

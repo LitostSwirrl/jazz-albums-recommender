@@ -1,0 +1,19 @@
+{
+  "master_id": 3879178,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: tracked June 20-21, 2024 at Sear Sound in NYC, mixed in Minneapolis, mastered in Peekskill."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: produced by Deerhoof guitarist John Dieterich."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: Amaryllis sextet plus saxophonists Immanuel Wilkins and Brian Settles."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia: released June 13, 2025 via Nonesuch in vinyl, CD and digital formats."},
+    {"index": 4, "result": "pass", "detail": "Shortlist Discogs credits: Patricia Brennan, Vibraphone; Wikipedia agrees."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country US: recorded at Sear Sound in New York City (nationality not stated). June 13, 2025 on Nonesuch.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

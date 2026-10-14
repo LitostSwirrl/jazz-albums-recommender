@@ -1,0 +1,45 @@
+{
+ "master_id": 571787,
+ "artist": "The Curtis Fuller Jazztet* With Benny Golson",
+ "title": "The Curtis Fuller Jazztet",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1959,
+ "original_label": "Savoy Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album was recorded on August 25, 1959.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Curtis_Fuller_Jazztet",
+   "quote": "Recorded August 25, 1959"
+  },
+  {
+   "claim": "It is an album by trombonist Curtis Fuller with saxophonist Benny Golson, recorded in 1959 and released on Savoy.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Curtis_Fuller_Jazztet",
+   "quote": "recorded in 1959 and released on the Savoy label"
+  },
+  {
+   "claim": "The front line pairs Fuller and Golson with trumpeter Lee Morgan over a rhythm section of Wynton Kelly, Paul Chambers and Charlie Persip.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Curtis_Fuller_Jazztet",
+   "quote": "Lee Morgan - trumpet Wynton Kelly - piano Paul Chambers - bass Charlie Persip - drums"
+  },
+  {
+   "claim": "AllMusic, as quoted on Wikipedia, calls it a relaxed hard bop set featuring many of the young stars of the day.",
+   "source_url": "https://en.wikipedia.org/wiki/The_Curtis_Fuller_Jazztet",
+   "quote": "is a relaxed hard bop set featuring many of the young stars of the day"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Curtis_Fuller_Jazztet",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/6778111",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Wikipedia is the only non-Discogs source fetched; web search budget ran out.",
+ "pass": 1
+}

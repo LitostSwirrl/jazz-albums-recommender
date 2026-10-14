@@ -1,0 +1,34 @@
+{
+  "master_id": 517607,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Wilton Felder tenor sax, Wayne Henderson trombone."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia group page: origin Houston, Texas, US; discography lists The Jazz Crusaders at the Lighthouse (Pacific Jazz, 1962). No album article reached; facts rest on the group page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

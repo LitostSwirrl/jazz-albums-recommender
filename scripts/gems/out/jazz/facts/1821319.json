@@ -1,0 +1,50 @@
+{
+  "master_id": 1821319,
+  "artist": "Ron Miles",
+  "title": "Rainbow Sign",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2020,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded in mid-2018 while Miles was caring for his dying father.",
+      "source_url": "https://en.wikipedia.org/wiki/Rainbow_Sign",
+      "quote": "The album was recorded in mid-2018 during a period when Miles was caring for his dying father."
+    },
+    {
+      "claim": "Bill Frisell is credited as a longtime collaborator on guitar for the sessions.",
+      "source_url": "https://en.wikipedia.org/wiki/Rainbow_Sign",
+      "quote": "longtime collaborator Bill Frisell on guitar"
+    },
+    {
+      "claim": "AllMusic's Thom Jurek described the music as blending polytonal modal music, blues, gospel, post-bop and pop.",
+      "source_url": "https://en.wikipedia.org/wiki/Rainbow_Sign",
+      "quote": "polytonal modal music, blues, gospel, post-bop, and pop"
+    },
+    {
+      "claim": "It was Miles' final studio album, released two years before his death in March 2022.",
+      "source_url": "https://en.wikipedia.org/wiki/Rainbow_Sign",
+      "quote": "was Miles' final studio album, coming two years prior to his death in March 2022."
+    },
+    {
+      "claim": "Jason Moran played piano.",
+      "source_url": "https://www.discogs.com/release/16054412",
+      "quote": "Jason Moran (Piano)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Sign",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/16054412",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia names him 'Rob Miles' in the lead (typo); artist is Ron Miles. Wikipedia calls it the 'twelfth studio album'.",
+  "pass": 1
+}

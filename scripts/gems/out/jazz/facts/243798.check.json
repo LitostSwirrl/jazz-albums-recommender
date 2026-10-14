@@ -1,0 +1,18 @@
+{
+  "master_id": 243798,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: album recorded by American drummer Roy Haynes in 1972 for the Mainstream label."},
+    {"index": 1, "result": "pass", "detail": "Infobox producer Bob Shad; Wikipedia quotes AllMusic's Ron Wynn: This set is a burner, featuring Haynes in an entirely new light."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): George Adams, Tenor Saxophone."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits: Hannibal Marvin Peterson, Trumpet."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Released 1972, Mainstream MRL 351; American drummer. Recording location not stated.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

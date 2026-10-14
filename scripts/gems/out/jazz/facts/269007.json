@@ -1,0 +1,39 @@
+{
+  "master_id": 269007,
+  "artist": "Bobby Hutcherson",
+  "title": "Knucklebean",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1977,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Released in 1977 by Blue Note Records.",
+      "source_url": "https://en.wikipedia.org/wiki/Knucklebean",
+      "quote": "It was released in 1977 by Blue Note Records"
+    },
+    {
+      "claim": "The band was Hutcherson's regular group with guests Freddie Hubbard and Hadley Caliman.",
+      "source_url": "https://en.wikipedia.org/wiki/Knucklebean",
+      "quote": "The musicians were Hutcherson's regular band plus guests Freddie Hubbard and Hadley Caliman."
+    },
+    {
+      "claim": "The Bay State Banner review (1977) says Hutcherson gets plenty of solo space and Hubbard's muted trumpet sounds flaky and critical on 'Little B's Poem'.",
+      "source_url": "https://en.wikipedia.org/wiki/Knucklebean",
+      "quote": "Hutch doesn't lack for solo time in which he skitters, pinpoints, breezes, and hums as his fancy inclines"
+    },
+    {
+      "claim": "Freddie Hubbard is credited on trumpet.",
+      "source_url": "https://www.discogs.com/release/1065061",
+      "quote": "Freddie Hubbard (Trumpet)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Knucklebean", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1065061", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded March 1 and 3, 1977; Blue Note BN-LA789-H; producer Dale Oehler. Reviews cited on Wikipedia: AllMusic (Scott Yanow), Buffalo Jazz Report (Bill Wahl, October 1977), Bay State Banner (Mike Freedberg, December 22, 1977); only the Wikipedia text was fetched.",
+  "pass": 1
+}

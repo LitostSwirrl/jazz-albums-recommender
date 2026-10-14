@@ -1,0 +1,55 @@
+{
+  "master_id": 1246591,
+  "artist": "Boney James",
+  "title": "Body Language",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1999,
+  "original_label": "Warner Bros. Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Body Language is Boney James's sixth album.",
+      "source_url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "quote": "is the sixth album by jazz saxophonist"
+    },
+    {
+      "claim": "Sessions took place at Alpha Studios in Burbank, among other studios.",
+      "source_url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "quote": "Recorded at Alpha Studios (Burbank, California)"
+    },
+    {
+      "claim": "One of the studios used was Silent Partner Studios in Philadelphia.",
+      "source_url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "quote": "Silent Partner Studios (Philadelphia, Pennsylvania)"
+    },
+    {
+      "claim": "Jerry Hey wrote the string arrangements and conducted the string section on three tracks.",
+      "source_url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "quote": "Jerry Hey – arrangements and conductor"
+    },
+    {
+      "claim": "Rick Braun plays flugelhorn on one track.",
+      "source_url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "quote": "Rick Braun – flugelhorn (5)"
+    },
+    {
+      "claim": "Paulinho Da Costa is credited on percussion.",
+      "source_url": "https://www.discogs.com/release/3173798",
+      "quote": "Paulinho Da Costa (Percussion)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Body_Language_(Boney_James_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3173798",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Smooth jazz; Wikipedia gives release date 1999-02-23 and recording year 1998. Only Wikipedia found as non-Discogs written source; AllMusic returned 403. Wikipedia chart table shows #1 on Billboard Top Jazz Albums but not quoted (table cells).",
+  "pass": 1
+}

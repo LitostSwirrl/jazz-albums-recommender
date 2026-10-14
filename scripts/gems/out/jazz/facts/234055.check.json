@@ -1,0 +1,18 @@
+{
+  "master_id": 234055,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded at Van Gelder Studio in 1978 and released on Milestone in 1980 (infobox: recorded December 1978, Englewood Cliffs NJ, Milestone M-9092)."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: AllMusic review by Alex Henderson, an enjoyable disc that will appeal to those with a taste for lavish orchestral jazz."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits (shortlist): cellos Charles McCracken, Jonathan Abramowitz, Kermit Moore, Richard Locker; Ron Carter piccolo bass; Kenny Barron piano; Ben Riley drums."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits: Ron Carter, Producer [Produced By]."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox: Released 1980, Milestone M-9092, Van Gelder Studio, Englewood Cliffs, NJ.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

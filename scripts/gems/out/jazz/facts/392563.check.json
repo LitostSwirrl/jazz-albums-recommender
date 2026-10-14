@@ -1,0 +1,34 @@
+{
+  "master_id": 392563,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page gives June 9, 1999; claim says June 1999."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Discogs credits match shortlist: Kenny Wheeler, Trumpet, Flugelhorn."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: ECM Records, ECM 1683, recorded Sept 1998 at Avatar Studios NYC, released June 9, 1999. Country not stated; Abercrombie American, recorded in NYC.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

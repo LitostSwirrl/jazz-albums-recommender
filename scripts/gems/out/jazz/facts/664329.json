@@ -1,0 +1,39 @@
+{
+ "master_id": 664329,
+ "artist": "Bud Shank",
+ "title": "Magical Mystery",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1968,
+ "original_label": "World Pacific Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Wikipedia's Bud Shank discography lists Magical Mystery as a 1968 album on World Pacific, catalog 1873.",
+   "source_url": "https://en.wikipedia.org/wiki/Bud_Shank_discography",
+   "quote": "1968 Magical Mystery (World Pacific 1873)"
+  },
+  {
+   "claim": "Wikipedia's Chet Baker discography lists him as a sideman on Bud Shank's Magical Mystery.",
+   "source_url": "https://en.wikipedia.org/wiki/Chet_Baker_discography",
+   "quote": "Magical Mystery (World Pacific, 1968)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bud_Shank_discography",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chet_Baker_discography",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1155441",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Thin coverage: discography listings only; no review, liner notes or album article found, and web search budget ran out. Wikipedia disagrees with itself on the year (1967 on Bud Shank, Herb Ellis and Victor Feldman pages; 1968 on the Bud Shank discography and Chet Baker discography); 1968 matches Discogs. Arranger and conductor Bob Florence and Chet Baker's flugelhorn appear in the Discogs credits.",
+ "pass": 1
+}

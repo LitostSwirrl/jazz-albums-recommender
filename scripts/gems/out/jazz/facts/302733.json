@@ -1,0 +1,24 @@
+{
+  "master_id": 302733,
+  "artist": "Chico Freeman",
+  "title": "Morning Prayer",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1976,
+  "original_label": "Whynot",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Morning Prayer is a 1976 album by Chico Freeman.", "source_url": "https://en.wikipedia.org/wiki/Morning_Prayer_(album)", "quote": "Morning Prayer is a 1976 album by Chico Freeman"},
+    {"claim": "It was recorded by Paul Serrano on September 8, 1976 at P.S. Studios in Chicago.", "source_url": "https://en.wikipedia.org/wiki/Morning_Prayer_(album)", "quote": "Recorded by Paul Serrano, September 8, 1976 at P.S. Studios, Chicago"},
+    {"claim": "The lineup includes Henry Threadgill, Muhal Richard Abrams and Cecil McBee alongside Freeman.", "source_url": "https://en.wikipedia.org/wiki/Morning_Prayer_(album)", "quote": "Henry Threadgill - a, bs, fl, perc Muhal Richard Abrams - p Cecil McBee - b, cello"},
+    {"claim": "Masahiko Yuh produced the album.", "source_url": "https://en.wikipedia.org/wiki/Morning_Prayer_(album)", "quote": "Produced by Masahiko Yuh"},
+    {"claim": "Freeman composed and arranged the music and plays tenor and soprano saxophones, flute and panpipes.", "source_url": "https://www.discogs.com/release/2636581", "quote": "Chico Freeman (Composed By, Arranged By)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Morning_Prayer_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2636581", "type": "discogs"}
+  ],
+  "notes": "Wikipedia is a stub citing RateYourMusic, AllMusic and Discogs. It says the album was released on India Navigation and the Japanese Whynot Records, without saying which came first; original_label follows Discogs (Whynot, Japan). Recorded in Chicago by a US-based leader, so origin_country is US.",
+  "pass": 1
+}

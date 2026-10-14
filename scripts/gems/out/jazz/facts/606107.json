@@ -1,0 +1,24 @@
+{
+  "master_id": 606107,
+  "artist": "Elvin Jones",
+  "title": "Live",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1975,
+  "original_label": "PM Records",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The album is a John Coltrane Memorial Concert recorded on September 12, 1971 at Town Hall in New York City, issued by PM Records in 1975.", "source_url": "https://pmrecords.com/Elvin.shtml", "quote": "John Coltrane Memorial Concert Recorded September 12, 1971 at Town Hall, New York City"},
+    {"claim": "The band was Elvin Jones on drums, Joe Farrell on tenor saxophone and flute, Frank Foster on tenor and soprano saxophones, Chick Corea on piano and Gene Perla on double bass.", "source_url": "https://pmrecords.com/Elvin.shtml", "quote": "Elvin Jones Drums Joe Farrell Tenor Saxophone & Flute Frank Foster Tenor and Soprano Saxophones Chick Corea Piano Gene Perla Double-bass"},
+    {"claim": "The record has two long tracks: Shinjitu by Keiko Jones (22:00) and Simone by Frank Foster (23:53).", "source_url": "https://pmrecords.com/Elvin.shtml", "quote": "1. Shinjitu 22:00 by Keiko Jones"},
+    {"claim": "Gene Perla produced the album; Elvin Jones appeared courtesy of Blue Note and Joe Farrell courtesy of CTI Records.", "source_url": "https://pmrecords.com/Elvin.shtml", "quote": "Joe Farrell Courtesy of CTI Records"},
+    {"claim": "Gene Perla is credited as producer on the Discogs entry as well.", "source_url": "https://www.discogs.com/release/4911646", "quote": "Gene Perla (Producer)"}
+  ],
+  "sources": [
+    {"url": "https://pmrecords.com/Elvin.shtml", "type": "label"},
+    {"url": "https://www.discogs.com/release/4911646", "type": "discogs"}
+  ],
+  "notes": "Archival release: complete 1971 Town Hall Coltrane Memorial concert first issued as a record in 1975 on PM Records (PMR-004), so counts as an original album. The page's AllMusic review by Jim Todd is about a different PM album (On the Mountain, with Jan Hammer) and is not used. Label page is the only non-Discogs source found.",
+  "pass": 1
+}

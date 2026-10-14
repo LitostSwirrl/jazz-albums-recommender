@@ -1,0 +1,25 @@
+{
+  "master_id": 199841,
+  "artist": "Cecil Taylor",
+  "title": "Live At The Cafe Montmartre",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "DK",
+  "original_year": 1963,
+  "original_label": "Debut",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The concert was recorded at the Cafe Montmartre in Copenhagen on November 23, 1962.", "source_url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "quote": "recorded at the Café Montmartre in Copenhagen on November 23, 1962"},
+    {"claim": "During Taylor's 1962 European tour his group made a stylistic breakthrough.", "source_url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "quote": "During that time, the group made a stylistic breakthrough."},
+    {"claim": "Part of the Copenhagen concert was first issued in 1963 as the album Live at the Cafe Montmartre, with more following later on Nefertiti, the Beautiful One Has Come.", "source_url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "quote": "1–4 first issued on Live at the Café Montmartre (1963)"},
+    {"claim": "Murray recalled in 2000 that on this tour the trio had finally decided to be free.", "source_url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "quote": "we were in Sweden and we had finally decided to be free"},
+    {"claim": "The Penguin Guide to Jazz, per Wikipedia, said the music belongs among the greatest live recordings in jazz.", "source_url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "quote": "should be accounted among the greatest live recordings in jazz"},
+    {"claim": "The trio is Taylor on piano, Jimmy Lyons on alto saxophone and Sunny Murray on drums.", "source_url": "https://www.discogs.com/release/1935764", "quote": "Sunny Murray (Drums)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Nefertiti,_the_Beautiful_One_Has_Come", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1935764", "type": "discogs"}
+  ],
+  "notes": "Live album from the Copenhagen concert of Nov 23, 1962; the Debut (Denmark) LP was the first issue in 1963; the complete concert came out on Revenant in 1997. Taylor was US-based; origin_country is DK because the recording and first release were Danish. The Wikipedia page that holds this information is titled Nefertiti, the Beautiful One Has Come (its track table notes tracks 1-4 first appeared on Live at the Cafe Montmartre). The Wikipedia background section states Taylor went to Europe in 1962 with Jimmy Lyons and Sunny Murray.",
+  "pass": 1
+}

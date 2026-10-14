@@ -1,0 +1,50 @@
+{
+  "master_id": 310614,
+  "artist": "Quincy Jones",
+  "title": "In Cold Blood",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1967,
+  "original_label": "Colgems",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The album is the film score composed, arranged and conducted by Quincy Jones for the 1967 film In Cold Blood.",
+      "source_url": "https://en.wikipedia.org/wiki/In_Cold_Blood_(soundtrack)",
+      "quote": "In Cold Blood is a 1967 film score for the film In Cold Blood , composed, arranged and conducted by Quincy Jones ."
+    },
+    {
+      "claim": "Truman Capote tried and failed to have Jones taken off the film.",
+      "source_url": "https://en.wikipedia.org/wiki/In_Cold_Blood_(soundtrack)",
+      "quote": "Truman Capote lobbied unsuccessfully to have Jones removed from the film."
+    },
+    {
+      "claim": "The Vinyl Factory, quoted on Wikipedia, called it a menacing soundtrack and a convention breaker for black composers in Hollywood.",
+      "source_url": "https://en.wikipedia.org/wiki/In_Cold_Blood_(soundtrack)",
+      "quote": "this menacing soundtrack was considered a convention breaker not only for Jones, but also for black composers in Hollywood"
+    },
+    {
+      "claim": "The title track is described as having galloping drums and corrosive strings.",
+      "source_url": "https://en.wikipedia.org/wiki/In_Cold_Blood_(soundtrack)",
+      "quote": "The opening title track, with its galloping drums and corrosive strings, lets you know you are entering a bleak musical terrain."
+    },
+    {
+      "claim": "Neely Plumb is credited as producer.",
+      "source_url": "https://www.discogs.com/release/663368",
+      "quote": "Neely Plumb (Producer)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/In_Cold_Blood_(soundtrack)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/663368",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Film soundtrack album (Wikipedia genre: film score), studio-session jazz personnel. Counted as an original album; flag for editors that it is a soundtrack, not a standalone jazz LP.",
+  "pass": 1
+}

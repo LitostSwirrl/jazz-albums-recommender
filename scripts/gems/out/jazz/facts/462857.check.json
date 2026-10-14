@@ -1,0 +1,19 @@
+{
+  "master_id": 462857,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: debut album by Blue Mitchell recorded in 1958, released on Riverside."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: contains the first recording of Benny Golson's Blues March."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: 'Recorded in New York City on July 2 & 3, 1958.'"},
+    {"index": 3, "result": "pass", "detail": "Personnel list matches: Mitchell, Fuller, Griffin, Kelly, Ware, Philly Joe Jones."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: Scott Yanow's AllMusic review awarded 5 stars, 'Mitchell is heard in excellent form in an all-star sextet'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1958, Plaza Sound Studios, Riverside label; body says recorded in New York City.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

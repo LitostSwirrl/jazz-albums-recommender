@@ -1,0 +1,39 @@
+{
+  "master_id": 725376,
+  "artist": "Grant Green",
+  "title": "Oleo",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1980,
+  "original_label": "Blue Note (Japan)",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Oleo collects performances recorded in 1962 and was first issued on Blue Note in Japan in 1980.",
+      "source_url": "https://en.wikipedia.org/wiki/Oleo_(Grant_Green_album)",
+      "quote": "featuring performances recorded in 1962 and released on the Blue Note label in Japan in 1980."
+    },
+    {
+      "claim": "Sonny Clark is the pianist on the date.",
+      "source_url": "https://www.discogs.com/release/6020916",
+      "quote": "Sonny Clark (Piano)"
+    },
+    {
+      "claim": "The tracks were later reissued in 1997 in the Complete Quartets with Sonny Clark set.",
+      "source_url": "https://en.wikipedia.org/wiki/Oleo_(Grant_Green_album)",
+      "quote": "re-issued in 1997 as part of The Complete Quartets with Sonny Clark"
+    },
+    {
+      "claim": "The AllMusic review by Michael Erlewine calls it another excellent album with Green and Sonny Clark.",
+      "source_url": "https://en.wikipedia.org/wiki/Oleo_(Grant_Green_album)",
+      "quote": "another excellent album with Green and pianist"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Oleo_(Grant_Green_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/6020916", "type": "discogs"}
+  ],
+  "notes": "Archival release: Wikipedia infobox gives recording date January 31, 1962 at Van Gelder Studio, Englewood Cliffs; first issued 1980 in Japan on Blue Note. Leader is American (origin_country US reflects the leader and recording location; the first record issue was Japan). Session is the Sonny Clark quartet date, later in the 1997 complete quartets set; treated as an archival release of a complete session.",
+  "pass": 1
+}

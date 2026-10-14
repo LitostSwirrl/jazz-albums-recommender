@@ -1,0 +1,45 @@
+{
+  "master_id": 367813,
+  "artist": "Philly Joe Jones* & Elvin Jones",
+  "title": "Together!",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1964,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is a two-drummer album by Philly Joe Jones and Elvin Jones, recorded in 1961 and released on Atlantic.",
+      "source_url": "https://en.wikipedia.org/wiki/Together!_(Elvin_Jones_and_Philly_Joe_Jones_album)",
+      "quote": "recorded in 1961 and released on the Atlantic label."
+    },
+    {
+      "claim": "It is a jazz album co-led by two drummers, Philly Joe Jones and Elvin Jones.",
+      "source_url": "https://en.wikipedia.org/wiki/Together!_(Elvin_Jones_and_Philly_Joe_Jones_album)",
+      "quote": "is a jazz album by drummers"
+    },
+    {
+      "claim": "Hank Mobley is credited on tenor saxophone and Blue Mitchell on trumpet.",
+      "source_url": "https://www.discogs.com/release/3054300",
+      "quote": "Hank Mobley (Tenor Saxophone)"
+    },
+    {
+      "claim": "Ira Gitler wrote the liner notes.",
+      "source_url": "https://www.discogs.com/release/3054300",
+      "quote": "Ira Gitler (Liner Notes)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Together!_(Elvin_Jones_and_Philly_Joe_Jones_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3054300",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia gives recording year 1961 and does not give a release year; Discogs says 1964. Claim 3 quote supports Davis track only; other tracks are in the same list. Claim 4 quote supports Gitler only. Only one non-Discogs source (Wikipedia, short article), no reception text.",
+  "pass": 1
+}

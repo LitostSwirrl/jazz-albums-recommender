@@ -1,0 +1,39 @@
+{
+  "master_id": 413230,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Prestige PR 10088, recorded July 18-19 1974 at Fantasy Studios, Berkeley CA, released 1974. Discogs credits match for Axelrod and Kaye.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

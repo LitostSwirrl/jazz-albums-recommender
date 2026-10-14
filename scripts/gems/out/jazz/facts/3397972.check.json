@@ -1,0 +1,20 @@
+{
+  "master_id": 3397972,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: 2024 Blue Note album, collection of blues and ballad tracks including originals and three standards by Monk and Coltrane."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: during the pandemic Ross returned to the New School, took Darius Jones's blues class; Guardian says it changed his view of the blues to 'a sort of spirit, an energy'."},
+    {"index": 2, "result": "pass", "detail": "Guardian/Observer (Neil Spencer): fourth offering with his Good Vibes group, a four-piece featuring Immanuel Wilkins, 'is more accessible'; the review contrasts it with his three previous Blue Note albums as 'too fussy'."},
+    {"index": 3, "result": "pass", "detail": "'The title track and Mellowdee are shimmering showcases for Ross's talent.'"},
+    {"index": 4, "result": "pass", "detail": "'on Chant, Ross switches to piano for a brief, intense duet with flautist (and partner) Gabrielle Garo.'"},
+    {"index": 5, "result": "pass", "detail": "Wikipedia: Mike Hobart, Financial Times, four stars; 'it is the intuitive interplay of a long-established band that most impresses'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American vibraphonist; released February 9, 2024; Blue Note; Guardian page read from cached raw page because WebFetch is blocked for that host.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

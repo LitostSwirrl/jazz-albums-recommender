@@ -1,0 +1,39 @@
+{
+  "master_id": 206504,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page lists these players for the band in general; claim says so."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Discography entries on Herbolzheimer, Catherine and Geller pages give Wide Open (MPS, 1973). Herbolzheimer page gives birth Bucharest and death Cologne; it does not state the album or band country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

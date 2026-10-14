@@ -1,0 +1,34 @@
+{
+  "master_id": 998692,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Entry is credited to Pharoah Sanders And Norman Connors; Connors listed with drums, tympani, percussion; led is read as co-credit, not stated."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Norman Connors page: Beyond a Dream (Arista Novus, 1981), Connors described as American. jazzdisco gives no year; album recorded live in Montreux, so country of origin is not stated by either page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,18 @@
+{
+  "master_id": 367813,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: jazz album by drummers Philly Joe Jones and Elvin Jones, recorded in 1961 and released on Atlantic."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: 'is a jazz album by drummers' Philly Joe Jones and Elvin Jones."},
+    {"index": 2, "result": "pass", "detail": "Shortlist Discogs credits: Hank Mobley, Tenor Saxophone; Blue Mitchell, Trumpet. Wikipedia personnel agrees."},
+    {"index": 3, "result": "pass", "detail": "Shortlist Discogs credits: Ira Gitler, Liner Notes."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox: Released 1964, recorded February 2, 1961, Atlantic. Page does not state the artists' country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

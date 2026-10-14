@@ -1,0 +1,29 @@
+{
+  "master_id": 268319,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia discography row: 'Steve Kuhn Live in New York, Cobblestone, 1972, Quartet, with George Mraz (bass), Bruce Ditmas (drums), Sue Evans (percussion); in concert'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same row: 'also released as Raindrops by Muse'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Shortlist credits: Steve Kuhn, Piano, Electric Piano, Vocals."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia discography: 1972, Cobblestone; Kuhn is an American pianist and the title names New York. Page gives no recording location beyond the title.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 3
+}

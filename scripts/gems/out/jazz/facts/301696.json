@@ -1,0 +1,54 @@
+{
+  "master_id": 301696,
+  "artist": "Opa",
+  "title": "Magic Time",
+  "status": "ok",
+  "origin_country": "US",
+  "original_year": 1977,
+  "original_label": "Milestone",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Opa was an American jazz fusion band made up of Uruguayan members.",
+      "source_url": "https://en.wikipedia.org/wiki/Opa_(Uruguayan_band)",
+      "quote": "Opa were an American jazz fusion band made up of Uruguayan members."
+    },
+    {
+      "claim": "Magic Time was one of the band's two US albums, both produced by Airto Moreira.",
+      "source_url": "https://en.wikipedia.org/wiki/Opa_(Uruguayan_band)",
+      "quote": "Both were produced by Brazilian musician and composer Airto Moreira"
+    },
+    {
+      "claim": "The trio played clubs until Airto Moreira discovered them.",
+      "source_url": "https://en.wikipedia.org/wiki/Opa_(Uruguayan_band)",
+      "quote": "As a trio, they began playing in clubs until they were discovered by Airto Moreira"
+    },
+    {
+      "claim": "Ruben Rada took an active role as a musician on the 1977 follow-up Magic Time.",
+      "source_url": "https://stats.highresaudio.com/artist/view/b2bcc9aa-66af-42c6-9904-22ab9106e609/opa",
+      "quote": "Rada would take an active role as a musician on the band’s 1977 follow-up, Magic Time"
+    },
+    {
+      "claim": "Both Opa albums gained underground followings over the following decades.",
+      "source_url": "https://stats.highresaudio.com/artist/view/b2bcc9aa-66af-42c6-9904-22ab9106e609/opa",
+      "quote": "both titles gained underground followings over the following decades"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opa_(Uruguayan_band)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://stats.highresaudio.com/artist/view/b2bcc9aa-66af-42c6-9904-22ab9106e609/opa",
+      "type": "shop"
+    },
+    {
+      "url": "https://www.discogs.com/release/2416128",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Uruguayan musicians who formed Opa in New York in 1969; the album was a US release on Milestone (M-9078, 1977). The highresaudio page carries the Far Out Recordings bio of Opa written for the Goldenwings reissue.",
+  "reject_reason": null,
+  "pass": 1
+}

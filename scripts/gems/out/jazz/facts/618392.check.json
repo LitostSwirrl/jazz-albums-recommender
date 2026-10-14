@@ -1,0 +1,44 @@
+{
+  "master_id": 618392,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page orders Time Control (2006) before Beyond Standard (2008); 'first' is implied."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Tony Grey (Bass) and Martin Valihora (Drums) are in the Discogs credits."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "David Fiuczynski (Guitar [Fretted And Fretless]) is in the Discogs credits."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Hiromi Uehara (Written-By) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Japanese pianist; discography says Telarc Jazz, 2007, rec. 2006 (prose says Time Control (2006)). No country stated for the album.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

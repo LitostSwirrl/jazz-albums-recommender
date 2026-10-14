@@ -1,0 +1,19 @@
+{
+  "master_id": 345381,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM page: Recorded 2005-2007."},
+    {"index": 1, "result": "pass", "detail": "'Some tracks are recorded live in concert, others are studio creations.'"},
+    {"index": 2, "result": "pass", "detail": "'Singer David Sylvian reads his own poetry on two cuts.'"},
+    {"index": 3, "result": "pass", "detail": "'live sampling man and album co-producer Jan Bang at the centre'."},
+    {"index": 4, "result": "pass", "detail": "'an ambient-experimental map of moods'."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page quotes a review calling him a Norwegian trumpeter; release date 07.11.2008 (12.11.2010 is a later edition); ECM 2086.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

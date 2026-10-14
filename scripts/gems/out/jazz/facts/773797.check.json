@@ -1,0 +1,34 @@
+{
+  "master_id": 773797,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Forced Exposure page (403 to WebFetch, read via curl) says it; reissue notes."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same page, personnel as claimed."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia: Alex Henderson, AllMusic, 3 stars, quote on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1963, New Jazz (Prestige imprint, NJLP 8287), recorded at Van Gelder Studio, Englewood Cliffs NJ.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 544745,
+  "artist": "Jimmy Smith",
+  "title": "Groovin' At Smalls' Paradise (Volume 2)",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1958,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Vols. 1 and 2 are two related live albums recorded at Smalls' Paradise in New York on November 15, 1957 and released on Blue Note in 1958.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_at_Smalls%27_Paradise",
+      "quote": "recorded at Smalls' Paradise in New York City on November 15, 1957 and released on Blue Note the following year."
+    },
+    {
+      "claim": "The Penguin Guide to Jazz gave the album four stars and put the CD reissue in its suggested core collection.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_at_Smalls%27_Paradise",
+      "quote": "selected the CD reissue as part of its suggested “core collection” of essential recordings."
+    },
+    {
+      "claim": "AllMusic gave the album 4.5 stars.",
+      "source_url": "https://en.wikipedia.org/wiki/Groovin%27_at_Smalls%27_Paradise",
+      "quote": "The editors at AllMusic awarded the album 4½ stars."
+    },
+    {
+      "claim": "Eddie McFadden plays guitar and Donald Bailey drums in the organ trio.",
+      "source_url": "https://www.discogs.com/release/3402871",
+      "quote": "Eddie McFadden (Guitar)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Groovin%27_at_Smalls%27_Paradise", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3402871", "type": "discogs"}
+  ],
+  "notes": "Volume 2 is one half of a two-LP live release (Blue Note BLP 1585 Vol. 1, BLP 1586 Vol. 2) from a single night; the Wikipedia article covers both volumes, so the Penguin and AllMusic ratings apply to the pair, not Vol. 2 alone. The CD reissue added four bonus tracks from the same performance.",
+  "pass": 1
+}

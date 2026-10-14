@@ -1,0 +1,50 @@
+{
+ "master_id": 413230,
+ "artist": "Hampton Hawes",
+ "title": "Northern Windows",
+ "status": "ok",
+ "origin_country": "US",
+ "original_year": 1974,
+ "original_label": "Prestige",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Hawes recorded it for Prestige in 1974, playing piano and electric piano.",
+   "source_url": "https://en.wikipedia.org/wiki/Northern_Windows",
+   "quote": "Northern Windows is an album by jazz pianist and keyboardist Hampton Hawes recorded for the Prestige label in 1974."
+  },
+  {
+   "claim": "Recorded July 18-19, 1974 at Fantasy Studios in Berkeley, California.",
+   "source_url": "https://en.wikipedia.org/wiki/Northern_Windows",
+   "quote": "July 18–19, 1974"
+  },
+  {
+   "claim": "David Axelrod produced, arranged and conducted.",
+   "source_url": "https://www.discogs.com/release/1878409",
+   "quote": "David Axelrod (Producer, Arranged By, Conductor)"
+  },
+  {
+   "claim": "Carol Kaye plays electric bass on the session.",
+   "source_url": "https://www.discogs.com/release/1878409",
+   "quote": "Carol Kaye (Electric Bass)"
+  },
+  {
+   "claim": "AllMusic awarded the album four stars (as reported by Wikipedia).",
+   "source_url": "https://en.wikipedia.org/wiki/Northern_Windows",
+   "quote": "The Allmusic site awarded the album 4 stars."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Northern_Windows",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1878409",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Only one non-Discogs source (Wikipedia). Studio per Wikipedia: Fantasy Studios, Berkeley.",
+ "reject_reason": null,
+ "pass": 1
+}

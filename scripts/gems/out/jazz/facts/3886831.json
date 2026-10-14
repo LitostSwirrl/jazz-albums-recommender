@@ -1,0 +1,24 @@
+{
+  "master_id": 3886831,
+  "artist": "Joshua Redman",
+  "title": "Words Fall Short",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2025,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Studio album that introduces Redman's quartet with pianist Paul Cornish, bassist Philip Norris and drummer Nazir Ebo.", "source_url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "quote": "debuting a quartet including himself, pianist Paul Cornish, bassist Philip Norris, and drummer Nazir Ebo"},
+    {"claim": "It is Redman's second album for Blue Note, released June 20, 2025.", "source_url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "quote": "Redman's second album for Blue Note"},
+    {"claim": "The album follows Where Are We, made with singer Gabrielle Cavassa, who returns on the final piece.", "source_url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "quote": "This release follows his prior album, Where Are We, made with singer Gabrielle Cavassa."},
+    {"claim": "Jazzwise reviewer Selwyn Harris said Redman is playing his best self these days.", "source_url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "quote": "Redman is playing his best self these days."},
+    {"claim": "The Guardian's John Fordham described the result as a balance of Redman's own ingenuity and his ensemble rapport.", "source_url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "quote": "The result is an album that feels more like an ideal balance of Redman’s own ingenuity and his ensemble rapport."}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Words_Fall_Short", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/34335421", "type": "discogs"}
+  ],
+  "notes": "Wikipedia gives recording dates November 30 to December 2, 2024 (infobox, split across fields). Guests per Discogs credits: Melissa Aldana (tenor sax), Skylar Tang (trumpet), Gabrielle Cavassa (vocals). Only one non-Discogs source fetched (Wikipedia, which cites the reviews); reviews on Jazzwise, Guardian, AllMusic, All About Jazz not fetched directly.",
+  "pass": 1
+}

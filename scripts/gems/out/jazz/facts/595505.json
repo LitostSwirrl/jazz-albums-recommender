@@ -1,0 +1,46 @@
+{
+  "master_id": 595505,
+  "artist": "Arve Henriksen",
+  "title": "Places Of Worship",
+  "status": "ok",
+  "origin_country": "NO",
+  "original_year": 2013,
+  "original_label": "Rune Grammofon",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It marks Henriksen's return to the Rune Grammofon label.",
+      "source_url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "quote": "This album marks the return of Henriksen to the label Rune Grammofon"
+    },
+    {
+      "claim": "It was released on 1 October 2013 in Oslo, Norway.",
+      "source_url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "quote": "released 1 October 2013 in Oslo, Norway"
+    },
+    {
+      "claim": "Jan Bang and Erik Honore produced it, continuing their collaboration with Henriksen.",
+      "source_url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "quote": "furthers his collaboration with Jan Bang and Erik Honoré"
+    },
+    {
+      "claim": "AllMusic's Thom Jurek heard the tracks as tone poems tied to the Nordic landscape and unavoidably close to Jon Hassell's Fourth World explorations and to Nils Petter Molvaer.",
+      "source_url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "quote": "are impossible to separate from the influences of Jon Hassell"
+    },
+    {
+      "claim": "The Alhambra basic tracks were recorded live at Jakobskirken in Oslo; the rest was recorded and mixed at Punkt Studio, Kristiansand.",
+      "source_url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "quote": "Alhambra basic tracks recorded live at Jakobskirken, Oslo"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Places_of_Worship_(album)",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Wikipedia paraphrases the AllMusic review by Thom Jurek; AllMusic page itself not fetched. The Alhambra track is the one recorded live at Jakobskirken.",
+  "reject_reason": null,
+  "pass": 1
+}

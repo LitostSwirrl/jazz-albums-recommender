@@ -1,0 +1,9 @@
+{"master_id": 606107, "facts": [
+{"index": 0, "result": "pass", "detail": "PM Records page: PMR-004 Live, John Coltrane Memorial Concert recorded September 12, 1971 at Town Hall NYC; copyright 1975."},
+{"index": 1, "result": "pass", "detail": "Personnel line matches."},
+{"index": 2, "result": "pass", "detail": "Shinjitu 22:00 Keiko Jones; Simone 23:53 Frank Foster."},
+{"index": 3, "result": "pass", "detail": "Produced by Gene Perla; Elvin Jones courtesy of Blue Note, Joe Farrell courtesy of CTI Records."},
+{"index": 4, "result": "pass", "detail": "Shortlist credits: Gene Perla, Producer."}],
+"fields": {"origin_country": "confirmed", "original_year": "confirmed", "original_label": "confirmed"},
+"field_details": "PM Records, 1975, recorded Town Hall NYC.",
+"same_album": true, "verdict": "pass", "pass": 2}

@@ -1,0 +1,39 @@
+{
+  "master_id": 768403,
+  "artist": "Kenny Burrell",
+  "title": "Moon And Sand",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1980,
+  "original_label": "Concord Jazz",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded at Coast Records in December 1979.",
+      "source_url": "https://en.wikipedia.org/wiki/Moon_and_Sand",
+      "quote": "Moon and Sand is an album recorded by Kenny Burrell at Coast Records in December 1979."
+    },
+    {
+      "claim": "First released on the Concord Jazz label.",
+      "source_url": "https://en.wikipedia.org/wiki/Moon_and_Sand",
+      "quote": "The album was initially released on the Concord Jazz label."
+    },
+    {
+      "claim": "Unusual in Burrell's catalog for how much acoustic guitar he plays on it.",
+      "source_url": "https://en.wikipedia.org/wiki/Moon_and_Sand",
+      "quote": "unusual in Burrell's catalog for the amount of acoustic guitar playing he provided at these sessions"
+    },
+    {
+      "claim": "John Heard plays bass and Roy McCurdy plays drums.",
+      "source_url": "https://www.discogs.com/release/3658420",
+      "quote": "Roy McCurdy (Drums)"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Moon_and_Sand", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/3658420", "type": "discogs"}
+  ],
+  "notes": "Year conflict: the Wikipedia infobox says released 1979 while stating the recording was made in December 1979; Discogs gives 1980. original_year 1980 follows Discogs and the December 1979 recording date; treat as uncertain. Only the Wikipedia stub (cites AllMusic) was fetched; no review text found yet. Wikipedia personnel: Burrell electric and acoustic guitars, John Heard bass, Roy McCurdy drums, Kenneth Nash percussion.",
+  "pass": 1
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 536885,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Slipcue calls it one of the best Brazilian jazz albums of the early 1960s, with the Kind Of Blue debt."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Rio de Janeiro group, first album recorded 1964, no label named. Slipcue: label spelled 'Phillips', 1964 (image filename says 1965).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

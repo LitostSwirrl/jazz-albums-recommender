@@ -1,0 +1,9 @@
+{"master_id": 568671, "facts": [
+{"index": 0, "result": "pass", "detail": "Substack entry text matches."},
+{"index": 1, "result": "pass", "detail": "Entry says often discussed as spiritual jazz LP; Sarah's surrealistic verses add a French touch."},
+{"index": 2, "result": "pass", "detail": "Entry names Sicard, Coppere, Dejean as great instrumentalists."},
+{"index": 3, "result": "pass", "detail": "Jazzdisco session line: Paris, France, 1970."},
+{"index": 4, "result": "pass", "detail": "Personnel line matches."}],
+"fields": {"origin_country": "confirmed", "original_year": "confirmed", "original_label": "confirmed"},
+"field_details": "Substack: CBS/AKT S 64267, 1970; Paris session. Jazzdisco lists the entry under its 1970 heading, but its label line reads 'CBS (F) S 64267 1969', inconsistent with its own 1970 session line; flagged, not treated as contradiction.",
+"same_album": true, "verdict": "pass", "pass": 2}

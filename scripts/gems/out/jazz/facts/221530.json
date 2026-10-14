@@ -1,0 +1,45 @@
+{
+  "master_id": 221530,
+  "artist": "McCoy Tyner",
+  "title": "13th House",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1981,
+  "original_label": "Milestone",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "13th House was recorded in October 1980.",
+      "source_url": "https://en.wikipedia.org/wiki/13th_House",
+      "quote": "It was recorded in October 1980"
+    },
+    {
+      "claim": "AllMusic's Scott Yanow wrote that everyone wanted to play with Tyner and that the music lives up to that potential.",
+      "source_url": "https://en.wikipedia.org/wiki/13th_House",
+      "quote": "everyone wanted to play with McCoy Tyner! The powerful music lives up to its potential"
+    },
+    {
+      "claim": "Discogs credits Jack DeJohnette on drums.",
+      "source_url": "https://www.discogs.com/release/1669981",
+      "quote": "Jack DeJohnette (Drums)"
+    },
+    {
+      "claim": "Discogs credits Slide Hampton on trombone.",
+      "source_url": "https://www.discogs.com/release/1669981",
+      "quote": "Slide Hampton (Trombone)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/13th_House",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1669981",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia: recorded in NYC, October 1980; released 1981 on Milestone; producer Orrin Keepnews. Studio album.",
+  "pass": 1
+}

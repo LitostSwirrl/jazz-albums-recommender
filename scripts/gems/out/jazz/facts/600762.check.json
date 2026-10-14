@@ -1,0 +1,44 @@
+{
+  "master_id": 600762,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page prose: 2006 2-CD set with tracks from Lil' Darlin', Red Garland Live! and Satin Doll plus four previously unissued tracks."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Rowser bass, Specs Wright drums, Garland piano."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox says Released 1971, but the same page cites a DownBeat review dated 26 May 1960 and its navbox lists the album as 1960; 1960 treated as confirmed. Label Prestige PRLP 7170 on page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,39 @@
+{
+  "master_id": 626959,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia discography: 'Inedit '79 (includes all of I Heard A Sigh and additional material) (Underdog, 2006)'. 'First' is an inference from the listing."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'Cortex is a French jazz funk band formed by band leader Alain Mion in 1974.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Soundohm: 'the group recorded approximately twenty tracks'. Page is the 2025 Trad Vibe LP 'Inedit' (TVLP31); it ties it to 'the limited edition Inedits 79 album'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Soundohm: Mion acquired a farmhouse in Noisement, 'transforming its majestic barn into an unconventional recording sanctuary'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Soundohm: 'These Noisement sessions represent Cortex at their most uninhibited'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Underdog 2006, French band. Soundohm page is a 2025 reissue, not the 2006 edition; it describes the same Noisement sessions.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

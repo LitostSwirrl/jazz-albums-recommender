@@ -1,0 +1,18 @@
+{
+  "master_id": 355862,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia opening sentence: live album by Freddie Hubbard released on the Pablo label."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: recorded July 12, 1980 at the North Sea Jazz Festival, The Hague."},
+    {"index": 2, "result": "pass", "detail": "Shortlist Discogs credits list David Schnitter, Tenor Saxophone."},
+    {"index": 3, "result": "pass", "detail": "Shortlist Discogs credits list Billy Childs, Keyboards."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year: Wikipedia infobox reads Released 1980 (no month), no 1981 mention; facts file says 1981 (shortlist year is also 1981). Label: Wikipedia infobox says Pablo; 'Pablo Live' is not named on the page. Wikipedia does not state Hubbard's nationality.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

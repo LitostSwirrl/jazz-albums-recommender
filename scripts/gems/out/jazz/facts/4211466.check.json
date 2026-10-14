@@ -1,0 +1,39 @@
+{
+  "master_id": 4211466,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Page says the album is 'part of Resonance's debut launch of releases from Joe Segal's Jazz Showcase archives', not explicitly the first release; the claim 'first release from the Jazz Showcase archives' overstates this."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Article says the two Inner Urge tracks are the title track and 'Isotope'; 'Relaxin' at Camarillo' and 'Invitation' (from Tetragon) are separate selections. Claim supported only if read as a list of three items; wording is ambiguous."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Resonance page: release date April 24, 2026, recorded February 1978 at Jazz Showcase in Chicago; label Resonance Records. Country inferred from Chicago.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

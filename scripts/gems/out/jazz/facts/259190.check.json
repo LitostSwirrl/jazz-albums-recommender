@@ -1,0 +1,34 @@
+{
+  "master_id": 259190,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Prestige discography row: 7572, Pucho & His Latin Soul Brothers, Heat!, 4/23/68."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Band-level fact, not about Heat! specifically."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Band-level fact, not about Heat! specifically."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Band-level fact, not about Heat! specifically."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Band page: Heat! issued on Prestige in 1968, reissued BGP/Ace 1992. Country not stated on fetched pages.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

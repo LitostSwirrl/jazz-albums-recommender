@@ -1,0 +1,18 @@
+{
+  "master_id": 347547,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: second album by guitarist Joe Jones, recorded in 1968, released on Prestige."},
+    {"index": 1, "result": "pass", "detail": "Boogaloo Joe Jones discography: 'My Fire! More of the Psychedelic Soul Jazz Guitar of Joe Jones (Prestige PR 7613, 1968'."},
+    {"index": 2, "result": "pass", "detail": "Track 2 is 'For Big Hal (Harold Mabern)'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: Harold Mabern, Piano."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Boogaloo Joe Jones page calls him an American jazz guitarist; infobox Released 1968, recorded Oct 21, 1968 at Van Gelder Studio NJ; Prestige PR 7613.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

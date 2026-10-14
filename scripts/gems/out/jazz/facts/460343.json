@@ -1,0 +1,23 @@
+{
+  "master_id": 460343,
+  "artist": "Art Blakey And The Jazz Messengers",
+  "title": "Anthenagin",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1973,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "The album was recorded in 1973 and released on Prestige.", "source_url": "https://en.wikipedia.org/wiki/Anthenagin", "quote": "Anthenagin is an album by drummer Art Blakey and The Jazz Messengers recorded in 1973 and released on the Prestige label."},
+    {"claim": "AllMusic's review says that despite some electric keyboards from Cedar Walton, it returns to the feel of the earlier Jazz Messengers records.", "source_url": "https://en.wikipedia.org/wiki/Anthenagin", "quote": "Despite Walton's occasional electric keyboards, this date returns to the feel of the earlier Jazz Messengers recordings"},
+    {"claim": "Woody Shaw is the trumpeter on the album.", "source_url": "https://www.discogs.com/release/1983734", "quote": "Woody Shaw (Trumpet)"},
+    {"claim": "Steve Turre plays trombone on the album.", "source_url": "https://www.discogs.com/release/1983734", "quote": "Steve Turre (Trombone)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Anthenagin", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1983734", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: recorded March 26-29, 1973 at Fantasy Studios, Berkeley, California; Prestige PR 10076; producer Orrin Keepnews; all compositions by Cedar Walton except as noted. Only Wikipedia as written source.",
+  "pass": 1
+}

@@ -1,0 +1,34 @@
+{
+  "master_id": 473876,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 'In 1978, he released his first and only solo studio album ... produced by Woody Shaw'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Force Exposure entry gives 1000 numbered copies on translucent green vinyl and Cuscuna liner notes (Music On Vinyl MOV 3266COL-LP), but nowhere says 2023; the year is unsupported."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "not covered"
+  },
+  "field_details": "Both shop pages say Jefferson 'released his first and only solo studio album' in 1978, against the field's 1979. Pages name only the Music On Vinyl reissue label, not Timeless. Page calls Jefferson an American saxophonist; no release country.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

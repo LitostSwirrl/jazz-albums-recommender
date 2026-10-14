@@ -1,0 +1,46 @@
+{
+  "master_id": 481941,
+  "artist": "Chet Baker",
+  "title": "Two A Day",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "FR",
+  "original_year": 1979,
+  "original_label": "All Life",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Recorded on December 29, 1978 at the Chateau d'Herouville in France with Rassinfosse on bass, Brillinger on drums and Markowitz on piano.",
+      "source_url": "https://www.plaidroomrecords.com/products/chet-baker-two-a-day",
+      "quote": "with Jean-Louis Rassinfosse on bass, Jeff Brillinger on drums and Phil Markowitz on piano"
+    },
+    {
+      "claim": "The session was mixed at Studios Davout on December 8, 1979.",
+      "source_url": "https://www.plaidroomrecords.com/products/chet-baker-two-a-day",
+      "quote": "then mixed at Studios Davout on December 8, 1979"
+    },
+    {
+      "claim": "The reissue label describes it as little known and as a mix of instrumental and vocal tracks.",
+      "source_url": "https://www.plaidroomrecords.com/products/chet-baker-two-a-day",
+      "quote": "This little-known but remarkable album from Chet Baker brings together instrumental and vocal tracks"
+    },
+    {
+      "claim": "The Chateau d'Herouville studio also hosted David Bowie and Pink Floyd.",
+      "source_url": "https://www.plaidroomrecords.com/products/chet-baker-two-a-day",
+      "quote": "which also hosted artists such as David Bowie and Pink Floyd"
+    },
+    {
+      "claim": "A 2026 limited remastered LP says the album has been out of print on vinyl since 1980.",
+      "source_url": "https://www.theingroove.com/products/chet-baker-two-a-day-lp",
+      "quote": "Out of print on vinyl since 1980"
+    }
+  ],
+  "sources": [
+    {"url": "https://www.plaidroomrecords.com/products/chet-baker-two-a-day", "type": "shop"},
+    {"url": "https://www.theingroove.com/products/chet-baker-two-a-day-lp", "type": "shop"},
+    {"url": "https://www.worldwidestereo.com/products/chet-baker-two-a-day-iex-limited-vinyl-lp", "type": "shop"},
+    {"url": "https://www.discogs.com/release/3954665", "type": "discogs"}
+  ],
+  "notes": "original_year 1979 and original_label All Life come from the supplied Discogs data only; the shop copy implies the vinyl was out of print since 1980 but no fetched page states the first-issue year or label. Treat year as uncertain (1979 or 1980). Recorded Dec 29, 1978, mixed Dec 1979. Wikipedia has no article. AllMusic page not fetched.",
+  "pass": 1
+}

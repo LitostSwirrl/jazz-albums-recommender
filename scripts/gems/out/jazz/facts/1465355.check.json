@@ -1,0 +1,18 @@
+{
+  "master_id": 1465355,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Review: over 200 of its shows were recorded by KING."},
+    {"index": 1, "result": "pass", "detail": "Review: Jim Wilke, a DJ at the station, broadcast the gigs live."},
+    {"index": 2, "result": "pass", "detail": "Review names Cannonball, Nat Adderley, Zawinul, Gaskin, McCurdy."},
+    {"index": 3, "result": "pass", "detail": "Review: four microphones set up by the radio station."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page names Reel to Real (RTRLP 001); review dated 18 Jan 2019 and gives no release year or country. Discogs credits (shortlist) list the same quintet and Jim Wilke as co-producer.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

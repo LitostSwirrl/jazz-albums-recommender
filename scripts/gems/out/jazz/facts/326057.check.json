@@ -1,0 +1,18 @@
+{
+  "master_id": 326057,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Shop copy: 'this 1975 cult classic, a soulful, slinky masterpiece of bedroom jazz-funk'."},
+    {"index": 1, "result": "pass", "detail": "Copy: 'Fresh from arranging/conducting such Broadway shows as The Wiz' and 'penning jingles for such clients as McDonald's'."},
+    {"index": 2, "result": "pass", "detail": "Copy: 'It's Wheeler's only album'."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits for the album list Harold Wheeler: Piano, Organ, Electric Piano [Fender Rhodes], Synthesizer [Rmi], Harpsichord, Synthesizer [Moog], Clavinet, Producer, Arranged By."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Page says 1975; names Real Gone Music as brand of the reissue; no country and no mention of RCA Victor (RCA Victor appears only in Discogs labels).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

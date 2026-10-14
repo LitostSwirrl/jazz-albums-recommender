@@ -1,0 +1,39 @@
+{
+  "master_id": 613093,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia infobox: 'Studios Sear Sound, New York City'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'The record was released via the Dare2 label on September 2, 2013.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia personnel: 'Craig Taborn - piano, electric piano'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia quotes Fordham (Guardian): 'a considerably louder, bluesier identity than his other tight-knit acoustic outfits'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Kevin Eubanks, Guitar."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released September 2, 2013 on Dare2; recorded at Sear Sound, New York City; Holland described as English, so US rests on the recording location.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

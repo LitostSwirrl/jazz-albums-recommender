@@ -1,0 +1,39 @@
+{
+  "master_id": 544698,
+  "artist": "Booker Ervin",
+  "title": "The Trance",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1967,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The session was recorded in Munich, Germany, on 27 October 1965.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Trance_(album)",
+      "quote": "Recorded in Munich, Germany on October 27, 1965."
+    },
+    {
+      "claim": "Ervin led a quartet with Jaki Byard on piano, Reggie Workman on bass and Alan Dawson on drums.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Trance_(album)",
+      "quote": "with Jaki Byard on piano, Reggie Workman on bass, and Alan Dawson on drums"
+    },
+    {
+      "claim": "AllMusic's Al Campbell gave it four stars, praising Ervin's exploratory tenor playing and its blues.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Trance_(album)",
+      "quote": "Ervin's inspired exploratory tenor flights are consistently stirring, punctuated with piercing blues."
+    },
+    {
+      "claim": "The title track runs 19:39.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Trance_(album)",
+      "quote": "\"The Trance\" – 19:39"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/The_Trance_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/4966774", "type": "discogs"}
+  ],
+  "notes": "Recorded 1965 in Munich, first issued by Prestige in 1967 (Billboard, 4 November 1967, per Wikipedia reference), so original_year is 1967. Ervin was US-based; recorded in Germany, released in the US. Only Wikipedia fetched as a non-Discogs source.",
+  "pass": 1
+}

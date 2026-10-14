@@ -1,0 +1,18 @@
+{
+  "master_id": 1635324,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Review: 'This comes from a broadcast from Rotterdam in 1969.'"},
+    {"index": 1, "result": "pass", "detail": "Review: musicians with Miles almost a year; one of about 20 full concerts recorded (reviewer's own count); 'Lost' is hardly convincing."},
+    {"index": 2, "result": "pass", "detail": "Review: 'the music here is noisy and garrulous'; 'constant bustle, unbroken improvisations'."},
+    {"index": 3, "result": "pass", "detail": "Discography line gives the five players and Sleepy Night Records SNRCD013."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Label Sleepy Night Records SNRCD013 confirmed. Review dated 8 Nov 2019 but states no release year; no release country stated. Review places the recording in Rotterdam 1969; the facts file itself flags an unresolved Milan 26 Oct 1969 alternative.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

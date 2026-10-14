@@ -1,0 +1,45 @@
+{
+  "master_id": 345584,
+  "artist": "Yusef Lateef",
+  "title": "Jazz For The Thinker",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1957,
+  "original_label": "Savoy Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded in 1957 and released on Savoy.",
+      "source_url": "https://en.wikipedia.org/wiki/Jazz_for_the_Thinker",
+      "quote": "recorded in 1957 and released on the Savoy label"
+    },
+    {
+      "claim": "Wikipedia says the album came from Lateef's earliest recording session.",
+      "source_url": "https://en.wikipedia.org/wiki/Jazz_for_the_Thinker",
+      "quote": "The album was produced from Lateef's earliest recording session"
+    },
+    {
+      "claim": "MusicWeb says it has the most conventional instrumentation of four Lateef albums, with Lateef on tenor sax only.",
+      "source_url": "https://www.musicweb-international.com/jazz/2015/yusef_Lateef.htm",
+      "quote": "Jazz for the Thinker has the most straight-ahead instrumentation, Lateef limiting himself to tenor sax"
+    },
+    {
+      "claim": "MusicWeb hears blues-rich elements in this 1957 album.",
+      "source_url": "https://www.musicweb-international.com/jazz/2015/yusef_Lateef.htm",
+      "quote": "Blues-rich elements haunt this 1957 album"
+    },
+    {
+      "claim": "Discogs credits Curtis Fuller on trombone, tambourine and Turkish finger cymbals.",
+      "source_url": "https://www.discogs.com/release/2945995",
+      "quote": "Curtis Fuller (Trombone, Tambourine, Finger Cymbals [Turkish Cymbals])"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Jazz_for_the_Thinker", "type": "wikipedia"},
+    {"url": "https://www.musicweb-international.com/jazz/2015/yusef_Lateef.htm", "type": "press"},
+    {"url": "https://www.discogs.com/release/2945995", "type": "discogs"}
+  ],
+  "notes": "Wikipedia calls it the debut in the lead but says in the next sentence it was the second album released under his leadership. Session date 5 April 1957 in New York (from a search summary only). MusicWeb review is of the Avid Four Classic Albums set; the page text drops apostrophes (Lateefs, Id).",
+  "pass": 1
+}

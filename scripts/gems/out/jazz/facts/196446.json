@@ -1,0 +1,23 @@
+{
+  "master_id": 196446,
+  "artist": "Elvin Jones",
+  "title": "New Agenda",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1975,
+  "original_label": "Vanguard",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A drummer-led album recorded in 1975 and released on Vanguard.", "source_url": "https://en.wikipedia.org/wiki/New_Agenda_(album)", "quote": "New Agenda is a jazz album by drummer Elvin Jones, recorded in 1975 and released on the Vanguard label."},
+    {"claim": "The core band was Jones with Steve Grossman on saxophones and flute, Roland Prince on guitar and David Williams on bass.", "source_url": "https://en.wikipedia.org/wiki/New_Agenda_(album)", "quote": "Elvin Jones – drums Steve Grossman – tenor saxophone, soprano saxophone, flute Roland Prince – guitar David Williams – bass"},
+    {"claim": "Frank Foster guested on tracks 1, 2 and 5, and Kenny Barron played piano on track 1.", "source_url": "https://en.wikipedia.org/wiki/New_Agenda_(album)", "quote": "Kenny Barron (track 1) – piano"},
+    {"claim": "The album includes a version of John Coltrane's 'Naima'.", "source_url": "https://en.wikipedia.org/wiki/New_Agenda_(album)", "quote": "\"Naima\" (John Coltrane)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/New_Agenda_(album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2001017", "type": "discogs"}
+  ],
+  "notes": "Vanguard VSD 79362, producer Ed Bland; recorded 1975 New York City per Wikipedia infobox. Wikipedia's disambiguation page says 1973 but the album page and Discogs say 1975.",
+  "pass": 1
+}

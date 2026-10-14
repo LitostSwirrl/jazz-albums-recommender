@@ -1,0 +1,34 @@
+{
+  "master_id": 297203,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Eric Gale page lists the album under With others but does not say what he played on it."
+    },
+    {
+      "index": 1,
+      "result": "fail",
+      "detail": "Chuck Rainey page lists the album but never mentions Fender; Fender bass is not on the page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Eric Gale, Chuck Rainey and Grady Tate pages list Windmills of My Mind (Skye, 1968); Skye page: United States-based label founded early 1968.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

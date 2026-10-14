@@ -1,0 +1,39 @@
+{
+  "master_id": 627957,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'first released on the Fish of Milk label in 2013 in Australia and on the ReR label internationally'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'Open is a return to the hour-long ambient improvisation of earlier albums which made The Necks famous.'"
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia track list: 'Open - 68:05'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia cites Mojo (Dec 2013, p.84): 'Open's success lies in its final effect on the listener, an enveloping state of reassuring calm.'"
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Tim Whitten, Recorded By, Mixed By."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Australian trio, Fish of Milk, 2013.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

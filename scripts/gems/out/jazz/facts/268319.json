@@ -1,0 +1,40 @@
+{
+  "master_id": 268319,
+  "artist": "Steve Kuhn",
+  "title": "Steve Kuhn Live In New York",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1972,
+  "original_label": "Cobblestone",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia's discography lists it as a live quartet date with Mraz, Ditmas and Evans.",
+      "source_url": "https://en.wikipedia.org/wiki/Steve_Kuhn",
+      "quote": "Quartet, with George Mraz (bass), Bruce Ditmas (drums), Sue Evans (percussion); in concert"
+    },
+    {
+      "claim": "The same recording was also issued under another title, Raindrops, on Muse.",
+      "source_url": "https://en.wikipedia.org/wiki/Steve_Kuhn",
+      "quote": "also released as Raindrops by Muse"
+    },
+    {
+      "claim": "Kuhn plays piano, electric piano and vocals.",
+      "source_url": "https://www.discogs.com/release/1878520",
+      "quote": "Steve Kuhn (Piano, Electric Piano, Vocals)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Steve_Kuhn",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1878520",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Thin sourcing: Wikipedia discography entry dated 1972-06 (live, in concert). Cobblestone was a US label (Buddah). A deeper review source was not found.",
+  "pass": 1
+}

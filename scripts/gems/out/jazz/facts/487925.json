@@ -1,0 +1,25 @@
+{
+  "master_id": 487925,
+  "artist": "Hermeto Pascoal",
+  "title": "Cérebro Magnético",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "BR",
+  "original_year": 1980,
+  "original_label": "Warner",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia's Pascoal discography lists Cérebro magnético as a 1980 Warner Brazil release.", "source_url": "https://en.wikipedia.org/wiki/Hermeto_Pascoal", "quote": "Cérebro magnético (Warner Brazil, 1980)"},
+    {"claim": "Progarchives lists it as a studio album released in 1980.", "source_url": "https://web.archive.org/web/20200920233743/http://www.progarchives.com/album.asp?id=29373", "quote": "Studio Album, released in 1980"},
+    {"claim": "The listed line-up has Jovino Santos Neto on piano and harmonium and Alfredo Dias Gomes on drums.", "source_url": "https://web.archive.org/web/20200920233743/http://www.progarchives.com/album.asp?id=29373", "quote": "Jovino Santos Neto / piano and harmonium - Alfredo Dias Gomes / drums"},
+    {"claim": "A biography on lpr.com counts it with Slaves Mass and Zabumbê-bum-á as part of Pascoal's iconic late-1970s trilogy.", "source_url": "https://lpr.com/?p=65931", "quote": "iconic trilogy from the decade includes 1977’s Slaves Mass, 1979’s Zabumbê-bum-á, and 1980’s Cérebro Magnético"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Hermeto_Pascoal", "type": "wikipedia"},
+    {"url": "https://web.archive.org/web/20200920233743/http://www.progarchives.com/album.asp?id=29373", "type": "other"},
+    {"url": "https://lpr.com/?p=65931", "type": "other"},
+    {"url": "https://www.discogs.com/release/2851404", "type": "discogs"}
+  ],
+  "notes": "Thin sourcing: no review prose about this album was found (queries tried: album + review, album + personnel, album + Warner/Atlantic; Wikipedia has no album article, only a discography line; progarchives has no reviews). Progarchives page was read through the Wayback Machine (live page returns 403). Label: Wikipedia says Warner Brazil; Discogs credits Atlantic/WEA Discos. Discogs credits list Hermeto on a wide range of instruments plus Itiberê Zwarg on bass.",
+  "pass": 1
+}

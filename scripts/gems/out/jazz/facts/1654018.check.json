@@ -1,0 +1,39 @@
+{
+  "master_id": 1654018,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Nostalgia King (checked by WebFetch; script could not decode the raw page): 'recorded at Malcom Catto's legendary analogue studio'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Nostalgia King: 'Instruments float in space, aided by the Vintage EMI desk'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "In Search of Media: 'The keys on the opener \"Sapphire Dreams\" are gorgeous'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "In Search of Media: 'stunning Rhodes keys, beautiful and harmonious melodies that are reflective and almost introspective'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Shortlist credits: Binker Golding, Tenor Saxophone; Malcom Catto, Drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "In Search of Media (6 Dec 2019): 'London-based musician Greg Foat', 'brand new album', 'Released via Athens Of The North'. Nostalgia King is dated 18 Dec 2019. Nostalgia King does not name Golding or say Catto plays; those rest on the Discogs credits.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

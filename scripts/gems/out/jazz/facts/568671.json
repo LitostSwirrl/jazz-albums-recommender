@@ -1,0 +1,25 @@
+{
+  "master_id": 568671,
+  "artist": "Full Moon Ensemble Featuring Claude Delcloo",
+  "title": "Crowded With Loneliness",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "FR",
+  "original_year": 1970,
+  "original_label": "CBS / AKT",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A critic in a list of French underground jazz calls it a strange record reflecting several trends in US jazz, messy but under control.", "source_url": "https://acousticalswing.substack.com/p/the-1960s-70s-french-jazz-underground", "quote": "In fact, it is a strange record reflecting several different trends of US jazz, something a bit messy but that remains under control."},
+    {"claim": "The same critic says the album is often discussed as spiritual jazz and that vocalist Sarah's surrealistic verses add a French touch.", "source_url": "https://acousticalswing.substack.com/p/the-1960s-70s-french-jazz-underground", "quote": "Mysterious vocalist Sarah’s somewhat surrealistic verses add a French touch"},
+    {"claim": "The critic praises saxophonist Jef Sicard, Gerard Coppere and guitarist Joseph Dejean as great instrumentalists.", "source_url": "https://acousticalswing.substack.com/p/the-1960s-70s-french-jazz-underground", "quote": "Jef Sicard, Gérard Coppéré, and Joseph Déjean all are great instrumentalists"},
+    {"claim": "The Jazz Discography Project places the session in Paris, France, 1970.", "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/", "quote": "Paris, France, 1970"},
+    {"claim": "Per the discography, Ron Miller plays bass, Delcloo drums, Sarah voice and percussion, and Bob Kaufman is credited for text.", "source_url": "https://www.jazzdisco.org/claude-delcloo/catalog/", "quote": "Ron Miller, bass; Claude Delcloo, drums; Sarah, voice, vocal, percussion; Bob Kaufman, text."}
+  ],
+  "sources": [
+    {"url": "https://acousticalswing.substack.com/p/the-1960s-70s-french-jazz-underground", "type": "press"},
+    {"url": "https://www.jazzdisco.org/claude-delcloo/catalog/", "type": "other"},
+    {"url": "https://www.discogs.com/release/1534906", "type": "discogs"}
+  ],
+  "notes": "Catalog number CBS/AKT S 64267. Jazzdisco's label field says 1969 for the album line but heads it 1970; the substack list says 1970. Free-jazz/spiritual jazz LP made in Paris by an American-influenced French group.",
+  "pass": 1
+}

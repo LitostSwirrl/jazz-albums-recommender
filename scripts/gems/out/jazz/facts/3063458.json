@@ -1,0 +1,23 @@
+{
+  "master_id": 3063458,
+  "artist": "Ralph Towner",
+  "title": "At First Light",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2023,
+  "original_label": "ECM",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A solo album by the American guitarist, recorded in February 2022 at the Auditorio Stelio Molo RSI in Lugano and released on ECM.", "source_url": "https://en.wikipedia.org/wiki/At_First_Light_(Ralph_Towner_album)", "quote": "At First Light is a solo album by American guitarist Ralph Towner, recorded in February 2022, Auditorio Stelio Molo RSI, Lugano; and released on ECM."},
+    {"claim": "Towner is the only player, on classical guitar and 12-string guitar.", "source_url": "https://en.wikipedia.org/wiki/At_First_Light_(Ralph_Towner_album)", "quote": "Ralph Towner — classical guitar, 12 string guitar"},
+    {"claim": "The Times heard 'trace elements' of musicians from John Dowland to John Coltrane in his originals.", "source_url": "https://en.wikipedia.org/wiki/At_First_Light_(Ralph_Towner_album)", "quote": "his originals have 'trace elements' of everyone from John Dowland to John Coltrane"},
+    {"claim": "Jazz Weekly summed the record up as intimate, quiet and at ease.", "source_url": "https://en.wikipedia.org/wiki/At_First_Light_(Ralph_Towner_album)", "quote": "Intimate, quiet and completely at ease within its own skin."}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/At_First_Light_(Ralph_Towner_album)", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/26452001", "type": "discogs"}
+  ],
+  "notes": "ECM 2516. Wikipedia gives 'Released 2023' without exact date (its category line says 2017 albums, an error).",
+  "pass": 1
+}

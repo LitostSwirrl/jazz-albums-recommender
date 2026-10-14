@@ -1,0 +1,39 @@
+{
+  "master_id": 652530,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Pheeroan Aklaff, Billy Hart and Joey Baron are all in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: recorded at Master Sound, Astoria, NY; released on Nonesuch 1996.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

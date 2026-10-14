@@ -1,0 +1,34 @@
+{
+  "master_id": 301422,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Symphony Sid (Liner Notes) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "contradicted"
+  },
+  "field_details": "Wikipedia names the label 'Phillips International' (a different, Memphis label), while the field says Philips (Discogs: Philips, US, 1967). Page gives only 'late 1960s' for the album and says Matos was born in the Bronx; no year or country for the album itself.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

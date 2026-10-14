@@ -1,0 +1,19 @@
+{
+  "master_id": 472244,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Soundohm text (credited to juno.co.uk): 'one such representative work of the new hard movement, which reached its zenith in 1972'."},
+    {"index": 1, "result": "pass", "detail": "'Bandleader Kozaburo Yamaki was then in charge of the entire composition and arrangement'; Discogs credits also list Yamaki composed/arranged."},
+    {"index": 2, "result": "pass", "detail": "Text: Japanese motifs, traditions and scenes expressed through arrangements; melodies with a distinctly Japanese atmosphere throughout."},
+    {"index": 3, "result": "pass", "detail": "Soundohm notes field: 'Recorded 9 & 16 May 1972.'"},
+    {"index": 4, "result": "pass", "detail": "Sound Shelter track list: 01 Hide & Seek, 02 A Sun Shower Parade, 03 Grief For Enka."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "not covered",
+    "original_label": "not covered"
+  },
+  "field_details": "Pages describe a Japanese big band and Japanese motifs. Neither page states the original release year (only recording May 1972 and 'zenith in 1972') or the original label; Soundohm lists Columbia and Sound Shelter lists Nippon Columbia HMJY127, both for 2019/2024 reissues.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

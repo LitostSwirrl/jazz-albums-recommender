@@ -1,0 +1,20 @@
+{
+  "master_id": 107671,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "In Sheeps Clothing page: 'underrated disco-funk gem by Norman Connors' Starship Orchestra'."},
+    {"index": 1, "result": "pass", "detail": "Same page: 'perhaps his funkiest and spaciest project'."},
+    {"index": 2, "result": "pass", "detail": "Same page: A1 You're a Star, slap bass line played by Nathan East."},
+    {"index": 3, "result": "pass", "detail": "Same page credits list 'Arranged By - Billy McCoy'."},
+    {"index": 4, "result": "pass", "detail": "Same page: Darryl 'Munyungo' Jackson played with Herbie Hancock and Miles Davis."},
+    {"index": 5, "result": "pass", "detail": "Michael Valentine Studio page is a Norman Connors biography for a live gig, not about the album, but the Coltrane/Shepp/Sanders sentence is on it."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "In Sheeps Clothing: Released 1980, Label: CBS, catalog CBS 84558 (a non-US copy). Page lists CBS rather than Columbia and gives no country; Columbia/US is not on any fetched page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

@@ -1,0 +1,49 @@
+{
+  "master_id": 936393,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: recorded at Sony Music Studios, New York, January to February 1995."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page lists Reinhard Karwatky as producer; the quoted sentence covers only composing and arranging, the producer credit is in the infobox."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Genre sentence on page matches."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Quote names only Clarke, but the page personnel list gives Di Meola acoustic guitar, Evans soprano and tenor saxophone, Clarke bass, Hakim drums."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "AllMusic review quoted on page (3/5 stars)."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "BBC Music Magazine quote on page."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Artist page: moved to Germany with her mother; resides in Mainz."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia gives 1995 and Columbia Records; no release country stated. Artist page says she lives in Germany; album recorded in New York. Shortlist release country is Europe (Sony Music Germany).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 7
+}

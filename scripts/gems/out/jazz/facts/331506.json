@@ -1,0 +1,24 @@
+{
+  "master_id": 331506,
+  "artist": "Kenny Burrell",
+  "title": "Up The Street, 'Round The Corner, Down The Block",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1974,
+  "original_label": "Fantasy",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "A Kenny Burrell studio album recorded in 1974 and released on Fantasy.", "source_url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "quote": "is an album by guitarist Kenny Burrell recorded in 1974 and released on the Fantasy Records label."},
+    {"claim": "Two tracks were cut in January 1974 at Village Recorders in Los Angeles and four in February 1974 at Fantasy Studios in Berkeley.", "source_url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "quote": "Recorded at Village Recorders in Los Angeles, California in January 1974 (tracks 2 & 4) and at Fantasy Studios, Berkeley, California in February 1974 (tracks 1, 3, 5 & 6)"},
+    {"claim": "Jerome Richardson plays flute, soprano and tenor saxophone alongside Burrell.", "source_url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "quote": "Jerome Richardson - flute, soprano saxophone, tenor saxophone"},
+    {"claim": "Richard Wyands plays both piano and electric piano.", "source_url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "quote": "Richard Wyands - piano, electric piano"},
+    {"claim": "AllMusic gave the album 4.5 stars.", "source_url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "quote": "Allmusic awarded the album 4½ stars."}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Up_the_Street,_%27Round_the_Corner,_Down_the_Block", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/1603397", "type": "discogs"}
+  ],
+  "notes": "Only Wikipedia fetched as a non-Discogs source (searches for a review or label page found nothing else usable; notoriousjazz.com result had no album text). Fantasy F-9458, producer Kenny Burrell. Title track and Juice by Onaje Allan Gumbs, Afro Blue by Mongo Santamaria, Soulero by Richard Evans. Wikipedia lists genre as Jazz.",
+  "pass": 1
+}

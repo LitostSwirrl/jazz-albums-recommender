@@ -1,0 +1,18 @@
+{
+  "master_id": 1109059,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: concerts in Modena, Ferrara, Torino, Genova on October 23, 25, 28, 30, 1996; four-disc live solo piano set."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: Jarrett recorded the concerts himself on a DAT machine."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: after the concerts he withdrew from playing in public because of chronic fatigue syndrome."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes John Fordham of The Guardian on intensity, variety and astonishing technical command."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released November 4, 2016 on ECM 2500/03; recorded in Italy, Jarrett's nationality not stated on the page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

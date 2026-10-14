@@ -1,0 +1,34 @@
+{
+  "master_id": 396526,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: Prestige PR 10035, Van Gelder Studio, Aug 16 1971."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Producer Bob Porter and Buddy Caldwell congas/bongos are on the page, not in the short quote."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Track list shows Ain't No Sunshine (Withers) and I Feel the Earth Move (King)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "AllMusic 3 of 5 stars; background-listening remark is on the page."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page: recorded Englewood Cliffs NJ, Prestige PR 10035, released 1971.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

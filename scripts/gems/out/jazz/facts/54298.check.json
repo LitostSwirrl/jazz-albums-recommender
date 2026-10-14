@@ -1,0 +1,39 @@
+{
+  "master_id": 54298,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: 'He recorded the album with producer Bill Laswell at RPM Sound Studios in New York City.'"
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: 'Guitar was released by Enemy Records'; infobox Released 1986."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia: 'The album was named the eighth best of 1986 by rock critic Robert Christgau'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia quotes Fordham: 'sensational, terrifying exercise in abstract sounds, fragmented blues, feedback and slide-guitar splinterings'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Wikipedia: 'As the project's sole instrumentalist, Sharrock performed and overdubbed his guitar improvisations'."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: 1986, Enemy Records, American guitarist, recorded in New York City.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 5
+}

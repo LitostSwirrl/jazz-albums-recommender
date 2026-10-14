@@ -1,0 +1,21 @@
+{
+  "master_id": 1048047,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Forced Exposure (Sireena reissue notes, curl-fetched after WebFetch got 403): returned to Studio Maschen in September 1974 to record Scope II for WEA."},
+    {"index": 1, "result": "pass", "detail": "Same notes: Erik Raayman left in 1974, Elings took the four-string, Rob Franken on keyboards, one of the best jazz pianists in Holland."},
+    {"index": 2, "result": "pass", "detail": "Same notes: 'a unique funk/fusion delicacy record' and 'real insider tip of the international jazz rock scene'."},
+    {"index": 3, "result": "pass", "detail": "Same notes: despite the major deal, large record sales did not happen."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: second album recorded in Germany, released by Atlantic the following year, eight tracks, mostly by Elings."},
+    {"index": 5, "result": "pass", "detail": "Wikipedia names Frisky Frog Funk and High Checker as singles."},
+    {"index": 6, "result": "pass", "detail": "Wikipedia: producer Jochen Petersen on both albums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Dutch band from Zwolle; recorded 1974, released by Atlantic the following year (1975). The Forced Exposure page is the listing for the band's first-album CD but its text covers Scope II.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 7
+}

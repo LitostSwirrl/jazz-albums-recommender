@@ -1,0 +1,18 @@
+{
+  "master_id": 232078,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded at Europa Film Studio in Stockholm, January 6 & 7, 1978."},
+    {"index": 1, "result": "pass", "detail": "Personnel: Szabo and Janne Schaffer guitar, Wlodek Gulgowski synthesizers and pianos, Pekka Pohjola bass."},
+    {"index": 2, "result": "pass", "detail": "Track list: 24 Carat 14:05, Django (John Lewis) 4:15, First Tune in the Morning 13:11."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia quotes the AllMusic review: this was Szabo's last fine moment on record, but what a moment it was."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "original_year 1979 contradicted: Wikipedia infobox and lead say Released 1978 (1978 studio album), recorded January 1978; the same page also says 'recorded in Stockholm in 1977' in the lead, so the page is internally inconsistent, but nothing on it says 1979. Country SE supported: recorded in Stockholm, released on the Swedish Four Leaf Clover label (FLC-5030).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

@@ -1,0 +1,19 @@
+{
+  "master_id": 387052,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: fourth album by saxophonist James Carter, featuring guest appearances by veteran musicians."},
+    {"index": 1, "result": "pass", "detail": "AllMusic, Scott Yanow: Carter makes each of his guests feel at home while pushing them to stretch themselves."},
+    {"index": 2, "result": "pass", "detail": "Christgau grade A: 'A jazz album, absolutely. But one any rock and roller who can abide a saxophone could love'."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia: Power Station NYC, October 2, 1995, January 30, 1996, February 5, 1996."},
+    {"index": 4, "result": "pass", "detail": "Personnel: Craig Taborn, piano."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Country US: recorded in New York City (nationality not stated). 1996 on Atlantic per Wikipedia.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

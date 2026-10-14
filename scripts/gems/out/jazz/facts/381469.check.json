@@ -1,0 +1,20 @@
+{
+  "master_id": 381469,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "AmbientExotica (fetched with curl, TLS cert mismatch blocked WebFetch): 'released in 1961 on Reprise Records'."},
+    {"index": 1, "result": "pass", "detail": "Review: 'Kessel in tandem with arranger Bob Florence'; 12 renditions with his big band."},
+    {"index": 2, "result": "pass", "detail": "Review: renditions with his big band 'transform and reinvent classic material and pour it into the Bossa Nova mould'."},
+    {"index": 3, "result": "pass", "detail": "Review: organ by Ray Johnson plays backing chords but occasionally parts of the main melody."},
+    {"index": 4, "result": "pass", "detail": "Review: 'it is his guitar work that remains unexpectedly pale compared to the furious brass rivers'."},
+    {"index": 5, "result": "page_unreachable", "detail": "SecondHandSongs returned HTTP 403 (Cloudflare challenge) to both WebFetch and curl."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Year 1961 and Reprise per AmbientExotica review (the unreachable SecondHandSongs fact claims 1962, unverified; shortlist year is 1961). Review does not state a country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

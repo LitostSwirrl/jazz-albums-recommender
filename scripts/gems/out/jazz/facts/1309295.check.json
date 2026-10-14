@@ -1,0 +1,39 @@
+{
+  "master_id": 1309295,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia lead: double album by Corea and Gadd; Wilson, Loueke, del Puerto complete the band."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Lead says five new compositions."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Reception section attributes it to Matt Collar of AllMusic; Collar writes both Corea and Gadd were in their seventies at recording."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Attributed to Mac Randall, JazzTimes."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Attributed to S. Victor Aaron, Something Else!."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: Stretch Records, 22 November 2017. No country stated; recording location not given.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

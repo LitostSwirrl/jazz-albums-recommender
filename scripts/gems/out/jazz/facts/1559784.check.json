@@ -1,0 +1,29 @@
+{
+  "master_id": 1559784,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: 'in 1968 they recorded the soundtrack for Marcel Camus' film Le temps fou'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page names Steve McCall, Barre Phillips and Ambrose Jackson."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Discography line: Le Temps Fou with Gunter Hampel, Ambrose Jackson, Steve McCall, and Barre Phillips (Polydor, 1969)."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page does not name a country for the album. Discography gives Polydor, 1969 (page footnote says its years may be recording dates; 1968 recording entry).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

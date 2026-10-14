@@ -1,0 +1,34 @@
+{
+  "master_id": 191388,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "ECM: 'Recorded May-August 1988, Tonstudio Bauer, Ludwigsburg'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "ECM: 'Release date: 01.02.1989 ECM 1374'."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia quotes Penguin Guide: Weber 'splits the album between bass soliloquies and counterpoint with a chilly brass section'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Wikipedia quotes Tyran Grillo: 'Orchestra is Weber at his purest.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM page gives original release 01.02.1989; Wikipedia infobox says 1988 ('released on ECM later that year'). The label's own page is taken as authoritative. Studio in Ludwigsburg, German bassist.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

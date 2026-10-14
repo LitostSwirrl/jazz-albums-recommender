@@ -1,0 +1,34 @@
+{
+  "master_id": 821634,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Prestige discography row: 7197, 1961, John Wright, Nice 'n' Tasty, 11/8/60."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: American jazz pianist active in Chicago, especially during the 1960s; returned to Chicago 1955."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches shortlist credits: J.C. Heard drums."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia Prestige discography lists 7197 under 1961; John Wright page lists the album as 1960. The claimed 1960 is contradicted by the discography page cited in fact 0. Van Gelder session list dates it November 8, 1960.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

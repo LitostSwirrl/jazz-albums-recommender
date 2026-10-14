@@ -1,0 +1,50 @@
+{
+  "master_id": 546700,
+  "artist": "The Three Sounds",
+  "title": "Good Deal",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1960,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "The trio recorded it on May 20, 1959 and Blue Note released it the following year.",
+      "source_url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "quote": "recorded on May 20, 1959 and released on Blue Note the following year"
+    },
+    {
+      "claim": "The trio was Gene Harris on piano, Andrew Simpkins on bass and Bill Dowdy on drums.",
+      "source_url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "quote": "Gene Harris – piano Andrew Simpkins – bass Bill Dowdy – drums"
+    },
+    {
+      "claim": "AllMusic's Stephen Thomas Erlewine says the group was beginning to hit its stride when the session was cut.",
+      "source_url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "quote": "Good Deal is a typically fine record from the Three Sounds, who were beginning to hit their stride when this session was recorded in May 1959."
+    },
+    {
+      "claim": "The same review describes the mood as laidback and mellow even at swinging tempos.",
+      "source_url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "quote": "there's a sense of ease that keeps the mood friendly, relaxed and mellow"
+    },
+    {
+      "claim": "The programme includes Sonny Rollins's St. Thomas.",
+      "source_url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "quote": "\"St. Thomas\" (Sonny Rollins)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Good_Deal",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1248469",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia page title is Good Deal. Blue Note BLP 4020, released March 1960 per infobox.",
+  "pass": 1
+}

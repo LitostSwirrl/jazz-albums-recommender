@@ -1,0 +1,34 @@
+{
+  "master_id": 904801,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Moacir Santos (Brazilian composer), recorded 1975 at The Record Plant Los Angeles (first session March 17), Blue Note, 1975. Country inferred from LA recording and Blue Note.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

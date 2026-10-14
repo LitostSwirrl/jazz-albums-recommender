@@ -1,0 +1,34 @@
+{
+  "master_id": 490156,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp Daily quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says it of Prism and Eight Mile Road."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Wikipedia East Wind list: 8035 Ryo Kawasaki Eight Mile Road, 1976 (table column reconstructed by fetcher; column header may be Recorded)."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches Discogs credits: Sam Morrison, Tenor Saxophone, Soprano Saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "East Wind is a Japanese label founded in Tokyo in 1974; Kawasaki is Japanese. 1976 from the East Wind catalogue; Bandcamp gives no year.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

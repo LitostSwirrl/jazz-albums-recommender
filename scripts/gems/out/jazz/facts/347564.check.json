@@ -1,0 +1,18 @@
+{
+  "master_id": 347564,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Lead: recorded on May 8, 1957 and released on Blue Note later that year."},
+    {"index": 1, "result": "pass", "detail": "'The AllMusic review awarded the album 3 stars.'"},
+    {"index": 2, "result": "pass", "detail": "Discogs credit in shortlist: Eddie McFadden, Guitar."},
+    {"index": 3, "result": "pass", "detail": "Discogs credit in shortlist: Donald Bailey, Drums."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "American jazz organist; infobox Released 1957; Blue Note BLP 1563.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

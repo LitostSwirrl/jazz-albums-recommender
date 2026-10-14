@@ -1,0 +1,24 @@
+{
+  "master_id": 219624,
+  "artist": "Paul Bley",
+  "title": "Footloose",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1963,
+  "original_label": "Savoy",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Footloose! is a Paul Bley piano-trio album with tracks recorded in 1962 and 1963, issued on Savoy.", "source_url": "https://en.wikipedia.org/wiki/Footloose!", "quote": "Footloose! is an album led by jazz pianist Paul Bley featuring tracks recorded in 1962 & 1963 and released on the Savoy label."},
+    {"claim": "The trio is Bley on piano, Steve Swallow on bass and Pete LaRoca on drums.", "source_url": "https://en.wikipedia.org/wiki/Footloose!", "quote": "Paul Bley - piano Steve Swallow - bass Pete LaRoca - drums"},
+    {"claim": "Pianist Keith Jarrett said he listened to the album thousands of times.", "source_url": "https://en.wikipedia.org/wiki/Footloose!", "quote": "Fellow pianist Keith Jarrett said he listened to the album \"thousands of times.\""},
+    {"claim": "AllMusic called it one of Bley's most enjoyable albums.", "source_url": "https://en.wikipedia.org/wiki/Footloose!", "quote": "one of Bley's most enjoyable albums"},
+    {"claim": "Tracks from the sessions, with alternate takes and extra material, were later issued as the albums Syndrome and Floater.", "source_url": "https://en.wikipedia.org/wiki/Footloose!", "quote": "were later released as Syndrome and Floater"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Footloose!", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/4694164", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox: Savoy MG-12182, released 1963, recorded August 17, 1962 and September 12, 1963 at Medallion Studios, Newark, NJ, producer Fred Mendelsohn. Discogs master year is 1964, so the year conflicts; 1963 follows Wikipedia. Down Beat reviewed it in August 1965. Many tunes are by Carla Bley.",
+  "pass": 1
+}

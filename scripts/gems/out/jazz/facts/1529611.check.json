@@ -1,0 +1,39 @@
+{
+  "master_id": 1529611,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "contradicted"
+  },
+  "field_details": "All About Jazz album information lists Title Ironside, Year 2019, Record Label Weekertoft; it does not name 22a. The Arts Desk names the 22a collective but no label. Country: Arts Desk calls it the South London 22a collective.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

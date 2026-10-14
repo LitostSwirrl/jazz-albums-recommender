@@ -1,0 +1,45 @@
+{
+  "master_id": 1404214,
+  "artist": "Soft Machine",
+  "title": "Hidden Details",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "GB",
+  "original_year": 2018,
+  "original_label": "Moonjune Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is the first album under the Soft Machine name since Land of Cockayne in 1981.",
+      "source_url": "https://en.wikipedia.org/wiki/Hidden_Details",
+      "quote": "Hidden Details is the first album released under the Soft Machine moniker since Land of Cockayne in 1981"
+    },
+    {
+      "claim": "It was made by the same line-up that released the Soft Machine Legacy album Burden of Proof in 2013.",
+      "source_url": "https://en.wikipedia.org/wiki/Hidden_Details",
+      "quote": "This album was recorded by the same line-up that released the Soft Machine Legacy album Burden of Proof in 2013."
+    },
+    {
+      "claim": "The line-up has drummer John Marshall, guitarist John Etheridge and bassist Roy Babbington, all alumni of the original band, with Theo Travis on keyboards and saxophone.",
+      "source_url": "https://en.wikipedia.org/wiki/Hidden_Details",
+      "quote": "while Theo Travis completed the line-up on keyboards and saxophone"
+    },
+    {
+      "claim": "John Kelman of All About Jazz says the group dropped the Legacy part of its name and returned to Soft Machine.",
+      "source_url": "https://www.allaboutjazz.com/hidden-details-soft-machine-moonjune-records-review-by-john-kelman.php",
+      "quote": "has finally decided to drop the \"Legacy\" and go it with the original name alone"
+    },
+    {
+      "claim": "Kelman notes that three of the members had played together in Soft Machine on Softs.",
+      "source_url": "https://www.allaboutjazz.com/hidden-details-soft-machine-moonjune-records-review-by-john-kelman.php",
+      "quote": "the Soft Machine of Hidden Details actually features three members who collaborated together on Softs"
+    }
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Hidden_Details", "type": "wikipedia"},
+    {"url": "https://www.allaboutjazz.com/hidden-details-soft-machine-moonjune-records-review-by-john-kelman.php", "type": "press"},
+    {"url": "https://www.discogs.com/release/12357112", "type": "discogs"}
+  ],
+  "notes": "Released September 2018 on MoonJune (North America); AAJ review dated 20 September 2018. Recording date and place (December 2017, Temple Studio, Surrey) came from a search summary only, not a fetched page.",
+  "pass": 1
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 332592,
+  "artist": "Eddie Harris",
+  "title": "The In Sound",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1965,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia says the album was recorded in 1965 and released on Atlantic.",
+      "source_url": "https://en.wikipedia.org/wiki/The_In_Sound_(Eddie_Harris_album)",
+      "quote": "is an album by American jazz saxophonist Eddie Harris recorded in 1965 and released on the Atlantic label."
+    },
+    {
+      "claim": "Wikipedia says the album has Harris's first recording of Freedom Jazz Dance, which would become a jazz standard.",
+      "source_url": "https://en.wikipedia.org/wiki/The_In_Sound_(Eddie_Harris_album)",
+      "quote": "The album features Harris' first recording of \"Freedom Jazz Dance\" which would become a jazz standard"
+    },
+    {
+      "claim": "AllMusic's review calls it one of Harris's great records.",
+      "source_url": "https://en.wikipedia.org/wiki/The_In_Sound_(Eddie_Harris_album)",
+      "quote": "This is one of Eddie Harris' great records"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_In_Sound_(Eddie_Harris_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/2734458",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Year conflict: Wikipedia's infobox says Released 1966 (Atlantic SD 1448, recorded August 9 and 30, 1965, New York City); Discogs master says 1965. 1965 used from Discogs; unresolved. Discogs release carries no credits. Studio album.",
+  "pass": 1
+}

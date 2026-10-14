@@ -1,0 +1,19 @@
+{
+  "master_id": 3535796,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM page: recorded at Munich's Muffathalle, September 2004, previously unreleased concert."},
+    {"index": 1, "result": "pass", "detail": "ECM sentence places it between the Suspended Night song forms and the improvised areas explored on Lontano."},
+    {"index": 2, "result": "pass", "detail": "ECM: year in which the quartet played a record number of gigs."},
+    {"index": 3, "result": "pass", "detail": "ECM: 'the dynamic young players for whom he had been a mentor'."},
+    {"index": 4, "result": "pass", "detail": "ECM: 'The live album was produced by Manfred Eicher.'"}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM page calls it Stanko's Polish quartet; release 21 June 2024, ECM 2650.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

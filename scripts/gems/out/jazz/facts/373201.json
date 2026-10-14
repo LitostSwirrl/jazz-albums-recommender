@@ -1,0 +1,23 @@
+{
+  "master_id": 373201,
+  "artist": "Eric Dolphy",
+  "title": "Vintage Dolphy",
+  "status": "reject",
+  "reject_reason": "Posthumous 1986 assembly of tapes from three different concerts (Syracuse 10 March 1962; Carnegie Hall 14 March 1963 and 18 April 1963), mostly Gunther Schuller compositions, issued by Schuller's GM Recordings; not a single session or concert, so not an album Dolphy released.",
+  "origin_country": "US",
+  "original_year": 1986,
+  "original_label": "GM Recordings",
+  "is_original_album": false,
+  "facts": [
+    {"claim": "Wikipedia: the tracks come from different dates and venues; side A is a Dolphy quartet from 18 April 1963 at Carnegie Hall and side B is three Schuller pieces recorded on other dates.", "source_url": "https://en.wikipedia.org/wiki/Vintage_Dolphy", "quote": "Side A was recorded at Carnegie Hall in New York City on April 18, 1963"},
+    {"claim": "The album was released on LP in 1986 by Schuller's GM Recordings and on CD in 1987.", "source_url": "https://en.wikipedia.org/wiki/Vintage_Dolphy", "quote": "The album was released on LP in 1986 by Schuller's GM Recordings, and on CD in 1987 by GM and Enja Records."},
+    {"claim": "GM's own page lists three separate recording dates and calls the set a sampling of Dolphy from 1962 to 1963.", "source_url": "https://gmrecordings.com/?p=6405", "quote": "Recorded 14 March 1963 (#4, 11) at Carnegie Hall in New York City, New York; 10 March 1962 (#5, 6-10) at the Everson Museum in Syracuse, New York; and 18 April 1963 (#1-3, 12) at Carnegie Hall in New York City, New York."}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Vintage_Dolphy", "type": "wikipedia"},
+    {"url": "https://gmrecordings.com/?p=6405", "type": "label"},
+    {"url": "https://www.discogs.com/release/5013284", "type": "discogs"}
+  ],
+  "notes": "Judgment call: Wikipedia calls it a live album and GM says it was named a New York Times Jazz Album of the Week and is the label's best seller, but the material spans three separate events. Reconsider if the site wants the Dolphy quartet concert treated as the core.",
+  "pass": 1
+}

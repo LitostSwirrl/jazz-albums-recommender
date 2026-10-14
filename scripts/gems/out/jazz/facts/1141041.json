@@ -1,0 +1,45 @@
+{
+ "master_id": 1141041,
+ "artist": "Jacques Loussier Trio",
+ "title": "Vivaldi: The Four Seasons",
+ "status": "ok",
+ "origin_country": "FR",
+ "original_year": 1997,
+ "original_label": "Telarc",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Wikipedia lists the album as 1997, Telarc CD 83417, titled Jacques Loussier Plays Vivaldi.",
+   "source_url": "https://en.wikipedia.org/wiki/Jacques_Loussier",
+   "quote": "1997 – Jacques Loussier Plays Vivaldi (Telarc CD 83417)"
+  },
+  {
+   "claim": "Loussier revived his trio in 1985 with percussionist André Arpino and bassist Vincent Charbonnier.",
+   "source_url": "https://en.wikipedia.org/wiki/Jacques_Loussier",
+   "quote": "Loussier revived the trio with percussionist"
+  },
+  {
+   "claim": "Vincent Charbonnier plays double bass and André Arpino drums on this release.",
+   "source_url": "https://www.discogs.com/release/11606024",
+   "quote": "Vincent Charbonnier (Double Bass)"
+  },
+  {
+   "claim": "Alyn Shipton wrote the liner notes; Loussier arranged and produced.",
+   "source_url": "https://www.discogs.com/release/11606024",
+   "quote": "Jacques Loussier (Piano, Producer, Arranged By)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jacques_Loussier",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/11606024",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Thin: no album-specific review reachable. JazzTimes review by Chuck Berg (Sept 1, 1997) is cited by Wikipedia but returns 403/Cloudflare; AllMusic 403. Web search budget was exhausted, so no further sources searched. Wikipedia's Loussier article says the trio interpreted Vivaldi among others.",
+ "reject_reason": null,
+ "pass": 1
+}

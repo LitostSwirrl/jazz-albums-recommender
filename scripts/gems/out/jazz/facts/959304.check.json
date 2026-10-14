@@ -1,0 +1,34 @@
+{
+  "master_id": 959304,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Erlewine quote verbatim on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Freeman (Burning Ambulance) quote verbatim on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Penguin Guide: standard of playing as high and as disciplined as ever."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches shortlist credit: Wessell Anderson, Alto Saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: released April 21, 1999 on Columbia; no country stated; shortlist country US.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

@@ -1,0 +1,40 @@
+{
+  "master_id": 721746,
+  "artist": "Brother Jack McDuff",
+  "title": "To Seek A New Home",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "UK",
+  "original_year": 1970,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "McDuff recorded the album in England in 1970 for Blue Note.",
+      "source_url": "https://en.wikipedia.org/wiki/To_Seek_a_New_Home",
+      "quote": "is an album by American organist Brother Jack McDuff recorded in England in 1970 and released on the Blue Note label."
+    },
+    {
+      "claim": "Besides McDuff on organ and piano, J.J. Jackson played piano and percussion.",
+      "source_url": "https://en.wikipedia.org/wiki/To_Seek_a_New_Home",
+      "quote": "J.J. Jackson – piano, percussion"
+    },
+    {
+      "claim": "Tryphena Partridge is credited on harp.",
+      "source_url": "https://www.discogs.com/release/1357303",
+      "quote": "Tryphena Partridge (Harp)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/To_Seek_a_New_Home",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/1357303",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Wikipedia article is thin; AllMusic gave 3 stars per Wikipedia. Recorded in London with British musicians, hence origin_country UK although McDuff is American and the label US; judge whether to treat origin as US (leader's base) when drafting. Claim 5 quote supports harp only. Sessions at Island Studios, London on March 23 to 26, 1970 per Wikipedia (not usable as a quote because of link markup).",
+  "pass": 1
+}

@@ -1,0 +1,35 @@
+{
+  "master_id": 472311,
+  "artist": "Latin Playboys",
+  "title": "Dose",
+  "status": "reject",
+  "reject_reason": "Sources describe Latin Playboys as an experimental/alternative rock band (Los Lobos side project); the album is not jazz. Discogs 'Latin Jazz' style tag is a stretch.",
+  "origin_country": "US",
+  "original_year": 1999,
+  "original_label": "Atlantic",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Wikipedia calls it the second studio album by an American alternative rock band, released March 2, 1999 on Atlantic.",
+      "source_url": "https://en.wikipedia.org/wiki/Dose_(Latin_Playboys_album)",
+      "quote": "is the second studio album by the American alternative rock band"
+    },
+    {
+      "claim": "The band is described as an experimental rock group formed by David Hidalgo, Louie Perez, Mitchell Froom and Tchad Blake.",
+      "source_url": "https://en.wikipedia.org/wiki/Latin_Playboys",
+      "quote": "Latin Playboys was an American experimental rock band"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dose_(Latin_Playboys_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Latin_Playboys",
+      "type": "wikipedia"
+    }
+  ],
+  "notes": "Outside jazz.",
+  "pass": 1
+}

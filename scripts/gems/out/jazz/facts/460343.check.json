@@ -1,0 +1,18 @@
+{
+  "master_id": 460343,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: recorded in 1973 and released on the Prestige label."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia quotes AllMusic: 'Despite Walton's occasional electric keyboards, this date returns to the feel of the earlier Jazz Messengers recordings'."},
+    {"index": 2, "result": "pass", "detail": "Discogs credits in shortlist: Woody Shaw, Trumpet."},
+    {"index": 3, "result": "pass", "detail": "Discogs credits in shortlist: Steve Turre, Trombone."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Infobox: released 1973, recorded March 26-29, 1973 at Fantasy Studios, Berkeley, California; Prestige PR 10076.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

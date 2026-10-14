@@ -1,0 +1,18 @@
+{
+  "master_id": 357721,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: AllMusic, Scott Yanow, 4.5 stars, 'excellent showcase for the often-overlooked Jack Wilson'."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: recorded August 9 and 10, 1966."},
+    {"index": 2, "result": "pass", "detail": "Personnel: Roy Ayers, vibes."},
+    {"index": 3, "result": "pass", "detail": "Personnel: Ray Brown, bass on tracks 3-6, cello on tracks 1-2."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American jazz pianist; released August 1967 on Blue Note (BST 84251).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,49 @@
+{
+  "master_id": 456922,
+  "artist": "Fourplay",
+  "title": "Journey",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2004,
+  "original_label": "Arista Records",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is Fourplay's eighth studio album, released in 2004.",
+      "source_url": "https://en.wikipedia.org/wiki/Journey_(Fourplay_album)",
+      "quote": "Journey is the eighth studio album by Fourplay , released in 2004."
+    },
+    {
+      "claim": "Critic Tom Hull dismissed it as a dud in his Village Voice Jazz Consumer Guide.",
+      "source_url": "https://en.wikipedia.org/wiki/Journey_(Fourplay_album)",
+      "quote": "Tom Hull dismissed the album as a \"dud\" in his \"Jazz Consumer Guide\" for The Village Voice in September 2004."
+    },
+    {
+      "claim": "JazzUSA's S.H. Watkins Sr. said the band came together as if they had not missed a beat in years.",
+      "source_url": "https://jazzusa.com/?p=553",
+      "quote": "From the first track on the CD Fourplay comes together as if they had not missed a beat in years"
+    },
+    {
+      "claim": "The same review says bassist Nathan East sings on the first five tracks.",
+      "source_url": "https://jazzusa.com/?p=553",
+      "quote": "Bassist East sings on the first five tracks of this release"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Journey_(Fourplay_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jazzusa.com/?p=553",
+      "type": "press"
+    },
+    {
+      "url": "https://www.discogs.com/release/2685557",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Studio album, 2004. Original US label is Arista per Wikipedia (Discogs pressing shown is the European Bluebird/BMG/RCA Victor Group release; JazzUSA lists RCA). Wikipedia notes Hull's quote names Larry Coryell, apparently an error for Larry Carlton.",
+  "pass": 1
+}

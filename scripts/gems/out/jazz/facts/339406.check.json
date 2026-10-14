@@ -1,0 +1,39 @@
+{
+  "master_id": 339406,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says label owned by Tjader, Gary McFarland and Gabor Szabo."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Armando Peraza page says Wild Thing (1968); Cal Tjader page lists Wild Thing (Skye, 1969). The claimed 1969 is contradicted by the Peraza page. Skye is a United States-based label.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

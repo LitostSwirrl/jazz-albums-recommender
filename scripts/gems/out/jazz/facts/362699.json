@@ -1,0 +1,40 @@
+{
+  "master_id": 362699,
+  "artist": "Jeremy Steig",
+  "title": "Wayfaring Stranger",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1971,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is an album by American flautist Jeremy Steig released on Blue Note in 1971.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayfaring_Stranger_(Jeremy_Steig_album)",
+      "quote": "is an album by American jazz flautist Jeremy Steig released on the Blue Note label in 1971."
+    },
+    {
+      "claim": "AllMusic's Thom Jurek said group improvisation is at a premium and the band moves East, West and toward Latin sounds.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayfaring_Stranger_(Jeremy_Steig_album)",
+      "quote": "the group improvisation is at a premium, they move East, West, and even toward Latin"
+    },
+    {
+      "claim": "Sam Brown played guitar on track 3.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayfaring_Stranger_(Jeremy_Steig_album)",
+      "quote": "Sam Brown − guitar (track 3)"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wayfaring_Stranger_(Jeremy_Steig_album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/519368",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Review quoted second-hand via Wikipedia. Quote 2 is truncated before an ellipsis in the source; checked as an exact substring.",
+  "pass": 1
+}

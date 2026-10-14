@@ -1,0 +1,20 @@
+{
+  "master_id": 1271176,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia: 'In 1967 El grito was released, an orchestral jazz suite with Lopez Ruiz as composer and arranger.'"},
+    {"index": 1, "result": "pass", "detail": "Wikipedia: between 1967 and 1970 musical director for CBS in Argentina."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia: both El grito and Bronca Buenos Aires were subsequently banned and pulled from the shelves."},
+    {"index": 3, "result": "pass", "detail": "Forced Exposure (Be With notes): after criticizing the Ongania dictatorship on a TV panel with Arturo Jauretche, Jauretche told him 'Now say it with music'."},
+    {"index": 4, "result": "pass", "detail": "Same notes: 'Five movements, to be heard as a whole, that end where they begin.'"},
+    {"index": 5, "result": "pass", "detail": "Same notes name Gustavo Bergalli (trumpet), Oscar Lopez Ruiz (guitar), Arturo Schneider (flute)."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Be With notes: 'Argentinian magic released on CBS in 1967'; Wikipedia ties CBS and the 1967 release to Argentina.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

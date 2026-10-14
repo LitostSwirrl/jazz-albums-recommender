@@ -1,0 +1,10 @@
+{"master_id": 548212, "facts": [
+{"index": 0, "result": "pass", "detail": "Artist site: Handling all the instruments on Ghost Town (guitars, 6-string banjo, bass, and loops)."},
+{"index": 1, "result": "pass", "detail": "Quote present on Wikipedia page."},
+{"index": 2, "result": "pass", "detail": "Artist site lists Lee Townsend producer, Christian Jones recording/mixing, Greg Calbi mastering, Year Released 2000."},
+{"index": 3, "result": "pass", "detail": "Compositions note on artist site names the four covers."},
+{"index": 4, "result": "pass", "detail": "Quote present on artist site (Guitar Player review excerpt)."},
+{"index": 5, "result": "pass", "detail": "Rick Anderson mood quote on Wikipedia."}],
+"fields": {"origin_country": "confirmed", "original_year": "confirmed", "original_label": "confirmed"},
+"field_details": "Wikipedia infobox March 7, 2000 (lead text says 1999, internally inconsistent); artist site 2000; Elektra Nonesuch / Nonesuch; O'Henry Sound, Burbank CA.",
+"same_album": true, "verdict": "pass", "pass": 2}

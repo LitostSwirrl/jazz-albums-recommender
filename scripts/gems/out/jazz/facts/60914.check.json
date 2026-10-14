@@ -1,0 +1,39 @@
+{
+  "master_id": 60914,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Force Exposure page (WebFetch 403; read with curl) says 'legendary 1965 debut'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Same page; Performers line matches."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Same page; 'Sings features seven ballads and a shocking version of ...'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Force Exposure: CD reissue 2009 of the 1965 album, label ESP-DISK. Wikipedia: American vocalist, Sings (ESP-Disk, 1965).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,19 @@
+{
+  "master_id": 2285125,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "London Jazz News: explores his ancestral musical legacy, styles from Africa and the African diaspora."},
+    {"index": 1, "result": "pass", "detail": "Page names Vernell Brown Jr. (piano), Corcoran Holt (bass), Ronald Bruner (drums), Rudy Bird (percussion) plus many guests."},
+    {"index": 2, "result": "pass", "detail": "Page: songs all by Garrett except a brief interpolation from Coltrane's A Love Supreme."},
+    {"index": 3, "result": "pass", "detail": "Page: Garrett puts down the saxophone for solo piano at the beginning and end of the title track."},
+    {"index": 4, "result": "pass", "detail": "Wikipedia: Ian Patterson of All About Jazz called it a highly enjoyable ride from start to finish."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia infobox: released August 27, 2021, Mack Avenue MAC 1180, studio New Jersey.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

@@ -1,0 +1,24 @@
+{
+  "master_id": 347547,
+  "artist": "Joe Jones",
+  "title": "My Fire! More Of The Psychedelic Soul Jazz Guitar Of Joe Jones",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1968,
+  "original_label": "Prestige",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "It is Joe Jones's second album, recorded in 1968 and released on Prestige.", "source_url": "https://en.wikipedia.org/wiki/My_Fire!", "quote": "is the second album by guitarist Joe Jones which was recorded in 1968 and released on the Prestige label."},
+    {"claim": "Wikipedia's discography for Boogaloo Joe Jones lists it as Prestige PR 7613, 1968.", "source_url": "https://en.wikipedia.org/wiki/Boogaloo_Joe_Jones", "quote": "My Fire! More of the Psychedelic Soul Jazz Guitar of Joe Jones (Prestige PR 7613, 1968;"},
+    {"claim": "One track is titled For Big Hal, with Harold Mabern named in the title.", "source_url": "https://en.wikipedia.org/wiki/My_Fire!", "quote": "For Big Hal (Harold Mabern)"},
+    {"claim": "Harold Mabern is the pianist.", "source_url": "https://www.discogs.com/release/2538875", "quote": "Harold Mabern (Piano)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/My_Fire!", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Boogaloo_Joe_Jones", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/2538875", "type": "discogs"}
+  ],
+  "notes": "Artist is Ivan 'Boogaloo' Joe Jones, guitarist. Wikipedia track list includes a cover of Light My Fire. Only Wikipedia as written source; thin.",
+  "pass": 1
+}

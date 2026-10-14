@@ -1,0 +1,44 @@
+{
+  "master_id": 446562,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Review by Don Lass, Asbury Park Press, 12/24/1965; quote 'she handled six of the seven tracks'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Jazz Tome personnel lists J.J. Johnson (as Hunt Peters); the review itself names 'Hunt Peters' without explaining the alias. Wikipedia credits J.J. Johnson."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Atlantic, recorded Feb 16 and March 18 1965 in NYC, released October 1965.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

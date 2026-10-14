@@ -1,0 +1,45 @@
+{
+  "master_id": 3468853,
+  "artist": "Yusef Lateef",
+  "title": "Atlantis Lullaby - The Concert From Avignon",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2024,
+  "original_label": "Elemental Music",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Jazz Journal describes a 1972 Avignon concert with soul-jazz, a wall-of-sound jam and extended standards.",
+      "source_url": "https://jazzjournal.co.uk/2024/05/26/yusef-lateef-atlantis-lullaby/",
+      "quote": "Reflecting the times, this 1972 concert from Avignon has the woodwind maverick playing soul-jazz, a wall of sound jam and extended standards"
+    },
+    {
+      "claim": "The discography line in Jazz Journal gives the quartet as Lateef, Kenny Barron, Bob Cunningham and Albert Heath, recorded in Avignon in July 1972.",
+      "source_url": "https://jazzjournal.co.uk/2024/05/26/yusef-lateef-atlantis-lullaby/",
+      "quote": "Kenny Barron (p); Bob Cunningham (b); Albert “Tootie” Heath (d, f). Avignon, July 1972."
+    },
+    {
+      "claim": "The double LP comes with a booklet of tributes from Sonny Rollins, Tia Fuller, Joe Lovano and James Carter.",
+      "source_url": "https://jazzjournal.co.uk/2024/05/26/yusef-lateef-atlantis-lullaby/",
+      "quote": "fitting and exclusive tributes by fellow luminaries Sonny Rollins, Tia Fuller, Joe Lovano and James Carter"
+    },
+    {
+      "claim": "Marc Mickelson notes that Kenny Barron wrote three of the seven tunes.",
+      "source_url": "https://www.theaudiobeat.com/music/yusef_lateef_atlantis_lullaby_lp.htm",
+      "quote": "Barron provides inspiration and direction throughout the set -- three of the seven tunes are his."
+    },
+    {
+      "claim": "On Lowland Lullaby, bassist Bob Cunningham and drummer Albert Heath, who puts down his sticks to play Indian flute, play a duet.",
+      "source_url": "https://www.theaudiobeat.com/music/yusef_lateef_atlantis_lullaby_lp.htm",
+      "quote": "a serene duet between bassist Bob Cunningham and drummer Albert \"Tootie\" Heath, who puts down his sticks and plays Indian flute"
+    }
+  ],
+  "sources": [
+    {"url": "https://jazzjournal.co.uk/2024/05/26/yusef-lateef-atlantis-lullaby/", "type": "press"},
+    {"url": "https://www.theaudiobeat.com/music/yusef_lateef_atlantis_lullaby_lp.htm", "type": "press"},
+    {"url": "https://www.discogs.com/release/30432365", "type": "discogs"}
+  ],
+  "notes": "Archival: concert recorded 19 July 1972 at Avignon (date from a search summary; Jazz Journal gives July 1972), first issued as a record in 2024 by Elemental Music (5990545 per Jazz Journal). Counted as original: a complete concert first released later. One review (Ink19) dates the concert to 1971, others to 1972.",
+  "pass": 1
+}

@@ -1,0 +1,25 @@
+{
+  "master_id": 527072,
+  "artist": "Jon Hassell",
+  "title": "Fascinoma",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1999,
+  "original_label": "Water Lily Acoustics",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Ry Cooder produced the album.", "source_url": "https://jonhassell.com/?p=178", "quote": "Produced by Ry Cooder"},
+    {"claim": "It came out on Water Lily Acoustics in 1999.", "source_url": "https://jonhassell.com/?p=178", "quote": "Water Lily Acoustics"},
+    {"claim": "Ry Cooder plays guitar and Joachim Cooder drums.", "source_url": "https://jonhassell.com/?p=178", "quote": "Ry Cooder—guitar"},
+    {"claim": "Bansuri player Ronu Majumdar is in the band.", "source_url": "https://jonhassell.com/?p=178", "quote": "Ronu Majumdar—bansuri"},
+    {"claim": "Hassell's liner note says the record is the first time in more than twenty years he had played someone else's song.", "source_url": "https://jonhassell.com/?p=178", "quote": "After twenty-some years of recordings and performances, this is the first time I’ve ever played someone else’s song."},
+    {"claim": "Jacky Terrasson plays piano.", "source_url": "https://www.discogs.com/release/980523", "quote": "Jacky Terrasson (Piano)"}
+  ],
+  "sources": [
+    {"url": "https://jonhassell.com/?p=178", "type": "other"},
+    {"url": "https://www.discogs.com/release/980523", "type": "discogs"}
+  ],
+  "notes": "Source is the artist's official site (discography page). No independent review fetched: NPR review page timed out twice and the search budget ran out. Wikipedia has no article for the album.",
+  "pass": 1
+}

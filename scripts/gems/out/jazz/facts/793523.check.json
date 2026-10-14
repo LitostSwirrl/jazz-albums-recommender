@@ -1,0 +1,34 @@
+{
+  "master_id": 793523,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "jazzdisco: Fantasy LP 9409, 1972; Wikipedia discography: Live at the Funky Quarters (Fantasy, 1972); shop listing: recorded live in 1972. No country stated; shop listing names no label. 'Captures its era' wording in fact 0 is only loosely supported, quote itself is present.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

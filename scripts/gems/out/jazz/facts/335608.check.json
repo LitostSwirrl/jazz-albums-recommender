@@ -1,0 +1,18 @@
+{
+  "master_id": 335608,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "ECM: double-album recorded in Dresden's Alter Schlachthof in October 2007; first-ever live set from the Garbarek Group."},
+    {"index": 1, "result": "pass", "detail": "Description says six years since his last album as a leader (the Background section on the same page says five years)."},
+    {"index": 2, "result": "pass", "detail": "'The band, now including Brazilian bassist Yuri Daniel'."},
+    {"index": 3, "result": "pass", "detail": "Exchanges with Manu Katche's drums called particularly exciting."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page gives release date 04.09.2009, ECM Records, ECM 2100/01; Garbarek's nationality not stated on this page.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

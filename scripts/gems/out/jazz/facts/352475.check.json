@@ -1,0 +1,39 @@
+{
+  "master_id": 352475,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Bandcamp page text matches."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Bandcamp text matches."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Bandcamp text matches."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Release date June 27, 2011."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Ross McHenry (Producer) is in the Discogs credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Bandcamp lists the band in Adelaide, Australia (the facts notes say Melbourne; city not relied on). Label Freestyle Records linked on the page; catalogue FSR091 mentioned. Release June 27, 2011.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

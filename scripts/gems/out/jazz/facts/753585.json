@@ -1,0 +1,59 @@
+{
+  "master_id": 753585,
+  "artist": "Brian Blade Fellowship",
+  "title": "Perceptual",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2000,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "Perceptual is the second studio album by the Brian Blade Fellowship.",
+      "source_url": "https://en.wikipedia.org/wiki/Perceptual_(album)",
+      "quote": "Perceptual is the second studio album"
+    },
+    {
+      "claim": "All About Jazz's C. Andrew Hovan (April 1, 2000) called it a dark and brooding journey and said those hoping for lengthy drum solos would have to look elsewhere.",
+      "source_url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "quote": "is still nonetheless a dark and brooding journey"
+    },
+    {
+      "claim": "Hovan wrote that Jon Cowherd's Reconciliation was directly influenced by the shootings in Paducah, Kentucky.",
+      "source_url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "quote": "being directly influenced by the shootings in Paducah, Kentucky"
+    },
+    {
+      "claim": "Guitarist Kurt Rosenwinkel was the one new addition to the group since the debut.",
+      "source_url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "quote": "The one new addition to this group since the last record is that of guitarist Kurt Rosenwinkel"
+    },
+    {
+      "claim": "Hovan heard Jan Garbarek-like Nordic strains and an ECM-like chamber quality in the suite Variations of a Bloodline.",
+      "source_url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "quote": "the Nordic strains of Jan Garbarek's musical personality"
+    },
+    {
+      "claim": "Hovan concluded it is a very likable and intoxicating brew in which no one musician dominates.",
+      "source_url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "quote": "Perceptual is a very likable and intoxicating brew"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.allaboutjazz.com/perceptual-brian-blade-blue-note-records-review-by-c-andrew-hovan.php",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Perceptual_(album)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/10875898",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Fact 5 quote contains a straight apostrophe in the fetched text. Search results also mention a Billboard review and a second AAJ review by Jim Santella that I did not fetch. Recording date (September 1999) came from a search summary, not quoted.",
+  "pass": 1
+}

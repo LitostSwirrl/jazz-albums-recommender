@@ -1,0 +1,45 @@
+{
+  "master_id": 522009,
+  "artist": "Curtis Fuller",
+  "title": "Bone & Bari",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1957,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It was recorded on August 4, 1957 and released on Blue Note early the following year.",
+      "source_url": "https://en.wikipedia.org/wiki/Bone_%26_Bari",
+      "quote": "recorded on August 4, 1957 and released on Blue Note early the following year."
+    },
+    {
+      "claim": "The quintet featured baritone saxophonist Tate Houston alongside Fuller's trombone.",
+      "source_url": "https://en.wikipedia.org/wiki/Bone_%26_Bari",
+      "quote": "The quintet features saxophonist Tate Houston"
+    },
+    {
+      "claim": "AllMusic's Lee Bloom wrote that the pairing of trombone and baritone sax is unusual and gives a thick, rotund front line sound.",
+      "source_url": "https://en.wikipedia.org/wiki/Bone_%26_Bari",
+      "quote": "The session is unique in its pairing of trombone with the baritone sax of Tate Houston. The resultant front line sound is thick and rotund."
+    },
+    {
+      "claim": "Rudy Van Gelder was recording and mastering engineer.",
+      "source_url": "https://en.wikipedia.org/wiki/Bone_%26_Bari",
+      "quote": "Rudy Van Gelder – recording engineer, mastering engineer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bone_%26_Bari",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/3366212",
+      "type": "discogs"
+    }
+  ],
+  "notes": "AllMusic review quoted second-hand via Wikipedia. Claim 4 limited to Van Gelder per quote; Lion producer and Feather liner notes appear in the same personnel list. Wikipedia says release early 1958; Discogs year 1957 is the recording year. original_year kept 1957 per Discogs master; actual release likely early 1958.",
+  "pass": 1
+}

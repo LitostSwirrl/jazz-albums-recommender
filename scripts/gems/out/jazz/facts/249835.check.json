@@ -1,0 +1,39 @@
+{
+  "master_id": 249835,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Record Collector quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Blogcritics quote on page."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Blogcritics quote on page."
+    },
+    {
+      "index": 3,
+      "result": "fail",
+      "detail": "Record Collector praises the fidelity and two continuous sets, but does not say the themes were later heard on Third and Fourth; it only says now-hallowed themes and motifs and uses Third/Fourth-era as an era label."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Quote on page."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Record Collector gives Reel Recordings (RR 014/015). No release year stated (reviews dated Dec 2009 and Feb 2010); no country.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

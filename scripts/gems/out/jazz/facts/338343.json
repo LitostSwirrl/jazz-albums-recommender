@@ -1,0 +1,24 @@
+{
+  "master_id": 338343,
+  "artist": "The Latin Jazz Quintet",
+  "title": "Latin Soul",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1965,
+  "original_label": "New Jazz",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Wikipedia's list of Van Gelder Studio sessions places the Latin Jazz Quintet's Latin Soul session on December 11, 1960 for New Jazz.", "source_url": "https://en.wikipedia.org/wiki/List_of_recording_sessions_at_Van_Gelder_Studio_in_1960s", "quote": "Latin Soul Latin Jazz Quintet New Jazz December 11, 1960"},
+    {"claim": "Wikipedia's Prestige catalogue lists it as number 8321, in the 8300 series of the New Jazz line.", "source_url": "https://en.wikipedia.org/wiki/Prestige_Records_discography", "quote": "8321 Latin Jazz Quintet Latin Soul"},
+    {"claim": "Juan Amalbert is credited as leader and conga player.", "source_url": "https://www.discogs.com/release/7124093", "quote": "Juan Amalbert (Leader, Congas)"},
+    {"claim": "Bobby Capers plays alto saxophone.", "source_url": "https://www.discogs.com/release/7124093", "quote": "Bobby Capers (Alto Saxophone)"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/List_of_recording_sessions_at_Van_Gelder_Studio_in_1960s", "type": "wikipedia"},
+    {"url": "https://en.wikipedia.org/wiki/Prestige_Records_discography", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/7124093", "type": "discogs"}
+  ],
+  "notes": "Recorded December 11, 1960 (Wikipedia Van Gelder session list), issued in the New Jazz series in 1965 per Discogs; no fetched source gives the release year, so 1965 rests on Discogs alone. Wikipedia has no article for the album or the band. Only Wikipedia list pages as written sources; no review text found.",
+  "pass": 1
+}

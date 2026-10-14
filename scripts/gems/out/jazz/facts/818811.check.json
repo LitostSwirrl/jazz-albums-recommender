@@ -1,0 +1,39 @@
+{
+  "master_id": 818811,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "ECM Reviews quote on page."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page says Lloyd was scheduled at the Blue Note on 11 Sept 2001 and the concert was postponed."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "ECM page quote, credited to Duncan Heining, Jazzwise."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "ECM page: 22.10.2002."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "ECM page: original release 22.10.2002, ECM (Germany).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

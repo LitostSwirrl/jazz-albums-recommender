@@ -1,0 +1,20 @@
+{
+  "master_id": 1347859,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Challenge Records: '10 February 1961, the Concertgebouw, Amsterdam'; Norman Granz introduced the musicians."},
+    {"index": 1, "result": "pass", "detail": "Challenge Records: after a memorable performance in Berlin a year earlier, singing to a packed concert hall."},
+    {"index": 2, "result": "pass", "detail": "American Blues Scene: 'Her backing band was the Lou Levy Quartet.'"},
+    {"index": 3, "result": "pass", "detail": "American Blues Scene: recording was on the verge of extinction before being discovered and restored."},
+    {"index": 4, "result": "pass", "detail": "American Blues Scene: show starts with Won't You Please Let Me In, piano and guitar solos from Lou Levy and Herb Ellis."},
+    {"index": 5, "result": "pass", "detail": "MusicWeb International: 'This is the fifth release in this series' (Fondamenta/Devialet The Lost Recordings)."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Challenge Records: Fondamenta FON 1704027, release date 03 November 2017. Recorded in Amsterdam; no page states a US origin.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 6
+}

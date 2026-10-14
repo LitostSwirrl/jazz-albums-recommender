@@ -1,0 +1,18 @@
+{
+  "master_id": 1128755,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Wikipedia lead: album by American violinist and composer Michael White, performances recorded in 1974, released on Impulse!."},
+    {"index": 1, "result": "pass", "detail": "Wikipedia infobox: Recorded January 16, 17 & 18, 1974, Wally Heider, San Francisco."},
+    {"index": 2, "result": "pass", "detail": "Wikipedia personnel: Clifford Coulter - piano, electric piano, organ."},
+    {"index": 3, "result": "pass", "detail": "Wikipedia personnel: Michael White - electric violin; Marti McCall - lead vocals, backing vocals."}
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American violinist, released 1974, Impulse! AS 9268.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 4
+}

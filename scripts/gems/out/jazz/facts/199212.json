@@ -1,0 +1,23 @@
+{
+  "master_id": 199212,
+  "artist": "Paul Bley",
+  "title": "Mr. Joy",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 1968,
+  "original_label": "Limelight",
+  "is_original_album": true,
+  "facts": [
+    {"claim": "Led by pianist Paul Bley, the album was recorded partly in the studio and partly in concert in Seattle in 1968 and came out on Limelight.", "source_url": "https://en.wikipedia.org/wiki/Mr._Joy", "quote": "Mr. Joy is an album led by jazz pianist Paul Bley recorded in the studio and in concert in Seattle in 1968 and released on the Limelight label."},
+    {"claim": "The trio is Bley on piano, Gary Peacock on bass and Billy Elgart (Bill Elgart on Discogs) on drums.", "source_url": "https://en.wikipedia.org/wiki/Mr._Joy", "quote": "Paul Bley - piano Gary Peacock - bass Billy Elgart - drums"},
+    {"claim": "AllMusic's reviewer said of this recording that the shorter performances have proven to be like mother of pearl found on the beach.", "source_url": "https://en.wikipedia.org/wiki/Mr._Joy", "quote": "the more concise performances have proven to be like mother of pearl found on the beach"},
+    {"claim": "Steven G. Campf is credited as stage manager and concert producer.", "source_url": "https://www.discogs.com/release/977181", "quote": "Steven G. Campf (Stage Manager [Concert Produced By])"}
+  ],
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/Mr._Joy", "type": "wikipedia"},
+    {"url": "https://www.discogs.com/release/977181", "type": "discogs"}
+  ],
+  "notes": "Wikipedia infobox gives recording dates May 10-12, 1968 at Audio Recording Inc. and the University of Washington, both Seattle (infobox text not usable as an exact quote). Bley is Canadian-born, US-based. Wikipedia spells the drummer Billy Elgart; Discogs says Bill Elgart.",
+  "pass": 1
+}

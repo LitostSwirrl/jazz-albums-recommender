@@ -1,0 +1,20 @@
+{
+  "master_id": 3284494,
+  "facts": [
+    {"index": 0, "result": "pass", "detail": "Blue Note article: Blue Note Records debut; first album in more than a decade; small group, acoustic jazz and classic standards."},
+    {"index": 1, "result": "pass", "detail": "Botti quote matches."},
+    {"index": 2, "result": "pass", "detail": "Produced by David Foster, who contributed the piano intro to Danny Boy."},
+    {"index": 3, "result": "pass", "detail": "Eigsti piano, Moses bass, Pollack keys, Lefkowitz-Brown sax, Colaiuta drums rounds out the core band."},
+    {"index": 4, "result": "pass", "detail": "Joshua Bell on My Funny Valentine; Gilad Hekselman on Bewitched, Bothered and Bewildered."},
+    {"index": 5, "result": "pass", "detail": "Names Kind of Blue, Coltrane and Hartman, and Metheny/Haden Beyond the Missouri Sky as models for his lifestyle music."}
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "confirmed"
+  },
+  "field_details": "Page gives no country and no explicit release year (article dated October 20, 2023). Label: Blue Note Records.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

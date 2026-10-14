@@ -1,0 +1,50 @@
+{
+  "master_id": 3242893,
+  "artist": "Joshua Redman Featuring Gabrielle Cavassa",
+  "title": "Where Are We",
+  "status": "ok",
+  "reject_reason": null,
+  "origin_country": "US",
+  "original_year": 2023,
+  "original_label": "Blue Note",
+  "is_original_album": true,
+  "facts": [
+    {
+      "claim": "It is his first studio album for Blue Note and the 16th release as a leader overall.",
+      "source_url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "quote": "This is his first studio album for Blue Note label and the 16th release as a leader overall."
+    },
+    {
+      "claim": "It is his first album to feature vocal parts, recorded with vocalist Gabrielle Cavassa.",
+      "source_url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "quote": "This is also his first album to feature vocal parts."
+    },
+    {
+      "claim": "Forbes' Steve Baltin said Cavassa takes the vocal lead throughout the collection.",
+      "source_url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "quote": "as rising star Gabrielle Cavassa takes the vocal lead throughout the collection."
+    },
+    {
+      "claim": "Financial Times' Mike Hobart said the theme is both the joy of gathering and the angst of people being unjustly separated.",
+      "source_url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "quote": "the joy of gathering and the angst suffered when people are unjustly separated."
+    },
+    {
+      "claim": "Nicholas Payton plays trumpet on the album.",
+      "source_url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "quote": "Nicholas Payton – trumpet"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Where_Are_We",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.discogs.com/release/28270624",
+      "type": "discogs"
+    }
+  ],
+  "notes": "Reviews quoted second-hand via Wikipedia (Forbes, Financial Times not fetched directly). Claim 5 quote supports Payton only; other guests are in the same personnel list.",
+  "pass": 1
+}

@@ -1,0 +1,34 @@
+{
+  "master_id": 414464,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page notes track-list dates internally inconsistent (refers to a track 8); recording dates January 31 and February 1, 1967 in NYC confirmed."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: American saxophonist Phil Woods, Impulse!, 1967, recorded NYC, producer Bob Thiele.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

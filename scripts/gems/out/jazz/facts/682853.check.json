@@ -1,0 +1,39 @@
+{
+  "master_id": 682853,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia says born in Chagni, Ethiopia; Kenya then San Francisco about 1998."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Wikipedia: critical success internationally, controversy at home, for the 2001 album."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Quote on page."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Matches Discogs credits: Herbie Hancock, Keyboards."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Matches Discogs credits: Pharoah Sanders, Saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Wikipedia gives 2001 for the album. It names Palm Pictures only as the owner who noticed her and later label of Gold and Wax; the page does not state the label of Gigi or the album country. Shortlist lists Palm Pictures, US.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

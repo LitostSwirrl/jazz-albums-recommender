@@ -1,0 +1,29 @@
+{
+  "master_id": 476592,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Matches shortlist credits: Boney James alto saxophone."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Boney James page: American saxophonist; collaboration albums table lists 2000 Shake It Up (with Rick Braun), Warner Bros.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}
