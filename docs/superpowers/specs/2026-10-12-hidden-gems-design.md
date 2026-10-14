@@ -31,7 +31,7 @@ it does not fork any of these.
 | Shared part | Fatback contract | Smack Cats use |
 |---|---|---|
 | Pipeline | `scripts/gems/` (harvest → score → Spotify check → shortlist → verify → write → covers), HTTP through `scripts/recs/common.py` cache | Same stages, run with a site parameter; jazz label list and jazz-only sources added |
-| Gem definition | Owners summed across all pressings below a cutoff calibrated on the site's canon (≤ 10% of canon under it); rating ≥ 4.2 from ≥ 15 votes; direct Spotify TW link; single-artist, no compilations/best-ofs; not in catalog | Same, cutoff calibrated on the 1000 jazz canon albums; plus Discogs genre Jazz and not owned (Spotify library) |
+| Gem definition | Owners summed across all pressings below a cutoff calibrated on the site's canon (≤ 10% of canon under it); rating ≥ 4.2 from ≥ 15 votes; direct Spotify TW link; single-artist, no compilations/best-ofs; not in catalog | Same, except the owner cutoff is fixed at 1,000 (Joseph, 2026-10-14: calibrating on the 1000 jazz canon albums gave 122, below the 500 floor); plus Discogs genre Jazz and not owned (Spotify library) |
 | Data model | `tier: "pick" \| "anchor"` on every album; picks carry optional `anchors: [{ id, note }]` | Canon = `anchor`, gems = `pick`; anchors only where a sourced connection to a canon album exists |
 | Verification | Each pick: Discogs release URL + ≥ 1 written source; second independent pass re-checks | Same |
 | Page flag | `referencePages` gates Eras, Era, Timeline, Artists, Artist routes, nav links, and artist links (artist name becomes plain text) | Jazz flips to `false` |
@@ -80,8 +80,9 @@ cap: at most 3 picks per leader artist.
 ## Success criteria
 
 1. ≥ 200 picks from ≥ 80 distinct leader artists, no artist above 3.
-2. Owner cutoff calibrated so ≤ 10% of the 1000 canon albums fall under it; cutoff and the
-   calibration counts logged in progress.md.
+2. Owner cutoff fixed at 1,000 (amended 2026-10-14; the ≤ 10%-of-canon calibration gave 122,
+   below the 500 floor); the canon owner distribution and the share of canon under 1,000 logged
+   in progress.md.
 3. Zero singles, EPs, compilations, or non-Jazz-genre masters among picks (automated check).
 4. Every pick: direct Spotify album link resolving in the TW market, Discogs release URL, ≥ 1
    written source, cover entry. Validator enforces it.
