@@ -6,13 +6,13 @@ import { siteConfig } from '@site/config';
 const [brandLead, ...brandRest] = siteConfig.name.split(' ');
 
 const NAV_LINKS = [
-  { to: '/', label: 'Home' },
-  { to: '/artists', label: 'Artists' },
-  { to: '/albums', label: 'Albums' },
-  { to: '/paths', label: 'Paths' },
-  { to: '/eras', label: 'Eras' },
-  { to: '/timeline', label: 'Timeline' },
-];
+  { to: '/', label: 'Home', reference: false },
+  { to: '/artists', label: 'Artists', reference: true },
+  { to: '/albums', label: 'Albums', reference: false },
+  { to: '/paths', label: 'Paths', reference: false },
+  { to: '/eras', label: 'Eras', reference: true },
+  { to: '/timeline', label: 'Timeline', reference: true },
+].filter((link) => siteConfig.features.referencePages || !link.reference);
 
 const EXPLORE_LINKS = [
   {

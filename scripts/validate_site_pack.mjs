@@ -72,7 +72,7 @@ if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
       failed = true;
     }
     if (a.tier !== 'pick') continue;
-    for (const f of ['spotifyUrl', 'country'])
+    for (const f of ['spotifyUrl', 'country', 'region'])
       if (!a[f]) {
         console.error(`albums.json (${a.id}): pick missing ${f}`);
         failed = true;
@@ -83,6 +83,22 @@ if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
         failed = true;
       }
   }
+
+  const pickIds = new Set(albums.filter(a => a.tier === 'pick').map(a => a.id));
+  for (const path of parsed['paths.json']?.paths ?? []) {
+    const [first, ...rest] = path.albumIds;
+    if (!anchorIds.has(first) || rest.some(id => !pickIds.has(id))) {
+      console.error(`paths.json (${path.id}): must start from an anchor and continue with picks`);
+      failed = true;
+    }
+  }
+  const recs = load('recommendations.json');
+  for (const shelf of recs?.shelves ?? [])
+    for (const id of shelf.items)
+      if (!pickIds.has(recs.albums[id]?.catalogId)) {
+        console.error(`recommendations.json (${shelf.id}): ${id} is not a pick`);
+        failed = true;
+      }
 }
 
 process.exit(failed ? 1 : 0);

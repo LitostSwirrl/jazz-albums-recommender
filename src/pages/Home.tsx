@@ -9,12 +9,12 @@ import { TodaysPick } from '../components/home/TodaysPick';
 import { RandomAlbumPicker } from '../components/home/RandomAlbumPicker';
 import { LazySection } from '../components/home/LazySection';
 import { seededPick, DAY_SEED } from '../utils/random';
-import { getDailyPicks } from '../utils/discovery';
+import { getDailyPicks, listedAlbums } from '../utils/discovery';
 import { usePreloadImages } from '../hooks/usePreloadImages';
 import type { Era, Album } from '../types';
 
 const eras = erasData as Era[];
-const albums = albumsData as Album[];
+const albums = listedAlbums(albumsData as Album[]);
 
 // Own chunk: DiscoverSection is the sole importer of the ~300KB
 // recommendations JSON, which must stay out of the initial bundle.

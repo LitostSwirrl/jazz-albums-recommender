@@ -1,0 +1,58 @@
+[
+  {
+    "id": "west-africa",
+    "title": "West Africa, 1973–1986",
+    "blurb": "Records from Nigeria, Ghana and the Ivory Coast: Blo's Afrobeat-meets-rock debut, highlife fused with funk and soul, and Nigerian disco on Afrodisia and Polydor Nigeria.",
+    "type": "region",
+    "items": ["chapter-one", "moving-world", "simigwa", "how-do-you-feel", "wake-up-your-mind", "one-understanding", "african-dances", "tomorrow", "eboni-band", "give-me-a-chance", "cosmic-sounds", "sabi", "i-want-to-feel-your-love", "friday-night", "you-are-mine"]
+  },
+  {
+    "id": "brazil",
+    "title": "Brazil, 1969–2019",
+    "blurb": "From Dom Salvador's 1969 turn toward American funk and soul, through the Black Rio movement, to Marcos Valle's 2019 record for Far Out.",
+    "type": "region",
+    "items": ["dom-salvador", "b-r-3", "trio-mocoto", "lugar-comum", "meu-balanco", "cuban-soul-18-kilates", "gerson-king-combo", "gafieira-universal", "saci-perere", "copacabana-sadia", "da-lata", "fenix", "sempre"]
+  },
+  {
+    "id": "american-jazz-funk",
+    "title": "American Jazz-Funk, 1968–1977",
+    "blurb": "Sessions at Van Gelder's and Fantasy's studios, Groove Merchant and Prestige dates, a Houston high-school stage band, and Roy Porter's private press.",
+    "type": "sound",
+    "items": ["elegant-soul", "right-on-brother", "fire-eater", "the-real-thing", "jessica", "re-creation-of-the-gods", "zero-point", "inner-crisis", "leaving-this-planet", "simba", "windows-of-the-mind", "country-fried-chicken", "reachin", "brighter-days"]
+  },
+  {
+    "id": "library-and-film",
+    "title": "Library and Film Scores",
+    "blurb": "Music made for libraries, films and television: KPM, De Wolfe and Sonoton library sessions, Italian scores by Umiliani, Cipriani, Micalizzi and Sorgini, and Roy Budd's The Stone Killer.",
+    "type": "sound",
+    "items": ["jungle-obssession", "la-ragazza-fuoristrada", "here-and-now-vol-2", "il-corpo-colonna-sonora-del-film", "zoo-folle", "chi-sei-colonna-sonora-originale-del-film", "synthesizer-and-percussion", "the-stone-killer-l-assassino-di-pietra", "a-virgem-de-saint-tropez-trilha-sonora-do-filme", "hard-hitter", "mark-il-poliziotto-colonna-sonora-originale-del-film", "concorde-affaire-79-original-soundtrack-music-of-the-film", "interstellar-fantasy"]
+  },
+  {
+    "id": "japan",
+    "title": "Japan, 1970–1985",
+    "blurb": "Japanese jazz-funk and fusion from 1970 on, then the 1980s: Minako Yoshida's lady soul, EP-4's cold new-wave funk, and an electro record a high-school teacher made and distributed himself.",
+    "type": "region",
+    "items": ["sounds-of-sound-l-t-d", "back-to-rhythm", "high-flying", "push", "on-the-move", "super-flight", "monochrome", "light-n-up", "relief-72-hours", "lingua-franca-1", "thanatos-of-funk"]
+  },
+  {
+    "id": "latin-funk",
+    "title": "Latin Funk",
+    "blurb": "Afro-Cuban jazz-funk on Cuba's Areito, Peruvian funk-rock, Argentine psychedelic funk, New York boogaloo, and Quantic's sessions in Cali.",
+    "type": "region",
+    "items": ["i-like-it-like-that-a-mi-me-gusta-asi", "black-sugar", "yaina", "afro-progresivo", "grupo-irakere", "afro-indio", "super-son", "tropidelico", "tradition-in-transition"]
+  },
+  {
+    "id": "european-jazz-funk",
+    "title": "European Jazz-Funk, 1965–1978",
+    "blurb": "A Polish radio orchestra, MPS and BASF sessions, a Turkish orchestra whose tracks went into comedy films, and a Finnish album the London acid jazz scene found in the 1990s.",
+    "type": "region",
+    "items": ["happy-girl", "sunbirds", "wide-open", "string-beat", "candy-girl", "the-poet", "diskomatik-katibim"]
+  },
+  {
+    "id": "since-2015",
+    "title": "Cut Since 2015",
+    "blurb": "Bands recording now, from an organ trio cut straight to tape in three days to Cymande's first album since 1974.",
+    "type": "era",
+    "items": ["crush", "dog", "artifacts", "the-shakedown", "decade", "aldorande", "soul-supreme", "resonate", "man-from-the-future", "aspects", "panama-77", "in-green-we-dream", "renascence"]
+  }
+]

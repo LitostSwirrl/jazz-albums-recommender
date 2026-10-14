@@ -32,7 +32,7 @@ def role(roles: list[str]) -> str | None:
     text = re.sub(r"\s*\[.*?\]", "", kept[0]).split(",")[0].strip()
     return (
         text.lower()
-        if text not in {"Producer", "Arranged By", "Conductor"}
+        if text not in {"Producer", "Arranged By", "Conductor", "Programmed By"}
         else text.lower().replace(" by", "")
     )
 
@@ -46,8 +46,12 @@ def phrase(role: str, here: bool) -> str:
         return "leads this record" if here else "leads"
     if role in CREDITED:
         return f"is credited here as {CREDITED[role]}" if here else f"is credited as {CREDITED[role]} on"
-    if role == "featuring":
+    if role in {"featuring", "guest"}:
         return f"guests {where}"
+    if role == "band":
+        return f"plays in the band {where}"
+    if role == "programmed":
+        return f"is credited with programming {where}"
     if "vocal" in role:
         return f"sings {where}"
     return f"plays {role} {where}"

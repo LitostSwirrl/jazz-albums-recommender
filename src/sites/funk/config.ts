@@ -3,11 +3,11 @@ import type { SiteConfig } from '../../types/site';
 export const siteConfig: SiteConfig = {
   id: 'funk',
   name: 'Fatback',
-  tagline: 'An Instrumental Funk & Soul Guide',
+  tagline: 'Funk & Soul Records Worth Finding',
   url: 'https://fatback-funk.web.app',
   sisterSite: { name: 'Smack Cats', url: 'https://smack-cats-jazz.web.app' },
   seoDescription:
-    'A curated guide to instrumental funk and soul — from soul-jazz roots to the new pocket. Built for the groove, safe for the party.',
+    '130 lesser-known funk and soul records from 22 countries, each with a sourced note, a tracklist and a Spotify link.',
   themeColor: '#1c1410',
   loadingTextColor: '#b39a7e',
   fontsHref:
@@ -16,13 +16,14 @@ export const siteConfig: SiteConfig = {
     '#5c3a21', '#7a4a24', '#985a26', '#b56d28',
     '#c98634', '#d9a04a', '#c2762f', '#8a5527',
   ],
-  features: { connections: false, historicalEvents: false, discover: true },
+  features: { connections: false, historicalEvents: false, discover: true, referencePages: false },
   analyticsWebsiteId: '',
   copy: {
-    homeTitle: 'Your Funk Library',
-    homeDescription: 'Instrumental funk and soul, from soul-jazz roots to the new pocket.',
-    albumsPageTitle: 'Essential Funk Albums',
-    albumsDescriptionSuffix: 'funk and soul albums across 6 eras.',
+    homeTitle: 'Funk Records Worth Finding',
+    homeDescription: '130 lesser-known funk and soul records from 22 countries.',
+    albumsPageTitle: 'Funk & Soul Picks',
+    albumsHeading: 'The Picks',
+    albumsDescriptionSuffix: 'lesser-known funk and soul records from 22 countries.',
     artistsPageTitle: 'Funk Artists',
     artistsDescriptionSuffix: 'funk and soul artists across all eras.',
     erasPageTitle: 'Funk Eras',
@@ -59,7 +60,7 @@ export const siteConfig: SiteConfig = {
       'How funk and soul ran alongside civil rights, city politics, the record business, and the studio technology that changed how records got made.',
     eventConnectionLabel: 'Funk Connection',
     pathsDescription:
-      'Opinionated listening routes through funk and soul, built for players: the pocket, the organ trios, the horn arrangements, and where to start tonight.',
+      'Listening routes that start from a well-known album and follow shared players, studios and labels to lesser-known records.',
     influenceDescription:
       'Trace influence paths between funk and soul musicians. Discover how bands and rhythm sections shaped each other across generations.',
     noPathNote: 'They may be from unrelated funk traditions.',

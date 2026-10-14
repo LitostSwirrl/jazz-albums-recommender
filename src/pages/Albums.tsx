@@ -7,10 +7,11 @@ import { AlbumCover } from '../components/AlbumCover';
 import { SEO } from '../components/SEO';
 import { Pagination } from '../components/Pagination';
 import { normalizeSearchStr, eraShortName } from '../utils/strings';
+import { listedAlbums } from '../utils/discovery';
 import { track } from '../utils/analytics';
 import type { Album, Era } from '../types';
 
-const albums = albumsData as Album[];
+const albums = listedAlbums(albumsData as Album[]);
 const eras = erasData as Era[];
 
 const ALBUMS_PER_PAGE = 36;
@@ -62,6 +63,9 @@ export function Albums() {
   const [selectedLabel, setSelectedLabel] = useState<string | null>(
     searchParams.get('label')
   );
+  const [selectedRegion, setSelectedRegion] = useState<string | null>(
+    searchParams.get('region')
+  );
   const sortParam = searchParams.get('sort');
   const [sortBy, setSortBy] = useState<SortOption>(
     isValidSortOption(sortParam) ? sortParam : 'year-asc'
@@ -83,6 +87,16 @@ export function Albums() {
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1])
       .map(([genre]) => genre);
+  }, []);
+
+  const regionsByFrequency = useMemo(() => {
+    const counts = new Map<string, number>();
+    albums.forEach((album) => {
+      if (album.region) counts.set(album.region, (counts.get(album.region) ?? 0) + 1);
+    });
+    return Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1])
+      .map(([region]) => region);
   }, []);
 
   // Labels sorted by frequency
@@ -140,6 +154,10 @@ export function Albums() {
       );
     }
 
+    if (selectedRegion) {
+      result = result.filter((album) => album.region === selectedRegion);
+    }
+
     if (selectedEra) {
       result = result.filter((album) => album.era === selectedEra);
     }
@@ -151,7 +169,7 @@ export function Albums() {
     }
 
     return sortAlbums(result, sortBy);
-  }, [searchQuery, selectedGenre, selectedEra, selectedLabel, sortBy]);
+  }, [searchQuery, selectedGenre, selectedRegion, selectedEra, selectedLabel, sortBy]);
 
   // Pagination
   const totalPages = Math.max(1, Math.ceil(filteredAlbums.length / ALBUMS_PER_PAGE));
@@ -194,12 +212,13 @@ export function Albums() {
     setSelectedGenre(null);
     setSelectedEra(null);
     setSelectedLabel(null);
+    setSelectedRegion(null);
     setSortBy('year-asc');
     setCurrentPage(1);
     setSearchParams({});
   };
 
-  const hasActiveFilters = !!(searchQuery || selectedGenre || selectedEra || selectedLabel);
+  const hasActiveFilters = !!(searchQuery || selectedGenre || selectedRegion || selectedEra || selectedLabel);
 
   return (
     <div ref={topRef} className="max-w-6xl mx-auto px-4 py-12 page-enter">
@@ -209,7 +228,7 @@ export function Albums() {
       />
 
       <div className="mb-8">
-        <h1 className="text-4xl font-bold mb-2 font-display text-charcoal">Essential Albums</h1>
+        <h1 className="text-4xl font-bold mb-2 font-display text-charcoal">{siteConfig.copy.albumsHeading}</h1>
         {hasActiveFilters && (
           <p className="text-warm-gray">
             {filteredAlbums.length} albums matching your filters
@@ -273,6 +292,31 @@ export function Albums() {
           ))}
         </select>
       </div>
+
+      {regionsByFrequency.length > 0 && (
+        <div className="mb-4">
+          <h3 className="text-sm font-semibold text-warm-gray mb-2">Filter by Region</h3>
+          <div className="flex flex-wrap gap-2">
+            {regionsByFrequency.map((region) => (
+              <button
+                key={region}
+                onClick={() => {
+                  const next = selectedRegion === region ? null : region;
+                  setSelectedRegion(next);
+                  updateFilter('region', next);
+                }}
+                className={`px-3 py-1.5 text-sm rounded-full border transition-all ${
+                  selectedRegion === region
+                    ? 'bg-charcoal border-charcoal text-cream font-medium'
+                    : 'border-border text-warm-gray hover:border-charcoal hover:text-charcoal'
+                }`}
+              >
+                {region}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Era Filter */}
       <div className="mb-4">
@@ -372,6 +416,11 @@ export function Albums() {
           {searchQuery && (
             <span className="px-2 py-1 text-xs rounded-full bg-border-light text-charcoal">
               &ldquo;{searchQuery}&rdquo;
+            </span>
+          )}
+          {selectedRegion && (
+            <span className="px-2 py-1 text-xs rounded-full bg-charcoal/10 text-charcoal">
+              {selectedRegion}
             </span>
           )}
           {selectedEra && (

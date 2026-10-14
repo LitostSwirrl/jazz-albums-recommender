@@ -10,13 +10,16 @@ import { HistoricalEventCard } from '../components/context/HistoricalEventCard';
 import { SpotifyIcon, AppleMusicIcon, YouTubeMusicIcon, YouTubeIcon } from '../components/icons';
 import { SEO } from '../components/SEO';
 import { getEventsForAlbum } from '../utils/historicalContext';
-import { isForwardLooking } from '../utils/discovery';
+import { isForwardLooking, listedAlbums } from '../utils/discovery';
 import { track } from '../utils/analytics';
-import type { Album as AlbumType, AlbumDetail, Artist, Era } from '../types';
+import type { Album as AlbumType, AlbumDetail, AnchorLink, Artist, Era } from '../types';
 import { eraShortName } from '../utils/strings';
 import { siteConfig } from '@site/config';
 
 const albums = albumsData as AlbumType[];
+const albumById = new Map(albums.map((a) => [a.id, a]));
+const relatedPool = listedAlbums(albums);
+const { referencePages } = siteConfig.features;
 const albumsDetail = albumsDetailData as Record<string, AlbumDetail>;
 const artists = artistsData as Artist[];
 const eras = erasData as Era[];
@@ -69,13 +72,17 @@ export function Album() {
           <h1 className="text-4xl md:text-5xl font-display text-charcoal uppercase tracking-wide mb-2">
             {album.title}
           </h1>
-          <Link
-            to={`/artist/${album.artistId}`}
-            onClick={() => track('artist_click', { artist_id: album.artistId, source: 'album_page' })}
-            className="text-2xl text-coral font-heading hover:text-coral/80 transition-colors"
-          >
-            {album.artist}
-          </Link>
+          {referencePages ? (
+            <Link
+              to={`/artist/${album.artistId}`}
+              onClick={() => track('artist_click', { artist_id: album.artistId, source: 'album_page' })}
+              className="text-2xl text-coral font-heading hover:text-coral/80 transition-colors"
+            >
+              {album.artist}
+            </Link>
+          ) : (
+            <p className="text-2xl text-coral font-heading">{album.artist}</p>
+          )}
 
           <div className="flex flex-wrap items-center gap-4 mt-4 font-mono text-warm-gray">
             {album.year ? (
@@ -99,7 +106,7 @@ export function Album() {
             {/* Era badge */}
             {era && (
               <Link
-                to={`/era/${era.id}`}
+                to={referencePages ? `/era/${era.id}` : `/albums?era=${era.id}`}
                 onClick={() => track('era_click', { era_id: era.id })}
                 className="inline-flex items-center gap-2 px-3 py-1.5 rounded border-l-4 bg-surface border border-border hover:opacity-80 transition-opacity self-start"
                 style={{ borderLeftColor: era.color }}
@@ -298,8 +305,10 @@ export function Album() {
         </section>
       )}
 
+      <IfYouKnow anchors={album.anchors ?? []} />
+
       {/* Artist info */}
-      {artist && (
+      {artist && referencePages && (
         <section className="mb-12 p-6 rounded-lg bg-surface border border-border shadow-card">
           <h2 className="text-xl font-heading text-charcoal mb-4">About the Artist</h2>
           <Link
@@ -325,9 +334,47 @@ export function Album() {
       {/* Related Albums */}
       <section>
         <h2 className="text-2xl font-heading text-charcoal mb-6">Discover More</h2>
-        <RelatedAlbums currentAlbum={album} allAlbums={albums} allArtists={artists} />
+        <RelatedAlbums currentAlbum={album} allAlbums={relatedPool} allArtists={artists} />
       </section>
     </div>
+  );
+}
+
+function IfYouKnow({ anchors }: { anchors: AnchorLink[] }) {
+  const rows = anchors
+    .map((link) => ({ link, anchor: albumById.get(link.id) }))
+    .filter((row): row is { link: AnchorLink; anchor: AlbumType } => Boolean(row.anchor));
+
+  if (rows.length === 0) return null;
+
+  return (
+    <section className="mb-12">
+      <h2 className="text-2xl font-heading text-charcoal mb-4">If You Know</h2>
+      <ul className="space-y-3">
+        {rows.map(({ link, anchor }) => (
+          <li key={anchor.id}>
+            <Link
+              to={`/album/${anchor.id}`}
+              onClick={() => track('album_click', { album_id: anchor.id, source: 'if_you_know' })}
+              className="group flex gap-4 p-4 rounded-lg bg-surface border border-border hover:border-coral/40 hover:shadow-card-hover transition-all"
+            >
+              <div className="flex-shrink-0 w-20 h-20 rounded-sm overflow-hidden">
+                <AlbumCover coverUrl={anchor.coverUrl} title={anchor.title} size="sm" pixelWidth={160} />
+              </div>
+              <div className="min-w-0">
+                <h3 className="font-semibold text-charcoal group-hover:text-coral transition-colors">
+                  {anchor.title}
+                </h3>
+                <p className="text-sm text-warm-gray mb-1.5">
+                  {anchor.artist} &middot; {anchor.year}
+                </p>
+                <p className="text-sm text-charcoal/80 leading-relaxed">{link.note}</p>
+              </div>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

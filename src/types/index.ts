@@ -82,6 +82,7 @@ export interface Album {
   youtubeUrl?: string;
   tier?: 'pick' | 'anchor';
   country?: string;
+  region?: string;
   anchors?: AnchorLink[];
   discogsMasterId?: number;
 }

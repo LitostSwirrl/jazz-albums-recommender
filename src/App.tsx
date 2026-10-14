@@ -37,16 +37,20 @@ function App() {
           <Routes>
             <Route element={<Layout />}>
               <Route path="/" element={<Home />} />
-              <Route path="/eras" element={<Eras />} />
-              <Route path="/era/:id" element={<Era />} />
-              <Route path="/artists" element={<Artists />} />
-              <Route path="/artist/:id" element={<Artist />} />
+              {siteConfig.features.referencePages && (
+                <>
+                  <Route path="/eras" element={<Eras />} />
+                  <Route path="/era/:id" element={<Era />} />
+                  <Route path="/artists" element={<Artists />} />
+                  <Route path="/artist/:id" element={<Artist />} />
+                  <Route path="/timeline" element={<Timeline />} />
+                </>
+              )}
               <Route path="/albums" element={<Albums />} />
               <Route path="/album/:id" element={<Album />} />
               <Route path="/discover" element={<Navigate to="/" replace />} />
               <Route path="/paths" element={<Paths />} />
               <Route path="/path/:id" element={<Path />} />
-              <Route path="/timeline" element={<Timeline />} />
               {siteConfig.features.connections && (
                 <Route path="/influence" element={<InfluenceGraph />} />
               )}

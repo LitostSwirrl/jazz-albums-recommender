@@ -20,6 +20,8 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import quote_plus
 
+from scripts.gems.report import ALIAS
+from scripts.gems.shortlist import region_of
 from scripts.recs import common
 
 HERE = Path(__file__).resolve().parent
@@ -37,6 +39,8 @@ COUNTRY = {
     "USA": "United States",
     "UK": "United Kingdom",
     "England": "United Kingdom", "West Germany": "Germany", "Germany (band); recorded and released in New York": "Germany"}
+
+REGION_LABEL = {"Other / unknown": "Other"}
 
 
 def slug(text: str) -> str:
@@ -94,7 +98,8 @@ def main() -> None:
             **common.load_json(HERE / "out" / "facts" / f"{mid}.json"),
             **fixes.get(mid, {}),
         }
-        artist, title = display(p["artist"]), display(p["title"])
+        artist = facts.get("display_artist") or display(p["artist"])
+        title = display(p["title"])
         if not re.search(r"[A-Za-z]", artist):
             artist = spotify[mid]["artists"].split(",")[0].strip()
         if not re.search(r"[A-Za-z]", title):
@@ -105,6 +110,7 @@ def main() -> None:
         taken.add(album_id)
         year = int(facts.get("original_year") or p["year"])
         master_id = facts.get("discogs_master_id", p["master_id"])
+        country = COUNTRY.get(facts.get("origin_country"), facts.get("origin_country"))
         cover, old_detail = kept.get(master_id, (None, {}))
         albums.append(
             {
@@ -121,9 +127,8 @@ def main() -> None:
                 "spotifyUrl": spotify[mid]["url"],
                 "youtubeUrl": f"https://www.youtube.com/results?search_query={quote_plus(f'{artist} {title} full album')}",
                 "tier": "pick",
-                "country": COUNTRY.get(
-                    facts.get("origin_country"), facts.get("origin_country")
-                ),
+                "country": country,
+                "region": REGION_LABEL.get(region := region_of(ALIAS.get(country, country)), region),
                 "anchors": [
                     {"id": n["id"], "note": n["note"]} for n in notes.get(mid, [])
                 ],

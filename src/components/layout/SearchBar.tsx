@@ -2,11 +2,13 @@ import { useState, useRef, useEffect, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import albumsData from '@site/data/albums.json';
 import artistsData from '@site/data/artists.json';
+import { siteConfig } from '@site/config';
 import { track } from '../../utils/analytics';
+import { listedAlbums } from '../../utils/discovery';
 import type { Album, Artist } from '../../types';
 
-const albums = albumsData as Album[];
-const artists = artistsData as Artist[];
+const albums = listedAlbums(albumsData as Album[]);
+const artists = siteConfig.features.referencePages ? (artistsData as Artist[]) : [];
 
 interface SearchBarProps {
   onOpenChange?: (isOpen: boolean) => void;

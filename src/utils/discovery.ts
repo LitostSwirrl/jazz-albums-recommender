@@ -1,6 +1,10 @@
 import type { Album, Artist, EraId } from '../types';
 import { DAY_SEED, seededShuffle } from './random';
 
+export function listedAlbums(albums: Album[]): Album[] {
+  return albums.filter((a) => a.tier !== 'anchor');
+}
+
 // Eight albums chosen for today, rotating daily by date alone (no location or weather).
 export function getDailyPicks(albums: Album[], count = 8): Album[] {
   const withCovers = albums.filter((a) => a.coverUrl && a.albumDNA.length > 80);

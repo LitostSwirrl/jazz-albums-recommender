@@ -2,6 +2,7 @@ export interface SiteFeatures {
   connections: boolean;
   historicalEvents: boolean;
   discover: boolean;
+  referencePages: boolean;
 }
 
 export interface EraTransition {
@@ -14,6 +15,7 @@ export interface SiteCopy {
   homeTitle: string;
   homeDescription: string;
   albumsPageTitle: string;
+  albumsHeading: string;
   albumsDescriptionSuffix: string;
   artistsPageTitle: string;
   artistsDescriptionSuffix: string;
