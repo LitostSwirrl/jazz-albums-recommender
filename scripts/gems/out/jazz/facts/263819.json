@@ -1,15 +1,58 @@
 {
-  "master_id": 263819,
-  "artist": "Dave Valentin",
-  "title": "Flute Juice",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 1983,
-  "original_label": "GRP",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Dave Valentin) lists 'Flute Juice (GRP, 1983)' in the discography only, with no description. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 263819,
+ "artist": "Dave Valentin",
+ "title": "Flute Juice",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1983,
+ "original_label": "GRP",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The 1983 US first edition on GRP (GRP-A-1004) has tracks produced for Grusin/Rosen Productions and City Slicker Productions.",
+   "source_url": "https://thryft.my/collections/jazz-vinyl-records/products/flute-juice",
+   "quote": "The album includes tracks produced for Grusin/Rosen Productions and City Slicker Productions"
+  },
+  {
+   "claim": "The album was recorded and mixed at The Review Room in New York City, with additional recording at A&R Studios.",
+   "source_url": "https://thryft.my/collections/jazz-vinyl-records/products/flute-juice",
+   "quote": "recorded and mixed at The Review Room in New York City, with additional recording at A&R Studios"
+  },
+  {
+   "claim": "Wikipedia's discography lists Flute Juice as a 1983 GRP album.",
+   "source_url": "https://en.wikipedia.org/wiki/Dave_Valentin",
+   "quote": "Flute Juice (GRP, 1983)"
+  },
+  {
+   "claim": "Valentin was the first musician signed to GRP Records.",
+   "source_url": "https://en.wikipedia.org/wiki/Dave_Valentin",
+   "quote": "He was the first musician signed to GRP Records"
+  },
+  {
+   "claim": "The LP's side A opens with Crotona Park, Loquita (Crazy Lady), Flute Juice and Latin Jazz Dance.",
+   "source_url": "https://tunnelrecordssf.com/products/dave-valentin-flute-juice",
+   "quote": "A1 Crotona Park 4:34 A2 Loquita (Crazy Lady) 5:22 A3 Flute Juice 6:55 A4 Latin Jazz Dance 3:24"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://thryft.my/collections/jazz-vinyl-records/products/flute-juice",
+   "type": "shop"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dave_Valentin",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://tunnelrecordssf.com/products/dave-valentin-flute-juice",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.discogs.com/release/12609122",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Thin sourcing: only resale-shop listings and Wikipedia; no review or descriptive text on the sound found. Searches run: review query, GRP/Grusin query, tracks/review extended query. AllMusic, Sounds of the Universe, Jazz Music Archives and RYM returned 403 or were not fetched. Discogs styles include Boogie and Disco; no fetched source describes it in those terms.",
+ "pass": 1
 }

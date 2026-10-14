@@ -1,15 +1,63 @@
 {
-  "master_id": 3254869,
-  "artist": "Matana Roberts",
-  "title": "Coin Coin Chapter Five: In The Garden",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 2023,
-  "original_label": "Constellation",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Matana Roberts) lists the album only as 'Coin Coin Chapter Five: In the Garden (Constellation, 2023)' and describes the Coin Coin series in general. Fetch attempts at Constellation catalog and Bandcamp URLs returned 404. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 3254869,
+ "artist": "Matana Roberts",
+ "title": "Coin Coin Chapter Five: In The Garden",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 2023,
+ "original_label": "Constellation Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album was recorded in Brooklyn, New York, and mixed and mastered in Montreal.",
+   "source_url": "https://en.wikipedia.org/wiki/Coin_Coin_Chapter_Five:_In_the_Garden",
+   "quote": "The album was recorded in Brooklyn, New York, and mixed and mastered in Montreal."
+  },
+  {
+   "claim": "It is the fifth instalment of a projected 12-part Coin Coin project.",
+   "source_url": "https://londonjazznews.com/2023/09/29/matana-roberts-coin-coin-chapter-five-in-the-garden/",
+   "quote": "So we reach the fifth instalment, of a projected 12, of saxophonist and sound artist Matana Roberts’ Coin Coin project."
+  },
+  {
+   "claim": "The focus is on a woman in Roberts' family who died 100 years ago after trying to end an unwanted pregnancy.",
+   "source_url": "https://londonjazznews.com/2023/09/29/matana-roberts-coin-coin-chapter-five-in-the-garden/",
+   "quote": "This time the focus is on a woman in Roberts’ family who died 100 years ago after trying to terminate an unwanted pregnancy"
+  },
+  {
+   "claim": "A new band worked with Roberts, and percussionist Ryan Sawyer is the only player who returned from the previous chapter.",
+   "source_url": "https://londonjazznews.com/2023/09/29/matana-roberts-coin-coin-chapter-five-in-the-garden/",
+   "quote": "a new band came together to work with Roberts – percussionist Ryan Sawyer is the only player to return"
+  },
+  {
+   "claim": "JazzTrail lists Darius Jones on alto saxophone, Matt Lavelle on alto clarinet and pocket trumpet, and Stuart Bogie on bass clarinet and clarinet.",
+   "source_url": "https://jazztrail.net/blog/matana-roberts-coin-coin-chapter-five-album-review",
+   "quote": "Darius Jones: alto saxophone, voice; Matt Lavelle: alto clarinet, pocket trumpet; Stuart Bogie: bass clarinet, clarinet, vocal"
+  },
+  {
+   "claim": "JazzTrail says the album tells of a woman in Roberts' ancestral line who died from complications of an illegal abortion.",
+   "source_url": "https://jazztrail.net/blog/matana-roberts-coin-coin-chapter-five-album-review",
+   "quote": "tell the story of a woman in her ancestral line who tragically passed away due to complications from an illegal abortion"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Coin_Coin_Chapter_Five:_In_the_Garden",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://londonjazznews.com/2023/09/29/matana-roberts-coin-coin-chapter-five-in-the-garden/",
+   "type": "press"
+  },
+  {
+   "url": "https://jazztrail.net/blog/matana-roberts-coin-coin-chapter-five-album-review",
+   "type": "press"
+  },
+  {
+   "url": "https://icareifyoulisten.com/2023/09/new-album-matana-roberts-explores-black-ancestry-probing-narrative-art/",
+   "type": "press"
+  }
+ ],
+ "notes": "Release date 29 September 2023 (Wikipedia, I Care If You Listen); London Jazz News catalogue number Constellation CST170. Constellation is Montreal-based; origin_country set to US because the leader is US-based and the album was recorded in Brooklyn.",
+ "pass": 1
 }

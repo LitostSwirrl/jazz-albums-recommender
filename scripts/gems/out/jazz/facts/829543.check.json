@@ -1,0 +1,44 @@
+{
+  "master_id": 829543,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page says a title 'repurposed by Agustín's European record label in the 70s'."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page places the session 'at Estudios Audión' and evokes 'mid-seventies Buenos Aires'; studio city is implied, not stated."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "not covered"
+  },
+  "field_details": "Deejay.de reproduces Far Out Recordings text for FARO258LP reissue: 'Originally released in 1975'; artist hails from Buenos Aires. Label Cabal not mentioned.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

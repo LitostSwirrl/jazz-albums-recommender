@@ -1,18 +1,63 @@
 {
-  "master_id": 696870,
-  "artist": "Don Cherry",
-  "title": "Modern Art",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "Sweden",
-  "original_year": 2014,
-  "original_label": "Mellotronen",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://en.wikipedia.org/wiki/Don_Cherry_(trumpeter)", "type": "wikipedia"},
-    {"url": "https://www.discogs.com/release/5778371", "type": "discogs"}
-  ],
-  "notes": "Archival live release first issued 2014 on Mellotronen (Sweden, per Discogs pressing country); 1977 Stockholm concert. Searches run: Modern Art Mellotronen 1977 Stockholm Moderna Museet; Mellotronen Don Cherry Modern Art Nils Edstrom tapes; Modern Art Stockholm 1977 Mellotronen review; Mellotronen/Dusty Groove/Forced Exposure/Boomkat listing. Search results point to a Jazzwise review (jazzwise.com/review/don-cherry-modern-art-stockholm-1977) and a JazzTimes review (jazztimes.com/?p=87280), but Jazzwise returned a Cloudflare block or 403 and JazzTimes returned 403 on every fetch, so no page text was read and no quote can be verified. The Mellotronen Bandcamp album page guesses returned not found. The only fetched written source is Wikipedia's Don Cherry (trumpeter) discography, which lists the album as 2014, Mellotronen, with no description (a single fact, not enough). Second pass should try another route to the Jazzwise or JazzTimes text.",
-  "pass": 1
+ "master_id": 696870,
+ "artist": "Don Cherry",
+ "title": "Modern Art",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "SE",
+ "original_year": 2014,
+ "original_label": "Mellotronen",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album is a previously unreleased live recording from the Museum of Modern Art in Stockholm on 16 January 1977, issued as a limited edition LP on Mellotronen (MELLOLP 16) in 2014.",
+   "source_url": "https://insheepsclothinghifi.com/album/don-cherry-%E2%80%8E-modern-art/",
+   "quote": "A limited edition LP of previously unreleased live recordings from a session at The Museum Of Modern Art, Stockholm, January 16, 1977."
+  },
+  {
+   "claim": "The set draws on Cherry's then recent album Hear & Now and he played with local Swedish musicians.",
+   "source_url": "https://insheepsclothinghifi.com/album/don-cherry-%E2%80%8E-modern-art/",
+   "quote": "performing selections from his then recently released album “Hear & Now” with a group of likeminded local musicians"
+  },
+  {
+   "claim": "The shop describes the performances as loose, with Cherry stepping back so the Swedish players solo and improvise freely.",
+   "source_url": "https://insheepsclothinghifi.com/album/don-cherry-%E2%80%8E-modern-art/",
+   "quote": "The performances are beautifully loose, with Cherry laying out and allowing his Swedish collaborators to solo and improvise freely"
+  },
+  {
+   "claim": "The reissue label presents it as a kind of unplugged Hear And Now concert, and the LP was the first-ever issue of the recordings.",
+   "source_url": "https://www.diversevinyl.com/product/modern-art/",
+   "quote": "a kind of “Hear And Now” unplugged concert recorded at the Museum of Modern Art in Stockholm"
+  },
+  {
+   "claim": "Guitarist Georg Wadenius, a pioneering Swedish fusion guitarist, played electric and acoustic guitar in the band.",
+   "source_url": "https://www.diversevinyl.com/product/modern-art/",
+   "quote": "GEORG WADENIUS (electric & acoustic guitar) was a pioneering Swedish fusion guitarist"
+  },
+  {
+   "claim": "Tommy Koverhult played flute in the band.",
+   "source_url": "https://www.discogs.com/release/5778371",
+   "quote": "Tommy Koverhult (Flute)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://insheepsclothinghifi.com/album/don-cherry-%E2%80%8E-modern-art/",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.diversevinyl.com/product/modern-art/",
+   "type": "shop"
+  },
+  {
+   "url": "http://www.parisjazzcorner.com/en/dis_fiche.php?ArtNum=122809&LANGUE=uk",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.discogs.com/release/5778371",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Archival release: recorded 16 Jan 1977 at the Museum of Modern Art (Moderna Museet), Stockholm; first issued as a record in 2014 (Diverse Vinyl lists 24 Nov 2014; the other listing says 2014). Complete-concert archival issue, counted as original. Jazzwise and JazzTimes reviews exist but could not be fetched (JazzTimes 403, jazzwise.com unreachable); search snippets of them were not used. Discogs credits Naná Vasconcelos only as co-composer. Origin set to SE because recorded in Stockholm and first issued by Swedish label Mellotronen.",
+ "pass": 1
 }

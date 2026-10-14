@@ -1,15 +1,59 @@
 {
-  "master_id": 3071171,
-  "artist": "Sonny Stitt",
-  "title": "Boppin' In Baltimore: Live At The Left Bank",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 2023,
-  "original_label": "Jazz Detective",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Sonny Stitt) does not list the album; jazzdetective.com did not resolve. Recording date and club details not verified. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 3071171,
+ "artist": "Sonny Stitt",
+ "title": "Boppin' In Baltimore: Live At The Left Bank",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 2023,
+ "original_label": "Jazz Detective",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album is a previously unissued live recording made at the Famous Ballroom in Baltimore on 11 November 1973 for the Left Bank Jazz Society.",
+   "source_url": "https://www.recordstoreday.co.uk/release/sonny-stitt-boppin-in-baltimore-live-at-the-left-bank",
+   "quote": "captured live at the Famous Ballroom in Baltimore, MD on November 11, 1973, for the Left Bank Jazz Society"
+  },
+  {
+   "claim": "Left Bank founder Vernon Welsh recorded the concert.",
+   "source_url": "https://www.recordstoreday.co.uk/release/sonny-stitt-boppin-in-baltimore-live-at-the-left-bank",
+   "quote": "Recorded by Left Bank founder Vernon Welsh"
+  },
+  {
+   "claim": "Stitt is backed by pianist Kenny Barron, bassist Sam Jones and drummer Louis Hayes.",
+   "source_url": "https://www.recordstoreday.co.uk/release/sonny-stitt-boppin-in-baltimore-live-at-the-left-bank",
+   "quote": "features an all-star rhythm section of pianist Kenny Barron, bassist Sam Jones and drummer Louis Hayes"
+  },
+  {
+   "claim": "The set's booklet includes liner notes by critic Bob Blumenthal.",
+   "source_url": "https://www.recordstoreday.co.uk/release/sonny-stitt-boppin-in-baltimore-live-at-the-left-bank",
+   "quote": "liner notes by acclaimed jazz critic Bob Blumenthal"
+  },
+  {
+   "claim": "A Shepherd Express review says the band had room to stretch out on a 19-minute-plus opening Baltimore Blues.",
+   "source_url": "https://shepherdexpress.com/music/album-reviews/boppin-in-baltimore-live-at-the-left-bank-by-sonny-stitt",
+   "quote": "Stitt and band had plenty of time to stretch their muscles on the 19-minute-plus opening track"
+  },
+  {
+   "claim": "The Shepherd Express reviewer says the previously unreleased material is not leftover gleanings.",
+   "source_url": "https://shepherdexpress.com/music/album-reviews/boppin-in-baltimore-live-at-the-left-bank-by-sonny-stitt",
+   "quote": "these are not gleanings"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.recordstoreday.co.uk/release/sonny-stitt-boppin-in-baltimore-live-at-the-left-bank",
+   "type": "shop"
+  },
+  {
+   "url": "https://shepherdexpress.com/music/album-reviews/boppin-in-baltimore-live-at-the-left-bank-by-sonny-stitt",
+   "type": "press"
+  },
+  {
+   "url": "https://elemental-music.com/inicio/4727-sonny-stitt-boppin-in-baltimore-live-at-the-left-bank-.html",
+   "type": "shop"
+  }
+ ],
+ "notes": "Archival release: complete 1973 concert, first issued as a record in 2023 (RSD 2023, release date 6 June 2023 per Record Store Day UK); counted as original. Jazzwise review exists but was not fetched. Dusty Groove returned 403. Record Store Day and Elemental pages list the release as DDJD-010; the Elemental personnel line lists alto saxophone only, Discogs lists alto and tenor.",
+ "pass": 1
 }

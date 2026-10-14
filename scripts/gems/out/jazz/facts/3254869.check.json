@@ -1,0 +1,44 @@
+{
+  "master_id": 3254869,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: recorded at Bunker Studios, Brooklyn; mixed at Hotel2Tango, Montreal; mastered at Grey Market, Montreal."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Roberts is an American saxophonist, album recorded in Brooklyn, released 29 September 2023 on Constellation Records (Canada). Release country itself not stated; label is Montreal-based.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

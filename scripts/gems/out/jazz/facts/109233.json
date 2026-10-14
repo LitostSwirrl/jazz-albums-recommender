@@ -1,15 +1,68 @@
 {
-  "master_id": 109233,
-  "artist": "Nicola Conte",
-  "title": "Rituals",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 2008,
-  "original_label": "Schema",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Nicola Conte) mentions Rituals (2008, Schema) in one line only. Direct fetches of Bandcamp URLs 404'd. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 109233,
+ "artist": "Nicola Conte",
+ "title": "Rituals",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "IT",
+ "original_year": 2008,
+ "original_label": "Schema",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Basic Soul calls Rituals an elegant and engaging bossa-nova-flavoured jazz album, built on Conte's use of chords and its vocalists.",
+   "source_url": "https://www.basic-soul.co.uk/wp/?p=3075",
+   "quote": "“Rituals” embodies an essence of cool that is elegant, engaging and ultimately a wonderful listening experience."
+  },
+  {
+   "claim": "The album opens with Karma Flower, sung by Chiara Civello.",
+   "source_url": "https://www.basic-soul.co.uk/wp/?p=3075",
+   "quote": "The disc starts out with the dreamy “Karma Flower”, sung by Chiara Civello."
+  },
+  {
+   "claim": "Kim Sanders sings Love In, described as a swinging exotic number.",
+   "source_url": "https://www.basic-soul.co.uk/wp/?p=3075",
+   "quote": "“Love In” is a beautiful swinging exotic number sung by Kim Sanders"
+  },
+  {
+   "claim": "Caravans, the Duke Ellington piece, is the only song on the record not written by Conte.",
+   "source_url": "https://www.basic-soul.co.uk/wp/?p=3075",
+   "quote": "the classic latin Duke Ellington track and the only song here not written by Conte"
+  },
+  {
+   "claim": "The Pori Jazz archive says Rituals uses a large band and has saxophonist Greg Osby and drummer Teppo Mäkynen playing on it.",
+   "source_url": "https://historia.porijazz.fi/en/festival-years/2009/performer/nicola-conte-jazz-combo-6596",
+   "quote": "Rituals , uses a large band, and has saxophonist Greg Osby and the Finnish Five Corners Quintet’s drummer Teppo Mäkynen playing on it."
+  },
+  {
+   "claim": "The Pori Jazz text likens the record's lush, spacious, summery swing to a hybrid of Jobim and Nino Rota.",
+   "source_url": "https://historia.porijazz.fi/en/festival-years/2009/performer/nicola-conte-jazz-combo-6596",
+   "quote": "Imagine a hybrid of Antonio Carlos Jobim and Nino Rota and you have a pretty good idea about the lush and spacious summery swing of the record."
+  },
+  {
+   "claim": "Wikipedia lists Rituals as a 2008 album on Schema.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicola_Conte",
+   "quote": "2008 Rituals (Schema, 2008)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.basic-soul.co.uk/wp/?p=3075",
+   "type": "press"
+  },
+  {
+   "url": "https://historia.porijazz.fi/en/festival-years/2009/performer/nicola-conte-jazz-combo-6596",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nicola_Conte",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1515141",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Basic Soul review dated 1 March 2009 for the Schema Records edition. Some search snippets mention a Decca/EmArcy edition with a bonus track; not verified in a fetched page. Jazz Music Archives and Rockol returned 403 or were not fetched.",
+ "pass": 1
 }

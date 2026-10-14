@@ -1,0 +1,44 @@
+{
+  "master_id": 2428477,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page says 'a purely instrumental sound'."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: 'il malaxe jazz, kraut, psychédélisme' (also mentions Madchester); Verso 'se jazze plus ouvertement'."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Forced Exposure returned 403 to my fetch; script found the quote verbatim and the claim matches it. Attribution to 'the label' rests on a distributor catalogue page."
+    },
+    {
+      "index": 5,
+      "result": "fail",
+      "detail": "Quote and fourteen-track description are on the page, but the page is a blog post and does not credit the text to the label or a press release; 'the label's press text' is unsupported."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Swiss Music Export: Genevan sextet, release 12 November 2021 via Bongo Joe Records. Psychedelic Baby also names Bongo Joe Records and 'Out 12th November' (year not in text). Track count differs by source (label 12, Psychedelic Baby fourteen).",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

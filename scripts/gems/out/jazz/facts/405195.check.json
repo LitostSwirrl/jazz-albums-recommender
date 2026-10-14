@@ -1,0 +1,44 @@
+{
+  "master_id": 405195,
+  "facts": [
+    {
+      "index": 0,
+      "result": "page_unreachable",
+      "detail": "Ace page unreachable (WebFetch timeout then connection refused; curl empty). Script also unreachable."
+    },
+    {
+      "index": 1,
+      "result": "page_unreachable",
+      "detail": "Ace page unreachable."
+    },
+    {
+      "index": 2,
+      "result": "page_unreachable",
+      "detail": "Ace page unreachable."
+    },
+    {
+      "index": 3,
+      "result": "page_unreachable",
+      "detail": "Ace page unreachable."
+    },
+    {
+      "index": 4,
+      "result": "fail",
+      "detail": "Quote is on the page, but the same page says three more times that the album was released in 1971 ('ready for release in 1971', 'Released in 1971', 'Following the release of 1971s Newport News, Virginia'); it contradicts itself, so the 1969 release claim is unsafe."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page says Chains Of Love provides a dramatic arrangement that fuses jazz, soul, funk and rock."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "contradicted",
+    "original_label": "confirmed"
+  },
+  "field_details": "Derek's blog says signed to Flying Dutchman in 1969, then 'Later that year' released the album, but also states release in 1971 in three places. Label Flying Dutchman confirmed. Ace page (the 1969 source) could not be loaded.",
+  "same_album": true,
+  "verdict": "fail",
+  "pass": 2
+}

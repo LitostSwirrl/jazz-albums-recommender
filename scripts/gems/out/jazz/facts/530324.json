@@ -1,17 +1,63 @@
 {
-  "master_id": 530324,
-  "artist": "Dollar Brand / Don Cherry / Carlos Ward",
-  "title": "The Third World-Underground",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "JP",
-  "original_year": 1974,
-  "original_label": "Trio",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://www.discogs.com/release/4264413", "type": "discogs"}
-  ],
-  "notes": "No usable album-specific written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetches: English Wikipedia Carlos Ward lists the album only as a discography line (The Third World-Underground, Trio, 1974, under With Abdullah Ibrahim (Dollar Brand)); no Wikipedia album article exists at the guessed titles; the Abdullah Ibrahim and Don Cherry Wikipedia pages do not mention it. That one discography line is too thin to count as a source with two facts. Recording place and date unknown. Needs a second pass with search.",
-  "pass": 1
+ "master_id": 530324,
+ "artist": "Dollar Brand / Don Cherry / Carlos Ward",
+ "title": "The Third World-Underground",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "JP",
+ "original_year": 1974,
+ "original_label": "Trio Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "It was recorded live at Jazzhus Montmartre in Copenhagen and first released only in Japan in 1974 (Trio Records, Nadja imprint).",
+   "source_url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "quote": "Recorded live in 1972 at Jazzhus Montmartre in Copenhagen, this highly sought-after album was originally released exclusively in Japan in 1974"
+  },
+  {
+   "claim": "The concert date is given as 14 November 1972.",
+   "source_url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "quote": "Recorded live in Jazz-House Montmartre, Copenhagen November 14, 1972"
+  },
+  {
+   "claim": "The personnel are Dollar Brand on piano and vocal, Don Cherry on trumpet, vocal and percussion, and Carlos Ward on alto sax, vocals and percussion.",
+   "source_url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "quote": "Dollar Brand: Piano, Vocal Don Cherry: Trumpet, Vocal, Percussion Carlos Ward: Alto Sax, Vocals, Percussion"
+  },
+  {
+   "claim": "The performance blends jazz with South African rhythms and wider global influences.",
+   "source_url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "quote": "the performance skilfully blends jazz with rich South African rhythms and global influences"
+  },
+  {
+   "claim": "The Wewantsounds reissue is the album's first release outside Japan.",
+   "source_url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "quote": "First ever release of the album outside of Japan"
+  },
+  {
+   "claim": "Soundohm's write-up says the music across seven pieces moves as one unbroken conversation.",
+   "source_url": "https://www.soundohm.com/product/third-world-underground",
+   "quote": "Across seven pieces the music moves as one unbroken conversation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://monorailmusic.com/products/dollar-brand-abdullah-ibrahim-don-cherry-carlos-ward-the-third-world-underground",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.soundohm.com/product/third-world-underground",
+   "type": "shop"
+  },
+  {
+   "url": "https://spindizzyrecords.com/products/dollar-brand-don-cherry-carlos-ward-the-third-world-underground-1974",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.discogs.com/release/4264413",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Live album recorded in Copenhagen but first issued in Japan, so origin_country is JP (first-release country); the leaders were not Japan-based. Good Taste Records' claim of a Tokyo 1974 recording is contradicted by Wewantsounds/Soundohm. Wewantsounds reissue release date listed as 11 Sep 2026.",
+ "pass": 1
 }

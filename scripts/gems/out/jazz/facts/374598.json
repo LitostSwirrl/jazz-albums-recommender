@@ -1,18 +1,54 @@
 {
-  "master_id": 374598,
-  "artist": "Sun Ra",
-  "title": "The Soul Vibrations Of Man",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "US",
-  "original_year": 1977,
-  "original_label": "Saturn Research",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://en.wikipedia.org/wiki/Sun_Ra_discography", "type": "wikipedia"},
-    {"url": "https://www.discogs.com/release/2014438", "type": "discogs"}
-  ],
-  "notes": "Searches run: Sun Ra Soul Vibrations of Man Saturn 1977 recording; Sun Ra The Soul Vibrations of Man Saturn LP Arkestra Dusty Groove/AllMusic/Bandcamp (blocked by the session's search budget); direct fetches of Wikipedia Sun Ra discography, Wikipedia Sun Ra, united-mutations Sun Ra page, MusicBrainz release-group lookup, AllMusic (Cloudflare block). Only listings found, no album description: Wikipedia's Sun Ra discography lists it under studio albums as 1977, Sun Ra and His Arkestra, Saturn, recorded 1977; united-mutations (fan discography) lists it as 1978, LP, USA, Saturn; MusicBrainz first-release-date 1977. Release year is therefore 1977 or 1978. No page with album notes, personnel or reception was found. Second pass needs a record shop, Bandcamp or review source.",
-  "pass": 1
+ "master_id": 374598,
+ "artist": "Sun Ra",
+ "title": "The Soul Vibrations Of Man",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1977,
+ "original_label": "Saturn Research",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "It is a live album recorded in Chicago at the Jazz Showcase in 1977 and issued the same year as Saturn 771.",
+   "source_url": "https://www.soundohm.com/product/the-soul-vibrations-of-ma",
+   "quote": "captures the group in Chicago at one of the famous Jazz Showcase events in the year of 1977"
+  },
+  {
+   "claim": "A second shop listing dates the recording to November 1977 at the Jazz Showcase.",
+   "source_url": "https://waitingroomrecords.com/products/sun-ra-the-soul-vibrations-of-man",
+   "quote": "Recorded live November '77 Jazz Showcase."
+  },
+  {
+   "claim": "Sun Ra led a band of more than 15 members and played synthesizers and organ.",
+   "source_url": "https://www.soundohm.com/product/the-soul-vibrations-of-ma",
+   "quote": "With a 15+ member band on this date, Ra plays various assortments of synthesizers and organ"
+  },
+  {
+   "claim": "The set includes an extended reading of The Shadow World, a piece that recurs on many Sun Ra LPs.",
+   "source_url": "https://www.soundohm.com/product/the-soul-vibrations-of-ma",
+   "quote": "The famous piece The Shadow World which graces many Ra LP’s is given the full kaleidoscopic sonic space voyage"
+  },
+  {
+   "claim": "The original Saturn pressing is regarded as one of the harder Sun Ra LPs to find; Saturn Research reissued it in 2011 on 180 gram vinyl.",
+   "source_url": "https://www.soundohm.com/product/the-soul-vibrations-of-ma",
+   "quote": "Saturn Research has just reissued one of the more harder to find LP’s in the massive Sun Ra catalogue"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.soundohm.com/product/the-soul-vibrations-of-ma",
+   "type": "shop"
+  },
+  {
+   "url": "https://waitingroomrecords.com/products/sun-ra-the-soul-vibrations-of-man",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.discogs.com/release/2014438",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Soundohm text is internally inconsistent on year (says released 1976, then pressed and released 1977); Discogs master and Tang Teaching Museum cover record (https://tang.skidmore.edu/collection/artworks/2444-album-back-cover-for-the-soul-vibrations-of-man-by) give 1977, so 1977 used. Label named El Saturn Records by the Tang record. AllMusic and RYM blocked fetch (403). No personnel beyond Sun Ra found in fetched sources.",
+ "pass": 1
 }

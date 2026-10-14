@@ -1,15 +1,59 @@
 {
-  "master_id": 1383429,
-  "artist": "Johnny Hammond",
-  "title": "Don't Let The System Get You",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 1978,
-  "original_label": "Milestone",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Johnny 'Hammond' Smith) lists 'Don't Let The System Get You (Milestone M-9083, 1978)' in the discography only. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 1383429,
+ "artist": "Johnny Hammond",
+ "title": "Don't Let The System Get You",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1978,
+ "original_label": "Milestone",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Wikipedia's discography lists the album as Milestone M-9083, 1978, following Storm Warning (M-9076, 1977).",
+   "source_url": "https://en.wikipedia.org/wiki/Johnny_%22Hammond%22_Smith",
+   "quote": "Don't Let The System Get You (Milestone M-9083, 1978)"
+  },
+  {
+   "claim": "A store write-up calls it a post-Mizell record, less fusion-oriented than Hammond's mid-70s work, but a decent funk album.",
+   "source_url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "quote": "Post-Mizell, and less jazz fusiony than Johnny's mid 70s work, but not a bad funk album!"
+  },
+  {
+   "claim": "The title cut is a groover with a sing-song funk feel in which Hammond complains about The System.",
+   "source_url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "quote": "The title cut's a nice groover that has a sort of sing-song Eddie Harris funk feel"
+  },
+  {
+   "claim": "The other cuts include Contact Funk, Ann, For People Only and Losing You.",
+   "source_url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "quote": "Other cuts include \"Contact Funk\", \"Ann\", \"For People Only\", and \"Losing You\"."
+  },
+  {
+   "claim": "Hammond is credited on vocals and keyboards, with guitarists including Al McKay and David T. Walker.",
+   "source_url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "quote": "Johnny Hammond, vocals, keyboards Al McKay, guitar Dan Papaila, guitar David T. Walker, guitar"
+  },
+  {
+   "claim": "Leon Ndugu Chancler plays drums and Sheila Escovedo congas.",
+   "source_url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "quote": "Sheila Escovedo, congas Byron Miller, bass Tony Dumas, bass Leon Ndugu Chancler, drums"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://mag.highresaudio.com/album/view/yzngem/johnny-hammond-don-t-let-the-system-get-you-remastered-2025",
+   "type": "shop"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Johnny_%22Hammond%22_Smith",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1179902",
+   "type": "discogs"
+  }
+ ],
+ "notes": "HighResAudio is a download store listing the 2025 Craft Recordings remaster (Album-Release 1978); the personnel list there differs from Discogs (e.g. adds Dan Papaila, Mel Bolton, Jack Perry, Tony Dumas, Bill Summers). Musically it is funk/vocal soul-jazz; the store files it as Jazz / Vocal. AllMusic (dates it 1976 in a search snippet, not fetched) and All About Jazz returned 403. Craft Recordings page not found.",
+ "pass": 1
 }

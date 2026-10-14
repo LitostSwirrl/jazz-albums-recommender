@@ -2,19 +2,54 @@
  "master_id": 829543,
  "artist": "Agustin Pereyra Lucena",
  "title": "Ese Dia Va A Llegar",
- "status": "unsourced",
+ "status": "ok",
  "reject_reason": null,
  "origin_country": "AR",
  "original_year": 1975,
  "original_label": "Cabal",
  "is_original_album": true,
- "facts": [],
+ "facts": [
+  {
+   "claim": "The album was first released in 1975 and was later known in some markets as Brasiliana, a title a European label gave it in the 1970s.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "Originally released in 1975, the album has been better known in some parts of the world as Brasiliana"
+  },
+  {
+   "claim": "Pereyra Lucena came from Buenos Aires, loved Brazilian music and left architecture studies to play music full time.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "Hailing from Buenos Aires but obsessed with the music of neighbouring Brazil, Agustin abandoned his architecture studies to pursue music full-time"
+  },
+  {
+   "claim": "The band includes Guillermo Reuter on contrabass and Carlos Carli on drums and percussion.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "key collaborators Guillermo Reuter on contrabass, and Carlos Carli on drums and percussion"
+  },
+  {
+   "claim": "The repertoire mixes his own pieces with versions of songs by Jobim, Vinicius de Moraes, Joao Donato and Baden Powell.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "idiosyncratic renditions of classics by Antonio Carlos Jobim, Vinicius de Moraes, João Donato and Agustin’s personal hero and friend Baden Powell"
+  },
+  {
+   "claim": "The label text evokes a late-night session at Estudios Audión in Buenos Aires.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "on a balmy late night session at Estudios Audión"
+  },
+  {
+   "claim": "Vinicius de Moraes is quoted saying that, apart from Baden Powell and Toquinho, he had met nobody as connected to his instrument as Pereyra Lucena.",
+   "source_url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "quote": "I think I have never met anybody, with the exception of Brazilian guitarists Baden Powell and Toquinho, as connected to his instrument as Agustín Pereyra Lucena"
+  }
+ ],
  "sources": [
+  {
+   "url": "https://www.deejay.de/Agustin_Pereyra_Lucena_Ese_Dia_Va_A_Llegar_LP_FARO258LP_Vinyl__1217825/lang_es",
+   "type": "shop"
+  },
   {
    "url": "https://www.discogs.com/release/5495604",
    "type": "discogs"
   }
  ],
- "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetch attempts failed: Bandcamp pages (bongojoe/lecl4ir/agustinpereyralucena) are JavaScript-only and return no album text; bongojoe.ch has no release page; no English, French or Spanish Wikipedia article exists. Needs a retry with search available.",
+ "notes": "Source is the shop page deejay.de reproducing Far Out Recordings' label text for the 2026 Record Store Day reissue (FARO258LP). Only one non-Discogs written source found; label (Cabal) and country (Argentina) come from Discogs master data, the page only says Buenos Aires and 1975. Searches run: Spanish review query, Far Out reissue query, plus a general search; no independent review fetched.",
  "pass": 1
 }

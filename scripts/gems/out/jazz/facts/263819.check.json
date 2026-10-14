@@ -1,0 +1,39 @@
+{
+  "master_id": 263819,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Thryft: 1983 US first edition, GRP GRP-A-1004. Wikipedia: GRP 1983; Valentin born in the South Bronx, American.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

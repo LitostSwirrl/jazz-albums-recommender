@@ -1,17 +1,59 @@
 {
-  "master_id": 215737,
-  "artist": "Cesar 830",
-  "title": "Cesar",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "US",
-  "original_year": 1975,
-  "original_label": "Flying Dutchman",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://www.discogs.com/release/1063367", "type": "discogs"}
-  ],
-  "notes": "No album-specific written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetches: no English Wikipedia article exists at the guessed titles (Cesar_830, Cesar_830_(album), Cesar_(Cesar_830_album)); the Merl Saunders Wikipedia page only lists '1975: Cesar 830 - Cesar Ascarrunz' in a session-credits list, too thin to count. Discogs credits include Teo Macero (arranger, conductor), Bob Thiele (producer), Nat Hentoff (liner notes), Willie Colon and Merl Saunders. Needs a second pass with search.",
-  "pass": 1
+ "master_id": 215737,
+ "artist": "Cesar 830",
+ "title": "Cesar",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1975,
+ "original_label": "Flying Dutchman",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "His sole album was masterminded by Bob Thiele and Teo Macero, who arranged the music and wrote three of the songs.",
+   "source_url": "https://acerecords.co.uk/cesar-830-1",
+   "quote": "His sole album, “Cesar 830”, was masterminded by Bob Thiele and Miles Davis’ producer Teo Macero, who arranged the music and wrote three of the songs."
+  },
+  {
+   "claim": "Ace says the album ranges from salsa to Latin jazz with a touch of easy-listening funk.",
+   "source_url": "https://acerecords.co.uk/cesar-830-1",
+   "quote": "from salsa to Latin jazz, with a touch of easy listening funk"
+  },
+  {
+   "claim": "The musicians include saxophonist Hadley Caliman, percussionist Francisco Aguabella and session singer Linda Tillery.",
+   "source_url": "https://acerecords.co.uk/cesar-830-1",
+   "quote": "including saxophonist Hadley Caliman, percussionist Francisco Aquabella and noted session singer Linda Tillery"
+  },
+  {
+   "claim": "Bob Thiele produced the album, and Teo Macero arranged it and conducted the band.",
+   "source_url": "https://dereksmusicblog.com/2014/01/31/cesar-830-cesar/",
+   "quote": "Bob Thiele would produce the album and Teo Macero arranged it and conducted the band."
+  },
+  {
+   "claim": "The album was released in 1975 and failed to chart.",
+   "source_url": "https://dereksmusicblog.com/2014/01/31/cesar-830-cesar/",
+   "quote": "On its release in 1975, it failed to chart."
+  },
+  {
+   "claim": "The blog lists Benny Velarde on timbales and Will Collon (Willie Colon in Discogs credits) on bells and bongos.",
+   "source_url": "https://dereksmusicblog.com/2014/01/31/cesar-830-cesar/",
+   "quote": "Benny Velarde on timbales and Will Collon on bells and bongos"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://acerecords.co.uk/cesar-830-1",
+   "type": "label"
+  },
+  {
+   "url": "https://dereksmusicblog.com/2014/01/31/cesar-830-cesar/",
+   "type": "other"
+  },
+  {
+   "url": "https://www.discogs.com/release/1063367",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Ace/BGP reissue blurb (CDBGPM 261) by Dean Rudland; blog by Derek (Derek's Music Blog) confirms 1975 release on Flying Dutchman. Blog spells the name Caesar/Will Collon; Discogs credits Willie Colon on bongos and bells. Artist is billed Cesar 830 on Discogs; Ace titles the album Cesar 830. Tower Records page fetched but not used.",
+ "pass": 1
 }

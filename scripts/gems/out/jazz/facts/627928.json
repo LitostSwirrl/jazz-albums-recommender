@@ -1,17 +1,54 @@
 {
-  "master_id": 627928,
-  "artist": "The Advancement",
-  "title": "The Advancement",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "US",
-  "original_year": 1970,
-  "original_label": "Philips",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://www.discogs.com/release/3400890", "type": "discogs"}
-  ],
-  "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetches: no English Wikipedia article exists at en.wikipedia.org/wiki/The_Advancement or The_Advancement_(album). Discogs credits name Dave Kinzie as producer (David Kinzie Music), Harvey Siders as liner notes and Colin Bailey on drums; Discogs styles are Acoustic, Fusion, Folk, Easy Listening, so whether it counts as jazz is also unconfirmed. Needs a second pass with search.",
-  "pass": 1
+ "master_id": 627928,
+ "artist": "The Advancement",
+ "title": "The Advancement",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1970,
+ "original_label": "Philips",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Onderwyzer formed the new band around Lou Kabok, Hal Gordon and Colin Bailey, the rhythm section of the Gabor Szabo Quintet.",
+   "source_url": "https://www.itimusic.live/digitalreleases/live-at-the-lighthouse-1979-lynn-blessing-and-the-art-johnson-trio",
+   "quote": "Onderwyzer saw the commercial possibility of forming a new band with Lou Kabok, Hal Gordon and Colin Bailey, who was the rhythm section of the Gabor Szabo Quintet."
+  },
+  {
+   "claim": "Lynn Blessing came from Bill Plummer's Cosmic Brotherhood and session musician Art Johnson was added to form the band in 1969.",
+   "source_url": "https://www.itimusic.live/digitalreleases/live-at-the-lighthouse-1979-lynn-blessing-and-the-art-johnson-trio",
+   "quote": "He then added Lynn Blessing, from Bill Plummer's Cosmic Brotherhood, keyboardist Thompson and steadfast session musician Art Johnson to form the band in 1969."
+  },
+  {
+   "claim": "It was the group's only album, a blend of psychedelic rock and fusion that drew little attention and led to the band splitting up.",
+   "source_url": "https://www.itimusic.live/digitalreleases/live-at-the-lighthouse-1979-lynn-blessing-and-the-art-johnson-trio",
+   "quote": "It was a curious blend of psychedelic rock and fusion that did not draw attention and had no commercial impact, so the group disbanded."
+  },
+  {
+   "claim": "The self-titled album came out on Philips in 1970 and combines rock, jazz and folk.",
+   "source_url": "https://psychedelicized.com/playlist/a/the-advancement/",
+   "quote": "Their self-titled album was released on the Philips label in 1970 and combines elements of rock, jazz and folk."
+  },
+  {
+   "claim": "It was a Hollywood band formed in 1969 that recorded only one LP.",
+   "source_url": "https://psychedelicized.com/playlist/a/the-advancement/",
+   "quote": "This Hollywood band formed in 1969, only recording one LP over the course of their existence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.itimusic.live/digitalreleases/live-at-the-lighthouse-1979-lynn-blessing-and-the-art-johnson-trio",
+   "type": "label"
+  },
+  {
+   "url": "https://psychedelicized.com/playlist/a/the-advancement/",
+   "type": "other"
+  },
+  {
+   "url": "https://www.discogs.com/release/3400890",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Year conflict: ITI says the Philips album appeared in 1969 (the year the band formed); Psychedelicized (citing Fuzz, Acid & Flowers) and Discogs say 1970. 1970 used. Jazz fit borderline: sources describe a psychedelic rock / fusion / folk blend; Discogs styles Acoustic, Fusion, Folk, Easy Listening. Progarchives returned 403.",
+ "pass": 1
 }

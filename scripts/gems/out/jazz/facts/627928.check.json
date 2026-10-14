@@ -1,0 +1,39 @@
+{
+  "master_id": 627928,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "ITI page says 'Their one and only album'; claim consistent."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Psychedelicized: Hollywood band, self-titled album on Philips in 1970. Year conflict: ITI page does not give a year for the Philips album but says it was issued 'in the same year' as the 1969 formation, implying 1969.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

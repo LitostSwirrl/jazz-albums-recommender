@@ -1,17 +1,63 @@
 {
-  "master_id": 405195,
-  "artist": "Esther Marrow",
-  "title": "Newport News, Virginia",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "US",
-  "original_year": 1970,
-  "original_label": "Flying Dutchman",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://www.discogs.com/release/3473000", "type": "discogs"}
-  ],
-  "notes": "No album-specific written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetch: English Wikipedia Queen Esther Marrow (en.wikipedia.org/wiki/Queen_Esther_Marrow) lists only the discography line '1971: Newport News, Virginia' (Discogs says 1970, so the year conflicts) and artist biography (Duke Ellington Sacred Concert singer, born in Newport News); no description of the album. No Wikipedia album article exists at en.wikipedia.org/wiki/Newport_News,_Virginia_(album). Needs a second pass with search.",
-  "pass": 1
+ "master_id": 405195,
+ "artist": "Esther Marrow",
+ "title": "Newport News, Virginia",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "US",
+ "original_year": 1969,
+ "original_label": "Flying Dutchman",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "Bob Thiele recorded and released Marrow's debut album on his Flying Dutchman label in 1969.",
+   "source_url": "https://acerecords.co.uk/newport-news-virginia-1",
+   "quote": "came to the attention of Bob Thiele who recorded and released this debut album on his Flying Dutchman label in 1969"
+  },
+  {
+   "claim": "Marrow's big break came in 1965 when Duke Ellington asked her to take part in his Concert of Sacred Music.",
+   "source_url": "https://acerecords.co.uk/newport-news-virginia-1",
+   "quote": "her big break came in 1965 when she was asked by Duke Ellington to take part in his ground breaking Concert of Sacred Music"
+  },
+  {
+   "claim": "Ace describes the music as a compelling mix of funk and soul.",
+   "source_url": "https://acerecords.co.uk/newport-news-virginia-1",
+   "quote": "Musically, it’s a compelling mix of funk and soul"
+  },
+  {
+   "claim": "Walk Tall uses music by pianist Joe Zawinul that Cannonball Adderley performed, with lyrics by James Rein and Marrow.",
+   "source_url": "https://acerecords.co.uk/newport-news-virginia-1",
+   "quote": "features music originally written by pianist Joe Zawinul and performed by Cannonball Adderley, with lyrics written by James Rein and Esther"
+  },
+  {
+   "claim": "A blog review says Marrow signed to Flying Dutchman in 1969 and released the debut later that year, paying homage to her hometown.",
+   "source_url": "https://dereksmusicblog.com/2013/07/30/esther-marrow-newport-news-virginia/",
+   "quote": "Later that year, Esther Marrow released her debut album Newport News Virginia, which paid homage to her hometown."
+  },
+  {
+   "claim": "The blog says the closing Chains Of Love has a dramatic arrangement that fuses jazz, soul, funk and rock.",
+   "source_url": "https://dereksmusicblog.com/2013/07/30/esther-marrow-newport-news-virginia/",
+   "quote": "provide a dramatic arrangement that fuses jazz, soul, funk and rock"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://acerecords.co.uk/newport-news-virginia-1",
+   "type": "label"
+  },
+  {
+   "url": "https://dereksmusicblog.com/2013/07/30/esther-marrow-newport-news-virginia/",
+   "type": "other"
+  },
+  {
+   "url": "https://www.zeroto180.org/category/artists-musicians-songwriters-producers-engineers-label-staff/esther-marrow/",
+   "type": "other"
+  },
+  {
+   "url": "https://www.discogs.com/release/3473000",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Year conflict: Discogs master year is 1970 but Ace Records, Derek's Music Blog and an 18 Oct 1969 Billboard ad (cited on zeroto180.org) point to 1969, so 1969 used. Primarily a vocal soul-funk record on Bob Thiele's Flying Dutchman; sources call it funk/soul with jazz touches, so jazz fit is borderline. Ace blurb is the BGP/Ace reissue (HIQLP 092) text.",
+ "pass": 1
 }

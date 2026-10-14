@@ -1,0 +1,44 @@
+{
+  "master_id": 1383429,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Wikipedia: Storm Warning (Milestone M-9076, 1977); Don't Let The System Get You (Milestone M-9083, 1978). Article is on Johnny 'Hammond' Smith, who the article says dropped 'Smith' and billed himself Johnny Hammond."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page also says the title cut features Hammond complaining about The System."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page lists Johnny Hammond vocals, keyboards; Al McKay, Dan Papaila, David T. Walker, Mel Bolton guitar. Discogs credits include Al McKay guitar; David T. Walker not in the shortlist credits but is on the cited page."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page lists Sheila Escovedo congas and Leon Ndugu Chancler drums; both also in shortlist credits."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia gives Milestone and 1978. HighResAudio page is the 2025 Craft Recordings remaster, shows Album-Release 1978. No page fetched states country of release.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

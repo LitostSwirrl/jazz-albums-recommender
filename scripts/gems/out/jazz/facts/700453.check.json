@@ -1,0 +1,44 @@
+{
+  "master_id": 700453,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Eligo tracklist matches the five titles and times."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Matches shortlist Discogs credits: Kohsuke Mine, Soprano Saxophone, Percussion."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Matches shortlist Discogs credits: Hideo Miyata, Tenor Saxophone, Flute."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "not covered",
+    "original_label": "not covered"
+  },
+  "field_details": "Both pages are Superfly SRLP037 reissue listings (2021). Soundohm gives only the March 1973 recording date; neither page states the original release year, Philips label or country of original release (Eligo lists Country: Japan for the reissue).",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

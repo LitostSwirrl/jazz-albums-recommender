@@ -1,0 +1,44 @@
+{
+  "master_id": 530324,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Page: released exclusively in Japan in 1974 on Trio Records via its Nadja imprint."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Soundohm: 'Across seven pieces the music moves as one unbroken conversation.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Monorail and Soundohm both: original released only in Japan in 1974 on Trio Records (Nadja imprint); recorded live 14 November 1972, Jazzhus Montmartre, Copenhagen.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

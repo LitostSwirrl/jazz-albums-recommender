@@ -1,0 +1,44 @@
+{
+  "master_id": 696870,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Matches shortlist Discogs credits: Tommy Koverhult, Flute."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Insheepsclothing: Mellotronen MELLOLP 16, 2014. Diverse Vinyl: Mellotronen, 24 November 2014, 'first ever issue'. Recorded in Stockholm; no page states label country.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

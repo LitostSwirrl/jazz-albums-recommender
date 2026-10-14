@@ -1,17 +1,59 @@
 {
-  "master_id": 700453,
-  "artist": "Masabumi Kikuchi Quintet",
-  "title": "End For The Beginning",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": "JP",
-  "original_year": 1973,
-  "original_label": "Philips",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [
-    {"url": "https://www.discogs.com/release/4341166", "type": "discogs"}
-  ],
-  "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetches: English Wikipedia Masabumi Kikuchi (en.wikipedia.org/wiki/Masabumi_Kikuchi) and Japanese Wikipedia (ja.wikipedia.org/wiki/菊地雅章) were read and neither lists or mentions End For The Beginning. Origin, year and label are Discogs-only (Philips / Nippon Phonogram, Japan, 1973). Needs a second pass with search.",
-  "pass": 1
+ "master_id": 700453,
+ "artist": "Masabumi Kikuchi Quintet = 菊地雅章クインテット",
+ "title": "End For The Beginning = エンド・フォー・ザ・ビギニング",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "JP",
+ "original_year": 1973,
+ "original_label": "Philips",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "The album was recorded at Victor Studios in March 1973.",
+   "source_url": "https://www.soundohm.com/product/end-for-the-beginning",
+   "quote": "Recorded At Victor Studios March 1973."
+  },
+  {
+   "claim": "The Superfly reissue shop copy calls it a modern jazz album with a modal and spiritual feel throughout.",
+   "source_url": "https://www.soundohm.com/product/end-for-the-beginning",
+   "quote": "Beautiful modern jazz album with modal and spiritual vibe all the way."
+  },
+  {
+   "claim": "The 2021 Superfly vinyl reissue was produced in collaboration with Universal Music Japan and Production Dessinee.",
+   "source_url": "https://www.soundohm.com/product/end-for-the-beginning",
+   "quote": "Superfly reissue, produced in collaboration with Universal Music Japan and Production Dessinee."
+  },
+  {
+   "claim": "The record has five tracks: Drizzling Rain, Gin-Kai, Admire But Detest, Bell and Green Dance.",
+   "source_url": "https://eligoaudioculture.com/item/masabumi-kikuchi-quintet-end-for-the-beginning/",
+   "quote": "A1. Drizzling Rain 14:29 A2. Gin-Kai 11:43 B1. Admire, But Detest 05:35 B2. Bell 07:08 B3. Green Dance 10:47"
+  },
+  {
+   "claim": "Kohsuke Mine plays soprano saxophone and percussion.",
+   "source_url": "https://www.discogs.com/release/4341166",
+   "quote": "Kohsuke Mine (Soprano Saxophone, Percussion)"
+  },
+  {
+   "claim": "Hideo Miyata plays tenor saxophone and flute.",
+   "source_url": "https://www.discogs.com/release/4341166",
+   "quote": "Hideo Miyata (Tenor Saxophone, Flute)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.soundohm.com/product/end-for-the-beginning",
+   "type": "shop"
+  },
+  {
+   "url": "https://eligoaudioculture.com/item/masabumi-kikuchi-quintet-end-for-the-beginning/",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.discogs.com/release/4341166",
+   "type": "discogs"
+  }
+ ],
+ "notes": "No fetched non-Discogs page states the original 1973 Philips release; year 1973 and label Philips (Japan) rest on the Discogs master/release data plus the March 1973 recording date from Soundohm. All written sources are reissue shop blurbs (Superfly SRLP037, 2021). Searches: English review query, Japanese liner-notes query, Superfly reissue query. Jazzmusicarchives, Dusty Groove, Discogs master not fetched/403. Wikipedia's Kikuchi discography does not list the album.",
+ "pass": 1
 }

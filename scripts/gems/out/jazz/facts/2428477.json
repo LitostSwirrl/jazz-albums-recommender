@@ -2,19 +2,62 @@
  "master_id": 2428477,
  "artist": "L'Eclair",
  "title": "Confusions",
- "status": "unsourced",
+ "status": "ok",
  "reject_reason": null,
  "origin_country": "CH",
  "original_year": 2021,
  "original_label": "Les Disques Bongo Joe",
  "is_original_album": true,
- "facts": [],
- "sources": [
+ "facts": [
   {
-   "url": "https://www.discogs.com/release/20956291",
-   "type": "discogs"
+   "claim": "The album was released on 12 November 2021 on Bongo Joe Records and is the Geneva sextet's fourth album.",
+   "source_url": "https://swiss-music-export.com/?p=14295",
+   "quote": "12 November 2021 sees the release via Bongo Joe Records of a new album from Genevan sextet L’Eclair"
+  },
+  {
+   "claim": "It was recorded in four sessions spread over nine months, giving the band more time for production than before.",
+   "source_url": "https://swiss-music-export.com/?p=14295",
+   "quote": "Recorded in four sessions spread out over nine months"
+  },
+  {
+   "claim": "The band formed in 2015 around keyboardist Sebastien Bui and guitarist Stefan Lilov and plays purely instrumental music.",
+   "source_url": "https://swiss-music-export.com/?p=14295",
+   "quote": "Formed around the nucleus of keyboarder Sebastien Bui and guitarist Stefan Lilov in 2015"
+  },
+  {
+   "claim": "A French review says the Geneva band mixes jazz, krautrock and psychedelia, and that the track Verso leans more openly into jazz.",
+   "source_url": "https://muzzart.fr/20211124_36580_leclair-confusions-les-disques-bongo-joe-12-novembre-2021",
+   "quote": "L’Eclair vient de Genève, il malaxe jazz, kraut, psychédélisme"
+  },
+  {
+   "claim": "The label describes the album as an hour of grooves mixing cosmic atmospheres and club music.",
+   "source_url": "https://www.forcedexposure.com/CATALOG/BJR.071LP.html",
+   "quote": "An hour of finely crafted grooves where cosmic atmospheres meet late night bangers"
+  },
+  {
+   "claim": "The label's press text describes the sound as shape-shifting psych funk with crunchy club beats and new-age minimalism.",
+   "source_url": "https://www.psychedelicbabymag.com/2021/10/cosmologies-part-1-by-leclair-new-album-confusions.html",
+   "quote": "Shape shifting psych funk, crunchy club beats, and fourth world, new-age minimalism combine"
   }
  ],
- "notes": "No non-Discogs written source obtained. The shared web search budget (200 calls) ran out before any search for this album could run, so the required three queries were not made. Direct fetch attempts failed: Bandcamp pages (bongojoe/lecl4ir/agustinpereyralucena) are JavaScript-only and return no album text; bongojoe.ch has no release page; no English, French or Spanish Wikipedia article exists. Needs a retry with search available.",
+ "sources": [
+  {
+   "url": "https://swiss-music-export.com/?p=14295",
+   "type": "press"
+  },
+  {
+   "url": "https://muzzart.fr/20211124_36580_leclair-confusions-les-disques-bongo-joe-12-novembre-2021",
+   "type": "press"
+  },
+  {
+   "url": "https://www.forcedexposure.com/CATALOG/BJR.071LP.html",
+   "type": "shop"
+  },
+  {
+   "url": "https://www.psychedelicbabymag.com/2021/10/cosmologies-part-1-by-leclair-new-album-confusions.html",
+   "type": "press"
+  }
+ ],
+ "notes": "Jazz fit is borderline: only the Muzzart review names jazz; label text frames it as groove/psych/club music (Forced Exposure genre: Rock). Track count differs by source (label: 12 tracks; Psychedelic Baby: fourteen).",
  "pass": 1
 }

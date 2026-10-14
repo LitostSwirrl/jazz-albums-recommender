@@ -1,15 +1,58 @@
 {
-  "master_id": 55098,
-  "artist": "Annette Peacock",
-  "title": "Sky-skating",
-  "status": "unsourced",
-  "reject_reason": null,
-  "origin_country": null,
-  "original_year": 1982,
-  "original_label": "Ironic Records",
-  "is_original_album": true,
-  "facts": [],
-  "sources": [],
-  "notes": "Not verified. The shared web search budget ran out during this batch, so fewer than three queries could be run for this album. Tried: Wikipedia (Annette Peacock) lists the album only in the discography ('1982 Sky Skating (ironic)'); the Sky-Skating and discography URLs tried 404'd. Original year and label come from the Discogs data only. Needs a re-run when search is available.",
-  "pass": 1
+ "master_id": 55098,
+ "artist": "Annette Peacock",
+ "title": "Sky-skating",
+ "status": "ok",
+ "reject_reason": null,
+ "origin_country": "UK",
+ "original_year": 1982,
+ "original_label": "Ironic Records",
+ "is_original_album": true,
+ "facts": [
+  {
+   "claim": "PopMatters says the album expanded Peacock's interest in electronic music and went into territory few artists of the time explored.",
+   "source_url": "https://popmatters.com/167574-annette-peacock-sky-skating-2495783498.html",
+   "quote": "an album that expanded upon the artist’s love of electronic music and boldly explored musical terrain few artists at the time dared to go"
+  },
+  {
+   "claim": "The title track is described as airy and atmospheric, with only faint traces of jazz behind the electronics.",
+   "source_url": "https://popmatters.com/167574-annette-peacock-sky-skating-2495783498.html",
+   "quote": "In the farthest reaches of the song you can hear the faint murmurs of jazz as the electronic elements take centre stage."
+  },
+  {
+   "claim": "Jazz Journal in 1983 called it her entirely solo album, Ironic No. 2.",
+   "source_url": "https://jazzjournal.co.uk/?p=107526",
+   "quote": "her entirely solo album, Sky Skating (Ironic No. 2)"
+  },
+  {
+   "claim": "Wikipedia's discography lists Sky Skating as a 1982 release on ironic.",
+   "source_url": "https://en.wikipedia.org/wiki/Annette_Peacock",
+   "quote": "1982 Sky Skating (ironic)"
+  },
+  {
+   "claim": "Peacock is credited with performing all acoustic and electric instruments, and with arranging, producing and artwork.",
+   "source_url": "https://www.discogs.com/release/1140550",
+   "quote": "Annette Peacock (Music By, Arranged By, Lyrics By [Poems], Producer, Performer [All Acoustic And Electric Instruments], Percussion, Synthesizer, Artwork)"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://popmatters.com/167574-annette-peacock-sky-skating-2495783498.html",
+   "type": "press"
+  },
+  {
+   "url": "https://jazzjournal.co.uk/?p=107526",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Annette_Peacock",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.discogs.com/release/1140550",
+   "type": "discogs"
+  }
+ ],
+ "notes": "Peacock is American-born; Wikipedia says she worked with British and European musicians in the 1970s-80s 'before moving back to the U.S.', and the record is a UK pressing on Ironic, so origin set to UK (base inferred, not stated in one line). Jazz Journal quote is from a 10/83 review of her follow-up album Been On The Streets Too Long. Progarchives blocked fetch (403).",
+ "pass": 1
 }

@@ -1,0 +1,44 @@
+{
+  "master_id": 3071171,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page names the track 'Baltimore Blues'."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Reviewer: 'Unlike some recent issues of newly unearthed recordings by jazz masters, these are not gleanings.'"
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Record Store Day UK page: label Jazz Detective, release date 6 June 2023; recording in Baltimore, MD, but no page states country of release.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

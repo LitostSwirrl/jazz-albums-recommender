@@ -1,0 +1,39 @@
+{
+  "master_id": 374598,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Soundohm says pressed and released as 771 in 1977 but elsewhere says released in 1976 (internal slip); Waiting Room says originally released 1977."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Soundohm: Saturn Research reissue, harder to find LP, 180 gram, Details year 2011."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Waiting Room: originally released 1977, label Saturn. Soundohm: Saturn label (Ra's imprint), 1976/1977/2011 all appear, 'Saturn Research' named as reissuer. No page states country of release; recorded in Chicago.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}

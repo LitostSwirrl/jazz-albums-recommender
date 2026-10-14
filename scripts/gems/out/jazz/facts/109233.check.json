@@ -1,0 +1,49 @@
+{
+  "master_id": 109233,
+  "facts": [
+    {
+      "index": 0,
+      "result": "fail",
+      "detail": "Page calls the album elegant and engaging and says Conte's compositions make great use of chords and the vocalists are outstanding, but 'bossa nova jazz' describes his body of work and only the track The Nubian Queens is called bossa flavored. 'Bossa-nova-flavoured jazz album' is not said of Rituals as a whole."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Page: disc starts with Karma Flower, sung by Chiara Civello."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Page: Love In is a beautiful swinging exotic number sung by Kim Sanders."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: Caravans is the Duke Ellington track and the only song not written by Conte."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Quote on Pori Jazz page; names Greg Osby and Teppo Mäkynen, large band."
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Quote on Pori Jazz page; hybrid of Antonio Carlos Jobim and Nino Rota, lush and spacious summery swing."
+    },
+    {
+      "index": 6,
+      "result": "pass",
+      "detail": "Wikipedia discography: 2008 Rituals (Schema, 2008)."
+    }
+  ],
+  "fields": {
+    "origin_country": "confirmed",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Wikipedia: Italian, born in Bari; Rituals (Schema, 2008). Basic Soul page title lists Schema Records; its review is dated 1 March 2009 and gives no release year. Pori Jazz page gives no label or year for Rituals.",
+  "same_album": true,
+  "verdict": "fix",
+  "pass": 2
+}

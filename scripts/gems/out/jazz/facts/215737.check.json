@@ -1,0 +1,44 @@
+{
+  "master_id": 215737,
+  "facts": [
+    {
+      "index": 0,
+      "result": "pass",
+      "detail": "Fetched via WebFetch (script could not reach page): page says sole album Cesar 830 was masterminded by Bob Thiele and Miles Davis' producer Teo Macero, who arranged the music and wrote three of the songs."
+    },
+    {
+      "index": 1,
+      "result": "pass",
+      "detail": "Fetched via WebFetch: page says from salsa to Latin jazz with a touch of easy listening funk."
+    },
+    {
+      "index": 2,
+      "result": "pass",
+      "detail": "Fetched via WebFetch: page names saxophonist Hadley Caliman, percussionist Francisco Aquabella (sic), session singer Linda Tillery."
+    },
+    {
+      "index": 3,
+      "result": "pass",
+      "detail": "Page: Thiele would produce, Macero arranged it and conducted the band."
+    },
+    {
+      "index": 4,
+      "result": "pass",
+      "detail": "Page: 'On its release in 1975, it failed to chart.'"
+    },
+    {
+      "index": 5,
+      "result": "pass",
+      "detail": "Page: Benny Velarde on timbales and Will Collon on bells and bongos; shortlist credits Willie Colón on bongos, bells and Bayardo Velarde on timbales."
+    }
+  ],
+  "fields": {
+    "origin_country": "not covered",
+    "original_year": "confirmed",
+    "original_label": "confirmed"
+  },
+  "field_details": "Ace page names label Flying Dutchman and says the artist Cesar Ascarrunz is from Bolivia and moved to San Francisco in 1960; no page states country of release. Derek's blog: released 1975 on Flying Dutchman.",
+  "same_album": true,
+  "verdict": "pass",
+  "pass": 2
+}
