@@ -1,28 +1,28 @@
-"""Fatback gems stage 3b: build cache/spotify.json without new API calls.
+"""Gems stage 3b: build the site's cache/spotify.json without new API calls.
 
 Albums whose searches are all in the HTTP cache are matched exactly as
 spotify.py would match them. Albums that would need an uncached search are
 matched from open.spotify.com web search results (out/spotify_web.json and
-spotify_web2.json, collected in a browser while the API ban was on), run
-through the same best_match and audit checks. Matches checked by eye where
-the matcher cannot compare scripts (out/spotify_manual.json, each with its
-basis) override the rest. Each match records its source.
+spotify_web2.json, collected while the API ban was on), run through the same
+best_match and audit checks. Matches checked by eye where the matcher cannot
+compare scripts (out/spotify_manual.json, each with its basis) override the
+rest. Each match records its source.
 
-Consumes scripts/gems/out/round2.json, cache/scored.json, the spotify_tw HTTP
-cache, out/spotify_web*.json, out/spotify_manual.json.
-Produces scripts/gems/cache/spotify.json.
-Run: python3 -m scripts.gems.spotify_merge
+Consumes the site's out/<list>, cache/scored.json, the spotify_tw HTTP cache,
+out/facts, and optionally out/spotify_web.json, spotify_web2.json and
+spotify_manual.json.
+Produces the site's cache/spotify.json.
+Run: python3 -m scripts.gems.spotify_merge [--site funk|jazz] [--list round2.json]
 """
 
+import argparse
 import hashlib
 import json
 import re
-from pathlib import Path
 
 from scripts.gems import spotify as sp
+from scripts.gems.sites import SITES
 from scripts.recs import common
-
-HERE = Path(__file__).resolve().parent
 
 
 class Uncached(Exception):
@@ -66,24 +66,28 @@ def web_items(results: list[dict]) -> list[dict]:
     return items
 
 
-def main() -> None:
+def load_optional(path) -> dict:
+    return common.load_json(path) if path.exists() else {}
+
+
+def main(site_id: str = "funk", list_name: str = "round2.json") -> None:
+    site = SITES[site_id]
     sp._token["value"] = "cache-only"
     common.cached_get_json = cache_only
     scored = {
         c["master_id"]: c
-        for c in common.load_json(HERE / "cache" / "scored.json")["candidates"]
+        for c in common.load_json(site.cache / "scored.json")["candidates"]
     }
-    web = common.load_json(HERE / "out" / "spotify_web.json")
-    second = HERE / "out" / "spotify_web2.json"
-    for mid, entry in (common.load_json(second) if second.exists() else {}).items():
+    web = load_optional(site.out / "spotify_web.json")
+    for mid, entry in load_optional(site.out / "spotify_web2.json").items():
         web.setdefault(mid, {"results": []})
         web[mid]["results"] = web[mid]["results"] + entry["results"]
-    manual = common.load_json(HERE / "out" / "spotify_manual.json")
+    manual = load_optional(site.out / "spotify_manual.json")
     matches, rejected, unresolved = {}, [], []
-    for row in common.load_json(HERE / "out" / "round2.json"):
+    for row in common.load_json(site.out / list_name):
         mid = str(row["master_id"])
         c = scored[row["master_id"]]
-        facts = common.load_json(HERE / "out" / "facts" / f"{mid}.json")
+        facts = common.load_json(site.out / "facts" / f"{mid}.json")
         verified = facts.get("original_year")
         if isinstance(verified, int) and c.get("year") and verified < c["year"]:
             c = {**c, "year": verified}
@@ -128,7 +132,7 @@ def main() -> None:
         rejected = [r for r in rejected if str(r["master_id"]) != mid]
         unresolved = [u for u in unresolved if u != mid]
     common.save_json(
-        HERE / "cache" / "spotify.json",
+        site.cache / "spotify.json",
         {
             "market": sp.MARKET,
             "matches": matches,
@@ -145,4 +149,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    parser.add_argument("--list", default="round2.json", help="file under the site's out/")
+    args = parser.parse_args()
+    main(args.site, args.list)
