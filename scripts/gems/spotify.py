@@ -125,7 +125,7 @@ def artist_words(name: str) -> set[str]:
 
 
 def distinctive_word(artist: str) -> str:
-    words = sorted(artist_words(artist), key=len, reverse=True)
+    words = sorted(artist_words(artist), key=lambda w: (-len(w), w))
     return words[0] if words else artist
 
 

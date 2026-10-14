@@ -39,7 +39,7 @@ COUNTRY = {
 
 def slug(text: str) -> str:
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "untitled"
 
 
 def display(name: str) -> str:
@@ -89,6 +89,10 @@ def main() -> None:
             **fixes.get(mid, {}),
         }
         artist, title = display(p["artist"]), display(p["title"])
+        if not re.search(r"[A-Za-z]", artist):
+            artist = spotify[mid]["artists"].split(",")[0].strip()
+        if not re.search(r"[A-Za-z]", title):
+            title = spotify[mid]["name"]
         album_id = slug(title)
         if album_id in taken:
             album_id = f"{album_id}-{slug(artist)}"
