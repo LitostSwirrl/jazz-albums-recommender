@@ -5,6 +5,7 @@ export const siteConfig: SiteConfig = {
   name: 'Smack Cats',
   tagline: 'A Personal Jazz Companion',
   url: 'https://smack-cats-jazz.web.app',
+  sisterSite: { name: 'Fatback', url: 'https://fatback-funk.web.app' },
   seoDescription:
     'A curated guide to 1000 jazz albums from New Orleans to today. Explore jazz history, discover artists, and understand how they shaped each other.',
   themeColor: '#1a1917',

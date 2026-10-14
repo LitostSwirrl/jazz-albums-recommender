@@ -5,6 +5,7 @@ export const siteConfig: SiteConfig = {
   name: 'Fatback',
   tagline: 'An Instrumental Funk & Soul Guide',
   url: 'https://fatback-funk.web.app',
+  sisterSite: { name: 'Smack Cats', url: 'https://smack-cats-jazz.web.app' },
   seoDescription:
     'A curated guide to instrumental funk and soul — from soul-jazz roots to the new pocket. Built for the groove, safe for the party.',
   themeColor: '#1c1410',

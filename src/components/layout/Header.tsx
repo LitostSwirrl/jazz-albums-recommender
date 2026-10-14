@@ -61,6 +61,15 @@ export function Header() {
               <span className="text-charcoal font-bold ml-1">{brandRest.join(' ')}</span>
             )}
           </Link>
+          {siteConfig.sisterSite && (
+            <a
+              href={siteConfig.sisterSite.url}
+              className="hidden lg:inline-flex items-center gap-1 ml-4 mr-auto px-2.5 py-1 rounded-full border border-border text-warm-gray hover:text-coral hover:border-coral transition-colors text-xs font-mono uppercase tracking-widest"
+            >
+              {siteConfig.sisterSite.name}
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          )}
 
           {/* Desktop nav */}
           <div className="hidden lg:flex gap-8 items-center">
@@ -167,6 +176,18 @@ export function Header() {
                   </Link>
                 ))}
               </div>
+              )}
+              {siteConfig.sisterSite && (
+                <div className="pt-4 mt-2">
+                  <p className="text-xs text-warm-gray uppercase tracking-widest mb-3 font-mono">Switch scene</p>
+                  <a
+                    href={siteConfig.sisterSite.url}
+                    className="inline-flex items-center gap-1 text-charcoal hover:text-coral transition-colors py-3 text-lg font-heading"
+                  >
+                    {siteConfig.sisterSite.name}
+                    <span aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
               )}
             </div>
           </div>

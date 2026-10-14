@@ -33,11 +33,17 @@ export interface SiteCopy {
   defaultGenreLabel: string;
 }
 
+export interface SisterSite {
+  name: string;
+  url: string;
+}
+
 export interface SiteConfig {
   id: string;
   name: string;
   tagline: string;
   url: string;
+  sisterSite?: SisterSite;
   seoDescription: string;
   themeColor: string;
   loadingTextColor: string;
