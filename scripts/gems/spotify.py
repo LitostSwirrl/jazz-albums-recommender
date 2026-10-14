@@ -11,12 +11,14 @@ Run: python3 -m scripts.gems.spotify [--list round2.json]
 
 import argparse
 import re
+import unicodedata
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import requests
 
-from scripts.fetch_funk_spotify import best_match, get_token, norm, sim
+from scripts.fetch_funk_spotify import get_token
 from scripts.recs import common
 
 CACHE = Path(__file__).resolve().parent / "cache"
@@ -32,7 +34,41 @@ EDITION_WORDS = {
     "sessions",
     "demos",
     "karaoke",
+    "outtakes",
 }
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", unicodedata.normalize("NFKC", s).lower())
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"\(.*?\)|\[.*?\]", " ", s)
+    return " ".join(re.sub(r"[\W_]+", " ", s).split())
+
+
+def sim(a: str, b: str) -> float:
+    return max(
+        SequenceMatcher(None, norm(a), norm(part)).ratio()
+        for part in [b, *b.split(" = ")]
+    )
+
+
+def best_match(items: list[dict], artist: str, title: str) -> tuple[dict | None, float]:
+    scored = []
+    for it in items:
+        artists = ", ".join(a["name"] for a in it["artists"])
+        a_sim = max((sim(a["name"], artist) for a in it["artists"]), default=0)
+        t_sim = sim(it["name"], title)
+        non_latin = not re.search(r"[a-z]", norm(artist))
+        if (
+            any(norm(part) in norm(artists) for part in artist.split(" = "))
+            or a_sim >= 0.8
+            or (non_latin and t_sim >= 0.95)
+        ):
+            scored.append((t_sim, a_sim, it))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    if scored and scored[0][0] >= 0.85:
+        return scored[0][2], scored[0][0]
+    return None, scored[0][0] if scored else 0
 
 
 def clean_artist(name: str) -> str:
@@ -150,7 +186,12 @@ def main() -> None:
     matches: dict[str, dict] = {}
     rejected: list[dict] = []
     reasons: Counter = Counter()
+    facts_dir = CACHE.parent / "out" / "facts"
     for i, c in enumerate(passing, 1):
+        facts_path = facts_dir / f"{c['master_id']}.json"
+        verified = common.load_json(facts_path).get("original_year") if facts_path.exists() else None
+        if isinstance(verified, int) and c.get("year") and verified < c["year"]:
+            c = {**c, "year": verified}
         found, info, seen = match(c)
         if found:
             matches[str(c["master_id"])] = {
