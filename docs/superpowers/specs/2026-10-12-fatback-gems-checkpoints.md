@@ -10,7 +10,7 @@
 - **Phase 1 -- Harvest and score**: done (2026-10-13), cutoff 2,020 owners, 1,105 pass rating
 - **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending: banned again 2026-10-14 01:44 for ~24 h; restricted rerun (`--list round2.json`, 2 s pacing) from 01:50 CST 2026-10-15
 - **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
-- **Phase 4 -- Final pick, anchors, writing**: next (after the Spotify rerun)
+- **Phase 4 -- Final pick, anchors, writing**: part 1 done (2026-10-14): 108 picks written and in the funk pack on cache-known Spotify results; part 2 after the restricted Spotify run (01:50 CST 2026-10-15)
 - **Phase 5 -- Covers and tracklists**: not started
 - **Phase 6 -- Site changes, verification, deploy**: not started
 
@@ -137,3 +137,29 @@ When done: log the phase in progress.md (what/why/next), update checkpoints stat
 **Correction to the Phase 4 prompt above** (2026-10-13): goal 4 says anchor credits are in `scripts/gems/cache/anchors.json`. They are not: that file maps each anchor's catalog id to its Discogs `master_id` only. The session must fetch the anchors' main-release credits through the cached helper in `scripts/recs/common.py` (DISCOGS_TOKEN, 1.5 s pacing as in `harvest.py`). Pick credits are in `round2.json`. The clipboard copy carries this fix.
 
 **Second correction to the Phase 4 prompt** (2026-10-14 01:55): the 23:40 job crashed, and the manual run at 01:38 got a new ~24 h ban. In the prompt's Status and goal 1, read: the Spotify account is banned until about 01:38 CST 2026-10-15. Run only `python3 -u -m scripts.gems.spotify --list round2.json` (2 s pacing, at most ~233 new searches), never the unrestricted check, and only after 01:40 CST 2026-10-15. A background job may already have run it at 01:50 that day; check spotify.log first. The clipboard copy carries both corrections.
+
+## Phase 4 (part 2) Resume Prompt
+
+(2026-10-14 13:37, generated after Phase 4 part 1)
+
+```
+Continue Phase 4 (part 2) of Fatback Hidden Gems: apply the final Spotify result, finish the pick, texts, anchors and site data.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems)
+
+Status: plan approved 2026-10-12 (approval covers deploy). Phases 1 and 3 done. Phase 4 part 1 done on 2026-10-14 with Spotify known for 404 of 487 albums (from cache): exclusions with reasons in scripts/gems/out/exclusions.json (fit, thin, not original, second-pass fail), field fixes in out/field_resolutions.json, scripts/gems/pick.py -> out/picks.json (108 picks, 61% instrumental-or-led; North America 35, Europe 32, Africa 17, Latin America 16, Asia 6), texts in out/texts.json ({master_id: {text, facts}}), anchor notes from scripts/gems/anchor_notes.py -> out/anchor_notes.json, scripts/gems/integrate.py writes picks into src/sites/funk/data/albums.json and albumsDetail.json, validator extended, typecheck/lint/both builds green. Spotify: account banned until about 01:38 CST 2026-10-15; a background job from the previous session runs `python3 -u -m scripts.gems.spotify --list round2.json` at 01:50 CST 2026-10-15 if the probe returns 200 (writes scripts/gems/cache/spotify.json and spotify.log; 2 s pacing, at most ~233 new searches). Full detail: docs/superpowers/specs/2026-10-12-fatback-gems-progress.md (Phase 4 log). Checkpoints: docs/superpowers/specs/2026-10-12-fatback-gems-checkpoints.md.
+
+Before starting:
+1. Read CLAUDE.md, the progress.md Phase 4 log, scripts/gems/pick.py, usable.py, anchor_notes.py, integrate.py, and the first 10 entries of out/texts.json as the style reference.
+2. The fit/thin rule and the writing rules are in the Phase 4 log; apply them unchanged.
+
+Goal, in order:
+1. Spotify. If scripts/gems/cache/spotify.json is missing: check `pgrep -fl "^[^ ]*python[0-9.]* -u -m scripts[.]gems[.]spotify"` and spotify.log; if nothing ran and it is past 01:40 CST 2026-10-15, probe one search and on 200 run the restricted command above in the background. Never run the unrestricted check. When it exists: confirm all 487 round2 ids are matched or rejected; review by eye every loose or below-1.0 match among eligible albums (artist, title, release date from the cached search responses; web pages render in JavaScript) and a sample of 15 rejections; log results.
+2. `python3 -m scripts.gems.pick` (default reads cache/spotify.json). For every new pick: run `python3 -m scripts.gems.usable <ids>`, apply the fit/thin rule (add drops to exclusions.json with reasons), write the text in the main loop from usable facts only, then check every sentence against its facts (instruments, roles, nationalities and "first/only" claims are the usual overreach). Re-pick until stable.
+3. Report the final size and shares to Joseph and ask the one open decision before writing more: the 64% instrumental-or-led target versus list size (state what each option gives; the known pool alone gave 108 at 61%).
+4. `python3 -m scripts.gems.anchor_notes`, `python3 -m scripts.gems.integrate`, `node scripts/validate_site_pack.mjs funk` and jazz, `npm run typecheck`, `npm run lint`, `npm run build:funk`, `npm run build:jazz`.
+
+Conventions: cross-cutting contracts in the checkpoints file. Facts in published text must pass both checks (usable.py prints only those). Covers and tracklists are Phase 5; site changes (referencePages flag, gem page, shelves, paths) are Phase 6.
+
+When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 5 resume prompt (covers and tracklists for the picks: reuse resolve_cover_urls.py, fetch_covers.py --site funk, fetch_funk_tracklists.py), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
+```
