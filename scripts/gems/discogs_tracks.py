@@ -8,22 +8,24 @@ keyTracks, or with a different track count (MusicBrainz's earliest official
 release with a tracklist is often a CD with bonus tracks, or a partial entry),
 takes the Discogs list. Responses come from the shared disk cache.
 
-Consumes src/sites/funk/data/albums.json, albumsDetail.json.
+Consumes the site's src/sites/<site>/data/albums.json, albumsDetail.json.
 Produces keyTracks on those albumsDetail entries.
-Run: python3 -m scripts.gems.discogs_tracks
+Run: python3 -m scripts.gems.discogs_tracks [--site funk|jazz]
 """
 
+import argparse
+
 from scripts.gems.harvest import API, _get
-from scripts.gems.integrate import DATA
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
 
-def main() -> None:
+def main(site_id: str = "funk") -> None:
+    catalog = SITES[site_id].catalog
+    detail_path = catalog.parent / "albumsDetail.json"
     common.load_env()
-    detail = common.load_json(DATA / "albumsDetail.json")
-    picks = [
-        a for a in common.load_json(DATA / "albums.json") if a.get("tier") == "pick"
-    ]
+    detail = common.load_json(detail_path)
+    picks = [a for a in common.load_json(catalog) if a.get("tier") == "pick"]
     missing = []
     replaced = 0
     for a in picks:
@@ -47,11 +49,13 @@ def main() -> None:
         detail[a["id"]]["keyTracks"] = tracks
         replaced += 1
         print(f"{a['id']}: {len(current)} -> {len(tracks)} tracks")
-    common.save_json(DATA / "albumsDetail.json", detail)
+    common.save_json(detail_path, detail)
     print(
         f"took Discogs for {replaced} of {len(picks)}; no tracklist anywhere {missing}"
     )
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)

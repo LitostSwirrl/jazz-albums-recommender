@@ -3,21 +3,21 @@ the 200 anchors, from Discogs credits. A link is a person (Discogs artist id)
 credited on both main releases, as main artist, release-level credit or
 track-level credit. Each link carries both release URLs as its source.
 
-Consumes scripts/gems/out/round2.json and scripts/gems/cache/anchors.json.
-Produces scripts/gems/out/connections.json:
+Consumes the site's out/round2.json (or another list via --list) and cache/anchors.json.
+Produces the site's out/connections.json:
   {pick master_id: [{anchor, person, pick_roles, anchor_roles, pick_release, anchor_release}]}
-Run: python3 -m scripts.gems.connections
+Run: python3 -m scripts.gems.connections [--site funk|jazz] [--list round2.json]
 """
 
+import argparse
 from collections import defaultdict
-from pathlib import Path
 
 import requests
 
 from scripts.gems.harvest import API, _get
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-HERE = Path(__file__).resolve().parent
 SKIP_ROLES = ("Mastered", "Lacquer", "Design", "Photography", "Artwork", "Liner Notes", "Remastered", "Layout", "Art Direction", "Engineer", "Recorded By", "Mixed By", "Mastering", "Cutting", "Supervised By", "Coordinator", "Management", "Executive")
 
 
@@ -45,9 +45,10 @@ def people(master_id: int) -> tuple[int | None, dict[int, dict]]:
     return master["main_release"], found
 
 
-def main() -> None:
+def main(site_id: str = "funk", list_name: str = "round2.json") -> None:
+    site = SITES[site_id]
     common.load_env()
-    anchors = [a for a in common.load_json(HERE / "cache" / "anchors.json")["anchors"] if a.get("master_id")]
+    anchors = [a for a in common.load_json(site.cache / "anchors.json")["anchors"] if a.get("master_id")]
     by_person: dict[int, list[dict]] = defaultdict(list)
     for i, a in enumerate(anchors, 1):
         release, found = people(a["master_id"])
@@ -57,7 +58,7 @@ def main() -> None:
             print(f"  anchors {i}/{len(anchors)}")
 
     links = {}
-    pool = common.load_json(HERE / "out" / "round2.json")
+    pool = common.load_json(site.out / list_name)
     for c in pool:
         release, found = people(c["master_id"])
         hits = [
@@ -74,9 +75,13 @@ def main() -> None:
         ]
         if hits:
             links[str(c["master_id"])] = hits
-    common.save_json(HERE / "out" / "connections.json", links)
+    common.save_json(site.out / "connections.json", links)
     print(f"{len(pool)} candidates, {len(links)} with at least one shared person; anchors with credits {len(anchors)}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    parser.add_argument("--list", default="round2.json", help="candidate pool under the site's out/")
+    args = parser.parse_args()
+    main(args.site, args.list)

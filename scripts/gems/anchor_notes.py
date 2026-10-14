@@ -4,21 +4,20 @@ Songwriting credits are ignored (they link covers, not shared sessions).
 Ranking: more shared people with the same anchor first, then a main-artist
 link, then performers over producers and arrangers.
 
-Consumes scripts/gems/out/picks.json, out/connections.json and
-src/sites/funk/data/albums.json.
-Produces scripts/gems/out/anchor_notes.json:
+Consumes the site's out/picks.json, out/connections.json and its
+src/sites/<site>/data/albums.json.
+Produces the site's out/anchor_notes.json:
   {pick master_id: [{id, note, sources: [pick release, anchor release]}]}
-Run: python3 -m scripts.gems.anchor_notes
+Run: python3 -m scripts.gems.anchor_notes [--site funk|jazz]
 """
 
+import argparse
 import re
 from collections import defaultdict
-from pathlib import Path
 
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-HERE = Path(__file__).resolve().parent
-CATALOG = common.ROOT / "src" / "sites" / "funk" / "data" / "albums.json"
 WRITING = ("Written", "Composed", "Lyrics", "Music By", "Words By", "Songwriter")
 MAX_ANCHORS = 2
 
@@ -74,10 +73,11 @@ def describe(person: str, pick_role: str, anchor: dict, anchor_role: str) -> str
     return f"{person} {phrase(pick_role, True)} and {phrase(anchor_role, False)} {by}."
 
 
-def main() -> None:
-    picks = common.load_json(HERE / "out" / "picks.json")
-    links = common.load_json(HERE / "out" / "connections.json")
-    catalog = {a["id"]: a for a in common.load_json(CATALOG)}
+def main(site_id: str = "funk") -> None:
+    site = SITES[site_id]
+    picks = common.load_json(site.out / "picks.json")
+    links = common.load_json(site.out / "connections.json")
+    catalog = {a["id"]: a for a in common.load_json(site.catalog)}
     notes = {}
     for p in picks:
         by_anchor: dict[str, list[dict]] = defaultdict(list)
@@ -105,11 +105,13 @@ def main() -> None:
             )
         if chosen:
             notes[str(p["master_id"])] = chosen
-    common.save_json(HERE / "out" / "anchor_notes.json", notes)
+    common.save_json(site.out / "anchor_notes.json", notes)
     print(
         f"{len(picks)} picks, {len(notes)} with anchors, {sum(len(v) for v in notes.values())} notes"
     )
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)

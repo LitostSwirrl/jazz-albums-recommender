@@ -6,21 +6,23 @@ then self-hosts it like the archive-backed covers. Discogs responses come from
 the shared disk cache; the main release's year and country are printed so a
 reissue standing in for the original can be caught by eye.
 
-Consumes src/sites/funk/data/albums.json (picks with discogsMasterId).
+Consumes the site's src/sites/<site>/data/albums.json (picks with discogsMasterId).
 Produces coverUrl on those picks in the same file.
-Run: python3 -m scripts.gems.discogs_covers
+Run: python3 -m scripts.gems.discogs_covers [--site funk|jazz]
 """
 
+import argparse
 import json
 
 from scripts.gems.harvest import API, _get
-from scripts.gems.integrate import DATA
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
 
-def main() -> None:
+def main(site_id: str = "funk") -> None:
+    catalog = SITES[site_id].catalog
     common.load_env()
-    albums = common.load_json(DATA / "albums.json")
+    albums = common.load_json(catalog)
     bare = [a for a in albums if a.get("tier") == "pick" and not a.get("coverUrl")]
     missing = []
     for a in bare:
@@ -34,7 +36,7 @@ def main() -> None:
         print(
             f"{a['id']}: main release {release.get('released')} {release.get('country')}"
         )
-    (DATA / "albums.json").write_text(
+    catalog.write_text(
         json.dumps(albums, ensure_ascii=False, indent=2) + "\n"
     )
     print(
@@ -43,4 +45,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)

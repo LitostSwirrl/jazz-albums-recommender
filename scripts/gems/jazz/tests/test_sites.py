@@ -5,8 +5,19 @@ from collections import Counter
 import pytest
 import requests
 
-from scripts.gems import harvest, score
-from scripts.gems.sites import SITES
+from scripts.gems import (
+    anchor_notes,
+    batches,
+    connections,
+    discogs_covers,
+    discogs_tracks,
+    harvest,
+    quotes,
+    score,
+    spotify,
+    usable,
+)
+from scripts.gems.sites import GEMS, SITES
 from scripts.recs import common
 
 
@@ -270,3 +281,227 @@ def test_score_main_passes_site_fixed_cutoff_to_band(monkeypatch, tmp_path):
     assert sorted(rated) == [2, 3]
     assert saved["cutoff"] == 1000 and saved["band_size"] == 2
     assert json.loads((tmp_path / "anchors.json").read_text())["cutoff"] == 1000
+
+
+def test_site_out_folders():
+    assert SITES["funk"].out == GEMS / "out"
+    assert SITES["jazz"].out == GEMS / "out" / "jazz"
+
+
+def stage_site(monkeypatch, tmp_path):
+    catalog = tmp_path / "data" / "albums.json"
+    catalog.parent.mkdir()
+    site = dataclasses.replace(
+        SITES["jazz"], cache=tmp_path / "cache", out=tmp_path / "out", catalog=catalog
+    )
+    site.cache.mkdir()
+    site.out.mkdir()
+    monkeypatch.setitem(SITES, "jazz", site)
+    monkeypatch.setattr(common, "load_env", lambda: None)
+    monkeypatch.setattr(common, "cached_get_json", lambda *a, **k: pytest.fail("network"))
+    monkeypatch.setattr(harvest, "_get", lambda *a, **k: pytest.fail("network"))
+    monkeypatch.setattr(requests, "get", lambda *a, **k: pytest.fail("network"))
+    return site
+
+
+def write(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj))
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def test_spotify_main_reads_and_writes_under_the_site(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    scored = [
+        {"master_id": m, "artist": "Alpha", "title": f"Title {m}", "year": 1970, "passes_rating": True}
+        for m in (1, 2)
+    ]
+    write(site.cache / "scored.json", {"candidates": scored})
+    write(site.out / "round2.json", [{"master_id": 1}])
+    write(site.out / "facts" / "1.json", {"original_year": 1969})
+    searched = []
+
+    def fake_search(query):
+        searched.append(query)
+        return [{"id": "sp1", "name": "Title 1", "artists": [{"name": "Alpha"}], "release_date": "1969-01-01", "album_type": "album"}]
+
+    monkeypatch.setattr(spotify, "search", fake_search)
+    spotify.main("jazz", "round2.json")
+
+    saved = read(site.cache / "spotify.json")
+    assert list(saved["matches"]) == ["1"]
+    assert saved["matches"]["1"]["url"] == "https://open.spotify.com/album/sp1"
+    assert saved["rejected"] == []
+    assert all("Title 2" not in q for q in searched)
+
+
+def test_spotify_main_without_list_checks_every_passing_candidate(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    scored = [
+        {"master_id": 1, "artist": "Alpha", "title": "One", "year": 1970, "passes_rating": True},
+        {"master_id": 2, "artist": "Beta", "title": "Two", "year": 1970, "passes_rating": False},
+    ]
+    write(site.cache / "scored.json", {"candidates": scored})
+    monkeypatch.setattr(spotify, "search", lambda query: [])
+    spotify.main("jazz")
+    saved = read(site.cache / "spotify.json")
+    assert saved["matches"] == {}
+    assert [r["master_id"] for r in saved["rejected"]] == [1]
+
+
+def test_batches_main_reads_and_writes_under_the_site(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    entries = [
+        {
+            "master_id": m, "artist": "A", "title": f"T{m}", "year": 1970, "labels": [], "styles": [],
+            "main_release": m * 10, "have": 5, "rating": 4.5, "votes": 20, "country": "US",
+        }
+        for m in (1, 2, 3)
+    ]
+    write(site.out / "shortlist_topup.json", entries)
+    write(site.out / "facts" / "2.json", {})
+    batches.main("jazz", "shortlist_topup.json", 1)
+    written = sorted(p.name for p in (site.out / "batches").glob("batch_*.json"))
+    assert written == ["batch_01.json", "batch_02.json"]
+    assert [b["master_id"] for b in read(site.out / "batches" / "batch_02.json")] == [3]
+
+
+def test_quotes_main_reads_and_writes_under_the_site(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    write(
+        site.out / "facts" / "7.json",
+        {"master_id": 7, "facts": [{"source_url": "https://www.discogs.com/release/70", "quote": "x"}]},
+    )
+    write(site.out / "facts" / "7.check.json", {"facts": []})
+    quotes.main("jazz")
+    assert read(site.out / "quote_check.json") == {
+        "7": [{"index": 0, "url": "https://www.discogs.com/release/70", "status": "discogs", "score": None}]
+    }
+
+
+def test_usable_reads_facts_and_quotes_from_the_site(monkeypatch, tmp_path, capsys):
+    site = stage_site(monkeypatch, tmp_path)
+    record = {
+        "master_id": 7, "artist": "Alpha", "title": "One", "status": "ok",
+        "facts": [{"claim": "kept", "source_url": "u1"}, {"claim": "dropped", "source_url": "u2"}],
+    }
+    write(site.out / "facts" / "7.json", record)
+    write(
+        site.out / "facts" / "7.check.json",
+        {"verdict": "pass", "fields": {}, "facts": [{"index": 0, "result": "pass"}, {"index": 1, "result": "pass"}]},
+    )
+    quotes_seen = {"7": [{"index": 0, "status": "verbatim"}, {"index": 1, "status": "missing"}]}
+    write(site.out / "quote_check.json", quotes_seen)
+
+    _, _, keep = usable.usable("7", quotes_seen, "jazz")
+    assert [f["claim"] for f in keep] == ["kept"]
+
+    usable.main(["7"], "jazz")
+    out = capsys.readouterr().out
+    assert "## 7 Alpha - One [ok, pass]" in out and "kept" in out and "dropped" not in out
+
+
+def test_usable_two_argument_call_still_means_funk(monkeypatch, tmp_path):
+    funk = dataclasses.replace(SITES["funk"], out=tmp_path)
+    monkeypatch.setitem(SITES, "funk", funk)
+    write(tmp_path / "facts" / "9.json", {"facts": [{"claim": "c", "source_url": "u"}]})
+    record, check, keep = usable.usable("9", {})
+    assert record["facts"][0]["claim"] == "c" and check == {"facts": [], "fields": {}} and keep == []
+
+
+def test_connections_main_reads_and_writes_under_the_site(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    write(site.cache / "anchors.json", {"anchors": [{"id": "anchor-1", "master_id": 100}, {"id": "no-master"}]})
+    write(site.out / "round2.json", [{"master_id": 1}])
+    write(site.out / "pool.json", [{"master_id": 2}, {"master_id": 3}])
+    credits = {
+        100: (1000, {5: {"name": "Sideman", "roles": {"Bass"}}}),
+        2: (20, {5: {"name": "Sideman", "roles": {"Producer"}}}),
+        3: (30, {6: {"name": "Other", "roles": {"Piano"}}}),
+        1: (10, {}),
+    }
+    monkeypatch.setattr(connections, "people", lambda master_id: credits[master_id])
+
+    connections.main("jazz", "pool.json")
+
+    saved = read(site.out / "connections.json")
+    assert list(saved) == ["2"]
+    assert saved["2"][0]["anchor"] == "anchor-1" and saved["2"][0]["person"] == "Sideman"
+
+    connections.main("jazz")
+    assert read(site.out / "connections.json") == {}
+
+
+def test_anchor_notes_main_reads_and_writes_under_the_site(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    write(site.catalog, [{"id": "anchor-1", "artist": "Leader", "title": "Anchor Album"}])
+    write(site.out / "picks.json", [{"master_id": 2}, {"master_id": 3}])
+    write(
+        site.out / "connections.json",
+        {
+            "2": [
+                {
+                    "anchor": "anchor-1", "person": "Sideman", "pick_roles": ["Bass"], "anchor_roles": ["Piano"],
+                    "pick_release": "https://www.discogs.com/release/20", "anchor_release": "https://www.discogs.com/release/10",
+                }
+            ]
+        },
+    )
+    anchor_notes.main("jazz")
+    saved = read(site.out / "anchor_notes.json")
+    assert list(saved) == ["2"]
+    assert saved["2"][0]["id"] == "anchor-1"
+    assert "Sideman" in saved["2"][0]["note"] and "Anchor Album by Leader" in saved["2"][0]["note"]
+    assert saved["2"][0]["sources"] == ["https://www.discogs.com/release/20", "https://www.discogs.com/release/10"]
+
+
+def fake_discogs(monkeypatch, module):
+    def fake_get(url, params=None):
+        if "/masters/" in url:
+            return {"main_release": 55, "images": [{"type": "primary", "uri": "https://img/x.jpg"}]}
+        return {
+            "released": "1970",
+            "country": "US",
+            "tracklist": [
+                {"type_": "heading", "title": "Side A"},
+                {"type_": "track", "title": "First"},
+                {"type_": "track", "title": "Second"},
+            ],
+        }
+
+    monkeypatch.setattr(module, "_get", fake_get)
+
+
+def test_discogs_covers_main_reads_and_writes_the_site_catalog(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    fake_discogs(monkeypatch, discogs_covers)
+    write(
+        site.catalog,
+        [
+            {"id": "p1", "tier": "pick", "discogsMasterId": 5},
+            {"id": "p2", "tier": "pick", "discogsMasterId": 6, "coverUrl": "keep"},
+            {"id": "c1", "tier": "anchor"},
+        ],
+    )
+    discogs_covers.main("jazz")
+    albums = {a["id"]: a for a in read(site.catalog)}
+    assert albums["p1"]["coverUrl"] == "https://img/x.jpg"
+    assert albums["p2"]["coverUrl"] == "keep"
+    assert "coverUrl" not in albums["c1"]
+
+
+def test_discogs_tracks_main_reads_and_writes_beside_the_site_catalog(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    fake_discogs(monkeypatch, discogs_tracks)
+    write(
+        site.catalog,
+        [{"id": "p1", "tier": "pick", "discogsMasterId": 5}, {"id": "p2", "tier": "pick", "discogsMasterId": 6}],
+    )
+    write(site.catalog.parent / "albumsDetail.json", {"p1": {"keyTracks": ["Only"]}, "p2": {"keyTracks": ["First", "Second"]}})
+    discogs_tracks.main("jazz")
+    detail = read(site.catalog.parent / "albumsDetail.json")
+    assert detail["p1"]["keyTracks"] == ["First", "Second"]
+    assert detail["p2"]["keyTracks"] == ["First", "Second"]

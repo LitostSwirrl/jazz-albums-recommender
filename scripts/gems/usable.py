@@ -2,21 +2,20 @@
 both checks (quote found on the raw page, and the second pass found the claim
 supported), plus the album fields and their second-pass status.
 
-Consumes scripts/gems/out/facts/ and scripts/gems/out/quote_check.json.
-Run: python3 -m scripts.gems.usable <master_id> [<master_id> ...]
+Consumes the site's out/facts/ and out/quote_check.json.
+Run: python3 -m scripts.gems.usable [--site funk|jazz] <master_id> [<master_id> ...]
 """
 
-import sys
-from pathlib import Path
+import argparse
 
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-HERE = Path(__file__).resolve().parent
 QUOTE_OK = {"verbatim", "near", "discogs"}
 
 
-def usable(master_id: str, quotes: dict) -> tuple[dict, dict, list[dict]]:
-    facts_dir = HERE / "out" / "facts"
+def usable(master_id: str, quotes: dict, site_id: str = "funk") -> tuple[dict, dict, list[dict]]:
+    facts_dir = SITES[site_id].out / "facts"
     record = common.load_json(facts_dir / f"{master_id}.json")
     check_path = facts_dir / f"{master_id}.check.json"
     check = common.load_json(check_path) if check_path.exists() else {"facts": [], "fields": {}}
@@ -30,10 +29,10 @@ def usable(master_id: str, quotes: dict) -> tuple[dict, dict, list[dict]]:
     return record, check, keep
 
 
-def main() -> None:
-    quotes = common.load_json(HERE / "out" / "quote_check.json")
-    for master_id in sys.argv[1:]:
-        record, check, keep = usable(master_id, quotes)
+def main(master_ids: list[str], site_id: str = "funk") -> None:
+    quotes = common.load_json(SITES[site_id].out / "quote_check.json")
+    for master_id in master_ids:
+        record, check, keep = usable(master_id, quotes, site_id)
         fields = check.get("fields", {})
         print(f"## {master_id} {record['artist']} - {record['title']} [{record['status']}, {check.get('verdict')}]")
         for key in ("origin_country", "original_year", "original_label", "vocal_balance"):
@@ -48,4 +47,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    parser.add_argument("master_ids", nargs="*")
+    args = parser.parse_args()
+    main(args.master_ids, args.site)

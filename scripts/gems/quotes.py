@@ -2,24 +2,24 @@
 text of its cited page. WebFetch hands agents a model summary, not the page,
 so agent-reported quotes can be paraphrases; this check reads the page itself.
 
-Consumes scripts/gems/out/facts/<master_id>.json.
-Produces scripts/gems/out/quote_check.json:
+Consumes the site's out/facts/<master_id>.json.
+Produces the site's out/quote_check.json:
   {master_id: [{index, url, status: verbatim|near|missing|unreachable|discogs, score}]}
-Run: python3 -m scripts.gems.quotes
+Run: python3 -m scripts.gems.quotes [--site funk|jazz]
 """
 
+import argparse
 import html
 import re
 from collections import Counter
-from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup
 from rapidfuzz import fuzz
 
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-OUT = Path(__file__).resolve().parent / "out"
 NEAR = 90
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
@@ -63,17 +63,18 @@ def check(fact: dict, pages: dict[str, str | None]) -> dict:
     }
 
 
-def main() -> None:
+def main(site_id: str = "funk") -> None:
+    out = SITES[site_id].out
     results = {}
     pages: dict[str, str | None] = {}
-    for path in sorted((OUT / "facts").glob("*.json")):
+    for path in sorted((out / "facts").glob("*.json")):
         if path.name.endswith(".check.json"):
             continue
         facts = common.load_json(path)
         results[str(facts["master_id"])] = [
             {"index": i, **check(f, pages)} for i, f in enumerate(facts["facts"])
         ]
-    common.save_json(OUT / "quote_check.json", results)
+    common.save_json(out / "quote_check.json", results)
     counts = Counter(r["status"] for rs in results.values() for r in rs)
     print(f"{len(results)} albums, {sum(counts.values())} facts: {dict(counts)}")
     print(
@@ -88,4 +89,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)

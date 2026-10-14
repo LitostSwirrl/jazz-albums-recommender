@@ -81,6 +81,7 @@ class Site:
     leads: Path | None
     family: frozenset[str]
     fixed_cutoff: int | None
+    out: Path
 
 
 SITES = {
@@ -94,6 +95,7 @@ SITES = {
         None,
         FUNK_FAMILY,
         None,
+        GEMS / "out",
     ),
     "jazz": Site(
         "jazz",
@@ -105,5 +107,6 @@ SITES = {
         GEMS / "cache" / "jazz" / "leads.json",
         frozenset(JAZZ_STYLES),
         1000,
+        GEMS / "out" / "jazz",
     ),
 }

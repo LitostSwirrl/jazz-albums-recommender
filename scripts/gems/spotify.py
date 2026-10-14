@@ -5,8 +5,8 @@ Reuses the title/artist similarity audit from scripts/fetch_funk_spotify.py and
 adds edition-word, compilation and year checks. Every rejection is recorded
 with its reason and the top Spotify results.
 
-Consumes scripts/gems/cache/scored.json. Produces scripts/gems/cache/spotify.json.
-Run: python3 -m scripts.gems.spotify [--list round2.json]
+Consumes the site's cache/scored.json. Produces the site's cache/spotify.json.
+Run: python3 -m scripts.gems.spotify [--site funk|jazz] [--list round2.json]
 """
 
 import argparse
@@ -14,14 +14,13 @@ import re
 import unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
-from pathlib import Path
 
 import requests
 
 from scripts.fetch_funk_spotify import get_token
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-CACHE = Path(__file__).resolve().parent / "cache"
 MARKET = "TW"
 EDITION_WORDS = {
     "live",
@@ -173,20 +172,18 @@ def match(candidate: dict) -> tuple[dict | None, str, list[dict]]:
     return None, last_reason, seen
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--list", help="only check albums in this file under out/")
-    args = parser.parse_args()
+def main(site_id: str = "funk", list_name: str | None = None) -> None:
+    site = SITES[site_id]
     common.load_env()
-    scored = common.load_json(CACHE / "scored.json")["candidates"]
+    scored = common.load_json(site.cache / "scored.json")["candidates"]
     passing = [c for c in scored if c.get("passes_rating")]
-    if args.list:
-        wanted = {c["master_id"] for c in common.load_json(CACHE.parent / "out" / args.list)}
+    if list_name:
+        wanted = {c["master_id"] for c in common.load_json(site.out / list_name)}
         passing = [c for c in passing if c["master_id"] in wanted]
     matches: dict[str, dict] = {}
     rejected: list[dict] = []
     reasons: Counter = Counter()
-    facts_dir = CACHE.parent / "out" / "facts"
+    facts_dir = site.out / "facts"
     for i, c in enumerate(passing, 1):
         facts_path = facts_dir / f"{c['master_id']}.json"
         verified = common.load_json(facts_path).get("original_year") if facts_path.exists() else None
@@ -224,7 +221,7 @@ def main() -> None:
         if i % 100 == 0:
             print(f"  {i}/{len(passing)}: {len(matches)} matched")
     common.save_json(
-        CACHE / "spotify.json",
+        site.cache / "spotify.json",
         {"market": MARKET, "matches": matches, "rejected": rejected},
     )
     print(f"\n{len(passing)} checked: {len(matches)} matched, {len(rejected)} rejected")
@@ -233,4 +230,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    parser.add_argument("--list", help="only check albums in this file under the site's out/")
+    args = parser.parse_args()
+    main(args.site, args.list)
