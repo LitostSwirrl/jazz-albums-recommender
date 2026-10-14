@@ -8,10 +8,10 @@
 
 - **Phase 0 -- Research and plan**: done (2026-10-12), plan approved
 - **Phase 1 -- Harvest and score**: done (2026-10-13), cutoff 2,020 owners, 1,105 pass rating
-- **Phase 2 -- Spotify check and shortlist**: shortlist done (provisional 340 + instrumental top-up 150); Spotify rerun pending: banned again 2026-10-14 01:44 for ~24 h; restricted rerun (`--list round2.json`, 2 s pacing) from 01:50 CST 2026-10-15
+- **Phase 2 -- Spotify check and shortlist**: done (2026-10-14): Spotify settled from cached API responses plus open.spotify.com web search (API ban), 333 matched
 - **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
-- **Phase 4 -- Final pick, anchors, writing**: part 1 done (2026-10-14): 108 picks written and in the funk pack on cache-known Spotify results; part 2 after the restricted Spotify run (01:50 CST 2026-10-15)
-- **Phase 5 -- Covers and tracklists**: not started
+- **Phase 4 -- Final pick, anchors, writing**: done (2026-10-14): 130 picks at 64% instrumental-or-led (Joseph's choice over 150 at 55%), texts and anchor notes in the funk pack, builds green
+- **Phase 5 -- Covers and tracklists**: next (prompt below)
 - **Phase 6 -- Site changes, verification, deploy**: not started
 
 ## Cross-cutting contracts (shared by every session)
@@ -162,4 +162,31 @@ Goal, in order:
 Conventions: cross-cutting contracts in the checkpoints file. Facts in published text must pass both checks (usable.py prints only those). Covers and tracklists are Phase 5; site changes (referencePages flag, gem page, shelves, paths) are Phase 6.
 
 When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 5 resume prompt (covers and tracklists for the picks: reuse resolve_cover_urls.py, fetch_covers.py --site funk, fetch_funk_tracklists.py), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
+```
+
+## Phase 5 Resume Prompt
+
+(2026-10-14 14:10, generated after Phase 4)
+
+```
+Continue Phase 5 of Fatback Hidden Gems: covers and tracklists for the 130 picks.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems)
+
+Status: plan approved 2026-10-12 (approval covers deploy). Phases 1-4 done. The funk pack (src/sites/funk/data/albums.json) now holds 200 albums with tier "anchor" and 130 with tier "pick" (each pick has country, spotifyUrl, youtubeUrl, discogsMasterId, albumDNA text, anchors [{id, note}]); albumsDetail.json has an empty {} entry per pick. Picks have no coverUrl, no coverManifest entry and no keyTracks yet. Pipeline: scripts/gems/ (integrate.py rewrites the picks from scripts/gems/out/; rerunning it replaces pick entries, so any cover or tracklist data must live where integrate.py keeps it, or be applied after it). Full detail: docs/superpowers/specs/2026-10-12-fatback-gems-progress.md (Phase 4 log, last entries). Design: docs/superpowers/specs/2026-10-12-fatback-gems-design.md (Pipeline stage 7). Checkpoints: docs/superpowers/specs/2026-10-12-fatback-gems-checkpoints.md.
+
+Before starting:
+1. Read CLAUDE.md, the design doc's stage 7 row, the last two Phase 4 log entries, scripts/gems/integrate.py, and the existing scripts scripts/resolve_cover_urls.py, scripts/fetch_covers.py, scripts/fetch_funk_tracklists.py (what they read and write, how they pick albums, whether they key on album id).
+2. Spotify's developer API was banned on this account until about 01:38 CST 2026-10-15 (two bans: ~12 h, then ~24 h). If any step would call the Spotify API, pace at 2 s or slower, probe one call first, and stop on a long Retry-After. MusicBrainz needs 1 request per second and a User-Agent.
+
+Goal, in order:
+1. Decide how covers and tracklists survive integrate.py reruns (e.g. integrate.py reads coverManifest/tracklists if present, or the cover/tracklist step runs after it), choosing the smaller change.
+2. Covers: resolve and self-host covers for the 130 picks with the existing scripts (coverManifest.json maps album id to /covers/*.webp in src/sites/funk/public/covers/). Report counts and name every pick without a cover.
+3. Tracklists: fetch full tracklists for the picks (MusicBrainz via fetch_funk_tracklists.py, which keys on the funk albums file) and fill keyTracks in albumsDetail.json as the existing albums do. Report counts and name the gaps.
+4. Spot-check 10 covers by eye (cover matches the album, not a reissue with different art when the original exists) and 10 tracklists against the Discogs master.
+5. Validator, typecheck, lint, build:funk, build:jazz green.
+
+Conventions: cross-cutting contracts in the checkpoints file. Jazz site untouched. Site changes (referencePages flag, gem page with "If you know" anchors block, shelves, paths, region filter) are Phase 6.
+
+When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 6 resume prompt (site changes, verification gate and deploy per the design doc), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
 ```
