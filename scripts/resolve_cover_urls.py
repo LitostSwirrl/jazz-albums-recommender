@@ -2,9 +2,12 @@
 """
 Populate `coverUrl` for albums that lack one, using MusicBrainz + Cover Art Archive.
 
-For each album without a coverUrl: search MusicBrainz release-groups by artist +
-title, take the top match with score >= 90, confirm the Cover Art Archive has a
-front image for that release-group, and write
+For each album without a coverUrl: when it carries a discogsMasterId, take the
+MusicBrainz release-group linked to that Discogs master; otherwise (or when no
+link exists) search release-groups by artist + title and take the top match
+with score >= 90. Then confirm the Cover Art Archive has a
+front image for that release-group, taken from a release dated within a year of
+the album (a later or undated release usually means reissue art), and write
 `https://coverartarchive.org/release-group/<mbid>/front-500` as the coverUrl.
 Those URLs are archive-backed, so `fetch_covers.py --site <id>` will then
 self-host them. Unresolved albums are reported and written to a failures file;
@@ -26,17 +29,53 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 UA = "FatbackFunkGuide/1.0 cover-resolve (+https://fatback-funk.web.app)"
 MB_SEARCH = "https://musicbrainz.org/ws/2/release-group"
+MB_URL = "https://musicbrainz.org/ws/2/url"
+MB_RELEASE = "https://musicbrainz.org/ws/2/release/{mbid}"
+CAA_INDEX = "https://coverartarchive.org/release-group/{mbid}"
 CAA = "https://coverartarchive.org/release-group/{mbid}/front-500"
 MIN_SCORE = 90
 
 
+def mb_get(session: requests.Session, url: str, params: dict) -> requests.Response:
+    for attempt in range(4):
+        resp = session.get(url, params={**params, "fmt": "json"}, timeout=(10, 30))
+        time.sleep(1.1)
+        if resp.status_code != 503:
+            return resp
+        time.sleep(3 * (attempt + 1))
+    return resp
+
+
+def discogs_lookup(session: requests.Session, master_id: int):
+    resp = mb_get(
+        session,
+        MB_URL,
+        {
+            "resource": f"https://www.discogs.com/master/{master_id}",
+            "inc": "release-group-rels",
+        },
+    )
+    if resp.status_code == 404:
+        return None
+    resp.raise_for_status()
+    groups = [r["release_group"] for r in resp.json().get("relations", [])]
+    return groups[0]["id"] if len(groups) == 1 else None
+
+
+def front_year(session: requests.Session, mbid: str):
+    resp = session.get(CAA_INDEX.format(mbid=mbid), timeout=(10, 30))
+    if resp.status_code != 200:
+        return None
+    release = resp.json()["release"].rsplit("/", 1)[-1]
+    data = mb_get(session, MB_RELEASE.format(mbid=release), {})
+    data.raise_for_status()
+    date = data.json().get("date") or ""
+    return int(date[:4]) if date[:4].isdigit() else 0
+
+
 def mb_lookup(session: requests.Session, artist: str, title: str):
     query = f'releasegroup:"{title}" AND artist:"{artist}" AND primarytype:album'
-    resp = session.get(
-        MB_SEARCH,
-        params={"query": query, "fmt": "json", "limit": 5},
-        timeout=(10, 30),
-    )
+    resp = mb_get(session, MB_SEARCH, {"query": query, "limit": 5})
     resp.raise_for_status()
     groups = resp.json().get("release-groups", [])
     for g in groups:
@@ -66,12 +105,26 @@ def main() -> int:
     failures = []
     for i, album in enumerate(targets, 1):
         try:
-            hit = mb_lookup(session, album["artist"], album["title"])
-            time.sleep(1.1)
-            if hit is None:
+            mbid = None
+            if album.get("discogsMasterId"):
+                mbid = discogs_lookup(session, album["discogsMasterId"])
+            if mbid is None:
+                hit = mb_lookup(session, album["artist"], album["title"])
+                mbid = hit[0] if hit else None
+            if mbid is None:
                 failures.append({"id": album["id"], "reason": "no MB match >= 90"})
+            elif (year := front_year(session, mbid)) is None:
+                failures.append(
+                    {"id": album["id"], "reason": f"no CAA front for {mbid}"}
+                )
+            elif not year or year > album["year"] + 1:
+                failures.append(
+                    {
+                        "id": album["id"],
+                        "reason": f"CAA front from a {year or 'undated'} release of {mbid}",
+                    }
+                )
             else:
-                mbid, mb_title, score = hit
                 album["coverUrl"] = CAA.format(mbid=mbid)
                 resolved += 1
         except Exception as exc:

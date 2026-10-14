@@ -11,8 +11,8 @@
 - **Phase 2 -- Spotify check and shortlist**: done (2026-10-14): Spotify settled from cached API responses plus open.spotify.com web search (API ban), 333 matched
 - **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
 - **Phase 4 -- Final pick, anchors, writing**: done (2026-10-14): 130 picks at 64% instrumental-or-led (Joseph's choice over 150 at 55%), texts and anchor notes in the funk pack, builds green
-- **Phase 5 -- Covers and tracklists**: next (prompt below)
-- **Phase 6 -- Site changes, verification, deploy**: not started
+- **Phase 5 -- Covers and tracklists**: done (2026-10-14): 130/130 covers self-hosted (91 Cover Art Archive, 39 Discogs; reissue-art year rule), 130/130 tracklists (99 MusicBrainz, 31 Discogs), Resavoir master corrected to 1584412
+- **Phase 6 -- Site changes, verification, deploy**: next (prompt below)
 
 ## Cross-cutting contracts (shared by every session)
 
@@ -189,4 +189,37 @@ Goal, in order:
 Conventions: cross-cutting contracts in the checkpoints file. Jazz site untouched. Site changes (referencePages flag, gem page with "If you know" anchors block, shelves, paths, region filter) are Phase 6.
 
 When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; never stage Header.tsx, src/sites/*/config.ts, src/types/site.ts or .codex/), write the Phase 6 resume prompt (site changes, verification gate and deploy per the design doc), pbcopy it, append it to the checkpoints file; recommend /clear only if context is worth shedding.
+```
+
+---
+
+## Phase 6 Resume Prompt
+
+(2026-10-14, generated after Phase 5)
+
+```
+Continue Phase 6 of Fatback Hidden Gems: site changes, verification gate, deploy.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems)
+
+Status: plan approved 2026-10-12 (approval covers deploy). Phases 1-5 done. The funk pack holds 200 albums with tier "anchor" and 130 with tier "pick"; every pick has country, spotifyUrl, youtubeUrl, discogsMasterId, albumDNA, anchors [{id, note}] (39 picks have notes, 91 have none), a self-hosted cover (coverManifest.json, src/sites/funk/public/covers/) and keyTracks in albumsDetail.json. Data pipeline: scripts/gems/ (stage 7 rerun order in the Phase 5 log). Full detail: docs/superpowers/specs/2026-10-12-fatback-gems-progress.md (Phase 5 log). Design: docs/superpowers/specs/2026-10-12-fatback-gems-design.md (sections "Site changes (Fatback only)", "Verification gate before deploy", "Data model"). Checkpoints: docs/superpowers/specs/2026-10-12-fatback-gems-checkpoints.md.
+
+Uncommitted work that is not yours: src/components/layout/Header.tsx, src/sites/funk/config.ts, src/sites/jazz/config.ts and src/types/site.ts carry an in-progress "sisterSite" link feature (SisterSite interface, sisterSite field, a Header link), plus an untracked .codex/. Phase 6 must edit site.ts and both config.ts files (referencePages flag, copy), and `npm run deploy:funk` builds from the working tree, so it would ship sisterSite too. Ask Joseph once, before editing: commit sisterSite first, stash it for the deploy, or ship it. Until he answers, never stage those hunks; stage only your own (write your hunks to a patch and `git apply --cached`; interactive `git add -p` is unavailable).
+
+Before starting:
+1. Read CLAUDE.md, the design doc sections above, the Phase 5 log, src/types/site.ts, src/sites/funk/config.ts, src/App.tsx (routes), Header.tsx (nav), src/pages/Album.tsx, Albums.tsx, Home.tsx and its home components, src/components/home/DiscoverSection.tsx, src/sites/funk/data/recommendations.json and paths.json (current shape), and scripts/validate_site_pack.mjs.
+2. Invoke superpowers:brainstorming only for open UI choices the design leaves open (the "If you know" block layout, the region filter); the rest is specified.
+
+Goal, in order:
+1. referencePages flag (jazz true, funk false) in SiteConfig.features: gates Eras, Era, Timeline, Artists, Artist routes, their nav links, and artist links in album pages and cards (artist name becomes plain text). Dropped routes on funk land on the 404.
+2. Picks only on Home (hero, Today's Pick, random picker, shelves) and the Albums grid; anchor album pages stay reachable from gem pages.
+3. Gem album page: recommendation text (albumDNA), tracklist, streaming links, then an "If you know" block with the anchor covers and their notes; omit the block when a pick has no anchors.
+4. Albums page region filter next to the era chips (regions from country; same grouping as scripts/gems/report.py).
+5. Shelves (recommendations.json) rebuilt around picks; Paths rewritten as 4-6 gem routes, each starting from an anchor. Every claim in shelf or path copy must come from the picks' texts or facts files (usable.py); write in the main loop. Copy in src/sites/funk/config.ts reframed for recommendations; sitemap regenerated.
+6. Polish from the Phase 5 log: String Beat artist name (use a short sourced form), Monochrome's all-caps track titles if the page shows them as shouting.
+7. Verification gate: validators, typecheck, lint, build:funk, build:jazz; browser click-through of Fatback in a fresh context (home, albums with filters, a gem page, an anchor page reached from a gem, a path, the 404 for a dropped route; loading, empty and error states) and a jazz regression check (home, albums, artist, eras, timeline unchanged). Then `npm run deploy:funk` (after the sisterSite decision) and a check of the live site at fatback-funk.web.app.
+
+Conventions: cross-cutting contracts in the checkpoints file. Jazz site untouched except the shared referencePages flag. TypeScript strict, interface over type, Tailwind, all UI states handled, no comments in code.
+
+When done: log the phase in progress.md (what/why/next), update checkpoints status, commit (Conventional Commits; only your own hunks), report the live URL and anything skipped; the project is then complete unless Joseph asks for more.
 ```

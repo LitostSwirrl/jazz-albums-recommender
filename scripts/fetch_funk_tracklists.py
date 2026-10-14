@@ -8,6 +8,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 ALBUMS = ROOT / "src/sites/funk/data/albums.json"
+DETAIL = ROOT / "src/sites/funk/data/albumsDetail.json"
 OUT = ROOT / "scripts/out/fatback/tracklists.json"
 
 UA = {"User-Agent": "SmackCatsFatback/1.0 (verblasst@icloud.com)"}
@@ -42,6 +43,22 @@ def rg_from_cover(url):
     return m.group(1) if m else None
 
 
+def rg_from_discogs(master_id):
+    try:
+        data = mb_get(
+            "/url",
+            {
+                "resource": f"https://www.discogs.com/master/{master_id}",
+                "inc": "release-group-rels",
+            },
+        )
+    except requests.HTTPError:
+        time.sleep(1.1)
+        return None
+    groups = [r["release_group"]["id"] for r in data.get("relations", [])]
+    return groups[0] if len(groups) == 1 else None
+
+
 def search_rg(artist, title):
     q = f'releasegroup:"{title}" AND artist:"{artist}" AND primarytype:album'
     data = mb_get("/release-group", {"query": q, "limit": 5})
@@ -71,14 +88,23 @@ def fetch_tracks(release_id):
     return [t for t in tracks if t]
 
 
+def key_tracks(tracks):
+    return [t for t in tracks if t != "[silence]" and "bonus" not in t.lower()]
+
+
 def main():
     albums = json.loads(ALBUMS.read_text())
-    out = {}
-    mismatches = []
+    prev = json.loads(OUT.read_text()) if OUT.exists() else {}
+    out = prev.get("tracklists", {})
+    mismatches = prev.get("mismatches", [])
     failures = []
     for i, a in enumerate(albums):
+        if a["id"] in out:
+            continue
         rg = rg_from_cover(a.get("coverUrl"))
-        if not rg:
+        if not rg and a.get("discogsMasterId"):
+            rg = rg_from_discogs(a["discogsMasterId"])
+        elif not rg:
             rg = search_rg(a["artist"], a["title"])
         if not rg:
             failures.append({"id": a["id"], "reason": "no release-group found"})
@@ -118,8 +144,15 @@ def main():
             ensure_ascii=False,
         )
     )
+    detail = json.loads(DETAIL.read_text())
+    filled = 0
+    for album_id, entry in detail.items():
+        if not entry.get("keyTracks") and album_id in out:
+            entry["keyTracks"] = key_tracks(out[album_id]["tracks"])
+            filled += 1
+    DETAIL.write_text(json.dumps(detail, indent=1, ensure_ascii=False))
     print(
-        f"done: {len(out)} ok, {len(mismatches)} title mismatches, {len(failures)} failures"
+        f"done: {len(out)} ok, {len(mismatches)} title mismatches, {len(failures)} failures; keyTracks filled {filled}"
     )
     if failures:
         sys.exit(1)

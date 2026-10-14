@@ -1,10 +1,74 @@
 [
   {
-    "id": "say-it-loud",
-    "reason": "no MB match >= 90"
+    "id": "dance-lesson-2",
+    "reason": "no CAA front for d66a7d71-39e7-3ead-adf4-33a17669d8e7"
   },
   {
-    "id": "funk-overload",
-    "reason": "no MB match >= 90"
+    "id": "i-want-to-feel-your-love",
+    "reason": "CAA front from a 2015 release of 958fecae-9dfa-4e77-86a8-c941dfcb691c"
+  },
+  {
+    "id": "eboni-band",
+    "reason": "CAA front from a 2021 release of dfebc9f5-9892-4fc9-835f-18e82ff87e00"
+  },
+  {
+    "id": "cosmic-sounds",
+    "reason": "CAA front from a 2018 release of 15089357-e10a-4463-8f2e-b92938f0f78c"
+  },
+  {
+    "id": "you-are-mine",
+    "reason": "CAA front from a undated release of 8165b065-e3a2-4c87-888e-9384b87e1db0"
+  },
+  {
+    "id": "simigwa",
+    "reason": "CAA front from a 2012 release of d8c05dd0-48b1-440d-9b71-36576a3661f0"
+  },
+  {
+    "id": "trio-mocoto",
+    "reason": "CAA front from a 2006 release of 5ac769ff-5585-40ab-977c-c18c76a2e723"
+  },
+  {
+    "id": "light-n-up",
+    "reason": "CAA front from a 2004 release of fe0f3acd-2f09-40c8-a838-df80f1094f44"
+  },
+  {
+    "id": "diskomatik-katibim",
+    "reason": "CAA front from a 2009 release of 2b4bfca5-3fca-402a-b6b2-23baeb7591a9"
+  },
+  {
+    "id": "high-flying",
+    "reason": "CAA front from a 2012 release of a85636fa-96f9-45aa-9c90-78804483a41d"
+  },
+  {
+    "id": "back-to-rhythm",
+    "reason": "CAA front from a 2007 release of 6751b48c-64fc-4555-ae4e-2df7e062e900"
+  },
+  {
+    "id": "dom-salvador",
+    "reason": "CAA front from a undated release of 621576f8-0bc8-3a3e-9328-bf9e3c8a6c03"
+  },
+  {
+    "id": "in-the-raw",
+    "reason": "CAA front from a 2009 release of 6ed16a37-a143-36db-b1ed-b7376c771b0a"
+  },
+  {
+    "id": "hit-the-floor",
+    "reason": "ConnectTimeout: HTTPSConnectionPool(host='ia600105.us.archive.org', port=443): Max retries exceeded with url: /27/items/mbid-3d2d4520-8297-4143-8700-4a0850f87cfc/index.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10b308550>, 'Connection to ia600105.us.archive.org timed out. (connect timeout=10)'))"
+  },
+  {
+    "id": "il-corpo-colonna-sonora-del-film",
+    "reason": "no CAA front for 5a530c84-c85f-3fb0-bc19-3c973e18cdb8"
+  },
+  {
+    "id": "reachin",
+    "reason": "CAA front from a 2010 release of 8e4c5348-ac0e-4068-8523-36cb201a52a5"
+  },
+  {
+    "id": "jessica",
+    "reason": "CAA front from a 2007 release of 9a226617-882a-484f-8e1c-c0a1f485cc28"
+  },
+  {
+    "id": "night-express",
+    "reason": "CAA front from a 2016 release of 71832222-7550-44e6-8774-5f2166a67b32"
   }
 ]

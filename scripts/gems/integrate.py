@@ -3,7 +3,9 @@
 Every existing album becomes tier "anchor"; each pick becomes an album with
 tier "pick", its origin country, its Spotify link, the main-loop text as
 albumDNA and its anchor notes. Previous picks are replaced, so reruns are
-idempotent. Era comes from the year and whether Discogs files it as jazz.
+idempotent; a returning pick keeps its coverUrl and albumsDetail entry
+(Phase 5 covers and tracklists). Era comes from the year and whether Discogs
+files it as jazz.
 
 Consumes scripts/gems/out/picks.json, out/texts.json, out/anchor_notes.json,
 out/field_resolutions.json, out/facts/, cache/spotify.json (or --spotify).
@@ -69,10 +71,14 @@ def main() -> None:
     texts = common.load_json(HERE / "out" / "texts.json")
     notes = common.load_json(HERE / "out" / "anchor_notes.json")
     fixes = common.load_json(HERE / "out" / "field_resolutions.json")
-    albums = [
-        a for a in common.load_json(DATA / "albums.json") if a.get("tier") != "pick"
-    ]
+    current = common.load_json(DATA / "albums.json")
+    albums = [a for a in current if a.get("tier") != "pick"]
     detail = common.load_json(DATA / "albumsDetail.json")
+    kept = {
+        a["discogsMasterId"]: (a.get("coverUrl"), detail.get(a["id"], {}))
+        for a in current
+        if a.get("tier") == "pick"
+    }
     for a in albums:
         a["tier"] = "anchor"
     taken = {a["id"] for a in albums}
@@ -98,6 +104,8 @@ def main() -> None:
             album_id = f"{album_id}-{slug(artist)}"
         taken.add(album_id)
         year = int(facts.get("original_year") or p["year"])
+        master_id = facts.get("discogs_master_id", p["master_id"])
+        cover, old_detail = kept.get(master_id, (None, {}))
         albums.append(
             {
                 "id": album_id,
@@ -109,6 +117,7 @@ def main() -> None:
                 "era": era(year, p["styles"]),
                 "genres": [s.lower() for s in p["styles"][:3]],
                 "albumDNA": texts[mid]["text"],
+                **({"coverUrl": cover} if cover else {}),
                 "spotifyUrl": spotify[mid]["url"],
                 "youtubeUrl": f"https://www.youtube.com/results?search_query={quote_plus(f'{artist} {title} full album')}",
                 "tier": "pick",
@@ -118,10 +127,10 @@ def main() -> None:
                 "anchors": [
                     {"id": n["id"], "note": n["note"]} for n in notes.get(mid, [])
                 ],
-                "discogsMasterId": p["master_id"],
+                "discogsMasterId": master_id,
             }
         )
-        detail[album_id] = {}
+        detail[album_id] = old_detail
     (DATA / "albums.json").write_text(json.dumps(albums, ensure_ascii=False, indent=2) + "\n")
     common.save_json(DATA / "albumsDetail.json", detail)
     picks = [a for a in albums if a["tier"] == "pick"]

@@ -67,7 +67,7 @@ UA = "SmackCatsJazz/1.0 cover-fetch (+https://smack-cats-jazz.web.app)"
 # Hosts whose covers the runtime proxies through wsrv.nl. `in host` catches the
 # many archive.org subdomains (dn*.ca.archive.org, ia*.us.archive.org) too, and
 # "archive.org" is itself a substring of "coverartarchive.org".
-ARCHIVE_HOST_MARKERS = ("archive.org", "coverartarchive.org", "wikimedia.org")
+ARCHIVE_HOST_MARKERS = ("archive.org", "coverartarchive.org", "wikimedia.org", "i.discogs.com")
 
 _thread_local = threading.local()
 
