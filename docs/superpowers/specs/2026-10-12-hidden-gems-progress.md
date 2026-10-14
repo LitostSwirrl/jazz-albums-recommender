@@ -45,7 +45,7 @@ session defines them), shared parts were realigned to its contracts:
 - [x] Revision 2 + plan reviewed by Joseph (2026-10-12, subagent-driven execution)
 - [x] Part A (jazz-only lead sources, taste ordering, era assignment): commits 9d09a31..804539c on feat/jazz-gems, each task reviewed
 - [x] Part B1-B2: site parameter (8e3f19f), jazz harvest (label fix 12f37d5)
-- [ ] Part B3: jazz cutoff calibration stopped at the yield check; waiting on Joseph's decision
+- [x] Part B3: jazz owner cutoff fixed at 1,000 (Joseph, 2026-10-14; 35c2857); 1,352 pass the rating gate
 
 ## Part A log (2026-10-13)
 - What: lead format + merge; Bandcamp Daily column scraper; reddit gem-thread filter; sideman trails; affinity math extracted from build_recommendations into affinity_parts and reused by order_picks; era assignment.
@@ -87,9 +87,13 @@ session defines them), shared parts were realigned to its contracts:
 | 3,000 | 61.3% | 8,649 |
 
 - Next: Joseph decides the jazz cutoff rule; then rerun score (the rating calls are new: about 2 per rated candidate).
+- Decision (Joseph, 2026-10-14): the jazz cutoff is fixed at 1,000 owners, band [500, 1000). The 10%-of-canon rule is dropped for jazz; funk keeps calibration. Spec success criterion 2 amended (5cc8fe1); `Site.fixed_cutoff` added (35c2857).
+- What (B3 run 3, 2026-10-14 15:36-17:07): canon resolved 796/1000, median 1,369.5 owners; 352 canon albums (44.2%) under 1,000. Band 4,605; rated 2,208 (1,028 from 1995 on, plus every lead-sourced candidate), 0 errors; 1,352 pass the rating gate, 102 of them lead-sourced. Passing median: 706 owners, rating 4.52. 3,620 API calls, 0 HTTP 429.
+- Passing by decade: 1950s 34, 1960s 164, 1970s 470, 1980s 124, 1990s 88, 2000s 132, 2010s 166, 2020s 172, no year 2 (Sun Ra "Horizon", Julius Hemphill "Raw Materials And Residuals"). By search country: US 601, Germany 174, UK 108, France 78, Japan 77, Europe 69, Italy 33, Worldwide 32, Poland 22, Brazil 20, Norway 16, Denmark 13, Finland 10, Netherlands 10.
+- Why: 1,352 is well over the 300 floor, so Part C has room for the Spotify, ownership and per-artist filters. The two masters with no year need the year from their main release in Part C, or they are dropped.
+- Next: Part C (Spotify TW check, shortlist, verification, writing). Gate met: feat/fatback-gems c2575ec (Phase 6) is already the base of feat/jazz-gems.
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
-- Jazz owner cutoff may land low (1000-album canon is broader than Fatback's 200); plan stops and reports if fewer than 300 pass the rating gate.
-- Parts B-D gate on Fatback commits (Phase 2, stages 3-5, Phase 6).
+- Parts C-D gates met: Fatback Phase 6 committed on feat/fatback-gems c2575ec (not merged to main).
 - Do not edit `scripts/gems/` or shared site files while the Fatback session is mid-phase.

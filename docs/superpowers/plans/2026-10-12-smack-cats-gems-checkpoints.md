@@ -8,9 +8,9 @@
 
 - **Part 0 -- Worktree setup**: done (2026-10-12)
 - **Part A -- Jazz-only modules**: done (2026-10-13), commits 9d09a31..804539c; sideman live run pending
-- **Part B -- Shared harvest and scoring with a site parameter**: B1-B2 done (2026-10-13, 8e3f19f, 12f37d5); B3 stopped at the yield check (cutoff 122 < 500 floor, 0 passing), waiting on Joseph's cutoff decision
-- **Part C -- Spotify, shortlist, verification, writing**: waiting on Fatback stages 3-5
-- **Part D -- Site changes and deploy**: waiting on Fatback Phase 6
+- **Part B -- Shared harvest and scoring with a site parameter**: done (2026-10-14), commits 6b4e5eb, bb6ff63, 35c2857; jazz cutoff fixed at 1,000 (Joseph's decision); 1,352 pass the rating gate
+- **Part C -- Spotify, shortlist, verification, writing**: ready; gate met (Fatback stages 3-5 and Phase 6 committed on feat/fatback-gems c2575ec, already the base of feat/jazz-gems)
+- **Part D -- Site changes and deploy**: gate met (Fatback Phase 6 c2575ec); starts after Part C
 
 ## Cross-cutting contracts (shared by every session)
 
@@ -54,4 +54,42 @@ Conventions: the plan's Global Constraints bind every task. Sonnet implementers 
 Output: scripts/gems/sites.py and parameterized harvest.py/score.py committed on feat/jazz-gems; scripts/gems/cache/jazz/candidates.json, anchors.json, scored.json; numbers in the project log.
 
 When done: checkpoint (ledger + project log What/Why/Next, update Status in the checkpoints file). Then write the Part C resume prompt (Part C gate: Fatback stages 3-5 committed), pbcopy it silently, append it to the checkpoints file under "## Part C Resume Prompt" with a timestamp, and recommend /clear only if the window is worth shedding.
+```
+
+## Part C Resume Prompt
+
+(2026-10-14 17:08)
+
+```
+Continue Part C of Smack Cats Hidden Gems: Spotify TW check, jazz shortlist, per-album verification, writing picks into the jazz pack, covers, hand spot-check.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems (git worktree, branch feat/jazz-gems). Main checkout: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems). The shell resets cwd to the main checkout after every command; cd into the worktree or use absolute paths every time.
+
+Status:
+- Parts A and B done. Part B commits on feat/jazz-gems: 6b4e5eb (sites.py, --site for harvest/score), bb6ff63 (jazz label fix), 5cc8fe1 (spec: jazz cutoff fixed), 35c2857 (Site.fixed_cutoff). 404 tests pass.
+- Decision (Joseph, 2026-10-14): the jazz owner cutoff is a fixed 1,000, band [500, 1000). The <=10%-of-canon rule is dropped for jazz; funk keeps calibration. Do not reopen it.
+- Part B outputs in scripts/gems/cache/jazz/: candidates.json (10,928), anchors.json (canon resolved 796/1000), scored.json ({cutoff, band_size, candidates}: 2,208 rated, 1,352 with passes_rating true, 102 of them lead-sourced). Candidate fields: master_id, artist, title, year, country, genres, styles, formats, labels, have, want, sources, main_release, rating, votes, release_country, credits, passes_rating, plus evidence on lead-sourced ones. Two passing masters have year None (Sun Ra "Horizon" 338647, Julius Hemphill "Raw Materials And Residuals" 337295): take the year from the main release or drop them before assign_era.
+- Part C gate is met: Fatback committed stages 3-5 and Phase 6 on feat/fatback-gems (tip c2575ec, deployed, not merged to main), and c2575ec is already the base of feat/jazz-gems. If feat/fatback-gems has moved past c2575ec or merged to main, rebase onto it first and log the ruling; otherwise no rebase.
+- scripts/gems/cache in this worktree is a symlink to the main checkout's cache. Jazz output goes only under cache/jazz/ and scripts/gems/out/jazz/; never write Fatback's top-level cache or out files.
+- Funk albums.json now holds 330 albums (200 canon with tier "anchor", 130 picks with tier "pick"). Anything that treats the catalog as canon (a funk re-score, a jazz re-score after C4 writes picks) must filter by tier.
+- Discogs token (60 requests/minute) is shared with the Fatback session. Before any Discogs or Spotify run, check `ps aux | grep -E "python3.* -m scripts\.(gems|recs)" | grep -v grep` and wait if a Fatback job shows. Spotify: account-wide 12-24 h bans happened at 0.15-0.5 s pacing; keep 2 s pacing and use the stage's --list mode (see memory spotify-rate-limit-ban). Fatback ended up settling some Spotify matches from web search (59c7598); read how before running.
+
+Before starting:
+1. Read CLAUDE.md, the checkpoints file docs/superpowers/plans/2026-10-12-smack-cats-gems-checkpoints.md (Cross-cutting contracts), the spec docs/superpowers/specs/2026-10-12-hidden-gems-design.md, plan docs/superpowers/plans/2026-10-12-smack-cats-gems.md (Global Constraints, Review Focus, Part C from line ~1131), the SDD ledger .superpowers/sdd/2026-10-12-smack-cats-gems/progress.md (rulings, deferred minors, Part B numbers), and the project log docs/superpowers/specs/2026-10-12-hidden-gems-progress.md.
+2. Gate task (plan's Part C gate): read Fatback's committed stage code in full: scripts/gems/spotify.py, spotify_merge.py, shortlist.py, batches.py, quotes.py, usable.py, topup.py, pick.py, integrate.py, anchor_notes.py, discogs_covers.py, discogs_tracks.py, report.py, shelves.py, plus scripts/gems/prompts/ and commits eac2e1c..c2575ec. The plan was written before these existed and names fewer stages. Record in the ledger each stage's entry point, inputs, output schema, the Spotify direct-album URL field name, the verification batch size and facts-file schema, and the tier/anchors data contract. Where the committed pipeline differs from the plan's C1-C6, adapt to the committed code and log each adaptation as a ruling.
+3. Invoke superpowers:subagent-driven-development and resume at the first Part C task without a "complete" ledger line.
+
+Goal (plan Tasks C1-C6, adapted at the gate):
+- C1: --site for the Spotify stage with a funk cache-only regression (api_calls 0, byte-equal output), then the jazz run on the 1,352 passing candidates. Log matched / rejected counts and reasons.
+- C2: scripts/gems/jazz/shortlist.py with the ownership filter and taste order (order_picks from Part A). Criteria 1 (>= 200 albums from >= 80 artists, <= 3 per artist) and 3 (zero non-album or non-jazz) read off the printed checks; if criterion 1 fails, stop and report to Joseph.
+- C3: per-album verification with Fatback's batch size on Sonnet workers told to WRITE files, not plan; file-check every facts file (Discogs release URL plus >= 1 written source URL); run the second independent pass; drop and log failures.
+- C4: albumDNA and anchors drafted in the main loop from facts files only; write_pack.py merges into src/sites/jazz/data/albums.json and albumsDetail.json (canon gets tier "anchor", picks tier "pick"); node scripts/validate_site_pack.mjs jazz exits 0.
+- C5: covers for every pick (zero missing).
+- C6: 30-pick hand spot-check with random.Random(1972).sample against Discogs pages; table in the project log.
+
+Conventions: the plan's Global Constraints bind every task. Sonnet implementers and reviewers; final whole-branch review on Opus. Every ruling goes in the SDD ledger as "Ruling: what — why — cost if wrong". The skill's task-brief script only matches numeric headings; extract lettered tasks with awk and append the plan's Global Constraints section. Zero tolerance for invented facts in albumDNA or anchors.
+
+Output: committed jazz Spotify parameterization, scripts/gems/jazz/shortlist.py, write_pack.py, verified picks with covers in the jazz pack; numbers in the project log.
+
+When done: checkpoint (ledger + project log What/Why/Next, update Status in the checkpoints file). Then write the Part D resume prompt (Part D gate: Fatback Phase 6, already met), pbcopy it silently, append it to the checkpoints file under "## Part D Resume Prompt" with a timestamp, and recommend /clear only if the window is worth shedding.
 ```
