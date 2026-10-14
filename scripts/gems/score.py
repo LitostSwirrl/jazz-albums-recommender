@@ -86,7 +86,9 @@ def override_anchor(album: dict) -> dict:
     }
 
 
-def calibrate(catalog: list[dict]) -> tuple[list[dict], int]:
+def calibrate(
+    catalog: list[dict], fixed_cutoff: int | None = None
+) -> tuple[list[dict], int]:
     anchors: list[dict] = []
     for album in catalog:
         if album["id"] in ANCHOR_MASTER_OVERRIDES:
@@ -101,16 +103,23 @@ def calibrate(catalog: list[dict]) -> tuple[list[dict], int]:
     haves = sorted(a["have"] for a in anchors if a["have"] is not None)
     allowed = int(len(haves) * MAX_ANCHOR_SHARE)
     cutoff = START_CUTOFF
-    if sum(h < cutoff for h in haves) > allowed:
+    if fixed_cutoff is not None:
+        cutoff = fixed_cutoff
+    elif sum(h < cutoff for h in haves) > allowed:
         cutoff = haves[allowed]
     under = [a for a in anchors if a["have"] is not None and a["have"] < cutoff]
     print(f"\nanchors resolved {len(haves)}/{len(catalog)}")
     print(
         f"anchor owners: min {haves[0]}, p10 {haves[len(haves) // 10]}, median {statistics.median(haves)}, max {haves[-1]}"
     )
-    print(
-        f"under {START_CUTOFF}: {sum(h < START_CUTOFF for h in haves)}; cutoff fixed at {cutoff}; anchors under cutoff {len(under)} ({len(under) / len(haves):.1%})"
-    )
+    if fixed_cutoff is not None:
+        print(
+            f"cutoff fixed by site config at {cutoff}; anchors under cutoff {len(under)} ({len(under) / len(haves):.1%})"
+        )
+    else:
+        print(
+            f"under {START_CUTOFF}: {sum(h < START_CUTOFF for h in haves)}; cutoff fixed at {cutoff}; anchors under cutoff {len(under)} ({len(under) / len(haves):.1%})"
+        )
     for a in sorted(under, key=lambda a: a["have"]):
         print(f"  under cutoff: {a['matched']} ({a['have']})")
     return anchors, cutoff
@@ -146,7 +155,7 @@ def main(site_id: str = "funk", rate: int = 1000, modern_from: int = 1995) -> No
     common.load_env()
 
     catalog = common.load_json(site.catalog)
-    anchors, cutoff = calibrate(catalog)
+    anchors, cutoff = calibrate(catalog, site.fixed_cutoff)
     common.save_json(site.cache / "anchors.json", {"cutoff": cutoff, "anchors": anchors})
 
     anchor_masters = {a["master_id"] for a in anchors if a["master_id"]}

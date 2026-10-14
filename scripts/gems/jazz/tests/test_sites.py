@@ -10,6 +10,11 @@ from scripts.gems.sites import SITES
 from scripts.recs import common
 
 
+def test_fixed_cutoff_only_for_jazz():
+    assert SITES["jazz"].fixed_cutoff == 1000
+    assert SITES["funk"].fixed_cutoff is None
+
+
 def test_funk_site_reproduces_current_constants():
     funk = SITES["funk"]
     assert funk.styles == tuple(harvest.STYLES)
@@ -183,15 +188,15 @@ def test_harvest_main_without_leads_file_skips_leads(monkeypatch, tmp_path):
     assert not (tmp_path / "leads_unresolved.json").exists()
 
 
-def run_score(monkeypatch, tmp_path, candidates, site_id="jazz", **kwargs):
+def run_score(monkeypatch, tmp_path, candidates, site_id="jazz", fixed_cutoff=None, **kwargs):
     catalog = tmp_path / "albums.json"
     catalog.write_text(json.dumps([]))
-    site = dataclasses.replace(SITES[site_id], cache=tmp_path, catalog=catalog)
+    site = dataclasses.replace(SITES[site_id], cache=tmp_path, catalog=catalog, fixed_cutoff=fixed_cutoff)
     (tmp_path / "candidates.json").write_text(json.dumps(candidates))
     rated = []
     monkeypatch.setitem(SITES, site_id, site)
     monkeypatch.setattr(common, "load_env", lambda: None)
-    monkeypatch.setattr(score, "calibrate", lambda catalog: ([], 6000))
+    monkeypatch.setattr(score, "calibrate", lambda catalog, fixed_cutoff=None: ([], fixed_cutoff or 6000))
     monkeypatch.setattr(score, "rate_entry", lambda entry, stats: rated.append(entry["master_id"]))
     score.main(site_id, **kwargs)
     return rated, json.loads((tmp_path / "scored.json").read_text())
@@ -224,3 +229,44 @@ def test_score_modern_uses_site_family(monkeypatch, tmp_path):
     candidates = [cand(1, 100), cand(2, 1, year=2000, styles=("Hard Bop",)), cand(3, 1, year=2000, styles=("Funk",))]
     rated, _ = run_score(monkeypatch, tmp_path, candidates, site_id="jazz", rate=1)
     assert sorted(rated) == [1, 2]
+
+
+def canon(haves):
+    return [{"id": f"a{i}", "artist": f"Artist {i}", "title": f"Title {i}"} for i in range(len(haves))]
+
+
+def fake_resolve(haves):
+    by_id = {f"Artist {i}": h for i, h in enumerate(haves)}
+    return lambda album: {"id": album["id"], "master_id": 1, "matched": album["title"], "have": by_id[album["artist"]], "exact": True}
+
+
+def test_calibrate_fixed_cutoff_ignores_canon_distribution(monkeypatch, capsys):
+    haves = [100, 120, 200, 300, 5000, 7000, 8000, 9000, 9500, 9900]
+    monkeypatch.setattr(score, "resolve_anchor", fake_resolve(haves))
+    anchors, cutoff = score.calibrate(canon(haves), 1000)
+    assert cutoff == 1000
+    assert [a["have"] for a in anchors] == haves
+    out = capsys.readouterr().out
+    assert "fixed" in out and "anchors under cutoff 4 (40.0%)" in out
+
+
+def test_calibrate_without_fixed_cutoff_lowers_to_canon_distribution(monkeypatch):
+    haves = [100, 120, 200, 300, 5000, 7000, 8000, 9000, 9500, 9900]
+    monkeypatch.setattr(score, "resolve_anchor", fake_resolve(haves))
+    _, cutoff = score.calibrate(canon(haves))
+    assert cutoff == 120
+
+
+def test_calibrate_without_fixed_cutoff_keeps_start_cutoff_when_canon_is_popular(monkeypatch):
+    haves = [7000, 8000, 9000, 9500, 9900]
+    monkeypatch.setattr(score, "resolve_anchor", fake_resolve(haves))
+    _, cutoff = score.calibrate(canon(haves))
+    assert cutoff == score.START_CUTOFF
+
+
+def test_score_main_passes_site_fixed_cutoff_to_band(monkeypatch, tmp_path):
+    candidates = [cand(1, 10, have=499), cand(2, 10, have=500), cand(3, 10, have=999), cand(4, 10, have=1000)]
+    rated, saved = run_score(monkeypatch, tmp_path, candidates, fixed_cutoff=1000, rate=10, modern_from=2100)
+    assert sorted(rated) == [2, 3]
+    assert saved["cutoff"] == 1000 and saved["band_size"] == 2
+    assert json.loads((tmp_path / "anchors.json").read_text())["cutoff"] == 1000
