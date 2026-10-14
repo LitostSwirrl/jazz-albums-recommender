@@ -80,6 +80,15 @@ export interface Album {
   appleMusicUrl?: string;
   youtubeMusicUrl?: string;
   youtubeUrl?: string;
+  tier?: 'pick' | 'anchor';
+  country?: string;
+  anchors?: AnchorLink[];
+  discogsMasterId?: number;
+}
+
+export interface AnchorLink {
+  id: string;
+  note: string;
 }
 
 // Heavy, detail-page-only fields. Loaded lazily via albumsDetail.json (Album route only).

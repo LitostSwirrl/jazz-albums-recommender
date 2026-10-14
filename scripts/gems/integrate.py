@@ -1,0 +1,130 @@
+"""Fatback gems stage 6: write the picks into the funk site pack.
+
+Every existing album becomes tier "anchor"; each pick becomes an album with
+tier "pick", its origin country, its Spotify link, the main-loop text as
+albumDNA and its anchor notes. Previous picks are replaced, so reruns are
+idempotent. Era comes from the year and whether Discogs files it as jazz.
+
+Consumes scripts/gems/out/picks.json, out/texts.json, out/anchor_notes.json,
+out/field_resolutions.json, out/facts/, cache/spotify.json (or --spotify).
+Produces src/sites/funk/data/albums.json and albumsDetail.json.
+Run: python3 -m scripts.gems.integrate [--spotify <matches file>]
+"""
+
+import argparse
+import json
+import re
+import unicodedata
+from pathlib import Path
+from urllib.parse import quote_plus
+
+from scripts.recs import common
+
+HERE = Path(__file__).resolve().parent
+DATA = common.ROOT / "src" / "sites" / "funk" / "data"
+JAZZ_STYLES = {
+    "Soul-Jazz",
+    "Jazz-Funk",
+    "Fusion",
+    "Hard Bop",
+    "Modal",
+    "Contemporary Jazz",
+}
+COUNTRY = {
+    "US": "United States",
+    "USA": "United States",
+    "UK": "United Kingdom",
+    "England": "United Kingdom", "West Germany": "Germany", "Germany (band); recorded and released in New York": "Germany"}
+
+
+def slug(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def display(name: str) -> str:
+    name = name.split(" = ")[0].replace("*", "")
+    return re.sub(r"\s*\(\d+\)", "", name).strip()
+
+
+def era(year: int, styles: list[str]) -> str:
+    jazz = bool(JAZZ_STYLES & set(styles))
+    if year <= 1964 or (jazz and year <= 1966):
+        return "soul-jazz-roots"
+    if jazz and 1969 <= year <= 1979:
+        return "jazz-funk"
+    if year <= 1974:
+        return "classic-funk"
+    if year <= 1984:
+        return "pfunk-boogie"
+    return "rare-groove-revival" if year <= 2009 else "new-pocket"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--spotify", default=str(HERE / "cache" / "spotify.json"))
+    args = parser.parse_args()
+
+    spotify = common.load_json(Path(args.spotify))["matches"]
+    texts = common.load_json(HERE / "out" / "texts.json")
+    notes = common.load_json(HERE / "out" / "anchor_notes.json")
+    fixes = common.load_json(HERE / "out" / "field_resolutions.json")
+    albums = [
+        a for a in common.load_json(DATA / "albums.json") if a.get("tier") != "pick"
+    ]
+    detail = common.load_json(DATA / "albumsDetail.json")
+    for a in albums:
+        a["tier"] = "anchor"
+    taken = {a["id"] for a in albums}
+    detail = {k: v for k, v in detail.items() if k in taken}
+
+    missing = []
+    for p in common.load_json(HERE / "out" / "picks.json"):
+        mid = str(p["master_id"])
+        if mid not in texts or mid not in spotify:
+            missing.append(mid)
+            continue
+        facts = {
+            **common.load_json(HERE / "out" / "facts" / f"{mid}.json"),
+            **fixes.get(mid, {}),
+        }
+        artist, title = display(p["artist"]), display(p["title"])
+        album_id = slug(title)
+        if album_id in taken:
+            album_id = f"{album_id}-{slug(artist)}"
+        taken.add(album_id)
+        year = int(facts.get("original_year") or p["year"])
+        albums.append(
+            {
+                "id": album_id,
+                "title": title,
+                "artist": artist,
+                "artistId": slug(artist),
+                "year": year,
+                "label": facts.get("original_label") or p["labels"][0],
+                "era": era(year, p["styles"]),
+                "genres": [s.lower() for s in p["styles"][:3]],
+                "albumDNA": texts[mid]["text"],
+                "spotifyUrl": spotify[mid]["url"],
+                "youtubeUrl": f"https://www.youtube.com/results?search_query={quote_plus(f'{artist} {title} full album')}",
+                "tier": "pick",
+                "country": COUNTRY.get(
+                    facts.get("origin_country"), facts.get("origin_country")
+                ),
+                "anchors": [
+                    {"id": n["id"], "note": n["note"]} for n in notes.get(mid, [])
+                ],
+                "discogsMasterId": p["master_id"],
+            }
+        )
+        detail[album_id] = {}
+    (DATA / "albums.json").write_text(json.dumps(albums, ensure_ascii=False, indent=2) + "\n")
+    common.save_json(DATA / "albumsDetail.json", detail)
+    picks = [a for a in albums if a["tier"] == "pick"]
+    print(
+        f"anchors {len(albums) - len(picks)}, picks {len(picks)}; skipped (no text or Spotify) {missing}"
+    )
+
+
+if __name__ == "__main__":
+    main()

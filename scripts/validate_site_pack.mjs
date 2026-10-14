@@ -64,4 +64,25 @@ if (Array.isArray(eras) && Array.isArray(albums)) {
     }
 }
 
+if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
+  const anchorIds = new Set(albums.filter(a => a.tier === 'anchor').map(a => a.id));
+  for (const a of albums) {
+    if (a.tier !== 'pick' && a.tier !== 'anchor') {
+      console.error(`albums.json (${a.id}): tier must be pick or anchor`);
+      failed = true;
+    }
+    if (a.tier !== 'pick') continue;
+    for (const f of ['spotifyUrl', 'country'])
+      if (!a[f]) {
+        console.error(`albums.json (${a.id}): pick missing ${f}`);
+        failed = true;
+      }
+    for (const link of a.anchors ?? [])
+      if (!anchorIds.has(link.id) || !link.note) {
+        console.error(`albums.json (${a.id}): anchor ${link.id} is not an anchor album or has no note`);
+        failed = true;
+      }
+  }
+}
+
 process.exit(failed ? 1 : 0);
