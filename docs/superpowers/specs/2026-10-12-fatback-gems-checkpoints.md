@@ -12,7 +12,7 @@
 - **Phase 3 -- Per-album verification**: done (2026-10-13), 487 albums: ok 450, unsourced 12, reject 25; second pass pass 406, fix 43, fail 1
 - **Phase 4 -- Final pick, anchors, writing**: done (2026-10-14): 130 picks at 64% instrumental-or-led (Joseph's choice over 150 at 55%), texts and anchor notes in the funk pack, builds green
 - **Phase 5 -- Covers and tracklists**: done (2026-10-14): 130/130 covers self-hosted (91 Cover Art Archive, 39 Discogs; reissue-art year rule), 130/130 tracklists (99 MusicBrainz, 31 Discogs), Resavoir master corrected to 1584412
-- **Phase 6 -- Site changes, verification, deploy**: next (prompt below)
+- **Phase 6 -- Site changes, verification, deploy**: done (2026-10-14): referencePages flag, picks-only browsing, If You Know block, region filter, 8 gem shelves, 5 anchor-led paths, copy and sitemap; deployed to https://fatback-funk.web.app (commit 62f1589). Project complete
 
 ## Cross-cutting contracts (shared by every session)
 
