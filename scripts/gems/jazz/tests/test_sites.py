@@ -544,3 +544,123 @@ def test_describe_title_ending_in_bang_or_question_gets_no_period():
 
 def test_end_adds_a_period_only_when_missing():
     assert [anchor_notes.end(s) for s in ("a", "a.", "a!", "a?")] == ["a.", "a.", "a!", "a?"]
+
+
+def master(title, *artists):
+    return {"title": title, "artists": [{"name": a} for a in artists]}
+
+
+def test_anchor_matches_canon_requires_title_and_artist():
+    canon = {"artist": "Charles Mingus", "title": "Pithecanthropus Erectus"}
+    assert connections.anchor_matches_canon(canon, master("Pithecanthropus Erectus", "Charles Mingus"))
+    assert connections.anchor_matches_canon(canon, master("Pithecanthropus Erectus (Remastered)", "Charles Mingus (2)*"))
+    assert not connections.anchor_matches_canon(canon, master("The Complete Atlantic Recordings", "Charles Mingus"))
+    assert not connections.anchor_matches_canon(canon, master("Pithecanthropus Erectus", "Bill Evans"))
+    assert connections.anchor_matches_canon(canon, master("Pithecanthropus Erectus", "Bill Evans", "Mingus"))
+
+
+def test_anchor_matches_canon_rejects_empty_names():
+    canon = {"artist": "Azimuth", "title": "Azimuth"}
+    assert not connections.anchor_matches_canon(canon, master("", "Azymuth"))
+    assert not connections.anchor_matches_canon(canon, master("Azimuth", "Azymuth"))
+    assert connections.anchor_matches_canon(canon, master("Azimuth", "Azimuth (3)"))
+
+
+def stage_verified(monkeypatch, tmp_path):
+    site = stage_site(monkeypatch, tmp_path)
+    write(
+        site.catalog,
+        [
+            {"id": "good", "artist": "Leader", "title": "Good Album"},
+            {"id": "wrong", "artist": "Leader", "title": "Other Album"},
+            {"id": "loose", "artist": "Leader", "title": "Loose Album"},
+        ],
+    )
+    write(
+        site.cache / "anchors.json",
+        {
+            "anchors": [
+                {"id": "good", "master_id": 100, "exact": True},
+                {"id": "wrong", "master_id": 101, "exact": True},
+                {"id": "loose", "master_id": 102, "exact": False},
+                {"id": "no-master"},
+            ]
+        },
+    )
+    write(site.out / "pool.json", [{"master_id": 2}])
+    masters = {
+        100: master("Good Album", "Leader"),
+        101: master("Compilation", "Leader"),
+        102: master("Loose Album", "Leader"),
+    }
+    credits = {
+        100: (1000, {5: {"name": "Sideman", "roles": {"Bass"}}}),
+        101: (1001, {5: {"name": "Sideman", "roles": {"Bass"}}}),
+        102: (1002, {5: {"name": "Sideman", "roles": {"Bass"}}}),
+        2: (20, {5: {"name": "Sideman", "roles": {"Producer"}}}),
+    }
+    monkeypatch.setattr(connections, "people", lambda master_id: credits[master_id])
+    monkeypatch.setattr(connections, "cached_master", lambda master_id: masters[master_id])
+    return site
+
+
+def test_connections_without_the_flag_keeps_every_anchor(monkeypatch, tmp_path):
+    site = stage_verified(monkeypatch, tmp_path)
+    connections.main("jazz", "pool.json")
+    assert {h["anchor"] for h in read(site.out / "connections.json")["2"]} == {"good", "wrong", "loose"}
+    assert not (site.out / "anchors_dropped.json").exists()
+
+
+def test_connections_verified_anchors_drops_unproven_matches_and_lists_them(monkeypatch, tmp_path, capsys):
+    site = stage_verified(monkeypatch, tmp_path)
+    connections.main("jazz", "pool.json", verified_anchors=True)
+    assert {h["anchor"] for h in read(site.out / "connections.json")["2"]} == {"good"}
+    dropped = {d["id"]: d for d in read(site.out / "anchors_dropped.json")}
+    assert set(dropped) == {"wrong", "loose"}
+    assert dropped["wrong"]["discogs_title"] == "Compilation" and dropped["wrong"]["canon_title"] == "Other Album"
+    assert dropped["wrong"]["exact"] is True and dropped["loose"]["exact"] is False
+    assert "Compilation" in capsys.readouterr().out
+
+
+def test_cached_master_fails_loudly_instead_of_calling_discogs(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "CACHE", tmp_path)
+    monkeypatch.setattr(harvest, "_headers", lambda: {})
+    monkeypatch.setattr(requests, "get", lambda *a, **k: pytest.fail("network"))
+    with pytest.raises(LookupError):
+        connections.cached_master(424242)
+
+
+def test_role_ignores_non_musical_credits():
+    for credit in ("A&R", "Cover", "Creative Director", "Reissue Producer", "Compiled By", "Liner Notes", "Cover [Illustration]"):
+        assert anchor_notes.role([credit]) is None
+    assert anchor_notes.role(["A&R", "Piano"]) == "piano"
+    assert anchor_notes.role(["Producer", "Written-By"]) == "producer"
+
+
+def test_describe_co_producer_and_producer_variants_read_as_producer():
+    assert anchor_notes.describe("Pat", "co-producer", anchor(), "piano") == "Pat is credited here as producer and plays piano on Anchor Album by Leader."
+    assert anchor_notes.describe("Pat", "piano", anchor(), "co-producer") == "Pat plays piano here and is credited as producer on Anchor Album by Leader."
+    assert anchor_notes.describe("Pat", "producer", anchor(), "producer") == "Pat is credited as producer here and on Anchor Album by Leader."
+
+
+def test_describe_voice_reads_as_singing():
+    assert anchor_notes.describe("Pat", "voice", anchor(), "piano") == "Pat sings here and plays piano on Anchor Album by Leader."
+    assert anchor_notes.describe("Pat", "piano", anchor(), "voice") == "Pat plays piano here and sings on Anchor Album by Leader."
+
+
+def test_describe_performer_reads_as_performing():
+    assert anchor_notes.describe("Pat", "performer", anchor(), "bass") == "Pat performs here and plays bass on Anchor Album by Leader."
+    assert anchor_notes.describe("Pat", "bass", anchor(), "performer") == "Pat plays bass here and performs on Anchor Album by Leader."
+
+
+def test_describe_leaders_own_group_is_the_own_record_branch():
+    trio = anchor("McCoy Tyner", "Inception")
+    assert anchor_notes.describe("McCoy Tyner Trio", "main artist", trio, "main artist") == "Also by McCoy Tyner: Inception."
+    assert anchor_notes.describe("Tomasz Stańko Quartet", "main artist", anchor("Tomasz Stańko", "Soul of Things"), "main artist") == "Also by Tomasz Stańko: Soul of Things."
+    assert anchor_notes.describe("Tomasz Stańko", "main artist", anchor("Tomasz Stańko Quartet", "Matka Joanna"), "main artist") == "Also by Tomasz Stańko Quartet: Matka Joanna."
+    assert anchor_notes.describe("Jan Garbarek Group", "drums", anchor("Jan Garbarek", "Photo With Blue Sky"), "main artist") == "Jan Garbarek Group plays drums here and leads Photo With Blue Sky."
+
+
+def test_describe_different_names_still_share_the_lead_credit():
+    note = anchor_notes.describe("Max Roach", "main artist", anchor("Clifford Brown & Max Roach", "Study in Brown"), "main artist")
+    assert note == "Max Roach leads this record and shares the lead credit on Study in Brown by Clifford Brown & Max Roach."
