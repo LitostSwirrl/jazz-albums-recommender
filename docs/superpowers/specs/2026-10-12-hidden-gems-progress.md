@@ -46,6 +46,7 @@ session defines them), shared parts were realigned to its contracts:
 - [x] Part A (jazz-only lead sources, taste ordering, era assignment): commits 9d09a31..804539c on feat/jazz-gems, each task reviewed
 - [x] Part B1-B2: site parameter (8e3f19f), jazz harvest (label fix 12f37d5)
 - [x] Part B3: jazz owner cutoff fixed at 1,000 (Joseph, 2026-10-14; 35c2857); 1,352 pass the rating gate
+- [x] Part C: Spotify TW links, shortlist, verification, 255 picks with texts, covers and tracklists in the jazz pack; 40-pick spot-check (2026-10-15)
 
 ## Part A log (2026-10-13)
 - What: lead format + merge; Bandcamp Daily column scraper; reddit gem-thread filter; sideman trails; affinity math extracted from build_recommendations into affinity_parts and reused by order_picks; era assignment.
@@ -103,9 +104,66 @@ session defines them), shared parts were realigned to its contracts:
 - Anchor links: 347 of 400 shortlisted albums share a credited player with at least one of 726 canon albums (Discogs credits, 0 HTTP 429).
 - Pool for Spotify: 340 albums meet every pick condition except the Spotify link (1950s 19, 1960s 47, 1970s 85, 1980s 27, 1990s 31, 2000s 37, 2010s 40, 2020s 54).
 - Why: verification and the screens cost no Spotify searches, so they ran during the ban; the Spotify check then covers only the 340.
-- Next: Spotify check at 01:40 CST 2026-10-15 (background job, 2 s pacing, probe first), then the pick, album texts, anchor notes, pack writing, covers and the spot-check.
+- Spotify (Joseph, 2026-10-14 evening: use web search as Fatback did, instead of waiting for the API ban): `scripts/gems/spotify_web.py` drives a logged-out browser over open.spotify.com search (Taiwan connection) and records the result cards in Fatback's file format; `spotify_merge.py --site jazz` runs them through the shared matcher and checks. 340 of 340 searches returned cards. The matcher accepted 248 (16 from cached API answers, 232 from web cards); a reworded second search added none. Of the 92 it rejected, 16 are the same record under a variant title (a subtitle after a colon, a Japanese title, a recording-year date) and were added by hand, each with its basis.
+- Every match was then checked by comparing the Spotify album page's tracklist with the Discogs main release. 8 automatic matches were wrong (Kenny G "Innocence" matched a lullaby album; Bobby Timmons "The Soul Man" a different record of the same name; Air Raid a different band; Bill Evans "The Solo Sessions Vol. 1" matched Vol. 2, corrected by hand). Result: 264 matched, 76 not on Spotify TW, 7 excluded as wrong matches.
+- Pick (`scripts/gems/jazz/pick.py`): 255 picks from 206 artists, at most 3 each, 0 singles, EPs, compilations or non-Jazz masters (criteria 1 and 3). Dropped from the 400: 11 rejected in verification, 76 without a Spotify TW link, 54 excluded (45 thin or outside jazz, 7 wrong Spotify matches, 2 whose review facts came from a third-party mirror site), 2 bootleg or DVD formats, 1 with too few usable facts, 1 failing the second pass. Owned: 0.
+- Contradicted fields: a Wikipedia infobox release date overrides the Discogs master year in 3 picks (Eddie Harris "The In Sound" 1966, Curtis Fuller "Bone & Bari" 1958, Gábor Szabó "Belsta River" 1978); labels keep the Discogs main-release label (Fourplay "Journey" Bluebird, Bobby Matos Philips). Each with its basis in `out/jazz/field_resolutions.json`.
+- Album texts: 255, written from facts that passed both checks, each listing the fact indices it rests on (`out/jazz/dna.json`). A mechanical check removed 6 details the facts do not carry (cities, a year read from a title, first names absent from the facts and the Discogs credits). A second reader compared every sentence with its facts and flagged 43 phrases; 42 were fixed (missing attributions, dropped qualifiers, words stronger than the source, three claims that conflict with Discogs credits, one song attached to the wrong record).
+- Anchor notes: 407 notes on 209 picks, from players credited both on the pick and on a canon album. The final review found four false notes caused by canon albums matched to the wrong Discogs record (Mingus "Pithecanthropus Erectus" to a 1988 compilation, "Together!" to a 1976 Oregon / Elvin Jones album, ECM's "Azimuth" to the Brazilian band Azymuth). For jazz, an anchor is now used only when its Discogs master's title and artist agree with the canon album (59 of 796 dropped), and "Together!" was cleared by hand. Template fixes: a shared lead credit no longer reads "leads X by Y"; A&R, cover-art, reissue-producer and similar credits no longer make links; a leader's own group ("McCoy Tyner Trio") reads as the leader's record. Fatback's committed notes were not regenerated; a rerun would change 5 of its 65 notes (Fred Wesley, Sugarman 3, "Black Talk!.", "Purdie Good!." twice).
+- Pack (`scripts/gems/jazz/write_pack.py`): albums.json holds 1,255 albums, the 1,000 canon albums as tier "anchor" with no other change, and 255 picks with Spotify link, country, region, era and Discogs master id. Eras (after the final review moved 36 picks that had fallen into free jazz or fusion with no matching style): contemporary 147, hard bop 48, fusion 43, free jazz 12, bebop 5. Validator: every album, tier, pick and anchor check passes; it still fails on paths.json (6 paths) and recommendations.json (9 shelves of canon albums), which Part D replaces.
+- Covers: 255 of 255 self-hosted (Cover Art Archive 195, Discogs master image 60). Tracklists: 255 of 255 from the Discogs main release.
+- Spot-check (criterion 5): Discogs blocks headless browsers, so the master and main-release pages were read in a visible Chrome window. `random.Random(1972).sample` drew 30 picks; title, artist, label, rating and owners match on all 30; year matches on 29, the exception being the deliberate "Bone & Bari" resolution (Discogs gives the 1957 recording year). Ten more from the same generator match on every field.
+
+| # | Pick (Discogs master) | Title | Artist | Year | Label | Rating (main release) | Owners |
+|---|---|---|---|---|---|---|---|
+| 1 | Christian Schwindt Quintet – For Friends And Relatives ([646468](https://www.discogs.com/master/646468)) | match | match | match | match | match | match |
+| 2 | Dianne Reeves – Good Night, And Good Luck. (Music From And Inspired By The Motion Picture) ([888858](https://www.discogs.com/master/888858)) | match | match | match | match | match | match |
+| 3 | Barney Kessel – Bossa Nova ([381469](https://www.discogs.com/master/381469)) | match | match | match | match | match | match |
+| 4 | Cecil Taylor – Live At The Cafe Montmartre ([199841](https://www.discogs.com/master/199841)) | match | match | match | match | match | match |
+| 5 | Charlie Hunter Quartet – Natty Dread ([193925](https://www.discogs.com/master/193925)) | match | match | match | match | match | match |
+| 6 | Albert Mangelsdorff Quintet – Tension ([206762](https://www.discogs.com/master/206762)) | match | match | match | match | match | match |
+| 7 | Jackie McLean – Jackie McLean & Co. ([392609](https://www.discogs.com/master/392609)) | match | match | match | match | match | match |
+| 8 | 'Big' John Patton – 'The Way I Feel' ([407689](https://www.discogs.com/master/407689)) | match | match | match | match | match | match |
+| 9 | Nicola Conte – Rituals ([109233](https://www.discogs.com/master/109233)) | match | match | match | match | match | match |
+| 10 | Jack Wilson – Something Personal ([357721](https://www.discogs.com/master/357721)) | match | match | match | match | match | match |
+| 11 | Christian McBride – Conversations With Christian ([2605625](https://www.discogs.com/master/2605625)) | match | match | match | match | match | match |
+| 12 | Dezron Douglas – Atalaya ([2871880](https://www.discogs.com/master/2871880)) | match | match | match | match | match | match |
+| 13 | Alice Coltrane – Translinear Light ([210306](https://www.discogs.com/master/210306)) | match | match | match | match | match | match |
+| 14 | Arve Henriksen – Cartography ([345381](https://www.discogs.com/master/345381)) | match | match | match | match | match | match |
+| 15 | Kenny Dorham – Blue Bossa In The Bronx (Live From The Blue Morocco) ([3832527](https://www.discogs.com/master/3832527)) | match | match | match | match | match | match |
+| 16 | Hiromi – Another Mind ([458034](https://www.discogs.com/master/458034)) | match | match | match | match | match | match |
+| 17 | Thad Jones – The Magnificent Thad Jones Volume 3 ([404036](https://www.discogs.com/master/404036)) | match | match | match | match | match | match |
+| 18 | Joe Henderson – Consonance: Live At The Jazz Showcase ([4211466](https://www.discogs.com/master/4211466)) | match | match | match | match | match | match |
+| 19 | Oliver Nelson – Black, Brown And Beautiful ([304230](https://www.discogs.com/master/304230)) | match | match | match | match | match | match |
+| 20 | Sonny Clark – Blues In The Night ([579314](https://www.discogs.com/master/579314)) | match | match | match | match | match | match |
+| 21 | Horace Silver – Silver In Seattle: Live At The Penthouse ([4016206](https://www.discogs.com/master/4016206)) | match | match | match | match | match | match |
+| 22 | Sun Ra – Inside The Light World (Sun Ra Meets The OVC) ([3508818](https://www.discogs.com/master/3508818)) | match | match | match | match | match | match |
+| 23 | Benny Golson – Gettin' With It ([810209](https://www.discogs.com/master/810209)) | match | match | match | match | match | match |
+| 24 | Cortex – Pourquoi ([169933](https://www.discogs.com/master/169933)) | match | match | match | match | match | match |
+| 25 | Stan Getz Quartet – Getz At The Gate (Live At The Village Gate, Nov. 26, 1961) ([1566075](https://www.discogs.com/master/1566075)) | match | match | match | match | match | match |
+| 26 | Bobby Hutcherson – Live At Montreux ([141279](https://www.discogs.com/master/141279)) | match | match | match | match | match | match |
+| 27 | Chris Botti – A Thousand Kisses Deep ([670429](https://www.discogs.com/master/670429)) | match | match | match | match | match | match |
+| 28 | Curtis Fuller – Bone & Bari ([522009](https://www.discogs.com/master/522009)) | match | match | 1958 vs 1957 (resolution) | match | match | match |
+| 29 | Anouar Brahem, Anja Lechner, Django Bates, Dave Holland – After The Last Sky ([3797139](https://www.discogs.com/master/3797139)) | match | match | match | match | match | match |
+| 30 | Kenny Wheeler – Music For Large & Small Ensembles ([395635](https://www.discogs.com/master/395635)) | match | match | match | match | match | match |
+| 31 | Eero Koivistoinen Music Society – Wahoo! ([55046](https://www.discogs.com/master/55046)) | match | match | match | match | match | match |
+| 32 | Jimmy Smith – Plays Pretty Just For You ([347564](https://www.discogs.com/master/347564)) | match | match | match | match | match | match |
+| 33 | George Braith – Two Souls In One ([344214](https://www.discogs.com/master/344214)) | match | match | match | match | match | match |
+| 34 | Dollar Brand / Don Cherry / Carlos Ward – The Third World-Underground ([530324](https://www.discogs.com/master/530324)) | match | match | match | match | match | match |
+| 35 | Kenny Barron – Peruvian Blue ([546898](https://www.discogs.com/master/546898)) | match | match | match | match | match | match |
+| 36 | Terumasa Hino Quintet – Into The Heaven ([953893](https://www.discogs.com/master/953893)) | match | match | match | match | match | match |
+| 37 | Bill Frisell – Unspeakable ([1316067](https://www.discogs.com/master/1316067)) | match | match | match | match | match | match |
+| 38 | George Duke – Illusions ([207265](https://www.discogs.com/master/207265)) | match | match | match | match | match | match |
+| 39 | Chet Baker – At Onkel Pö's Carnegie Hall Hamburg 1979 ([1163992](https://www.discogs.com/master/1163992)) | match | match | match | match | match | match |
+| 40 | Brandee Younger – Brand New Life ([3052751](https://www.discogs.com/master/3052751)) | match | match | match | match | match | match |
+
+- Finding: the shared rating gate (4.2 from at least 15 votes) is measured on the main release. On the Discogs master-page average, 3 of the 40 sampled picks fall under 4.2: Barney Kessel "Bossa Nova" 4.10 (51 ratings), Hiromi "Another Mind" 4.08 (72), Jimmy Smith "Plays Pretty Just For You" 4.19.
+- Why: verification and the screens ran while the Spotify API was banned; tracklist comparison was added because the title matcher alone was wrong 8 times in 248.
+- Next: Part D (site changes). It must start with the Paths flag and the shelves rebuilt from picks, since the jazz validator fails until both land.
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
-- Parts C-D gates met: Fatback Phase 6 committed on feat/fatback-gems c2575ec (not merged to main).
+- Part D gate met: Fatback Phase 6 committed on feat/fatback-gems c2575ec (not merged to main).
+- Jazz validator fails on paths.json and recommendations.json until Part D replaces them.
+- Rating gate measured on the main release; 3 of 40 sampled picks are under 4.2 on the master average (Joseph to decide whether that matters).
 - Do not edit `scripts/gems/` or shared site files while the Fatback session is mid-phase.
