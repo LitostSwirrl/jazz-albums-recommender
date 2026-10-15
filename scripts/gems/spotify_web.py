@@ -166,7 +166,7 @@ def main(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--site", choices=sorted(SITES), default="jazz")
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
     parser.add_argument("--list", required=True, help="file under the site's out/")
     parser.add_argument(
         "--second",

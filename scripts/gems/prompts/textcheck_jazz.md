@@ -19,7 +19,7 @@ Paraphrase is fine. Spelling corrections of names and titles are fine. Ordering 
 
 ## Output
 
-Write `/Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems/scripts/gems/out/jazz/textcheck/<list name>.result.json` (for list_1.json: list_1.result.json), a JSON array with one entry per album:
+Run from the repository root. Write `scripts/gems/out/jazz/textcheck/<list name>.result.json` (for list_1.json: list_1.result.json), a JSON array with one entry per album:
 
 ```json
 [{"master_id": 123, "verdict": "ok|flag", "flags": [{"phrase": "exact words from the text", "problem": "what the facts say instead"}]}]

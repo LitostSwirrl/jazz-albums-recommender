@@ -8,7 +8,7 @@ WRITE a file. Do NOT plan, do NOT ask questions. Classify every album in your li
 
 Your list file (path in your task) is a JSON array of master ids. Print the usable facts with:
 
-`cd /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems && python3 -m scripts.gems.usable --site jazz <id> <id> ...`
+From the repository root, run `python3 -m scripts.gems.usable --site jazz <id> <id> ...`
 
 (pass ids in chunks of about 20).
 
@@ -22,7 +22,7 @@ When in doubt between `keep` and another call, choose `keep` and say why in `rea
 
 ## Output
 
-Write `/Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems/scripts/gems/out/jazz/fit/<your list name>.result.json` (for list_1.json: list_1.result.json), a JSON array with one entry per album:
+Write `scripts/gems/out/jazz/fit/<your list name>.result.json` (for list_1.json: list_1.result.json), a JSON array with one entry per album:
 
 ```json
 [{"master_id": 123456, "call": "keep|fit|thin", "reason": "one sentence naming the fact indices you relied on"}]
