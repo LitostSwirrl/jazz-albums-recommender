@@ -144,6 +144,34 @@ def test_country_and_region_mapping(monkeypatch, tmp_path):
     assert (three["country"], three["region"]) == ("Atlantis", "Other")
 
 
+def test_iso_codes_become_country_names(monkeypatch, tmp_path):
+    site = stage(monkeypatch, tmp_path)
+    add(
+        site,
+        pick_entry(1, title="A", origin_country="DE"),
+        pick_entry(2, title="B", origin_country="JP"),
+        pick_entry(3, title="C", origin_country="BR"),
+        pick_entry(4, title="D", origin_country="US"),
+    )
+    write_pack.main()
+    got = [(a["country"], a["region"]) for a in albums_of(site)[-4:]]
+    assert got == [
+        ("Germany", "Europe"),
+        ("Japan", "Asia & Middle East"),
+        ("Brazil", "Latin America & Caribbean"),
+        ("United States", "North America"),
+    ]
+
+
+def test_country_and_region_of_helper_covers_every_code():
+    codes = "GB DE JP BR NO SE DK FR IT PL AR FI NL IL TN AT PK CH AM".split()
+    for code in codes:
+        country, _ = write_pack.country_and_region(code)
+        assert len(country) > 2 and country != code
+    assert write_pack.country_and_region("GB")[0] == "United Kingdom"
+    assert write_pack.country_and_region("Australia")[0] == "Australia"
+
+
 def test_era_comes_from_assign_era(monkeypatch, tmp_path):
     site = stage(monkeypatch, tmp_path)
     add(site, pick_entry(1, title="A", year=1940, styles=("Big Band",)), pick_entry(2, title="B", year=1990, styles=("Hard Bop",)))

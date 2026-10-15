@@ -25,6 +25,36 @@ from scripts.gems.sites import SITES
 from scripts.recs import common
 
 
+ISO_COUNTRY = {
+    "GB": "United Kingdom",
+    "DE": "Germany",
+    "JP": "Japan",
+    "BR": "Brazil",
+    "NO": "Norway",
+    "SE": "Sweden",
+    "DK": "Denmark",
+    "FR": "France",
+    "IT": "Italy",
+    "PL": "Poland",
+    "AR": "Argentina",
+    "FI": "Finland",
+    "NL": "Netherlands",
+    "IL": "Israel",
+    "TN": "Tunisia",
+    "AT": "Austria",
+    "PK": "Pakistan",
+    "CH": "Switzerland",
+    "AM": "Armenia",
+}
+
+
+def country_and_region(raw: str) -> tuple[str, str]:
+    raw = ISO_COUNTRY.get(raw, raw)
+    country = COUNTRY.get(raw, raw)
+    region = region_of(ALIAS.get(country, country))
+    return country, REGION_LABEL.get(region, region)
+
+
 def load_optional(path: Path) -> dict:
     return common.load_json(path) if path.exists() else {}
 
@@ -87,8 +117,7 @@ def main() -> None:
         taken.add(album_id)
         year = fix.get("original_year", p["original_year"])
         raw_country = fix.get("origin_country", p["origin_country"])
-        country = COUNTRY.get(raw_country, raw_country)
-        region = region_of(ALIAS.get(country, country))
+        country, region = country_and_region(raw_country)
         master_id = fix.get("discogs_master_id", p["master_id"])
         cover, old_detail = kept.get(master_id, (None, {}))
         links = [{"id": n["id"], "note": n["note"]} for n in notes.get(mid, [])]
@@ -108,7 +137,7 @@ def main() -> None:
                 "spotifyUrl": p["spotify_url"],
                 "tier": "pick",
                 "country": country,
-                "region": REGION_LABEL.get(region, region),
+                "region": region,
                 **({"anchors": links} if links else {}),
                 "discogsMasterId": master_id,
             }
