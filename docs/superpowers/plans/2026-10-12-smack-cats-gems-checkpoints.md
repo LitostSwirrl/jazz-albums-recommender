@@ -9,8 +9,8 @@
 - **Part 0 -- Worktree setup**: done (2026-10-12)
 - **Part A -- Jazz-only modules**: done (2026-10-13), commits 9d09a31..804539c; sideman live run pending
 - **Part B -- Shared harvest and scoring with a site parameter**: done (2026-10-14), commits 6b4e5eb, bb6ff63, 35c2857; jazz cutoff fixed at 1,000 (Joseph's decision); 1,352 pass the rating gate
-- **Part C -- Spotify, shortlist, verification, writing**: ready; gate met (Fatback stages 3-5 and Phase 6 committed on feat/fatback-gems c2575ec, already the base of feat/jazz-gems)
-- **Part D -- Site changes and deploy**: gate met (Fatback Phase 6 c2575ec); starts after Part C
+- **Part C -- Spotify, shortlist, verification, writing**: done (2026-10-15), commits 52b1be5..ff6ba3b; 255 verified picks from 206 artists with Spotify TW links, texts, anchor notes, covers and tracklists in the jazz pack; 40-pick spot-check logged. Jazz validator fails only on paths.json and recommendations.json (Part D replaces them)
+- **Part D -- Site changes and deploy**: ready (resume prompt below); gate met (Fatback Phase 6 c2575ec)
 
 ## Cross-cutting contracts (shared by every session)
 
@@ -92,4 +92,44 @@ Conventions: the plan's Global Constraints bind every task. Sonnet implementers 
 Output: committed jazz Spotify parameterization, scripts/gems/jazz/shortlist.py, write_pack.py, verified picks with covers in the jazz pack; numbers in the project log.
 
 When done: checkpoint (ledger + project log What/Why/Next, update Status in the checkpoints file). Then write the Part D resume prompt (Part D gate: Fatback Phase 6, already met), pbcopy it silently, append it to the checkpoints file under "## Part D Resume Prompt" with a timestamp, and recommend /clear only if the window is worth shedding.
+```
+
+## Part D Resume Prompt
+
+(2026-10-15 18:20)
+
+```
+Continue Part D of Smack Cats Hidden Gems: site changes (flags, Albums Picks/All toggle, jazz copy and sitemap, shelves from picks, validator), verification, then deploy only after Joseph confirms.
+
+Working directory: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends-jazz-gems (git worktree, branch feat/jazz-gems). Main checkout: /Users/jinsoon/Docs/Projects/personal/jazz_albums_recommends (branch feat/fatback-gems). The shell resets cwd to the main checkout after every command; cd into the worktree or use absolute paths every time.
+
+Status:
+- Parts A-C done. Part C (2026-10-15) commits 52b1be5..ff6ba3b; numbers and the 40-pick spot-check table are in docs/superpowers/specs/2026-10-12-hidden-gems-progress.md ("Part C log").
+- Jazz pack now: src/sites/jazz/data/albums.json holds 1,255 albums: the 1,000 canon albums with tier "anchor" (no other change), and 255 picks with tier "pick", spotifyUrl (direct TW album link), country, region, era, discogsMasterId, albumDNA, self-hosted coverUrl (coverManifest.json), anchors on 209 picks (407 notes); albumsDetail.json has keyTracks for all 255 picks. 206 pick artists, at most 3 each.
+- The jazz validator (node scripts/validate_site_pack.mjs jazz) fails ONLY on paths.json (6 canon paths) and recommendations.json (9 canon shelves, 108 "not a pick"), so npm run build:jazz fails until Part D replaces them. Start with D1 (paths flag off for jazz, validator skipping paths when the flag is off) and D4 (shelves rebuilt from picks). Funk validator exits 0.
+- Review Focus 1 is live: 178 of 255 picks have an artistId with no artists.json entry (funk has the same pattern: 126 of 130). Album page, cards, hero, search and random picker must render for them (D6 step 3).
+- Era residual: 20 picks sit in free-jazz or fusion without a matching style (eras.json ranges; e.g. Sonny Clark "Blues In The Night" by its 1979 issue year). Check how the Albums era filter shows them; do not change era data without a ruling.
+- Data note: the jazz anchor "together" was cleared by hand in scripts/gems/cache/jazz/anchors.json (master_id null; it matched a 1976 Oregon / Elvin Jones record). The cache is not in git; any jazz re-score must re-apply it. Any re-score must also filter the catalog by tier (picks are now in albums.json).
+- Open for Joseph (not blockers): (1) the shared rating gate is measured on the main release; 3 of 40 sampled picks are under 4.2 on the Discogs master average (Kessel "Bossa Nova", Hiromi "Another Mind", Jimmy Smith "Plays Pretty Just For You"); (2) Fatback's committed funk anchor_notes.json is stale against the fixed shared template (5 notes would change on a Fatback rerun).
+- Gate for Part D is met: Fatback Phase 6 (c2575ec) is the base of feat/jazz-gems. If feat/fatback-gems has moved past c2575ec or merged to main, rebase onto it first and log the ruling; otherwise no rebase.
+- Fatback session may be active in the main checkout; never write its files. Shared site files (src/types, App.tsx, Header, Albums/Album/Home pages, validate_site_pack.mjs) are edited only in this part, after confirming no Fatback phase is mid-flight (check git log of feat/fatback-gems and the Fatback checkpoints file docs/superpowers/plans/2026-10-12-fatback-gems-checkpoints.md).
+
+Before starting:
+1. Read CLAUDE.md, the checkpoints file docs/superpowers/plans/2026-10-12-smack-cats-gems-checkpoints.md (Cross-cutting contracts), the spec docs/superpowers/specs/2026-10-12-hidden-gems-design.md (Site settings, Success criteria 4, 6, 7), plan docs/superpowers/plans/2026-10-12-smack-cats-gems.md (Global Constraints, Review Focus, Part D from line ~1271), the SDD ledger .superpowers/sdd/2026-10-12-smack-cats-gems/progress.md (Part C rulings and deferred minors), and the project log.
+2. Gate task (plan's Part D gate): read src/App.tsx, src/types/site.ts, src/types/index.ts, src/components/layout/Header.tsx, src/pages/Albums.tsx, src/pages/Album.tsx, src/pages/Home.tsx and scripts/validate_site_pack.mjs in full; the plan's code targets plan-time shapes. Record in the ledger where the committed code differs and log each adaptation as a ruling. Keep Fatback's names.
+3. Invoke superpowers:subagent-driven-development and resume at the first Part D task without a "complete" ledger line.
+
+Goal (plan Tasks D1-D6, adapted at the gate):
+- D1: paths and anchorsBrowsable flags (funk paths true / anchorsBrowsable false; jazz referencePages false, connections false, historicalEvents false, paths false, anchorsBrowsable true); routes, nav and Home sections gated; funk unchanged.
+- D2: Picks / All toggle on the Albums page (default Picks, ?show=all survives reload and shared links, existing ?era/&q filters apply inside the pool; loading, error, empty, success states).
+- D3: jazz copy in src/sites/jazz/config.ts reframed for recommendations (written in the main loop); sitemap lists only live routes.
+- D4: jazz shelves rebuilt from picks (by label or scene, sideman trails, digger reissues, recent Bandcamp Daily); shelves under 5 albums not rendered; shelf titles and blurbs written in the main loop from verified facts; reuse scripts/gems/shelves.py with a site parameter rather than forking.
+- D5: validator checks for jazz picks (criterion 4: direct Spotify TW link, Discogs master, written source, cover entry) and paths skipped when the flag is off; jazz validator exits 0.
+- D6: npm run build:jazz, build:funk, typecheck, lint pass; browser check in a fresh context (Home picks only, Albums toggle, a pick page and a canon page render, removed routes show 404 with working nav, nav shows Home and Albums; Fatback pages unchanged); final whole-branch review on Opus. Deploy (npm run deploy:jazz) is outward-facing: ask Joseph before running it.
+
+Conventions: the plan's Global Constraints bind every task. Sonnet implementers and reviewers; final whole-branch review on Opus. Every ruling goes in the SDD ledger as "Ruling: what — why — cost if wrong". The skill's task-brief script only matches numeric headings; extract lettered tasks with awk and append the plan's Global Constraints section. TypeScript strict, no any, interface over type, early returns, every changed UI surface handles loading/error/empty/success. Published prose (copy, shelf blurbs) is written in the main loop from verified facts. Zero tolerance for invented facts.
+
+Output: committed Part D changes on feat/jazz-gems, green builds and validator for both sites, browser-check notes and numbers in the project log; merge or PR left to Joseph via superpowers:finishing-a-development-branch.
+
+When done: checkpoint (ledger + project log What/Why/Next, update Status in the checkpoints file). Present the merge/PR options to Joseph; do not merge or push without his decision.
 ```
