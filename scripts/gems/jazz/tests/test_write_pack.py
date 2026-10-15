@@ -258,7 +258,7 @@ def test_pick_without_text_is_skipped_and_listed(monkeypatch, tmp_path, capsys):
     assert [a["title"] for a in albums_of(site)[-1:]] == ["Has"]
     out = capsys.readouterr().out
     assert "picks 1" in out and "skipped (no text) ['2']" in out and "with anchors 0" in out
-    assert "'fusion': 1" in out
+    assert "'hard-bop': 1" in out
 
 
 def test_missing_anchor_notes_and_resolutions_files_mean_none(monkeypatch, tmp_path):
