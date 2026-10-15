@@ -45,6 +45,8 @@ def phrase(role: str, here: bool) -> str:
         return "leads this record" if here else "leads"
     if role in CREDITED:
         return f"is credited here as {CREDITED[role]}" if here else f"is credited as {CREDITED[role]} on"
+    if role == "soloist":
+        return f"is a soloist {where}"
     if role in {"featuring", "guest"}:
         return f"guests {where}"
     if role == "band":
@@ -60,17 +62,23 @@ def clean(name: str) -> str:
     return re.sub(r"\s*\(\d+\)$", "", name)
 
 
+def end(text: str) -> str:
+    return text if text.endswith((".", "!", "?")) else text + "."
+
+
 def describe(person: str, pick_role: str, anchor: dict, anchor_role: str) -> str:
     person = clean(person)
     title = anchor["title"]
     by = f"{title} by {anchor['artist']}".rstrip(".")
     if anchor_role == "main artist" and common.norm(anchor["artist"]) == common.norm(person):
         if pick_role == "main artist":
-            return f"Also by {person}: {title.rstrip('.')}."
-        return f"{person} {phrase(pick_role, True)} and leads {title.rstrip('.')}."
+            return end(f"Also by {person}: {title.rstrip('.')}")
+        return end(f"{person} {phrase(pick_role, True)} and leads {title.rstrip('.')}")
     if pick_role in CREDITED and anchor_role == pick_role:
-        return f"{person} is credited as {CREDITED[pick_role]} here and on {by}."
-    return f"{person} {phrase(pick_role, True)} and {phrase(anchor_role, False)} {by}."
+        return end(f"{person} is credited as {CREDITED[pick_role]} here and on {by}")
+    if anchor_role == "main artist":
+        return end(f"{person} {phrase(pick_role, True)} and shares the lead credit on {by}")
+    return end(f"{person} {phrase(pick_role, True)} and {phrase(anchor_role, False)} {by}")
 
 
 def main(site_id: str = "funk") -> None:

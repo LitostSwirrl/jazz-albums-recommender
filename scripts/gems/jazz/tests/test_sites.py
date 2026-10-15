@@ -505,3 +505,42 @@ def test_discogs_tracks_main_reads_and_writes_beside_the_site_catalog(monkeypatc
     detail = read(site.catalog.parent / "albumsDetail.json")
     assert detail["p1"]["keyTracks"] == ["First", "Second"]
     assert detail["p2"]["keyTracks"] == ["First", "Second"]
+
+
+def anchor(artist="Leader", title="Anchor Album"):
+    return {"artist": artist, "title": title}
+
+
+def test_describe_unchanged_case_stays_plain():
+    note = anchor_notes.describe("Sideman", "drums", anchor("Leader", "Anchor Album"), "drums")
+    assert note == "Sideman plays drums here and plays drums on Anchor Album by Leader."
+
+
+def test_describe_shared_lead_credit_is_not_called_leading():
+    note = anchor_notes.describe("Jack DeJohnette", "drums", anchor("Keith Jarrett", "Standards Vol. 1"), "main artist")
+    assert note == "Jack DeJohnette plays drums here and shares the lead credit on Standards Vol. 1 by Keith Jarrett."
+    assert " leads Standards" not in note
+
+
+def test_describe_own_record_still_reads_as_leading():
+    note = anchor_notes.describe("Keith Jarrett", "drums", anchor("Keith Jarrett", "Standards Vol. 1"), "main artist")
+    assert note == "Keith Jarrett plays drums here and leads Standards Vol. 1."
+
+
+def test_describe_soloist_reads_as_a_soloist():
+    note = anchor_notes.describe("Sideman", "soloist", anchor(), "soloist")
+    assert note == "Sideman is a soloist here and is a soloist on Anchor Album by Leader."
+    assert "plays soloist" not in note
+
+
+def test_describe_title_ending_in_bang_or_question_gets_no_period():
+    own = anchor_notes.describe("Jimmy Smith", "main artist", anchor("Jimmy Smith", "The Sermon!"), "main artist")
+    assert own == "Also by Jimmy Smith: The Sermon!"
+    led = anchor_notes.describe("Sideman", "bass", anchor("Sideman", "Who Is It?"), "main artist")
+    assert led == "Sideman plays bass here and leads Who Is It?"
+    other = anchor_notes.describe("Sideman", "bass", anchor("Leader", "Who Is It?"), "piano")
+    assert other == "Sideman plays bass here and plays piano on Who Is It? by Leader."
+
+
+def test_end_adds_a_period_only_when_missing():
+    assert [anchor_notes.end(s) for s in ("a", "a.", "a!", "a?")] == ["a.", "a.", "a!", "a?"]
