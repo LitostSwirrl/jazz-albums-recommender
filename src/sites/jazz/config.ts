@@ -3,11 +3,11 @@ import type { SiteConfig } from '../../types/site';
 export const siteConfig: SiteConfig = {
   id: 'jazz',
   name: 'Smack Cats',
-  tagline: 'A Personal Jazz Companion',
+  tagline: 'Jazz Albums Worth Finding',
   url: 'https://smack-cats-jazz.web.app',
   sisterSite: { name: 'Fatback', url: 'https://fatback-funk.web.app' },
   seoDescription:
-    'A curated guide to 1000 jazz albums from New Orleans to today. Explore jazz history, discover artists, and understand how they shaped each other.',
+    '255 highly rated, little-known jazz albums from 21 countries, each with a sourced note, a tracklist and a Spotify link.',
   themeColor: '#1a1917',
   loadingTextColor: '#9a9590',
   fontsHref:
@@ -26,11 +26,11 @@ export const siteConfig: SiteConfig = {
   },
   analyticsWebsiteId: '64877654-bcc7-40f4-a769-e8744a6c519a',
   copy: {
-    homeTitle: 'Your Jazz Library',
-    homeDescription: '1000 jazz albums, 275 artists, 8 eras.',
-    albumsPageTitle: 'Essential Jazz Albums',
-    albumsHeading: 'Essential Albums',
-    albumsDescriptionSuffix: 'jazz albums across 8 eras.',
+    homeTitle: 'Jazz Worth Finding',
+    homeDescription: '255 jazz albums with strong ratings and small followings, from 21 countries.',
+    albumsPageTitle: 'Jazz Gems',
+    albumsHeading: 'Albums',
+    albumsDescriptionSuffix: 'jazz albums.',
     artistsPageTitle: 'Jazz Artists',
     artistsDescriptionSuffix: 'jazz artists across all eras.',
     erasPageTitle: 'Jazz Eras',
