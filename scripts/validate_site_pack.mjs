@@ -71,6 +71,10 @@ if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
   const anchorIds = new Set(albums.filter(a => a.tier === 'anchor').map(a => a.id));
   const covers = load('coverManifest.json') ?? {};
   const factsDir = GEMS_OUT && existsSync(`${GEMS_OUT}/facts`) ? `${GEMS_OUT}/facts` : undefined;
+  if (!factsDir) {
+    console.error(`albums.json: no verification facts directory for site ${site}`);
+    failed = true;
+  }
   const factsIdByMaster = new Map();
   if (factsDir && existsSync(`${GEMS_OUT}/field_resolutions.json`)) {
     const resolutions = JSON.parse(readFileSync(`${GEMS_OUT}/field_resolutions.json`, 'utf8'));
