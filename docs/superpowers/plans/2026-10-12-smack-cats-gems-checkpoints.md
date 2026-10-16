@@ -10,7 +10,7 @@
 - **Part A -- Jazz-only modules**: done (2026-10-13), commits 9d09a31..804539c; sideman live run pending
 - **Part B -- Shared harvest and scoring with a site parameter**: done (2026-10-14), commits 6b4e5eb, bb6ff63, 35c2857; jazz cutoff fixed at 1,000 (Joseph's decision); 1,352 pass the rating gate
 - **Part C -- Spotify, shortlist, verification, writing**: done (2026-10-15), commits 52b1be5..ff6ba3b; 255 verified picks from 206 artists with Spotify TW links, texts, anchor notes, covers and tracklists in the jazz pack; 40-pick spot-check logged. Jazz validator fails only on paths.json and recommendations.json (Part D replaces them)
-- **Part D -- Site changes and deploy**: ready (resume prompt below); gate met (Fatback Phase 6 c2575ec)
+- **Part D -- Site changes and deploy**: site changes done (2026-10-16), commits 752f1e5..c4a5020: flags (jazz nav Home, Albums), Albums Picks/All toggle, copy and sitemap, 10 shelves from picks, validator pick checks; builds, typecheck, lint, 512 tests and browser checks green, Fatback matches production. Not done: merge or PR and `npm run deploy:jazz` (Joseph's decision)
 
 ## Cross-cutting contracts (shared by every session)
 

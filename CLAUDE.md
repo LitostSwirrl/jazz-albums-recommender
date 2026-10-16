@@ -4,7 +4,7 @@ A personal jazz listening guide and companion application.
 
 ## Project Overview
 
-This is a static reference site to explore jazz history, discover 1000 curated albums, and understand connections between 315 artists across different eras.
+A static album-recommendation site: 255 verified hidden-gem jazz albums (tier "pick"), with the 1000-album canon (tier "anchor") kept as browsable album pages.
 
 ## Tech Stack
 
@@ -91,12 +91,12 @@ Bare `dev`, `build`, and `deploy` alias the jazz versions. Each build writes to 
 One codebase, two sites. A site pack (`src/sites/<id>/`) holds everything site-specific — `config.ts`, `theme.css`, `data/`, `public/` — and nothing else in `src/` names a site.
 
 - **Selection**: `VITE_SITE=jazz|funk` at build/dev time. `vite.config.ts` reads it to point the `@site` alias and `publicDir` at that pack, and to fill `%SITE_*%` tokens in `index.html`. Shared code imports data as `@site/data/albums.json` and config as `@site/config` — never a hard-coded path.
-- **Feature flags**: `siteConfig.features` (`connections`, `historicalEvents`, `discover`) gate routes, nav items, and page sections. Jazz has all three on; funk has `discover` on (themed shelves only), the other two off.
+- **Feature flags**: `siteConfig.features` (`connections`, `historicalEvents`, `discover`, `referencePages`, `paths`, `anchorsBrowsable`) gate routes, nav items, and page sections. Jazz: only `discover` and `anchorsBrowsable` on (Albums page Picks / All toggle). Funk: `discover` and `paths` on, the rest off.
 - **Copy**: every user-facing string that mentions a genre lives in `siteConfig.copy` (see `src/types/site.ts`), so shared components stay genre-neutral.
 - **Validation**: `scripts/validate_site_pack.mjs <id>` runs before each build — checks required fields on albums/artists/eras, presence of the detail and manifest files, and that every album's era exists.
 - **Theme**: `src/index.css` holds the shared design tokens with jazz values as defaults; each pack's `theme.css` (imported via `@site/theme.css` in `main.tsx`) overrides `:root` variables. Fatback: dark roasted-brown palette with burnt-orange/mustard accents, Bricolage Grotesque + Hanken Grotesk + IBM Plex Mono. Loading colors, theme-color, and the Google Fonts href come from site config via `%SITE_*%` tokens.
-- **Sites**: jazz = **Smack Cats** (smack-cats-jazz.web.app), the full 1000-album guide. funk = **Fatback** (fatback-funk.web.app), an instrumental-lean funk & soul guide — 200 verified albums (full MusicBrainz tracklists, Spotify + YouTube links), 110 artists, 4 curated paths, 6 themed home shelves.
-- **Nav**: Home, Artists, Albums, Paths, Eras, Timeline as top-level links; the Explore dropdown holds only flag-gated items (Connection Finder, Jazz & Society) and disappears when none are enabled.
+- **Sites**: jazz = **Smack Cats** (smack-cats-jazz.web.app), 255 hidden-gem picks ordered by Spotify taste, 10 shelves built from picks, canon browsable under All. funk = **Fatback** (fatback-funk.web.app), an instrumental-lean funk & soul guide — 200 verified albums (full MusicBrainz tracklists, Spotify + YouTube links), 110 artists, 4 curated paths, 6 themed home shelves.
+- **Nav**: Home, Artists, Albums, Paths, Eras, Timeline as top-level links, each shown only when its flag is on (jazz: Home, Albums; funk: Home, Albums, Paths); the Explore dropdown holds only flag-gated items (Connection Finder, Jazz & Society) and disappears when none are enabled.
 
 ## Data Sources
 
@@ -119,6 +119,7 @@ All 4 phases complete: foundation, core content (1000 albums, 315 artists), visu
 - **Discover Section**: the former /discover page merged into Home (2026-08-12) — "Tonight" grid of 8 recommendation picks with reasons, plus 9 themed shelves from recommendations.json. Lazy code-split chunk (DiscoverSection.tsx) so the ~300KB rec JSON stays out of the initial bundle. /discover redirects to /. Era carousels, genre collections, artist spotlight, and quick-links grid were dropped in the same merge
 
 ## Content Stats
+- **Picks**: 255 hidden-gem albums from 206 leader artists and 21 countries (Smack Cats gems, 2026-10)
 - **Albums**: 1000 curated albums across all eras
 - **Artists**: 315 jazz legends with full bios
 - **Eras**: 8 distinct periods from 1920s to present

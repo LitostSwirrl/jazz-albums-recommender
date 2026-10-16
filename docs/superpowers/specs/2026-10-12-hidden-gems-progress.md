@@ -161,9 +161,20 @@ session defines them), shared parts were realigned to its contracts:
 - Why: verification and the screens ran while the Spotify API was banned; tracklist comparison was added because the title matcher alone was wrong 8 times in 248.
 - Next: Part D (site changes). It must start with the Paths flag and the shelves rebuilt from picks, since the jazz validator fails until both land.
 
+## Part D log (2026-10-16)
+
+- What: the jazz site switches to recommendations. Flags: jazz `referencePages`, `connections`, `historicalEvents` and the new `paths` are off, the new `anchorsBrowsable` is on; funk has `paths` on and `anchorsBrowsable` off. Routes, nav, the 404 page's second button and the album page's historical-context block follow the flags. Nav shows Home and Albums.
+- Albums page: Picks / All toggle (default Picks, `?show=all` in the URL), chip lists from the active set, era chips only for eras with albums in the set. Header search covers all 1,255 albums. Canon album pages link into the All set.
+- Copy: tagline "Jazz Albums Worth Finding", home title "Jazz Worth Finding", description from the data (255 picks, 21 countries). Sitemap: 307 URLs (home, albums, 255 pick pages, 50 canon pages); no era, artist, timeline, influence, context or path URLs.
+- Shelves (scripts/gems/out/jazz/shelves.json, built by `python3 -m scripts.gems.shelves --site jazz`; shelves under 5 albums are dropped): Sideman Trails 23, From Bandcamp Daily's Jazz Column 8, Japanese Releases 1970-1984 9, Brazil and Argentina 1964-2025 8, Through the Reissue Labels 6, Blue Note 38, ECM 29, Impulse! 9, Prestige 9, Nonesuch 9; 137 albums on shelves, 118 picks on none. The collector labels in the spec (Strata-East, Black Jazz, Tribe, India Navigation, Three Blind Mice, Muse) have 0-1 picks each, so no shelf.
+- Validator: paths.json skipped when `paths` is off; every pick needs a direct Spotify album URL, a cover manifest entry, a Discogs master id and an ok verification facts file with a non-Discogs source. Jazz and funk exit 0.
+- Checks: typecheck, lint, build:jazz, build:funk green; 512 Python tests pass. Browser (Playwright, fresh contexts): Home shows 140 distinct albums, all picks; a pick with no artists.json entry renders the artist as plain text; nine old routes (/artist/miles-davis, /era/bebop, /eras, /artists, /paths, /path/guitar-lineage, /influence, /timeline, /context) show the 404 page with working nav; Albums 255 Picks / 1,255 All; `?show=all&era=hard-bop&q=blue` gives 105 on load, reload and a new tab, 17 after switching to Picks; Fatback local matches production on nav, shelves, Albums chips, 404, Paths and an album page.
+- Why: spec decisions (album recommendation only, canon kept but not featured).
+- Next: Joseph decides on merge or PR and on `npm run deploy:jazz`.
+
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
-- Part D gate met: Fatback Phase 6 committed on feat/fatback-gems c2575ec (not merged to main).
-- Jazz validator fails on paths.json and recommendations.json until Part D replaces them.
+- Merge or PR and the jazz deploy wait for Joseph.
+- The validator enforces the Discogs master id; the Discogs release URL is in the verification records (238 of 255 facts files list it), not checked at build time.
 - Rating gate measured on the main release; 3 of 40 sampled picks are under 4.2 on the master average (Joseph to decide whether that matters).
 - Do not edit `scripts/gems/` or shared site files while the Fatback session is mid-phase.
