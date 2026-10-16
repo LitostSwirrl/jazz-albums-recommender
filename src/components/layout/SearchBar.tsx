@@ -7,7 +7,9 @@ import { track } from '../../utils/analytics';
 import { listedAlbums } from '../../utils/discovery';
 import type { Album, Artist } from '../../types';
 
-const albums = listedAlbums(albumsData as Album[]);
+const albums = siteConfig.features.anchorsBrowsable
+  ? (albumsData as Album[])
+  : listedAlbums(albumsData as Album[]);
 const artists = siteConfig.features.referencePages ? (artistsData as Artist[]) : [];
 
 interface SearchBarProps {
@@ -303,7 +305,9 @@ export function SearchBar({ onOpenChange, forceClose }: SearchBarProps) {
                         <button
                           className="w-full text-left px-4 py-2 text-xs text-coral hover:text-coral/80 transition-colors"
                           onClick={() => {
-                            navigate(`/albums?q=${encodeURIComponent(debouncedQuery)}`);
+                            navigate(
+                              `/albums?q=${encodeURIComponent(debouncedQuery)}${siteConfig.features.anchorsBrowsable ? '&show=all' : ''}`
+                            );
                             close();
                           }}
                         >

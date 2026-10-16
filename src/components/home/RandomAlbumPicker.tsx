@@ -26,6 +26,11 @@ export function RandomAlbumPicker({ albums, eras }: RandomAlbumPickerProps) {
     return picked;
   }, [albums]);
 
+  const erasInPool = useMemo(() => {
+    const present = new Set(albums.map((a) => a.era));
+    return eras.filter((era) => present.has(era.id));
+  }, [albums, eras]);
+
   const [phase, setPhase] = useState<Phase>('revealed');
   const [selectedAlbum, setSelectedAlbum] = useState<Album | null>(initialAlbum);
   const [spinIndex, setSpinIndex] = useState(0);
@@ -135,7 +140,7 @@ export function RandomAlbumPicker({ albums, eras }: RandomAlbumPickerProps) {
         >
           Any Era
         </button>
-        {eras.map((era) => (
+        {erasInPool.map((era) => (
           <button
             key={era.id}
             onClick={() => handleEraChange(era.id)}

@@ -11,7 +11,8 @@ import { listedAlbums } from '../utils/discovery';
 import { track } from '../utils/analytics';
 import type { Album, Era } from '../types';
 
-const albums = listedAlbums(albumsData as Album[]);
+const allAlbums = albumsData as Album[];
+const listed = listedAlbums(allAlbums);
 const eras = erasData as Era[];
 
 const ALBUMS_PER_PAGE = 36;
@@ -73,10 +74,20 @@ export function Albums() {
   const [currentPage, setCurrentPage] = useState(
     parseInt(searchParams.get('page') ?? '1', 10)
   );
+  const [showAll, setShowAll] = useState(
+    siteConfig.features.anchorsBrowsable && searchParams.get('show') === 'all'
+  );
   const [showAllGenres, setShowAllGenres] = useState(false);
   const [showAllLabels, setShowAllLabels] = useState(false);
 
   const getEra = (eraId: string) => eras.find((e) => e.id === eraId);
+
+  const albums = siteConfig.features.anchorsBrowsable && showAll ? allAlbums : listed;
+
+  const erasInPool = useMemo(() => {
+    const present = new Set(albums.map((album) => album.era));
+    return eras.filter((era) => present.has(era.id));
+  }, [albums]);
 
   // Genres sorted by frequency
   const genresByFrequency = useMemo(() => {
@@ -87,7 +98,7 @@ export function Albums() {
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1])
       .map(([genre]) => genre);
-  }, []);
+  }, [albums]);
 
   const regionsByFrequency = useMemo(() => {
     const counts = new Map<string, number>();
@@ -97,7 +108,7 @@ export function Albums() {
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1])
       .map(([region]) => region);
-  }, []);
+  }, [albums]);
 
   // Labels sorted by frequency
   const labelsByFrequency = useMemo(() => {
@@ -106,7 +117,7 @@ export function Albums() {
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1])
       .map(([label]) => label);
-  }, []);
+  }, [albums]);
 
   const visibleGenres = showAllGenres ? genresByFrequency : genresByFrequency.slice(0, 12);
   const visibleLabels = showAllLabels ? labelsByFrequency : labelsByFrequency.slice(0, 12);
@@ -169,7 +180,7 @@ export function Albums() {
     }
 
     return sortAlbums(result, sortBy);
-  }, [searchQuery, selectedGenre, selectedRegion, selectedEra, selectedLabel, sortBy]);
+  }, [searchQuery, selectedGenre, selectedRegion, selectedEra, selectedLabel, sortBy, albums]);
 
   // Pagination
   const totalPages = Math.max(1, Math.ceil(filteredAlbums.length / ALBUMS_PER_PAGE));
@@ -215,7 +226,7 @@ export function Albums() {
     setSelectedRegion(null);
     setSortBy('year-asc');
     setCurrentPage(1);
-    setSearchParams({});
+    setSearchParams(showAll ? { show: 'all' } : {});
   };
 
   const hasActiveFilters = !!(searchQuery || selectedGenre || selectedRegion || selectedEra || selectedLabel);
@@ -293,6 +304,32 @@ export function Albums() {
         </select>
       </div>
 
+      {siteConfig.features.anchorsBrowsable && (
+        <div className="flex gap-2 mb-4" role="group" aria-label="Album set">
+          {[
+            { value: false, label: 'Picks' },
+            { value: true, label: 'All' },
+          ].map((opt) => (
+            <button
+              key={opt.label}
+              type="button"
+              aria-pressed={showAll === opt.value}
+              onClick={() => {
+                setShowAll(opt.value);
+                updateFilter('show', opt.value ? 'all' : null);
+              }}
+              className={`px-3 py-1.5 text-sm rounded-full border transition-all ${
+                showAll === opt.value
+                  ? 'bg-charcoal border-charcoal text-cream font-medium'
+                  : 'border-border text-warm-gray hover:border-charcoal hover:text-charcoal'
+              }`}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
+
       {regionsByFrequency.length > 0 && (
         <div className="mb-4">
           <h3 className="text-sm font-semibold text-warm-gray mb-2">Filter by Region</h3>
@@ -322,7 +359,7 @@ export function Albums() {
       <div className="mb-4">
         <h3 className="text-sm font-semibold text-warm-gray mb-2">Filter by Era</h3>
         <div className="flex flex-wrap gap-2">
-          {eras.map((era) => (
+          {erasInPool.map((era) => (
             <button
               key={era.id}
               onClick={() => {
