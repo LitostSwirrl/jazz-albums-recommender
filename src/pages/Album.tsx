@@ -39,6 +39,9 @@ export function Album() {
     );
   }
 
+  const showAllParam = siteConfig.features.anchorsBrowsable && album.tier === 'anchor' ? 'show=all' : '';
+  const albumsLink = showAllParam ? `/albums?${showAllParam}` : '/albums';
+  const filterSuffix = showAllParam ? `&${showAllParam}` : '';
   const artist = artists.find((a) => a.id === album.artistId);
   const era = eras.find((e) => e.id === album.era);
   const forwardLooking = isForwardLooking(album);
@@ -56,7 +59,7 @@ export function Album() {
       />
       {/* Breadcrumb */}
       <div className="mb-6">
-        <Link to="/albums" className="text-warm-gray hover:text-coral transition-colors">
+        <Link to={albumsLink} className="text-warm-gray hover:text-coral transition-colors">
           Albums
         </Link>
         <span className="text-border mx-2">/</span>
@@ -94,7 +97,7 @@ export function Album() {
             )}
             <span>&middot;</span>
             <Link
-              to={`/albums?label=${encodeURIComponent(album.label)}`}
+              to={`/albums?label=${encodeURIComponent(album.label)}${filterSuffix}`}
               className="hover:text-coral transition-colors"
             >
               {album.label}
@@ -106,7 +109,7 @@ export function Album() {
             {/* Era badge */}
             {era && (
               <Link
-                to={referencePages ? `/era/${era.id}` : `/albums?era=${era.id}`}
+                to={referencePages ? `/era/${era.id}` : `/albums?era=${era.id}${filterSuffix}`}
                 onClick={() => track('era_click', { era_id: era.id })}
                 className="inline-flex items-center gap-2 px-3 py-1.5 rounded border-l-4 bg-surface border border-border hover:opacity-80 transition-opacity self-start"
                 style={{ borderLeftColor: era.color }}
@@ -126,7 +129,7 @@ export function Album() {
                 {album.genres.map((genre) => (
                   <Link
                     key={genre}
-                    to={`/albums?genre=${encodeURIComponent(genre)}`}
+                    to={`/albums?genre=${encodeURIComponent(genre)}${filterSuffix}`}
                     className="px-2.5 py-0.5 rounded-full text-sm bg-border/50 text-charcoal hover:bg-coral/10 hover:text-coral transition-colors"
                   >
                     {genre}

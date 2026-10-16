@@ -74,9 +74,7 @@ export function Albums() {
   const [currentPage, setCurrentPage] = useState(
     parseInt(searchParams.get('page') ?? '1', 10)
   );
-  const [showAll, setShowAll] = useState(
-    siteConfig.features.anchorsBrowsable && searchParams.get('show') === 'all'
-  );
+  const showAll = siteConfig.features.anchorsBrowsable && searchParams.get('show') === 'all';
   const [showAllGenres, setShowAllGenres] = useState(false);
   const [showAllLabels, setShowAllLabels] = useState(false);
 
@@ -86,8 +84,8 @@ export function Albums() {
 
   const erasInPool = useMemo(() => {
     const present = new Set(albums.map((album) => album.era));
-    return eras.filter((era) => present.has(era.id));
-  }, [albums]);
+    return eras.filter((era) => present.has(era.id) || era.id === selectedEra);
+  }, [albums, selectedEra]);
 
   // Genres sorted by frequency
   const genresByFrequency = useMemo(() => {
@@ -314,10 +312,7 @@ export function Albums() {
               key={opt.label}
               type="button"
               aria-pressed={showAll === opt.value}
-              onClick={() => {
-                setShowAll(opt.value);
-                updateFilter('show', opt.value ? 'all' : null);
-              }}
+              onClick={() => updateFilter('show', opt.value ? 'all' : null)}
               className={`px-3 py-1.5 text-sm rounded-full border transition-all ${
                 showAll === opt.value
                   ? 'bg-charcoal border-charcoal text-cream font-medium'
@@ -560,12 +555,22 @@ export function Albums() {
       {filteredAlbums.length === 0 && (
         <div className="text-center py-12">
           <p className="text-warm-gray">No albums match your filters.</p>
-          <button
-            onClick={clearFilters}
-            className="mt-4 text-coral hover:text-coral/80"
-          >
-            Clear filters
-          </button>
+          <div className="mt-4 flex flex-wrap justify-center gap-4">
+            <button
+              onClick={clearFilters}
+              className="text-coral hover:text-coral/80"
+            >
+              Clear filters
+            </button>
+            {siteConfig.features.anchorsBrowsable && !showAll && (
+              <button
+                onClick={() => updateFilter('show', 'all')}
+                className="text-coral hover:text-coral/80"
+              >
+                Search all albums
+              </button>
+            )}
+          </div>
         </div>
       )}
 
