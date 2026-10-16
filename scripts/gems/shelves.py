@@ -1,32 +1,39 @@
-"""Fatback gems stage 8: build the home shelves from the picks.
+"""Gems stage 8: build the home shelves from the picks.
 
-Shelf titles, blurbs and item order are written by hand in out/shelves.json;
-this expands each item into the RecAlbum shape the Discover section reads.
+Shelf titles, blurbs and item order are written by hand in the site's
+out/shelves.json; this expands each item into the RecAlbum shape the Discover
+section reads. Shelves with fewer than MIN_ITEMS items are dropped and listed.
 
-Consumes scripts/gems/out/shelves.json and src/sites/funk/data/albums.json.
-Produces src/sites/funk/data/recommendations.json and recCoverManifest.json.
-Run: python3 -m scripts.gems.shelves
+Consumes the site's out/shelves.json and src/sites/<site>/data/albums.json.
+Produces src/sites/<site>/data/recommendations.json and recCoverManifest.json.
+Run: python3 -m scripts.gems.shelves [--site funk|jazz]
 """
 
+import argparse
 from datetime import date
-from pathlib import Path
 
+from scripts.gems.sites import SITES
 from scripts.recs import common
 
-HERE = Path(__file__).resolve().parent
-DATA = common.ROOT / "src" / "sites" / "funk" / "data"
+MIN_ITEMS = 5
 
 
-def main() -> None:
-    shelves = common.load_json(HERE / "out" / "shelves.json")
+def main(site_id: str = "funk") -> None:
+    site = SITES[site_id]
+    data = site.catalog.parent
+    all_shelves = common.load_json(site.out / "shelves.json")
     picks = {
-        a["id"]: a
-        for a in common.load_json(DATA / "albums.json")
-        if a.get("tier") == "pick"
+        a["id"]: a for a in common.load_json(site.catalog) if a.get("tier") == "pick"
     }
-    unknown = [i for s in shelves for i in s["items"] if i not in picks]
+    unknown = [i for s in all_shelves for i in s["items"] if i not in picks]
     if unknown:
         raise SystemExit(f"not picks: {unknown}")
+    shelves = [s for s in all_shelves if len(s["items"]) >= MIN_ITEMS]
+    dropped = [
+        f"{s['id']} ({len(s['items'])})"
+        for s in all_shelves
+        if len(s["items"]) < MIN_ITEMS
+    ]
 
     albums = {}
     for item in dict.fromkeys(i for s in shelves for i in s["items"]):
@@ -44,7 +51,7 @@ def main() -> None:
             "reasons": [],
         }
     common.save_json(
-        DATA / "recommendations.json",
+        data / "recommendations.json",
         {
             "generated": date.today().isoformat(),
             "topPicks": [],
@@ -53,13 +60,17 @@ def main() -> None:
         },
     )
     common.save_json(
-        DATA / "recCoverManifest.json",
+        data / "recCoverManifest.json",
         {k: v["coverUrl"] for k, v in sorted(albums.items()) if v["coverUrl"]},
     )
     print(
         f"{len(shelves)} shelves, {len(albums)} albums, {len(picks) - len(albums)} picks on no shelf"
     )
+    if dropped:
+        print(f"dropped under {MIN_ITEMS} picks: {', '.join(dropped)}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site", choices=sorted(SITES), default="funk")
+    main(parser.parse_args().site)
