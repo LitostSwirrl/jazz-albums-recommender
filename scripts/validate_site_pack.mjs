@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 const site = process.argv[2];
 if (!site) {
@@ -6,12 +6,15 @@ if (!site) {
   process.exit(1);
 }
 const dir = `src/sites/${site}/data`;
+const { siteConfig } = await import(new URL(`../src/sites/${site}/config.ts`, import.meta.url).href);
+const GEMS_OUT = { funk: 'scripts/gems/out', jazz: 'scripts/gems/out/jazz' }[site];
+const SPOTIFY_ALBUM = /^https:\/\/open\.spotify\.com\/album\/[A-Za-z0-9]{22}$/;
 
 const REQUIRED = {
   'albums.json': ['id', 'title', 'artist', 'artistId', 'year', 'era', 'albumDNA'],
   'artists.json': ['id', 'name'],
   'eras.json': ['id', 'name', 'period', 'years', 'description', 'color'],
-  'paths.json': [],
+  ...(siteConfig.features.paths ? { 'paths.json': [] } : {}),
   'connections.json': [],
   'historicalEvents.json': [],
 };
@@ -66,6 +69,14 @@ if (Array.isArray(eras) && Array.isArray(albums)) {
 
 if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
   const anchorIds = new Set(albums.filter(a => a.tier === 'anchor').map(a => a.id));
+  const covers = load('coverManifest.json') ?? {};
+  const factsDir = GEMS_OUT && existsSync(`${GEMS_OUT}/facts`) ? `${GEMS_OUT}/facts` : undefined;
+  const factsIdByMaster = new Map();
+  if (factsDir && existsSync(`${GEMS_OUT}/field_resolutions.json`)) {
+    const resolutions = JSON.parse(readFileSync(`${GEMS_OUT}/field_resolutions.json`, 'utf8'));
+    for (const [factsId, r] of Object.entries(resolutions))
+      if (r.discogs_master_id) factsIdByMaster.set(r.discogs_master_id, factsId);
+  }
   for (const a of albums) {
     if (a.tier !== 'pick' && a.tier !== 'anchor') {
       console.error(`albums.json (${a.id}): tier must be pick or anchor`);
@@ -77,6 +88,29 @@ if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
         console.error(`albums.json (${a.id}): pick missing ${f}`);
         failed = true;
       }
+    if (!SPOTIFY_ALBUM.test(a.spotifyUrl ?? '')) {
+      console.error(`albums.json (${a.id}): pick without a direct Spotify album URL`);
+      failed = true;
+    }
+    if (!(a.coverUrl in covers)) {
+      console.error(`albums.json (${a.id}): pick without a cover manifest entry`);
+      failed = true;
+    }
+    if (!Number.isInteger(a.discogsMasterId) || a.discogsMasterId <= 0) {
+      console.error(`albums.json (${a.id}): pick without a positive discogsMasterId`);
+      failed = true;
+    } else if (factsDir) {
+      const factsId = factsIdByMaster.get(a.discogsMasterId) ?? a.discogsMasterId;
+      const file = `${factsDir}/${factsId}.json`;
+      const facts = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+      if (facts?.status !== 'ok') {
+        console.error(`albums.json (${a.id}): pick without an ok verification facts file (${file})`);
+        failed = true;
+      } else if (!(facts.sources ?? []).some(src => src.url && !src.url.includes('discogs.com'))) {
+        console.error(`albums.json (${a.id}): pick without a written source besides Discogs`);
+        failed = true;
+      }
+    }
     for (const link of a.anchors ?? [])
       if (!anchorIds.has(link.id) || !link.note) {
         console.error(`albums.json (${a.id}): anchor ${link.id} is not an anchor album or has no note`);
@@ -85,7 +119,7 @@ if (Array.isArray(albums) && albums.some(a => a.tier !== undefined)) {
   }
 
   const pickIds = new Set(albums.filter(a => a.tier === 'pick').map(a => a.id));
-  for (const path of parsed['paths.json']?.paths ?? []) {
+  for (const path of siteConfig.features.paths ? (parsed['paths.json']?.paths ?? []) : []) {
     const [first, ...rest] = path.albumIds;
     if (!anchorIds.has(first) || rest.some(id => !pickIds.has(id))) {
       console.error(`paths.json (${path.id}): must start from an anchor and continue with picks`);
