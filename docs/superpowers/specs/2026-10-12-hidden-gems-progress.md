@@ -170,11 +170,11 @@ session defines them), shared parts were realigned to its contracts:
 - Validator: paths.json skipped when `paths` is off; every pick needs a direct Spotify album URL, a cover manifest entry, a Discogs master id and an ok verification facts file with a non-Discogs source. Jazz and funk exit 0.
 - Checks: typecheck, lint, build:jazz, build:funk green; 512 Python tests pass. Browser (Playwright, fresh contexts): Home shows 140 distinct albums, all picks; a pick with no artists.json entry renders the artist as plain text; nine old routes (/artist/miles-davis, /era/bebop, /eras, /artists, /paths, /path/guitar-lineage, /influence, /timeline, /context) show the 404 page with working nav; Albums 255 Picks / 1,255 All; `?show=all&era=hard-bop&q=blue` gives 105 on load, reload and a new tab, 17 after switching to Picks; Fatback local matches production on nav, shelves, Albums chips, 404, Paths and an album page.
 - Why: spec decisions (album recommendation only, canon kept but not featured).
-- Next: Joseph decides on merge or PR and on `npm run deploy:jazz`.
+- Live (2026-10-16, Joseph's go-ahead): `main` fast-forwarded to d21271e (includes Fatback phases 1-6) and pushed; `npm run deploy:jazz` released to https://smack-cats-jazz.web.app. Production check in a fresh browser context: title "Jazz Worth Finding | Smack Cats", nav Home | Albums, 140 distinct Home albums all picks, 10 shelves, 307-URL sitemap, /artist/miles-davis, /era/bebop, /paths, /influence, /timeline show the 404 page with nav, Albums 255 by default and 105 for `?show=all&era=hard-bop&q=blue`, a pick page and Kind of Blue render, no console errors.
+- Fatback was not redeployed; its live build is c2575ec. The shared code on `main` was checked against it locally (identical pages), so the next `deploy:funk` changes nothing visible.
 
 ## Open
 - Reddit gem threads: only 1 of 383 cached threads matches; spec keeps reddit cache-only.
-- Merge or PR and the jazz deploy wait for Joseph.
 - The validator enforces the Discogs master id; the Discogs release URL is in the verification records (238 of 255 facts files list it), not checked at build time.
 - Rating gate measured on the main release; 3 of 40 sampled picks are under 4.2 on the master average (Joseph to decide whether that matters).
 - Do not edit `scripts/gems/` or shared site files while the Fatback session is mid-phase.
