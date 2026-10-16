@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
+import { siteConfig } from '@site/config';
 
 export function NotFound() {
   return (
@@ -18,10 +19,10 @@ export function NotFound() {
           Back home
         </Link>
         <Link
-          to="/paths"
+          to={siteConfig.features.paths ? '/paths' : '/albums'}
           className="px-5 py-2.5 rounded-full bg-surface border border-border text-charcoal hover:border-coral/40 transition-colors"
         >
-          Browse the paths
+          {siteConfig.features.paths ? 'Browse the paths' : 'Browse the albums'}
         </Link>
       </div>
     </div>

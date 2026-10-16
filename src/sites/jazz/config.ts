@@ -16,7 +16,14 @@ export const siteConfig: SiteConfig = {
     '#6b6358', '#7a7168', '#897f75', '#988d83',
     '#a79b90', '#b6a99d', '#c5b8ab', '#d4c7b9',
   ],
-  features: { connections: true, historicalEvents: true, discover: true, referencePages: true },
+  features: {
+    connections: false,
+    historicalEvents: false,
+    discover: true,
+    referencePages: false,
+    paths: false,
+    anchorsBrowsable: true,
+  },
   analyticsWebsiteId: '64877654-bcc7-40f4-a769-e8744a6c519a',
   copy: {
     homeTitle: 'Your Jazz Library',

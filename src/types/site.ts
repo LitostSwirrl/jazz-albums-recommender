@@ -3,6 +3,8 @@ export interface SiteFeatures {
   historicalEvents: boolean;
   discover: boolean;
   referencePages: boolean;
+  paths: boolean;
+  anchorsBrowsable: boolean;
 }
 
 export interface EraTransition {

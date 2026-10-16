@@ -12,7 +12,9 @@ const NAV_LINKS = [
   { to: '/paths', label: 'Paths', reference: false },
   { to: '/eras', label: 'Eras', reference: true },
   { to: '/timeline', label: 'Timeline', reference: true },
-].filter((link) => siteConfig.features.referencePages || !link.reference);
+]
+  .filter((link) => siteConfig.features.referencePages || !link.reference)
+  .filter((link) => siteConfig.features.paths || link.to !== '/paths');
 
 const EXPLORE_LINKS = [
   {

@@ -16,7 +16,7 @@ export const siteConfig: SiteConfig = {
     '#5c3a21', '#7a4a24', '#985a26', '#b56d28',
     '#c98634', '#d9a04a', '#c2762f', '#8a5527',
   ],
-  features: { connections: false, historicalEvents: false, discover: true, referencePages: false },
+  features: { connections: false, historicalEvents: false, discover: true, referencePages: false, paths: true, anchorsBrowsable: false },
   analyticsWebsiteId: '',
   copy: {
     homeTitle: 'Funk Records Worth Finding',

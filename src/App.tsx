@@ -49,8 +49,12 @@ function App() {
               <Route path="/albums" element={<Albums />} />
               <Route path="/album/:id" element={<Album />} />
               <Route path="/discover" element={<Navigate to="/" replace />} />
-              <Route path="/paths" element={<Paths />} />
-              <Route path="/path/:id" element={<Path />} />
+              {siteConfig.features.paths && (
+                <>
+                  <Route path="/paths" element={<Paths />} />
+                  <Route path="/path/:id" element={<Path />} />
+                </>
+              )}
               {siteConfig.features.connections && (
                 <Route path="/influence" element={<InfluenceGraph />} />
               )}

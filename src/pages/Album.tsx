@@ -162,7 +162,7 @@ export function Album() {
       </section>
 
       {/* Historical Context */}
-      <AlbumHistoricalContext albumId={album.id} />
+      {siteConfig.features.historicalEvents && <AlbumHistoricalContext albumId={album.id} />}
 
       {/* Critics Reviews */}
       {reviews.length > 0 && (
