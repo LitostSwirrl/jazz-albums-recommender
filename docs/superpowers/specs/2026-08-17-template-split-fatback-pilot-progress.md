@@ -21,7 +21,7 @@ One codebase serving per-site packs; Fatback (instrumental-leaning funk/soul, ~2
 - [x] Spec written
 - [ ] User reviews spec
 - [ ] Implementation plan (writing-plans)
-- [x] Phase 1: template extraction — DONE + deployed live (2026-08-17, commits 7770dff..5e2d25f on feat/template-split-fatback). Firebase note: ck991004@gmail.com added as project Owner (was GCAA-account only); org-parent check pending (user follow-up).
+- [x] Phase 1: template extraction — DONE + deployed live (2026-08-17, commits 7770dff..5e2d25f on feat/template-split-fatback). Firebase note: personal Gmail added as project Owner (was GCAA-account only); org-parent check pending (user follow-up).
 - [x] Phase 2: Fatback scaffold — DONE + live at https://fatback-funk.web.app (2026-08-17; slug `fatback` was reserved, fallback per spec). 10 verified placeholder albums, 6 eras, PWA assets, flags off, no analytics. Awaiting final whole-branch review + merge.
 - [x] Phase 3: content production — DONE (2026-08-18, commits ba8bb3e, 8fe095b, 89f6693). Gate: validator exit 0, typecheck + build:funk green, two-pass entity verification clean, covers 198/200, deployed + live-verified (200 albumDNA entries and webp covers confirmed in the served bundle).
 - [x] Phase 4: paths + launch polish — DONE + both sites deployed and live-verified (2026-08-18). Pilot complete.
